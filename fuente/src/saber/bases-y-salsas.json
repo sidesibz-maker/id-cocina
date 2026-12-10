@@ -28643,5 +28643,2686 @@
    "mantequillas-compuestas",
    "polvo-de-setas"
   ]
+ },
+ {
+  "id": "sazonar-en-cada-etapa",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Sazonar en cada etapa",
+  "name_en": "Seasoning at every stage",
+  "aka": [
+   "salar por capas",
+   "sazonar progresivamente",
+   "salar en cada paso",
+   "season as you go"
+  ],
+  "summary": "Repartir la sal en varios momentos de la elaboración, porque cada etapa pide una cantidad distinta y una sal añadida al final no sabe igual que una añadida al principio.",
+  "what": "Sazonar en cada etapa es salar un poco en cada fase en vez de corregir todo al final. La sal que entra pronto se reparte por el producto y redondea el sabor desde dentro; la que entra al final se nota sobre todo en la superficie. Además, muchas elaboraciones cambian de volumen: una [[agua-y-evaporacion|reducción]] concentra la sal, mientras que la pasta o la verdura solo cogen la que hay en el agua. Por eso se sala suave en cada paso y el punto definitivo se deja para el final. El efecto de la sal en el tejido está en [[sal-y-osmosis]], su tiempo de llegada en [[difusion-de-sal-y-sabor]] y el repaso final en [[corregir-un-plato]].",
+  "base": {
+   "for": "1 elaboración de cocina de 10 raciones (ejemplo: guiso de legumbre)",
+   "items": [
+    [
+     "Sal en el sofrito",
+     "2-3 g por kg de verdura, para que suelte agua y no se queme"
+    ],
+    [
+     "Sal al añadir el líquido",
+     "la mitad de lo previsto: 4-5 g por litro de caldo sin sal; prueba en caliente"
+    ],
+    [
+     "Sal en el agua de la legumbre",
+     "6-8 g por litro, desde el principio, si el guiso no se va a reducir"
+    ],
+    [
+     "Sal al cerrar",
+     "hasta 8-10 g por litro (0,8-1 %), cuando la salsa ya tiene su volumen final"
+    ]
+   ],
+   "steps": [
+    "Sala el sofrito al empezar: la sal saca agua de la verdura y evita que se dore antes de ablandar.",
+    "Al añadir el líquido, prueba en caliente y ajusta a la mitad de lo que querrás al servir.",
+    "Si hay que reducir, no cierres de sal hasta que la salsa tenga su volumen final: el líquido pierde agua, la sal se queda.",
+    "Para pasta y verdura verde en agua, sala el agua a 10 g por litro (1 %).",
+    "Termina con el ácido y la sal de acabado en el último minuto, no antes."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Agua de cocción de pasta y verdura",
+    "ratio": "10 g/l (1 %)",
+    "note": "Con menos, la pasta sale sosa; con mucho más, el plato final sale salado."
+   },
+   {
+    "use": "Caldos y salsas que se reducen",
+    "ratio": "4-5 g/l al inicio y el resto al cerrar",
+    "note": "Una salsa que reduce a la mitad duplica su sal: cierra al final."
+   },
+   {
+    "use": "Carne gruesa",
+    "ratio": "8-10 g/kg, 12-24 h antes",
+    "note": "Tiempos y detalle en [[salado-previo-a-la-brasa]]."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sal-y-osmosis",
+    "name": "Sal y ósmosis",
+    "note": "Qué hace la sal sobre los tejidos."
+   },
+   {
+    "id": "salado-previo-a-la-brasa",
+    "name": "Salado previo",
+    "note": "Para carnes y pescados antes del fuego."
+   },
+   {
+    "id": null,
+    "name": "Sal de acabado",
+    "note": "Escama o flor al emplatar."
+   }
+  ],
+  "keys": [
+   "Sala poco y a menudo; es más fácil subir que bajar.",
+   "Tras reducir, cierra la sal: el volumen decide.",
+   "Prueba templado, no hirviendo.",
+   "Una sola persona cierra el punto de sal de cada elaboración."
+  ],
+  "errors": [
+   {
+    "p": "Salsa salada tras reducir",
+    "fix": "Se salaron la base y la reducción por separado y la sal se concentró. Alarga con más base sin sal y vuelve a reducir; una patata cruda apenas ayuda."
+   },
+   {
+    "p": "Plato soso aunque lleve sal",
+    "fix": "Se saló solo al final y solo sazonó la superficie. La próxima vez sala parte antes y acaba con sal de acabado."
+   },
+   {
+    "p": "Verdura verde apagada y sosa",
+    "fix": "Agua poco salada o cocción larga. Cuece en agua a 10 g/l, poco tiempo, y abate en agua helada."
+   },
+   {
+    "p": "Guiso demasiado salado por caldo comercial",
+    "fix": "Usa caldo sin sal o con poca sal, y sala al final."
+   }
+  ],
+  "history": "Salar para conservar y dar sabor es de las prácticas más antiguas de la cocina. Sazonar por etapas es una norma de oficio, no una técnica concreta.",
+  "uses": [
+   "Guisos y sofritos",
+   "Caldos y salsas",
+   "Pasta y verdura en agua",
+   "Carnes y pescados antes de cocinar",
+   "Platos que se reducen"
+  ],
+  "keep": "La sal no caduca, pero anota cuánta lleva cada base. Un fondo guardado sin sal se puede reducir o ligar después sin sorpresas; uno salado limita su uso.",
+  "pro": "En producción, deja fondos y bases sin sal o con la mínima y cierra cada plato en su pase. En la brasa, acuerda quién sala y cuándo: una pieza salada por dos manos acaba salada de más.",
+  "related": [
+   "sal-y-osmosis",
+   "salado-previo-a-la-brasa",
+   "difusion-de-sal-y-sabor",
+   "sal-y-flor-de-sal",
+   "agua-y-evaporacion",
+   "corregir-un-plato"
+  ]
+ },
+ {
+  "id": "coccion-por-inercia",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Cocción por inercia (carryover)",
+  "name_en": "Carryover cooking",
+  "aka": [
+   "carryover",
+   "calor residual",
+   "inercia térmica",
+   "cocción residual",
+   "subida en reposo"
+  ],
+  "summary": "La temperatura del centro de una pieza sigue subiendo unos grados después de sacarla del fuego, y hay que contarlo para retirar a tiempo.",
+  "what": "Cuando sacas una pieza del horno, la brasa o la sartén, el exterior está mucho más caliente que el centro. Ese calor sigue entrando hacia dentro mientras el exterior se enfría, y la temperatura del corazón sube aún unos grados antes de bajar. Cuanto más grande es la pieza y más fuerte la fuente de calor, más sube. Es la razón de que haya que retirar antes del punto final y dejar [[sellado-y-reposo|reposar]]. Entender la [[transferencia-de-calor]] ayuda a calcularlo.",
+  "base": {
+   "for": "Retirada orientativa para asados de 1,5-2 kg y piezas finas",
+   "items": [
+    [
+     "Pieza grande (asado de 2 kg, horno 200 °C)",
+     "sube 5-10 °C en el reposo"
+    ],
+    [
+     "Chuletón o costillar grueso a la brasa",
+     "sube 3-6 °C"
+    ],
+    [
+     "Filete fino o pescado en lomo",
+     "sube 1-3 °C"
+    ],
+    [
+     "Pollo entero",
+     "sube 3-5 °C en el muslo"
+    ],
+    [
+     "Cocción a baja temperatura (roner, horno 80 °C)",
+     "sube menos de 1-2 °C"
+    ]
+   ],
+   "steps": [
+    "Mide con sonda en el punto más grueso, sin tocar hueso.",
+    "Calcula el punto final y resta lo que sube: para cordero rosado a 56 °C, retira a 50-52 °C.",
+    "Saca la pieza y déjala en rejilla, sin papel ajustado, que retiene calor y sigue cociendo.",
+    "Mide otra vez a los 5-10 minutos y apunta la subida real de esa pieza y esa fuente de calor.",
+    "Seguridad: aves, 74 °C en el centro de forma instantánea; cerdo en pieza entera, 63 °C con 3 minutos de reposo; picada y rellenos, 70-75 °C. Si cuentas con la subida del reposo, confirma con sonda que el centro llega a esa cifra. Menos en aves solo con cocción mantenida validada (ver [[baja-temperatura]]).",
+    "Corta sobre la tabla ya reposado; la subida ya ha terminado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Asado grande al horno",
+    "ratio": "retirar a 5-8 °C del punto final (hasta 10 en piezas muy grandes)",
+    "note": "Sube más cuanto más fuerte y más gruesa."
+   },
+   {
+    "use": "Pieza fina a la plancha",
+    "ratio": "retirar a 2 °C del final",
+    "note": "Casi no hay inercia."
+   },
+   {
+    "use": "Brasa fuerte sobre pieza gruesa",
+    "ratio": "retirar a 4-6 °C del final",
+    "note": "El exterior muy caliente empuja el centro."
+   },
+   {
+    "use": "Baja temperatura",
+    "ratio": "retirar en el punto final",
+    "note": "El gradiente es pequeño."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sellado-y-reposo",
+    "name": "Reposo",
+    "note": "Aprovecha la inercia y reparte jugos."
+   },
+   {
+    "id": "brasa-final-tras-baja-temperatura",
+    "name": "Brasa tras baja temperatura",
+    "note": "La inercia es pequeña porque la pieza ya está cocida."
+   },
+   {
+    "id": null,
+    "name": "Huevos y cremas",
+    "note": "Una crema inglesa o un huevo pasan de punto con unos grados de más."
+   }
+  ],
+  "keys": [
+   "Retira antes, no después: no hay forma de enfriar lo que se pasó.",
+   "Cuenta con más inercia en piezas gruesas y fuentes de calor fuertes.",
+   "No tapes con papel de aluminio ajustado; guarda calor pero sigue cociendo.",
+   "Apunta lo que sube en tu horno y tu brasa: es un dato propio y fiable.",
+   "Con crema inglesa o sabayón, enfría el recipiente en baño de hielo al retirar."
+  ],
+  "errors": [
+   {
+    "p": "Asado pasado de punto tras reposar",
+    "fix": "Se retiró en el punto final. Resta la inercia: retira antes en la próxima."
+   },
+   {
+    "p": "Corte demasiado crudo",
+    "fix": "Se retiró muy pronto o la pieza enfría en el reposo largo. Regresa a la brasa o horno 2-3 minutos."
+   },
+   {
+    "p": "Crema que cuaja en los bordes",
+    "fix": "La inercia del cazo; pasa a otro recipiente frío en cuanto llegue a 82-84 °C."
+   },
+   {
+    "p": "Pescado seco",
+    "fix": "Se retira en punto final y sigue cociendo; retira a 2-3 °C antes."
+   }
+  ],
+  "history": "El fenómeno es el reparto de calor de toda la vida: cocineros y carniceros lo conocen por el oficio. Lo que cambia con las sondas es que ahora se mide en lugar de intuirlo.",
+  "uses": [
+   "Asados y aves al horno",
+   "Chuletones y costillares a la brasa",
+   "Pescados enteros",
+   "Cremas de huevo",
+   "Piezas de cerdo"
+  ],
+  "keep": "No aplica a conservación, pero sí a regeneración: una pieza ya cocida y fría que recalientas sube apenas con el reposo; cuenta menos inercia.",
+  "pro": "En el servicio, agrupa las piezas gruesas en rejilla en zona templada y retira con la inercia calculada. Con la brasa cargada, retira unos grados antes de lo que dice la tabla y mide la primera pieza del turno para calibrar.",
+  "related": [
+   "sellado-y-reposo",
+   "transferencia-de-calor",
+   "punto-de-la-carne",
+   "reposos-y-regeneracion",
+   "brasa-final-tras-baja-temperatura",
+   "baja-temperatura"
+  ]
+ },
+ {
+  "id": "ebullicion-y-presion",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Ebullición y presión",
+  "name_en": "Boiling point and pressure",
+  "aka": [
+   "punto de ebullición",
+   "altitud y cocción",
+   "olla a presión",
+   "cocción a presión",
+   "boiling point"
+  ],
+  "summary": "El agua hierve a la temperatura que le deja la presión: más presión, más caliente y más rápido; menos presión, más frío y más lento.",
+  "what": "El agua hierve cuando su vapor iguala la presión que tiene encima. Al nivel del mar eso ocurre a 100 °C; en altura la presión baja y hierve antes, así que hierve más fría y cocina más despacio. En una olla cerrada pasa lo contrario: el vapor no sale, la presión sube y el agua sigue líquida por encima de 100 °C. Es la base de los [[fondos-a-presion]] y de por qué una legumbre tarda la mitad. El hervor fuerte no cuece más caliente que el suave: el agua no pasa de su punto de ebullición.",
+  "base": {
+   "for": "Referencias de temperatura de ebullición del agua",
+   "items": [
+    [
+     "Nivel del mar (Ibiza)",
+     "100 °C"
+    ],
+    [
+     "A 1.000 m de altitud",
+     "unos 96,5 °C"
+    ],
+    [
+     "A 2.000 m de altitud",
+     "unos 93 °C"
+    ],
+    [
+     "Olla a presión doméstica (alrededor de 0,7-1 bar sobre la atmosférica)",
+     "115-120 °C"
+    ],
+    [
+     "Cámara de vacío (unos 0,2 bar)",
+     "60 °C aproximadamente"
+    ]
+   ],
+   "steps": [
+    "Al nivel del mar, un hervor suave y uno fuerte tienen la misma temperatura; baja el fuego cuando rompa a hervir.",
+    "En altura, alarga los tiempos de legumbre, arroz y huevos, y vigila el líquido, porque se evapora más tiempo.",
+    "En olla a presión, cuenta el tiempo desde que la válvula silba, no desde que enciendes el fuego.",
+    "Libera la presión como indique la olla; un caldo se puede abrir con liberación natural para que no hierva a borbotones.",
+    "Con vacío, la ebullición baja: sirve para reducir a 50-60 °C sin cocer, o para infusionar y marinar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Legumbre en olla a presión",
+    "ratio": "un tercio a la mitad del tiempo normal",
+    "note": "Garbanzos remojados: de 1-1,5 h a 25-35 min, según tipo y remojo."
+   },
+   {
+    "use": "Fondo a presión",
+    "ratio": "1-1,5 h en lugar de 4-8 h",
+    "note": "Para fondos de ave o carne."
+   },
+   {
+    "use": "Sal en el agua",
+    "ratio": "10 g/l sube la ebullición unos 0,2 °C",
+    "note": "No cambia nada práctico."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fondos-a-presion",
+    "name": "Fondos a presión",
+    "note": "Aprovechan los 115-120 °C."
+   },
+   {
+    "id": "agua-y-evaporacion",
+    "name": "Agua y evaporación",
+    "note": "Qué pasa con el agua que se evapora."
+   },
+   {
+    "id": null,
+    "name": "Evaporación al vacío",
+    "note": "Reducir a baja temperatura para no cocer el aroma."
+   }
+  ],
+  "keys": [
+   "Agua hirviendo es 100 °C al nivel del mar, no más; fuego más fuerte solo evapora más rápido.",
+   "Presión es la forma de cocinar más caliente con agua.",
+   "En altura, el tiempo y el líquido cambian; en la costa no hace falta.",
+   "La sal en el agua se usa por sabor, no por temperatura."
+  ],
+  "errors": [
+   {
+    "p": "Legumbre dura en altura",
+    "fix": "Hervor de 93-96 °C: alarga el tiempo o pasa a olla a presión."
+   },
+   {
+    "p": "Fondo turbio por hervor violento",
+    "fix": "El hervor emulsiona la grasa. Baja a un temblor a 90-95 °C y espuma."
+   },
+   {
+    "p": "Olla a presión que hierve a gran fuego",
+    "fix": "Pierde líquido y se quema. Baja el fuego en cuanto la válvula silbe."
+   }
+  ],
+  "history": "El efecto de la presión sobre el punto de ebullición se conoce desde hace siglos, y la olla de presión se desarrolló a partir de aquella idea de cocinar más caliente con vapor. Hoy el vacío y la presión están en las cocinas profesionales con evaporadores y autoclaves.",
+  "uses": [
+   "Legumbres y callos",
+   "Fondos concentrados",
+   "Guisos de carne dura",
+   "Reducciones al vacío",
+   "Cocciones en altura"
+  ],
+  "keep": "Un fondo hecho a presión se enfría y se conserva igual que uno normal. En olla cerrada, abatir en la propia olla sin liberar presión es inseguro: libera siempre antes de abrir.",
+  "pro": "En servicio, una olla a presión sirve para tener legumbre o carrillera lista en media hora, pero no sustituye al guiso de horas por sabor. La brasa no depende de la presión, pero la cocción por vapor del horno sí: el horno en modo vapor puro trabaja a unos 100 °C.",
+  "related": [
+   "fondos-a-presion",
+   "agua-y-evaporacion",
+   "coccion-de-legumbres",
+   "transferencia-de-calor",
+   "horno-con-vapor-y-humedad"
+  ]
+ },
+ {
+  "id": "etapas-del-azucar",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Etapas del azúcar",
+  "name_en": "Sugar cooking stages",
+  "aka": [
+   "puntos del azúcar",
+   "hebra y bola",
+   "punto de bola",
+   "punto de caramelo",
+   "temperaturas del azúcar",
+   "sugar stages"
+  ],
+  "summary": "Un almíbar cambia de textura al concentrarse con el calor: cada temperatura le da un punto distinto, de hebra a caramelo.",
+  "what": "Al cocer azúcar con agua, el agua se evapora y el azúcar se concentra. La temperatura del almíbar sube con la concentración, así que un termómetro de azúcar dice qué textura tendrá al enfriar: líquido, blando, firme, quebradizo. Pasada la evaporación total, el azúcar sola supera los 160 °C y entra en la [[caramelizacion-de-azucares|caramelización]]. Medir la temperatura es más fiable que probar a ojo, y [[densidad-y-grados-brix]] da la otra forma de medirlo.",
+  "base": {
+   "for": "Etapas por temperatura (almíbar de azúcar común)",
+   "items": [
+    [
+     "Almíbar ligero",
+     "102-105 °C"
+    ],
+    [
+     "Hebra",
+     "106-112 °C"
+    ],
+    [
+     "Bola blanda",
+     "112-116 °C (fondant, unos 115 °C)"
+    ],
+    [
+     "Bola firme",
+     "118-121 °C (merengue italiano)"
+    ],
+    [
+     "Bola dura",
+     "121-130 °C"
+    ],
+    [
+     "Quebrado blando",
+     "132-143 °C"
+    ],
+    [
+     "Quebrado duro",
+     "146-154 °C"
+    ],
+    [
+     "Caramelo claro y oscuro",
+     "160-180 °C"
+    ]
+   ],
+   "steps": [
+    "Pon el azúcar con un 25-30 % de su peso en agua en un cazo de fondo grueso y limpio.",
+    "Disuelve a fuego medio, sin remover una vez que hierva; limpia las paredes con pincel húmedo para evitar cristales.",
+    "Hierve y controla con termómetro; al llegar al punto, retira del fuego y para la cocción metiendo la base del cazo en agua fría un segundo.",
+    "Hebra: al unir entre los dedos el almíbar frío forma un hilo corto. Bola blanda: una gota en agua fría hace una bola flexible.",
+    "Pasados los 150 °C casi no queda agua; hacia 160 °C el azúcar se funde y empieza a dorarse.",
+    "Caramelo: para en 165-175 °C para un ámbar de sabor equilibrado; hacia 180 °C ya amarga y por encima humea."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fondant y cremas de azúcar",
+    "ratio": "112-116 °C",
+    "note": "Bola blanda."
+   },
+   {
+    "use": "Merengue italiano",
+    "ratio": "118-121 °C",
+    "note": "Bola firme; vertido en hilo sobre las claras."
+   },
+   {
+    "use": "Crocanti y toffee duro",
+    "ratio": "146-154 °C",
+    "note": "Quebrado duro; se vierte enseguida sobre silicona."
+   },
+   {
+    "use": "Caramelo para salsas y flanes",
+    "ratio": "165-175 °C",
+    "note": "Ámbar medio."
+   },
+   {
+    "use": "Almíbar de uso general",
+    "ratio": "1:1 o 2:1 (azúcar:agua, en peso)",
+    "note": "El 1:1 empapa y sirve para sorbetes; el 2:1, más denso, dura más."
+   }
+  ],
+  "variants": [
+   {
+    "id": "caramelizacion-de-azucares",
+    "name": "Caramelización",
+    "note": "Lo que ocurre por encima de 160 °C."
+   },
+   {
+    "id": "caramelo",
+    "name": "Caramelo",
+    "note": "Ficha de la elaboración."
+   },
+   {
+    "id": "miel-y-azucares",
+    "name": "Miel y azúcares",
+    "note": "Tipos de azúcar y su comportamiento."
+   },
+   {
+    "id": "caramelos-y-toffees",
+    "name": "Caramelos y toffees",
+    "note": "Lo aplican con grasa y leche."
+   }
+  ],
+  "keys": [
+   "Termómetro calibrado en agua hirviendo: 100 °C a nivel del mar.",
+   "Cazo limpio y sin remover después de hervir para no cristalizar.",
+   "Corta la cocción con agua fría en la base del cazo.",
+   "Un poco de azúcar invertido o glucosa (10-20 %) evita la cristalización.",
+   "A más agua evaporada, más duro el resultado al enfriar."
+  ],
+  "errors": [
+   {
+    "p": "Azúcar cristalizada en el cazo",
+    "fix": "Quedaron granos en las paredes. Pincela con agua o añade un chorro de zumo de limón o glucosa."
+   },
+   {
+    "p": "Merengue italiano que no sube",
+    "fix": "Almíbar poco cocido o claras con restos de grasa o yema. Llega a 118-121 °C y usa un bol limpio."
+   },
+   {
+    "p": "Caramelo amargo",
+    "fix": "Se pasó de unos 180 °C. Retira antes y detén en agua fría."
+   },
+   {
+    "p": "Caramelo duro que se pega al diente",
+    "fix": "Se retiró antes del quebrado duro o cogió humedad. Cuece hasta 150-154 °C, revisa el termómetro y guarda hermético."
+   }
+  ],
+  "history": "El azúcar se cuece por etapas en la pastelería desde hace siglos; se reconocían por el tacto y por gotas en agua fría antes de que existieran los termómetros. Hoy los grados de cada etapa se usan como referencia estándar en el obrador.",
+  "uses": [
+   "Merengue italiano",
+   "Fondant y glaseados",
+   "Turrones y pralinés",
+   "Caramelos y toffees",
+   "Flanes y cremas"
+  ],
+  "keep": "Los almíbares se conservan en frío en recipiente cerrado 2-3 semanas; los caramelos duros, secos y cerrados, semanas. La humedad del ambiente los ablanda; usa bolsas con deshidratante.",
+  "pro": "En producción, ten el termómetro siempre limpio y a mano, y un baño de agua fría para frenar. Los cazos de cobre o de fondo grueso reparten mejor; con cantidades grandes el calor residual sube la temperatura unos grados tras retirar.",
+  "related": [
+   "caramelizacion-de-azucares",
+   "caramelo",
+   "miel-y-azucares",
+   "densidad-y-grados-brix",
+   "caramelos-y-toffees"
+  ]
+ },
+ {
+  "id": "calor-humedo-y-seco",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Calor húmedo y seco",
+  "name_en": "Moist and dry heat cooking",
+  "aka": [
+   "cocción húmeda y seca",
+   "calor seco",
+   "calor húmedo",
+   "dry heat",
+   "moist heat"
+  ],
+  "summary": "Elegir el tipo de calor según el corte: seco y rápido para lo tierno, húmedo y lento para lo duro y con colágeno.",
+  "what": "Calor seco es el de la brasa, la plancha, el horno y la fritura: sin agua alrededor, la superficie supera los 100 °C y se dora por [[reaccion-de-maillard|Maillard]]. Calor húmedo es el del agua, el caldo o el vapor: no pasa de 100 °C a presión normal, no dora, pero con tiempo ablanda el colágeno. La regla es sencilla: corte tierno, poco colágeno, calor seco y corto; corte duro, mucho colágeno, calor húmedo y largo, o mixto como el braseado.",
+  "base": {
+   "for": "Qué cocción para cada corte",
+   "items": [
+    [
+     "Solomillo, lomo, chuletón",
+     "brasa, plancha u horno fuerte; punto de 50-58 °C"
+    ],
+    [
+     "Pierna y paleta de cordero",
+     "horno a 140-160 °C con algo de humedad, o brasa tras baja temperatura"
+    ],
+    [
+     "Carrillera, rabo, morcillo",
+     "braseado en líquido a 85-90 °C, 2,5-4 h"
+    ],
+    [
+     "Pescado magro en filete",
+     "plancha o vapor suave, 3-5 min"
+    ],
+    [
+     "Verduras de raíz",
+     "vapor o agua para ablandar; luego brasa para dorar"
+    ]
+   ],
+   "steps": [
+    "Identifica el corte: ¿músculo que trabaja poco (tierno) o mucho (duro, con colágeno)?",
+    "Si es tierno, calor seco y corto; retira en punto y reposa.",
+    "Si es duro, dora primero para sabor y luego cuece húmedo a 85-90 °C hasta que ceda.",
+    "Si es mixto, cocina primero húmedo a baja temperatura y termina con calor seco en la brasa.",
+    "Verduras: ablanda con calor húmedo y dora con calor seco al final."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Corte tierno",
+    "ratio": "calor seco, 2-15 min",
+    "note": "El colágeno es poco: no hace falta ablandar."
+   },
+   {
+    "use": "Corte duro",
+    "ratio": "calor húmedo, 85-90 °C, 2-4 h",
+    "note": "El colágeno empieza a hacerse gelatina hacia 70 °C, y necesita horas."
+   },
+   {
+    "use": "Mixto",
+    "ratio": "húmedo + seco final",
+    "note": "Pierna, costillar, panceta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "colageno-y-gelatina",
+    "name": "Colágeno y gelatina",
+    "note": "Por qué el calor húmedo y largo ablanda."
+   },
+   {
+    "id": "transferencia-de-calor",
+    "name": "Transferencia de calor",
+    "note": "Conducción, convección y radiación."
+   },
+   {
+    "id": "brasa-final-tras-baja-temperatura",
+    "name": "Brasa tras baja temperatura",
+    "note": "Mixto de caldo largo y brasa."
+   },
+   {
+    "id": "horno-con-vapor-y-humedad",
+    "name": "Horno con vapor",
+    "note": "Calor mixto en el horno."
+   }
+  ],
+  "keys": [
+   "Un corte con mucho colágeno cocido seco y rápido sale duro; cocido húmedo y largo, jugoso.",
+   "Dorar antes o después: sabor de Maillard, no sellar para encerrar jugos.",
+   "El calor húmedo no dora; da el dorado aparte.",
+   "A 100 °C el agua no sube más; la temperatura constante del braseado es la clave.",
+   "Un mismo corte puede pedir dos calores: primero uno, luego el otro."
+  ],
+  "errors": [
+   {
+    "p": "Carne dura tras cocinarla seca",
+    "fix": "Faltó tiempo o humedad. Vuelve a brasear en líquido a 85 °C."
+   },
+   {
+    "p": "Carne gris sin sabor tras hervirla",
+    "fix": "No se doró ni se sazonó. Dora antes o termina en brasa."
+   },
+   {
+    "p": "Pierna seca por fuera y cruda dentro",
+    "fix": "Calor seco muy fuerte en pieza grande. Baja el horno a 140-150 °C y termina con brasa."
+   },
+   {
+    "p": "Verdura blanda sin color",
+    "fix": "Solo calor húmedo. Termina en plancha, brasa u horno."
+   }
+  ],
+  "history": "Las dos familias de cocción son tan antiguas como el fuego: asar sobre la llama y cocer en agua o en un recipiente. La cocina profesional clasifica así las técnicas porque cada corte responde mejor a una de ellas.",
+  "uses": [
+   "Asados y brasas",
+   "Guisos y estofados",
+   "Braseados",
+   "Cocciones mixtas de costillar y paleta",
+   "Verduras a dos cocciones"
+  ],
+  "keep": "Los guisos y braseados mejoran de un día para otro y se regeneran bien; lo asado en seco se come mejor recién hecho. Regenera lo húmedo en su salsa, a fuego suave, hasta que el centro pase de 74 °C.",
+  "pro": "Divide el servicio: lo largo en húmedo se prepara la víspera y se termina a la brasa al pedir. Lo tierno va directo a la parrilla con la inercia calculada.",
+  "related": [
+   "colageno-y-gelatina",
+   "transferencia-de-calor",
+   "reaccion-de-maillard",
+   "brasa-final-tras-baja-temperatura",
+   "horno-con-vapor-y-humedad",
+   "ebullicion-y-presion"
+  ]
+ },
+ {
+  "id": "sabor-y-grasa",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Sabor y grasa",
+  "name_en": "Flavour and fat",
+  "aka": [
+   "aromas liposolubles",
+   "grasa como vehículo de sabor",
+   "sabor en la grasa",
+   "fat-soluble flavour"
+  ],
+  "summary": "Muchos aromas se disuelven en grasa y no en agua: cocinar con grasa extrae sabor y lo reparte.",
+  "what": "La grasa lleva el sabor en dos sentidos. Muchos compuestos aromáticos del ajo, las especias, las hierbas y la carne se disuelven mejor en grasa que en agua, así que sofreír en aceite los extrae y los reparte por el plato. Además, la grasa recubre la boca y hace que el sabor dure más. Es la razón de que un sofrito, un [[aceites-aromatizados|aceite aromatizado]] o la grasa de un animal den sabor tan largo. Y de que lo «light» sepa a poco. Qué sabor va con cada disolvente está en [[solubilidad-y-extraccion-del-sabor]]; aquí, la grasa en sí.",
+  "base": {
+   "for": "Aprovechar la grasa para llevar sabor",
+   "items": [
+    [
+     "Aceite de oliva para sofrito",
+     "80-100 ml por kg de verdura"
+    ],
+    [
+     "Especias tostadas en grasa",
+     "60-90 segundos a fuego suave"
+    ],
+    [
+     "Aceite aromatizado (ajo, romero, cítricos)",
+     "1 l de aceite y 40-80 g de aromáticos"
+    ],
+    [
+     "Grasa de ave o cerdo",
+     "10-20 % del peso en cocciones de carne magra"
+    ],
+    [
+     "Mantequilla en salsa de acabado",
+     "30-50 g por 250 ml de líquido"
+    ]
+   ],
+   "steps": [
+    "Calienta la grasa a fuego suave (80-120 °C) y añade las especias o aromáticos para que la grasa tome su sabor sin quemarlos.",
+    "Remueve 1-2 minutos; cuando huelan, añade el líquido o la verdura para frenar.",
+    "Para aceites aromatizados, infusiona a 60-80 °C durante 20-40 minutos y cuela sin apretar.",
+    "Si guardas aceite con ajo o hierbas frescas, refrigéralo a 0-4 °C y úsalo como mucho en 4 días, o congélalo: calentar no elimina las esporas y, sin oxígeno, el botulismo puede producir toxina.",
+    "Para platos magros (pescado, pollo), repón sabor y untuosidad con aceite o mantequilla al final.",
+    "Cuela y filtra la grasa cuando la uses de nuevo: lo quemado se reconoce en sabor."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sofrito",
+    "ratio": "8-10 % de aceite sobre el peso de verdura",
+    "note": "Para que sofría y no hierva."
+   },
+   {
+    "use": "Aceite aromatizado",
+    "ratio": "40-80 g de aromáticos por litro",
+    "note": "A 60-80 °C, 20-40 min."
+   },
+   {
+    "use": "Especias tostadas",
+    "ratio": "60-90 s en grasa",
+    "note": "Mejor que en seco para repartir."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aceites-aromatizados",
+    "name": "Aceites aromatizados",
+    "note": "Infusiones en frío y en caliente."
+   },
+   {
+    "id": "grasas-infusionadas",
+    "name": "Grasas infusionadas",
+    "note": "Mantecas y aceites con sabor."
+   },
+   {
+    "id": "grasa-y-untuosidad",
+    "name": "Grasa y untuosidad",
+    "note": "El efecto en boca."
+   },
+   {
+    "id": null,
+    "name": "Sabores solo en agua",
+    "note": "Algunos aromas, como el cilantro fresco, se pierden con calor."
+   }
+  ],
+  "keys": [
+   "Sofríe las especias en grasa a fuego bajo: así sueltan color y aroma sin amargar.",
+   "Una grasa distinta da un plato distinto: cordero, pato, oliva y mantequilla no son intercambiables.",
+   "La grasa se carga de olores: nunca guardes aceite cerca de sofritos fuertes ni lo reutilices sin filtrar.",
+   "Un plato magro agradece una grasa de acabado; una salsa pesada, ácido.",
+   "El ajo y las hierbas frescas en aceite son un riesgo de botulismo a temperatura ambiente."
+  ],
+  "errors": [
+   {
+    "p": "Especias amargas",
+    "fix": "Se tostaron a fuego fuerte. Baja el fuego y retira a los 60-90 segundos."
+   },
+   {
+    "p": "Plato magro sin sabor",
+    "fix": "Falta grasa. Termina con aceite de oliva o mantequilla."
+   },
+   {
+    "p": "Aceite que sabe a rancio",
+    "fix": "Se oxidó. Usa aceite nuevo, guarda lejos de luz y calor."
+   },
+   {
+    "p": "Aceite de ajo guardado en la despensa",
+    "fix": "Riesgo de botulismo. Tíralo; haz tandas pequeñas, a 0-4 °C y máximo 4 días."
+   }
+  ],
+  "history": "Las cocinas del mundo se organizan en torno a una grasa: aceite de oliva en el Mediterráneo, mantequilla en el norte de Europa, manteca de cerdo en muchas zonas del interior. Cada una define el sabor básico del plato.",
+  "uses": [
+   "Sofritos",
+   "Aceites aromatizados",
+   "Salsas de acabado",
+   "Carnes magras y pescados",
+   "Especias tostadas"
+  ],
+  "keep": "Las grasas se oxidan con luz, calor y aire: guarda en lugar fresco y oscuro. Las aromatizadas con producto fresco, siempre a 0-4 °C y como mucho 4 días.",
+  "pro": "En el servicio, ten aceites de acabado preparados (ajo asado, cítrico, hierbas) en biberones y rótulados con fecha. En la brasa, unta la grasa de la propia pieza sobre las verduras que van debajo.",
+  "related": [
+   "aceites-aromatizados",
+   "grasas-infusionadas",
+   "grasa-y-untuosidad",
+   "aceite-de-oliva",
+   "aromas-y-volatiles",
+   "solubilidad-y-extraccion-del-sabor"
+  ]
+ },
+ {
+  "id": "azucar-y-humedad-en-masas",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Azúcar y humedad en masas",
+  "name_en": "Sugar and moisture in doughs and batters",
+  "aka": [
+   "higroscopia",
+   "azúcar humectante",
+   "miga húmeda",
+   "hygroscopic sugar",
+   "azúcar invertido en masas"
+  ],
+  "summary": "El azúcar atrapa agua: por eso una miga con más azúcar se mantiene tierna más tiempo, y una galleta crujiente se ablanda al aire.",
+  "what": "El azúcar es higroscópico: atrae y retiene agua. En una masa, cuanto más azúcar (y más si es líquido o invertido, como la miel), más agua queda ligada y menos disponible para endurecerse o para que crezca moho; además rebaja la [[actividad-de-agua]]. Por eso un bizcocho con miel o azúcar invertido se mantiene tierno días, y por eso una galleta crujiente o un merengue se ablandan en un ambiente húmedo. Un exceso de azúcar, en cambio, retrasa la coagulación del huevo y la gelatinización del almidón, y la miga puede hundirse.",
+  "base": {
+   "for": "Reemplazar parte del azúcar por humectante en un bizcocho",
+   "items": [
+    [
+     "Harina",
+     "400 g"
+    ],
+    [
+     "Azúcar blanco",
+     "300 g"
+    ],
+    [
+     "Huevo",
+     "300 g"
+    ],
+    [
+     "Mantequilla o aceite",
+     "250 g"
+    ],
+    [
+     "Miel o azúcar invertido en sustitución del azúcar",
+     "30-60 g de los 300 g"
+    ]
+   ],
+   "steps": [
+    "Sustituye un 10-20 % del azúcar por azúcar invertido, miel o glucosa.",
+    "Baja un poco el líquido de la receta: la miel y el invertido aportan agua.",
+    "Hornea a 10 °C menos, porque dora antes por los azúcares reductores.",
+    "Deja enfriar en el molde 10 minutos y envuelve la pieza fría, sin dejar que condense.",
+    "Para crujiente, haz lo contrario: azúcar fino, poca humedad y conserva seco.",
+    "Evita glucosas o sorbitol en exceso: dan sabor neutro pero pegajoso."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Bizcochos y magdalenas tiernas",
+    "ratio": "10-20 % del azúcar como invertido o miel",
+    "note": "Más días de miga tierna."
+   },
+   {
+    "use": "Galletas crujientes",
+    "ratio": "solo azúcar blanco, poca agua",
+    "note": "El azúcar fino deja una galleta que rompe."
+   },
+   {
+    "use": "Panes de leche y brioches",
+    "ratio": "5-12 % de azúcar sobre harina",
+    "note": "Más de 15 % frena la fermentación."
+   },
+   {
+    "use": "Mermeladas y confitados",
+    "ratio": "600-1.000 g de azúcar por kg de fruta, hasta 60-65 °Brix",
+    "note": "Conserva porque baja la actividad de agua."
+   }
+  ],
+  "variants": [
+   {
+    "id": "miel-y-azucares",
+    "name": "Miel y azúcares",
+    "note": "Tipos y comportamientos."
+   },
+   {
+    "id": "actividad-de-agua",
+    "name": "Actividad de agua",
+    "note": "Cuánta agua libre queda."
+   },
+   {
+    "id": "retrogradacion-del-almidon",
+    "name": "Retrogradación",
+    "note": "El otro factor de que el pan se endurezca."
+   },
+   {
+    "id": null,
+    "name": "Glicerina y sorbitol",
+    "note": "Humectantes de pastelería industrial; en cocina, mejor miel o invertido."
+   }
+  ],
+  "keys": [
+   "Más azúcar significa miga más tierna y de más duración, hasta un punto.",
+   "Azúcar invertido y miel retienen más agua que el azúcar normal.",
+   "Con humectante, hornea a menos temperatura: dora antes.",
+   "Una masa muy azucarada cuesta de fermentar: ajusta levadura.",
+   "Lo crujiente pide lo contrario: poco agua y envase cerrado."
+  ],
+  "errors": [
+   {
+    "p": "Bizcocho que se seca en dos días",
+    "fix": "Poco humectante. Sustituye 10-20 % del azúcar por invertido o miel."
+   },
+   {
+    "p": "Bizcocho pegajoso y muy dorado",
+    "fix": "Demasiado humectante. Reduce la sustitución y baja el horno."
+   },
+   {
+    "p": "Galleta crujiente que se ablanda",
+    "fix": "Absorbe humedad. Guarda en recipiente cerrado con bolsita deshidratante."
+   },
+   {
+    "p": "Masa dulce que no sube",
+    "fix": "Azúcar excesivo frena la levadura. Aumenta levadura o reduce azúcar."
+   }
+  ],
+  "history": "El uso de miel, melaza y almíbares para tener repostería tierna y duradera es muy antiguo en todo el Mediterráneo, y de ahí vienen muchos dulces de conservación larga. La explicación del porqué es moderna.",
+  "uses": [
+   "Bizcochos y magdalenas",
+   "Mazapanes y turrones",
+   "Panes de leche",
+   "Mermeladas",
+   "Galletas"
+  ],
+  "keep": "Los bizcochos con humectante se mantienen 3-5 días bien envueltos a temperatura ambiente. Las galletas crujientes, en recipiente hermético con deshidratante; si se ablandan, 5 min a 150 °C las recuperan.",
+  "pro": "En el obrador, ten azúcar invertido o miel como ingrediente fijo en las masas tiernas y anota el porcentaje. En el servicio, almacena lo crujiente en seco y monta el plato en el último momento.",
+  "related": [
+   "miel-y-azucares",
+   "actividad-de-agua",
+   "retrogradacion-del-almidon",
+   "caramelizacion-de-azucares",
+   "pan-del-dia-y-pan-viejo"
+  ]
+ },
+ {
+  "id": "emulgentes-y-lecitina",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Emulgentes y lecitina",
+  "name_en": "Emulsifiers and lecithin",
+  "aka": [
+   "emulsionantes",
+   "lecitina de yema",
+   "lecitina de soja",
+   "emulsifiers",
+   "mostaza como emulgente"
+  ],
+  "summary": "Los emulgentes son moléculas que unen aceite y agua: la yema y la mostaza lo hacen en la cocina de siempre, y la lecitina pura se usa para espumas y aires.",
+  "what": "Una [[emulsiones|emulsión]] mezcla dos líquidos que no se juntan, como aceite y agua. Un emulgente tiene una parte que se agarra al agua y otra al aceite, y se coloca entre ambas gotas para que no se vuelvan a separar. En cocina, los más usados son la yema (lecitina y lipoproteínas), la mostaza (mucílago y proteínas), las proteínas de la leche y la lecitina de soja o girasol en polvo. Con ellos se hacen la [[mayonesa]], la vinagreta estable o un aire de caldo.",
+  "base": {
+   "for": "Dosis orientativas de emulgentes",
+   "items": [
+    [
+     "Yema de huevo para mayonesa",
+     "1 yema (18-20 g) emulsiona 200-250 ml de aceite"
+    ],
+    [
+     "Mostaza para vinagreta estable",
+     "10-15 g por 100 ml de vinagre y 300 ml de aceite"
+    ],
+    [
+     "Lecitina de soja o girasol en polvo",
+     "0,5-1 % para aires y espumas"
+    ],
+    [
+     "Leche o nata en salsas",
+     "20-30 % del volumen líquido"
+    ],
+    [
+     "Miel o ajo triturado como ayuda",
+     "5-10 g por 100 ml de aceite"
+    ]
+   ],
+   "steps": [
+    "Pon el líquido (agua, vinagre, limón) con el emulgente en el recipiente, a temperatura ambiente.",
+    "Añade el aceite despacio, en hilo, mientras bates: al principio, gota a gota.",
+    "Cuando espese y esté estable, puedes aumentar el chorro.",
+    "Para un aire: disuelve 0,5-1 % de lecitina en el caldo templado y bate con batidora de mano inclinada sin llegar al fondo.",
+    "Rectifica con sal y ácido al final; el ácido ayuda a estabilizar.",
+    "Si se corta, empieza otra base con un poco de agua y yema y reincorpora la mezcla cortada en hilo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mayonesa clásica",
+    "ratio": "1 yema por 200-250 ml de aceite",
+    "note": "Más aceite por yema da una mayonesa más espesa pero inestable."
+   },
+   {
+    "use": "Vinagreta estable",
+    "ratio": "1 parte de ácido, 3 de aceite y 10-15 g de mostaza por 100 ml de ácido",
+    "note": "La mostaza evita que se separe."
+   },
+   {
+    "use": "Aire de caldo",
+    "ratio": "0,5-1 % de lecitina",
+    "note": "Bate en la superficie."
+   },
+   {
+    "use": "Salsa holandesa",
+    "ratio": "1 yema por 60-80 g de mantequilla clarificada",
+    "note": "La yema emulsiona la grasa caliente."
+   }
+  ],
+  "variants": [
+   {
+    "id": "emulsiones",
+    "name": "Emulsiones",
+    "note": "Tipos de emulsión y estabilidad."
+   },
+   {
+    "id": "mayonesa",
+    "name": "Mayonesa",
+    "note": "La emulsión fría más famosa."
+   },
+   {
+    "id": "emulsiones-al-momento",
+    "name": "Emulsiones al momento",
+    "note": "Emulsiones inestables servidas al instante."
+   },
+   {
+    "id": null,
+    "name": "Lecitina de girasol",
+    "note": "Opción sin soja ni alérgenos principales."
+   }
+  ],
+  "keys": [
+   "Ingrediente y emulgente a temperatura ambiente: la emulsión se forma mejor.",
+   "Aceite en hilo al principio: es el momento en que se rompe.",
+   "Un poco de agua o de ácido estabiliza y afloja una emulsión espesa.",
+   "La mostaza emulsiona por su mucílago y sus proteínas; no hace falta mucha.",
+   "La lecitina pura funciona en medio con agua; el aire necesita bate de superficie."
+  ],
+  "errors": [
+   {
+    "p": "Mayonesa cortada",
+    "fix": "Aceite demasiado rápido o ingredientes fríos. Empieza otra base con una yema y una cucharada de agua e incorpora la cortada poco a poco."
+   },
+   {
+    "p": "Vinagreta que se separa en minutos",
+    "fix": "Es normal sin emulgente; añade mostaza o miel y bate de nuevo."
+   },
+   {
+    "p": "Aire que no se forma",
+    "fix": "Poca lecitina o caldo demasiado frío. Sube a 0,8 % y templa a 40 °C."
+   },
+   {
+    "p": "Salsa holandesa que se corta",
+    "fix": "Se calentó por encima de unos 68-70 °C. Añade una cucharada de agua fría y bate."
+   }
+  ],
+  "history": "El uso de la yema para ligar aceite y agua está en la base de la mayonesa y de las salsas holandesas, que forman parte de la cocina europea desde hace siglos. La lecitina como aditivo es mucho más reciente y llegó a las cocinas profesionales con las técnicas de espumas y aires.",
+  "uses": [
+   "Mayonesas y alioli",
+   "Vinagretas",
+   "Salsas holandesas",
+   "Aires y espumas",
+   "Cremas y helados"
+  ],
+  "keep": "La mayonesa, con huevo pasteurizado, a 4 °C o menos y 24 h como máximo (ver [[mayonesa]]). La lecitina en polvo se guarda seca y cerrada.",
+  "pro": "Para volumen, pasa a la batidora de vaso con el aceite en hilo por la tapa. En el pase, mantén la holandesa y similares a 55-60 °C, con huevo pasteurizado, fuera del calor directo y no más de 1-2 h.",
+  "related": [
+   "emulsiones",
+   "mayonesa",
+   "emulsiones-al-momento",
+   "espumas-y-burbujas",
+   "coloides-y-suspensiones"
+  ]
+ },
+ {
+  "id": "retrogradacion-del-almidon",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Retrogradación del almidón",
+  "name_en": "Starch retrogradation",
+  "aka": [
+   "pan duro",
+   "endurecimiento del pan",
+   "envejecimiento del almidón",
+   "staling",
+   "pan que se pone duro"
+  ],
+  "summary": "El almidón cocido vuelve a cristalizar al enfriarse y esa es la causa de que el pan, el arroz o la pasta se endurezcan, no el secado.",
+  "what": "Al cocer un almidón con agua, sus gránulos se hinchan y sueltan moléculas (eso es la [[gelatinizacion-de-almidones|gelatinización]], el paso previo). Al enfriarse, esas moléculas, sobre todo la amilosa y después la amilopectina, se reordenan y expulsan agua: es la retrogradación. Da miga firme y quebradiza en el pan, arroz duro en la nevera, patata cocida que se desmenuza. Ocurre más rápido a 0-4 °C, es decir, justo en la nevera. Por eso el pan del día se conserva mejor fuera de frío que en él.",
+  "base": {
+   "for": "Revertir o frenar la retrogradación",
+   "items": [
+    [
+     "Pan duro (ya retrogradado)",
+     "calentar a 60-70 °C con algo de vapor, 5-8 min a 160-180 °C"
+    ],
+    [
+     "Pan para guardar más de 2 días",
+     "congelar rebanado a -18 °C en el día"
+    ],
+    [
+     "Arroz o pasta refrigerados",
+     "recalentar a más de 75 °C con un poco de agua"
+    ],
+    [
+     "Masa de pan para retrasar el endurecimiento",
+     "masa madre, grasa, azúcar o malta"
+    ],
+    [
+     "Almidón retrogradado como textura",
+     "enfriar a 4 °C 12-24 h"
+    ]
+   ],
+   "steps": [
+    "Para recuperar pan: humedece la corteza, hornea a 160-180 °C 5-8 minutos hasta que el centro pase de 60 °C.",
+    "Para guardar: no uses nevera; envuelve en tela o papel a temperatura ambiente 1-2 días, o congela en el día.",
+    "Para arroz o pasta preparados: enfría rápido (abatidor) y refrigera; al recalentar, añade agua o caldo y calienta a 75 °C como mínimo, una sola vez.",
+    "Para freír croquetas o patatas, aprovecha la retrogradación: masa fría 12 horas se corta y fríe mejor.",
+    "Las esporas de Bacillus cereus sobreviven a la cocción del arroz y su toxina no se destruye al recalentar: abate en menos de 90 minutos y guarda a 4 °C o menos.",
+    "Recalienta una sola vez: lo recalentado dos veces pierde textura y seguridad."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa de croquetas",
+    "ratio": "reposo 12-24 h en frío",
+    "note": "Retrograda y se vuelve firme y manejable."
+   },
+   {
+    "use": "Pan con grasa y azúcar",
+    "ratio": "5-10 % de grasa, 3-6 % de azúcar",
+    "note": "Retrasa el endurecimiento."
+   },
+   {
+    "use": "Pan sin ayudas",
+    "ratio": "1-2 días de buena textura",
+    "note": "Después, retrogradado."
+   },
+   {
+    "use": "Pan congelado",
+    "ratio": "hasta 1-2 meses",
+    "note": "Detiene el proceso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gelatinizacion-de-almidones",
+    "name": "Gelatinización",
+    "note": "El paso previo a la retrogradación."
+   },
+   {
+    "id": "pan-del-dia-y-pan-viejo",
+    "name": "Pan del día y pan viejo",
+    "note": "Qué hacer con el pan que ha endurecido."
+   },
+   {
+    "id": "harinas-y-almidones",
+    "name": "Harinas y almidones",
+    "note": "Tipos y comportamiento."
+   },
+   {
+    "id": "congelacion-y-cristales-de-hielo",
+    "name": "Congelación",
+    "note": "Frena la retrogradación."
+   }
+  ],
+  "keys": [
+   "El pan no se endurece por secarse: es la recristalización del almidón.",
+   "La nevera (0-4 °C) es la temperatura donde más rápido ocurre.",
+   "Calor húmedo por encima de 60 °C revierte buena parte.",
+   "La retrogradación sirve: masas de croqueta o patata fría se trabajan mejor.",
+   "Masas con grasa, azúcar o masa madre envejecen más lento."
+  ],
+  "errors": [
+   {
+    "p": "Pan duro y gomoso al día siguiente",
+    "fix": "Se guardó en nevera. Guarda fuera de frío o congela en el día."
+   },
+   {
+    "p": "Arroz duro y seco",
+    "fix": "Se refrigeró mal tapado. Recalienta con un chorro de agua y tapa."
+   },
+   {
+    "p": "Croquetas blandas que se abren al freír",
+    "fix": "La masa no reposó. Deja 12 horas en frío."
+   },
+   {
+    "p": "Pan recalentado correoso",
+    "fix": "Se recalentó sin vapor. Rocía con agua antes y hornea de nuevo."
+   }
+  ],
+  "history": "El endurecimiento del pan es un problema tan antiguo como el pan. Se suele atribuir a que el pan se seca; es sobre todo reorganización del almidón. Por eso el pan duro puede revivir con calor.",
+  "uses": [
+   "Pan del día anterior",
+   "Croquetas y masas de rebozar",
+   "Arroces y pasta fríos",
+   "Ensaladillas",
+   "Patatas cocidas"
+  ],
+  "keep": "Enfría rápido lo cocido con almidón. El pan, a temperatura ambiente 1-2 días o congelado; el arroz y la pasta, abatidos y a 4 °C o menos, 1-2 días.",
+  "pro": "En el servicio, regenera pan en el horno con vapor justo antes del pase. Para croquetas, prepara la masa la víspera y deja que retrograde en bandeja.",
+  "related": [
+   "gelatinizacion-de-almidones",
+   "pan-del-dia-y-pan-viejo",
+   "harinas-y-almidones",
+   "congelacion-y-cristales-de-hielo",
+   "reposos-y-regeneracion"
+  ]
+ },
+ {
+  "id": "absorcion-de-aceite-en-fritura",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Absorción de aceite en fritura",
+  "name_en": "Oil absorption in frying",
+  "aka": [
+   "aceite absorbido en la fritura",
+   "fritura grasienta",
+   "cómo evitar que absorba aceite",
+   "oil uptake"
+  ],
+  "summary": "Una fritura absorbe poco aceite si la superficie está seca, el aceite caliente y se saca a tiempo; lo grasiento se mete sobre todo al enfriarse.",
+  "what": "Mientras algo fríe, el agua del alimento sale como vapor y empuja el aceite hacia fuera: eso protege el producto. Cuando se saca, el vapor se condensa, se crea un vacío en los poros de la corteza y el aceite de la superficie entra. Por eso la mayor parte de la grasa absorbida llega en los segundos siguientes a sacar la pieza. Influyen la temperatura, la humedad, el tipo de rebozado y el estado del aceite; mira [[fritura]] y [[aceite-de-fritura]].",
+  "base": {
+   "for": "Condiciones para una fritura limpia",
+   "items": [
+    [
+     "Temperatura del aceite",
+     "170-180 °C (pescado fino, 180-190 °C)"
+    ],
+    [
+     "Carga de producto",
+     "máximo 1 parte de producto por 8-10 de aceite"
+    ],
+    [
+     "Escurrido tras sacar",
+     "30-60 s en rejilla, sin tapar"
+    ],
+    [
+     "Humedad de la superficie",
+     "seca o enharinada fina"
+    ],
+    [
+     "Aceite en buen estado",
+     "menos de 25 % de compuestos polares, sin espuma"
+    ]
+   ],
+   "steps": [
+    "Seca bien el producto con papel o enharina fino y sacude.",
+    "Calienta el aceite a 175-180 °C y comprueba con termómetro.",
+    "Fríe por tandas pequeñas: el aceite no debe bajar de 160 °C.",
+    "Saca cuando esté dorado y sin burbujas fuertes: el burbujeo se reduce cuando el agua ya salió.",
+    "Escurre en rejilla, no sobre papel ni en un recipiente cerrado, y sala al instante.",
+    "Sirve en 1-2 minutos: lo frito recalentado absorbe y se reblandece."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Patata fina a freír",
+    "ratio": "blanquear a 140-150 °C y freír a 175-180 °C",
+    "note": "Doble fritura: corteza más seca y crujiente."
+   },
+   {
+    "use": "Pescado enharinado",
+    "ratio": "180-190 °C, 1-3 min",
+    "note": "Corta y caliente: menos grasa."
+   },
+   {
+    "use": "Rebozado de cerveza o gaseosa",
+    "ratio": "masa fría con almidón o harina de arroz",
+    "note": "Menos gluten, menos absorción."
+   },
+   {
+    "use": "Aceite que ya no sirve",
+    "ratio": "cuando humea por debajo de 170 °C, forma espuma persistente, huele a rancio o pasa del 25 % de polares",
+    "note": "La viscosidad sube y la absorción también."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Técnica general."
+   },
+   {
+    "id": "aceite-de-fritura",
+    "name": "Aceite de fritura",
+    "note": "Elección y cuidado."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "La capa que controla el aceite."
+   },
+   {
+    "id": "semifritura-y-fritura-en-sarten",
+    "name": "Semifritura",
+    "note": "Menos aceite, otra técnica."
+   }
+  ],
+  "keys": [
+   "La mayor parte del aceite entra al enfriarse, no al freír: escurre ya.",
+   "Temperatura baja: más tiempo, más absorción. Con el aceite caliente, el vapor protege.",
+   "Menos agua en superficie, menos vapor violento y mejor costra.",
+   "Una carga excesiva baja el aceite y empapa el producto.",
+   "Un aceite viejo es más viscoso y absorbe más."
+  ],
+  "errors": [
+   {
+    "p": "Fritura empapada",
+    "fix": "Aceite frío o carga excesiva. Fríe por tandas a 175-180 °C."
+   },
+   {
+    "p": "Rebozado que absorbe y se pega",
+    "fix": "Producto húmedo. Seca y enharina antes."
+   },
+   {
+    "p": "Fritura blanda tras unos minutos",
+    "fix": "Se tapó o se dejó reposar. Sirve ya y no tapes."
+   },
+   {
+    "p": "Humo y sabor amargo",
+    "fix": "Aceite pasado o sobrecalentado. Cambia o filtra."
+   }
+  ],
+  "history": "La fritura es una técnica antigua de todo el Mediterráneo, donde el aceite de oliva se ha usado por tradición. La explicación de que el aceite entre sobre todo al enfriarse es relativamente reciente, y por eso se insiste hoy en escurrir al instante.",
+  "uses": [
+   "Pescaíto frito",
+   "Croquetas",
+   "Patatas fritas",
+   "Buñuelos salados",
+   "Tempuras"
+  ],
+  "keep": "El aceite de fritura se filtra a diario y se cambia según uso; guarda cerrado, fresco y sin restos. Lo frito no se conserva: se come al momento.",
+  "pro": "En el pase, la freidora no se llena de golpe: ten el aceite a temperatura, carga por tandas y mantén lo frito en rejilla caliente y ventilada un máximo de 2-3 minutos.",
+  "related": [
+   "fritura",
+   "aceite-de-fritura",
+   "rebozados-y-empanados",
+   "semifritura-y-fritura-en-sarten",
+   "grasas-punto-de-humo-y-oxidacion"
+  ]
+ },
+ {
+  "id": "gasificacion-y-co2",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Gasificación y CO2 en masas",
+  "name_en": "Gas production in doughs",
+  "aka": [
+   "levadura y CO2",
+   "bicarbonato y ácido",
+   "gas en la masa",
+   "agentes de levado",
+   "leavening"
+  ],
+  "summary": "Una masa sube porque algo produce gas dentro de ella y el gluten o la estructura lo retiene: levadura, bicarbonato con ácido o vapor.",
+  "what": "Para que una masa suba hacen falta dos cosas: un gas y una estructura que lo atrape. El gas sale de tres fuentes: la levadura, que fermenta azúcares y produce CO2; el bicarbonato, que libera CO2 al reaccionar con un ácido o con el calor; y el vapor de agua, que se expande en el horno. La estructura la da el [[gluten-y-reposo-de-masas|gluten]], el huevo o el almidón que cuaja. Más información sobre cada agente en [[levaduras-y-gasificantes]].",
+  "base": {
+   "for": "Dosis típicas de agentes de levado",
+   "items": [
+    [
+     "Levadura fresca de panadería",
+     "1-3 % del peso de harina (10-30 g por kg)"
+    ],
+    [
+     "Levadura seca",
+     "un tercio de la fresca (7-10 g por kg)"
+    ],
+    [
+     "Polvo de hornear",
+     "10-15 g por kg de harina"
+    ],
+    [
+     "Bicarbonato con ácido (yogur, suero, zumo)",
+     "5 g por 500 g de harina y 250 ml de líquido ácido"
+    ],
+    [
+     "Masa madre madura",
+     "10-25 % del peso de harina"
+    ]
+   ],
+   "steps": [
+    "Para pan: activa la levadura en agua a 25-30 °C; por encima de 55 °C muere.",
+    "Amasa para desarrollar gluten y fermenta a 24-28 °C hasta que doble el volumen.",
+    "Para bizcochos y panes rápidos: mezcla en seco el polvo de hornear con la harina y reparte bien.",
+    "Con bicarbonato necesitas ácido en la masa; si falta, queda sabor jabonoso y color oscuro.",
+    "Mezcla poco una masa de levado químico: el gas empieza al mojar y se pierde si bates de más.",
+    "Hornea en cuanto se mezcla, con el horno ya caliente, para que la estructura se fije antes de que el gas se escape."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pan de masa directa",
+    "ratio": "1-2 % de levadura fresca, 2-3 h",
+    "note": "Más levadura, menos sabor."
+   },
+   {
+    "use": "Masa con fermentación en frío",
+    "ratio": "0,3-0,5 % de levadura, 12-24 h a 4 °C",
+    "note": "Más aroma y más sabor."
+   },
+   {
+    "use": "Panes rápidos y soda bread",
+    "ratio": "5 g de bicarbonato por 500 g de harina, con suero o yogur",
+    "note": "Hornea enseguida."
+   },
+   {
+    "use": "Bizcocho con polvo",
+    "ratio": "10-15 g por kg de harina",
+    "note": "Hornea sin dejar reposar la masa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "levaduras-y-gasificantes",
+    "name": "Levaduras y gasificantes",
+    "note": "Cada agente y su uso."
+   },
+   {
+    "id": "masa-madre",
+    "name": "Masa madre",
+    "note": "Fermentación con levaduras y bacterias."
+   },
+   {
+    "id": "alcalis-y-bicarbonato",
+    "name": "Álcalis y bicarbonato",
+    "note": "Su acción sobre el color y el sabor."
+   },
+   {
+    "id": "gluten-y-reposo-de-masas",
+    "name": "Gluten y reposo",
+    "note": "La estructura que retiene el gas."
+   }
+  ],
+  "keys": [
+   "La levadura es viva: frío la frena, calor la acelera, más de 55 °C la mata.",
+   "El gas es inútil sin estructura que lo retenga.",
+   "Bicarbonato solo con ácido; polvo de hornear ya lleva el suyo.",
+   "Vapor en el horno ayuda al levado inicial del pan.",
+   "El sifón de cocina usa N2O para espumas; el CO2 se usa para gasear líquidos."
+  ],
+  "errors": [
+   {
+    "p": "Pan denso y sin alveolado",
+    "fix": "Poca fermentación o poco gluten. Alarga el reposo y amasa más."
+   },
+   {
+    "p": "Bizcocho hundido",
+    "fix": "Se abrió el horno pronto o hay exceso de polvo. Reduce 10-20 % y no abras antes de 20 min."
+   },
+   {
+    "p": "Sabor jabonoso en una masa",
+    "fix": "Bicarbonato en exceso o sin ácido. Ajusta a 5 g por 500 g."
+   },
+   {
+    "p": "Masa que no sube",
+    "fix": "Levadura muerta o agua muy caliente. Prueba con agua a 25-30 °C."
+   }
+  ],
+  "history": "La fermentación del pan con levaduras de forma espontánea, y después con masa madre, es de las técnicas más antiguas. El bicarbonato y el polvo de hornear llegaron mucho después y permitieron los panes y bizcochos rápidos.",
+  "uses": [
+   "Pan y focaccias",
+   "Bizcochos y magdalenas",
+   "Churros y buñuelos",
+   "Tempuras gaseosas",
+   "Panes rápidos"
+  ],
+  "keep": "La levadura fresca se guarda en nevera 2-3 semanas; seca, cerrada y en frío, meses. El polvo de hornear pierde fuerza con la humedad: cierra bien y renueva cada 6 meses.",
+  "pro": "En el obrador, pesa levadura y polvo con báscula de precisión. Para pan a la brasa o horno de leña, la masa necesita un horno muy caliente al inicio para dar buen levado.",
+  "related": [
+   "levaduras-y-gasificantes",
+   "masa-madre",
+   "alcalis-y-bicarbonato",
+   "gluten-y-reposo-de-masas",
+   "pan-y-focaccia"
+  ]
+ },
+ {
+  "id": "por-que-algo-es-crujiente",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Por qué algo es crujiente",
+  "name_en": "What makes food crisp",
+  "aka": [
+   "crujiente",
+   "crocante",
+   "textura crujiente",
+   "crispy",
+   "costra crujiente"
+  ],
+  "summary": "Lo crujiente es una superficie muy seca y rígida que se rompe con ruido; en cuanto absorbe agua, deja de serlo.",
+  "what": "Algo es crujiente cuando tiene una estructura rígida, seca y llena de pequeños huecos que se quiebra de golpe al morder. Para conseguirlo hay que sacar el agua de la superficie y fijar la estructura con almidón gelatinizado y secado, proteína coagulada o azúcar vitrificado. El enemigo es el agua: la humedad del interior, del vapor o del ambiente reblandece la costra. Por eso lo crujiente se hace en seco y a alta temperatura (fritura, horno fuerte, brasa) y se sirve rápido. Ver también [[deshidratados-y-crujientes]]; cómo se percibe, en [[texturas-y-percepcion]].",
+  "base": {
+   "for": "Claves según el tipo de crujiente",
+   "items": [
+    [
+     "Piel de ave o pescado",
+     "secar la piel y cocer a 180-220 °C sobre superficie caliente"
+    ],
+    [
+     "Rebozado de fritura",
+     "almidón de maíz o arroz, masa fría y aceite a 175-180 °C"
+    ],
+    [
+     "Patata asada o frita",
+     "blanquear, secar y freír o asar a 200-230 °C"
+    ],
+    [
+     "Crujiente de azúcar",
+     "azúcar a 160-170 °C hasta que vitrifique al enfriar"
+    ],
+    [
+     "Pan y corteza",
+     "horno 230-250 °C con vapor al inicio"
+    ]
+   ],
+   "steps": [
+    "Seca la superficie: papel, aire en cámara a 0-4 °C, 12-24 h, sin tapar y lejos de producto cocinado (piel de ave) o sal para extraer agua.",
+    "Pon una capa fina de grasa o almidón que cree una costra.",
+    "Usa calor alto y directo para que el agua salga como vapor y se fije la costra.",
+    "No tapes ni apiles tras la cocción: el vapor reblandece. Usa rejilla.",
+    "Sirve en menos de 2-3 minutos; si hay que aguantar, ventila y mantén a 60-70 °C con aire seco.",
+    "Separa lo crujiente de la salsa y de lo húmedo hasta el último momento."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rebozado crujiente",
+    "ratio": "3 partes de harina por 1 de almidón de maíz, agua helada con gas",
+    "note": "Menos gluten, más crujiente."
+   },
+   {
+    "use": "Piel de pollo",
+    "ratio": "secar al aire 12-24 h en frío",
+    "note": "Y hornear a 200-220 °C."
+   },
+   {
+    "use": "Patata frita",
+    "ratio": "blanquear a 140 °C, freír a 180 °C",
+    "note": "El almidón de la superficie hace la costra."
+   },
+   {
+    "use": "Tuiles y tejas",
+    "ratio": "azúcar, harina y mantequilla finas, 160-180 °C",
+    "note": "Se endurecen al enfriar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "deshidratados-y-crujientes",
+    "name": "Deshidratados y crujientes",
+    "note": "Secados a baja temperatura."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Crujientes de fritura."
+   },
+   {
+    "id": "piel-de-pescado-crujiente",
+    "name": "Piel de pescado crujiente",
+    "note": "Un caso concreto."
+   },
+   {
+    "id": "tejas-de-queso",
+    "name": "Tejas de queso",
+    "note": "Crujiente sin harina."
+   }
+  ],
+  "keys": [
+   "Crujiente significa poca agua en la superficie.",
+   "El calor fuerte seca la superficie antes de que el interior se pase.",
+   "Una capa de almidón o de azúcar fija la estructura.",
+   "El vapor del propio plato lo ablanda: ventila.",
+   "Una salsa debajo o encima ablanda en minutos; sírvela aparte."
+  ],
+  "errors": [
+   {
+    "p": "Piel blanda y gomosa",
+    "fix": "Estaba húmeda o la temperatura era baja. Seca más y sube el fuego."
+   },
+   {
+    "p": "Fritura que pierde el crujiente en minutos",
+    "fix": "Se tapó o se apiló. Escurre en rejilla y sirve ya."
+   },
+   {
+    "p": "Tempura gomosa",
+    "fix": "Masa batida demasiado o templada. Mezcla poco y con agua fría."
+   },
+   {
+    "p": "Crujiente de azúcar pegajoso",
+    "fix": "Absorbió humedad. Guarda en recipiente hermético con deshidratante."
+   }
+  ],
+  "history": "Los crujientes están en todas las cocinas: la corteza del pan, la piel del cochinillo, la fritura andaluza. La ciencia de por qué lo son (agua, almidón, vitrificación del azúcar) es moderna, pero explica por qué la receta de siempre pide secar, fuego fuerte y servir ya.",
+  "uses": [
+   "Pieles de ave, pescado y cerdo",
+   "Fritos y rebozados",
+   "Patatas y verduras asadas",
+   "Tejas y crumbles",
+   "Pan y corteza"
+  ],
+  "keep": "Lo crujiente no se guarda: se hace y se sirve. Los crujientes secos (tejas, crumbles) se mantienen en recipiente hermético con deshidratante 3-5 días; si ceden, 5 min a 150 °C.",
+  "pro": "En el pase, planifica el crujiente como último paso y manténlo en rejilla en zona seca y caliente (60-70 °C) como máximo 5 minutos. Con brasa, usa la parte caliente de la parrilla para terminar la piel.",
+  "related": [
+   "deshidratados-y-crujientes",
+   "rebozados-y-empanados",
+   "reaccion-de-maillard",
+   "agua-y-evaporacion",
+   "absorcion-de-aceite-en-fritura",
+   "texturas-y-percepcion"
+  ]
+ },
+ {
+  "id": "pigmentos-vegetales",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Pigmentos vegetales",
+  "name_en": "Plant pigments",
+  "aka": [
+   "color de las verduras",
+   "clorofila antocianinas carotenos",
+   "color de verduras",
+   "vegetable colour"
+  ],
+  "summary": "El color de las verduras depende de pigmentos que reaccionan de forma distinta al calor, al ácido y a la sal: así se mantienen verdes, rojos o naranjas.",
+  "what": "Cuatro familias dan color a las verduras. La clorofila, verde, se vuelve oliva con el ácido y el calor prolongado. Los carotenos, naranja y amarillo, aguantan bien el calor y se disuelven en grasa. Las antocianinas, rojo y violeta (lombarda, berenjena, cebolla morada), son rojas en medio ácido y azul-verdosas en medio alcalino. Los flavonoides, blancos y crema (coliflor, cebolla), amarillean con álcali. La remolacha usa betalaínas, que sangran en el agua. Más detalle en [[clorofila-y-colores-naturales]].",
+  "base": {
+   "for": "Cómo mantener el color al cocinar",
+   "items": [
+    [
+     "Verduras verdes",
+     "agua abundante (10 veces el peso) con 10 g/l de sal, 2-4 min"
+    ],
+    [
+     "Lombarda",
+     "un chorro de vinagre o zumo de manzana por kg"
+    ],
+    [
+     "Zanahoria y calabaza",
+     "cocer sin prisa o asar; la grasa realza el color"
+    ],
+    [
+     "Remolacha",
+     "cocer entera con piel para que no sangre"
+    ],
+    [
+     "Coliflor y cebolla blanca",
+     "un chorro de limón o leche en el agua"
+    ]
+   ],
+   "steps": [
+    "Verde: cuece destapado en mucha agua hirviendo y salada, 2-4 min, y abate en agua con hielo en cuanto esté en punto.",
+    "No añadas ácido al agua de las verduras verdes y sírvelas sin aliñar hasta el último momento.",
+    "Rojo y violeta: añade un ácido suave para mantener el rojo; con bicarbonato se vuelven azules y se deshacen.",
+    "Naranja: cuece o asa hasta que estén tiernas y termina con grasa; el calor no las daña.",
+    "Remolacha: no pelar ni cortar antes de cocer; pela templada.",
+    "Al guardar, tapa y refrigera: la luz y el aire apagan los colores."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Verde para blanquear",
+    "ratio": "10 partes de agua por 1 de verdura",
+    "note": "Mantiene el hervor y el color."
+   },
+   {
+    "use": "Lombarda en el guiso",
+    "ratio": "1 chorro de vinagre por kg",
+    "note": "Mantiene el rojo."
+   },
+   {
+    "use": "Bicarbonato para verde",
+    "ratio": "evitar",
+    "note": "Mantiene el color pero ablanda y deja sabor."
+   },
+   {
+    "use": "Sal en el agua",
+    "ratio": "10 g/l",
+    "note": "Sazona; por sí sola no fija el color."
+   }
+  ],
+  "variants": [
+   {
+    "id": "clorofila-y-colores-naturales",
+    "name": "Clorofila y colores naturales",
+    "note": "Extraer color verde para salsas."
+   },
+   {
+    "id": "ph-y-acidez",
+    "name": "pH y acidez",
+    "note": "Qué cambia el pigmento."
+   },
+   {
+    "id": "verduras-al-vapor",
+    "name": "Verduras al vapor",
+    "note": "Cocción suave."
+   },
+   {
+    "id": "oxidacion-y-pardeamiento",
+    "name": "Oxidación y pardeamiento",
+    "note": "Otro cambio de color."
+   }
+  ],
+  "keys": [
+   "Verde: mucha agua, agua salada, poco tiempo, abatido; sin ácido ni tapa.",
+   "Rojo y violeta: ácido para mantener, álcali los vira.",
+   "Naranja: tolera el calor; la grasa lo lleva mejor.",
+   "Con calor corto el verde brilla; el calor largo lo apaga.",
+   "La remolacha sangra por betalaínas: cocer entera."
+  ],
+  "errors": [
+   {
+    "p": "Judías verdes color oliva",
+    "fix": "Cocción larga o con ácido. Cuece 3-4 min y abate en hielo."
+   },
+   {
+    "p": "Lombarda azul-verdosa",
+    "fix": "Medio alcalino o agua dura. Añade vinagre."
+   },
+   {
+    "p": "Remolacha que pierde color",
+    "fix": "Se cortó antes de cocer. Cuece entera con piel."
+   },
+   {
+    "p": "Coliflor amarilla",
+    "fix": "Agua alcalina o demasiado tiempo. Usa limón y cuece menos."
+   }
+  ],
+  "history": "El color de las verduras se explica desde la química de los pigmentos, pero la práctica de cocer en mucha agua salada para mantener el verde y de añadir vinagre a la lombarda es muy antigua en la cocina europea.",
+  "uses": [
+   "Verduras blanqueadas",
+   "Guisos de col lombarda",
+   "Cremas y purés de colores",
+   "Escabeches",
+   "Ensaladas"
+  ],
+  "keep": "Las verduras verdes cocidas y abatidas se conservan 2 días en frío; pierden color con la luz y el aire. Las rojas con ácido, más tiempo.",
+  "pro": "En servicio, blanquea y abate antes y termina en sartén o brasa al pedir. Trabaja en tandas pequeñas para que el hervor no baje.",
+  "related": [
+   "clorofila-y-colores-naturales",
+   "ph-y-acidez",
+   "oxidacion-y-pardeamiento",
+   "verduras-al-vapor",
+   "verduras-a-la-brasa"
+  ]
+ },
+ {
+  "id": "coloides-y-suspensiones",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Coloides y suspensiones",
+  "name_en": "Colloids and suspensions",
+  "aka": [
+   "emulsión gel espuma sol",
+   "salsa que se separa",
+   "sedimentación",
+   "hidrocoloides",
+   "suspension and colloid"
+  ],
+  "summary": "Una salsa, un gel o una espuma son mezclas de dos fases; que se mantengan unidas depende del tamaño de las partículas y de lo espeso del medio.",
+  "what": "Muchas elaboraciones son mezclas de dos cosas que no se disuelven: sólido en líquido (salsa con trozos), gotas de grasa en agua (emulsión), gas en líquido (espuma), agua atrapada en una malla (gel). Si las partículas son grandes y el medio fluido, se hunden (sedimentan) o suben (cremado). Si son pequeñas y el medio es espeso, se mantienen. Estabilizar es hacer más pequeñas las partículas o más viscoso el medio, con ayuda de almidón, gelatina o [[gelificantes-y-espesantes]].",
+  "base": {
+   "for": "Estabilizar una mezcla que se separa",
+   "items": [
+    [
+     "Almidón (maicena)",
+     "10-20 g por litro para ligar"
+    ],
+    [
+     "Goma xantana",
+     "1-3 g por litro; 0,1-0,3 %"
+    ],
+    [
+     "Gelatina",
+     "20-30 g por litro para gel blando"
+    ],
+    [
+     "Agar-agar",
+     "5-10 g por litro, hervido 1 min"
+    ],
+    [
+     "Triturado fino con túrmix",
+     "partículas más pequeñas, menos sedimentación"
+    ]
+   ],
+   "steps": [
+    "Identifica qué se separa: sólido que baja, grasa que sube o líquido que sale del gel.",
+    "Si es sólido, tritura más fino y pasa por chino; si sigue sedimentando, añade espesante.",
+    "Si es grasa, emulsiona con un [[emulgentes-y-lecitina|emulgente]] y bate bien.",
+    "Si es un gel que suelta agua (sinéresis), sube un 10-20 % el gelificante o usa uno más estable.",
+    "Dispersa el espesante en polvo en el líquido con batidora de mano o mézclalo antes con azúcar o aceite.",
+    "Deja reposar 30 min y comprueba que no se separa antes de servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa que sedimenta",
+    "ratio": "0,2-0,3 % de xantana",
+    "note": "Aguanta sin cambiar la textura."
+   },
+   {
+    "use": "Gel blando",
+    "ratio": "0,5-1 % de agar o 2-3 % de gelatina",
+    "note": "Cuaja al enfriar."
+   },
+   {
+    "use": "Salsa ligada con almidón",
+    "ratio": "1-2 % de maicena",
+    "note": "Hervida un minuto."
+   },
+   {
+    "use": "Emulsión estable",
+    "ratio": "más viscosidad y gota pequeña",
+    "note": "Con mostaza, yema o lecitina."
+   }
+  ],
+  "variants": [
+   {
+    "id": "emulsiones",
+    "name": "Emulsiones",
+    "note": "Gotas de grasa en agua."
+   },
+   {
+    "id": "espumas-y-burbujas",
+    "name": "Espumas y burbujas",
+    "note": "Gas en líquido."
+   },
+   {
+    "id": "sineresis-y-estabilidad-de-geles",
+    "name": "Sinéresis",
+    "note": "Agua que sale del gel."
+   },
+   {
+    "id": "viscosidad-y-punto-de-napado",
+    "name": "Viscosidad y napado",
+    "note": "Lo espeso de una salsa."
+   }
+  ],
+  "keys": [
+   "Partículas más pequeñas y medio más espeso: menos separación.",
+   "El batido fino (túrmix) estabiliza sin añadir nada.",
+   "Una pizca de espesante basta; en exceso se vuelve pastoso.",
+   "Las salsas ligadas con almidón se separan al congelar.",
+   "Agita o bate antes de servir lo que se asienta."
+  ],
+  "errors": [
+   {
+    "p": "Gazpacho o crema que se asienta",
+    "fix": "Fibra grande. Tritura más y pasa por chino; añade una pizca de xantana."
+   },
+   {
+    "p": "Grumos de espesante",
+    "fix": "Se echó en seco. Dispersa con batidora o mezcla con azúcar antes."
+   },
+   {
+    "p": "Gel que llora",
+    "fix": "Poco gelificante o ácido fuerte. Sube la dosis y prueba agar."
+   },
+   {
+    "p": "Salsa de almidón que se licúa tras congelar",
+    "fix": "El almidón retrograda. Usa almidón de maíz ceroso o liga al regenerar, no antes de congelar."
+   }
+  ],
+  "history": "Los espesantes y las emulsiones llevan siglos en la cocina; los nombres y los porcentajes de los hidrocoloides modernos llegaron con la cocina técnica del siglo XX.",
+  "uses": [
+   "Salsas y cremas",
+   "Gazpachos y sopas frías",
+   "Geles y gelatinas",
+   "Espumas y aires",
+   "Vinagretas"
+  ],
+  "keep": "Los geles y salsas estabilizados con hidrocoloides se conservan 3-5 días en frío; con almidón, que no se congele.",
+  "pro": "En producción, pesa los hidrocoloides al 0,1 g y prueba un lote pequeño antes de escalar. En el pase, mantén las salsas ligeras tapadas y remuévelas antes de emplatar.",
+  "related": [
+   "emulsiones",
+   "espumas-y-burbujas",
+   "gelificantes-y-espesantes",
+   "sineresis-y-estabilidad-de-geles",
+   "viscosidad-y-punto-de-napado"
+  ]
+ },
+ {
+  "id": "acrilamida-y-tostado",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Acrilamida y tostado",
+  "name_en": "Acrylamide and browning",
+  "aka": [
+   "acrilamida",
+   "tostado seguro",
+   "dorado sin pasarse",
+   "acrylamide"
+  ],
+  "summary": "La acrilamida se forma al tostar almidones por encima de 120 °C; se reduce dorando hasta color dorado y no oscuro.",
+  "what": "La acrilamida es un compuesto que se forma cuando alimentos con almidón y azúcares reductores se cocinan a más de 120 °C con poca humedad: patatas fritas o asadas, pan tostado, galletas, café. Aparece junto a la [[reaccion-de-maillard|reacción de Maillard]]. La autoridad sanitaria la considera un contaminante de proceso que conviene mantener lo más bajo razonable, no un motivo para dejar de dorar. La regla práctica es dorar hasta color dorado, no marrón oscuro ni negro.",
+  "base": {
+   "for": "Reducir la acrilamida al dorar",
+   "items": [
+    [
+     "Fritura de patata",
+     "máximo 175 °C, color dorado claro"
+    ],
+    [
+     "Patata cruda antes de freír",
+     "no guardar en nevera; remojar 30 min en agua fría"
+    ],
+    [
+     "Pan tostado",
+     "dorado, no marrón oscuro"
+    ],
+    [
+     "Asados de patata y raíces",
+     "180-200 °C, dorado sin bordes negros"
+    ],
+    [
+     "Cebolla y verduras a la brasa",
+     "hasta dorado, sin carbonizar"
+    ]
+   ],
+   "steps": [
+    "Elige patata fresca y no la guardes en frío: el frío sube sus azúcares reductores.",
+    "Corta y remoja 30 minutos en agua fría; seca antes de freír.",
+    "Fríe a 170-175 °C, sin pasar de ahí, y saca cuando esté dorada, no oscura.",
+    "En el horno, no pases de 200 °C con almidón sin humedad; abre el horno al final para ver el color.",
+    "Pan y masas: tuesta a punto dorado; descarta bordes marrones oscuros.",
+    "En brasa, evita que la carne o la verdura se carbonicen: lo negro, retíralo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fritura de patata",
+    "ratio": "170-175 °C",
+    "note": "Dorado claro; el oscuro lleva más."
+   },
+   {
+    "use": "Remojo previo",
+    "ratio": "30 min en agua fría",
+    "note": "Reduce los azúcares de superficie."
+   },
+   {
+    "use": "Horno con almidón",
+    "ratio": "180-200 °C",
+    "note": "Más baja, más lento, menos oscuro."
+   },
+   {
+    "use": "Tostado de pan",
+    "ratio": "dorado medio",
+    "note": "El carbón no se come."
+   }
+  ],
+  "variants": [
+   {
+    "id": "reaccion-de-maillard",
+    "name": "Maillard",
+    "note": "El mismo proceso del sabor."
+   },
+   {
+    "id": "absorcion-de-aceite-en-fritura",
+    "name": "Absorción de aceite",
+    "note": "Fritura bien hecha."
+   },
+   {
+    "id": "tostado-de-frutos-secos",
+    "name": "Tostado de frutos secos",
+    "note": "Color y sabor sin pasarse."
+   },
+   {
+    "id": "combustion-y-humo",
+    "name": "Combustión y humo",
+    "note": "Otros compuestos de la brasa."
+   }
+  ],
+  "keys": [
+   "Dorado claro significa menos acrilamida; negro no es sabor, es amargor.",
+   "Patata cruda fuera de la nevera, remojada y seca.",
+   "Fritura nunca por encima de 175 °C con patata.",
+   "Menos agua en la superficie dora antes y forma más acrilamida: no pases del dorado.",
+   "Cambia el aceite viejo: oscurece y favorece el color excesivo."
+  ],
+  "errors": [
+   {
+    "p": "Patatas fritas muy oscuras",
+    "fix": "Aceite muy caliente o patata con azúcares. Baja a 170 °C y usa patata fresca."
+   },
+   {
+    "p": "Pan tostado muy oscuro",
+    "fix": "Se pasó de tiempo. Para en dorado."
+   },
+   {
+    "p": "Asados con bordes negros",
+    "fix": "Horno muy fuerte. Baja 20 °C y gira la bandeja."
+   },
+   {
+    "p": "Café o frutos secos amargos",
+    "fix": "Tostado en exceso. Retira antes y enfría rápido."
+   }
+  ],
+  "history": "La acrilamida se descubrió en alimentos cocinados a comienzos de los 2000 y desde entonces las autoridades sanitarias recomiendan dorar sin pasarse. No es un problema nuevo: lo nuevo es medirlo.",
+  "uses": [
+   "Patatas fritas y asadas",
+   "Pan y tostadas",
+   "Galletas",
+   "Café y frutos secos",
+   "Verduras de raíz"
+  ],
+  "keep": "No cambia con la conservación. Lo que sí influye es guardar la patata cruda: a temperatura de despensa, no en nevera.",
+  "pro": "En producción, fija tiempo y temperatura de fritura y color de referencia en una foto. En brasa, controla las llamaradas y retira cualquier zona carbonizada.",
+  "related": [
+   "reaccion-de-maillard",
+   "absorcion-de-aceite-en-fritura",
+   "tostado-de-frutos-secos",
+   "combustion-y-humo",
+   "fritura"
+  ]
+ },
+ {
+  "id": "cuajado-de-la-leche",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Cuajado de la leche",
+  "name_en": "Milk curdling",
+  "aka": [
+   "cuajar la leche",
+   "cuajo",
+   "leche cortada",
+   "coagulación de la leche",
+   "curdling"
+  ],
+  "summary": "La leche cuaja cuando sus proteínas pierden la carga y se unen: por ácido, por cuajo o por calor y ácido, y cada vía da una textura distinta.",
+  "what": "La proteína principal de la leche, la caseína, va en forma de pequeñas bolas que se repelen entre sí. Si se rompe ese equilibrio, se agrupan y forman cuajada. Hay tres vías. Con ácido (limón, vinagre, fermentación del yogur) baja el pH a 4,6 y sale una cuajada blanda, granulosa. Con cuajo, un enzima corta una parte de la caseína y sale una cuajada firme y elástica, base de los quesos de pasta prensada. Con calor y ácido a la vez (85-90 °C) cuajan también las proteínas del suero y salen requesón y ricotta. El efecto del calor en huevo y carne está en [[coagulacion-de-proteinas]]; aquí, solo la leche.",
+  "base": {
+   "for": "Tres cuajados, tres texturas (por litro de leche entera)",
+   "items": [
+    [
+     "Leche entera pasteurizada (no UHT)",
+     "1 l"
+    ],
+    [
+     "Cuajo líquido",
+     "0,2-0,3 ml si es de fuerza 1:10.000 (con 1:3.000, unos 0,7-1 ml); manda la etiqueta"
+    ],
+    [
+     "Ácido (zumo de limón o vinagre) para cuajada ácida",
+     "30-50 ml"
+    ],
+    [
+     "Calor para requesón",
+     "85-90 °C"
+    ],
+    [
+     "Cloruro cálcico si la leche es pasteurizada fuerte",
+     "0,1-0,3 g"
+    ]
+   ],
+   "steps": [
+    "Cuajo: calienta la leche a 32-35 °C, añade el cuajo diluido en agua fría sin cloro (unas 10 veces su volumen), remueve 20 segundos y deja quieta 30-45 minutos hasta que corte limpio.",
+    "Ácido: calienta a 80-85 °C, añade el ácido, remueve una vez y deja 10 minutos sin tocar.",
+    "Requesón o ricotta: calienta suero o leche a 85-90 °C, acidula y deja que suba la cuajada; recoge con espumadera.",
+    "Corta la cuajada y escurre según el queso: más corte y más cocción, más seco.",
+    "Escurre en tela y sala al gusto (1,5-2 % del peso del queso fresco).",
+    "Usa leche pasteurizada normal: la UHT da cuajada débil."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cuajada ácida (queso fresco, paneer)",
+    "ratio": "3-5 % del volumen en zumo de limón, a 80-85 °C",
+    "note": "Blanda y desmenuzable."
+   },
+   {
+    "use": "Cuajado con cuajo",
+    "ratio": "32-35 °C, 30-45 min",
+    "note": "Firme y elástica."
+   },
+   {
+    "use": "Ricotta de suero",
+    "ratio": "85-90 °C con 1-2 % de ácido",
+    "note": "Con suero de queso o leche."
+   },
+   {
+    "use": "Natillas y flanes con huevo",
+    "ratio": "80-84 °C",
+    "note": "No es leche: coagula la proteína del huevo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "coagulacion-de-proteinas",
+    "name": "Coagulación de proteínas",
+    "note": "Qué ocurre con las proteínas al calor."
+   },
+   {
+    "id": "quesos-frescos-y-de-pasta-hilada",
+    "name": "Quesos frescos",
+    "note": "Productos de cuajada rápida."
+   },
+   {
+    "id": "requeson-y-postres-de-queso-fresco",
+    "name": "Requesón",
+    "note": "Cuajada por ácido y calor."
+   },
+   {
+    "id": "leche-nata-y-mantequilla",
+    "name": "Leche, nata y mantequilla",
+    "note": "Lácteos en cocina."
+   }
+  ],
+  "keys": [
+   "Leche pasteurizada, no UHT, para cuajar con cuajo.",
+   "Temperatura exacta: el cuajo trabaja a 32-35 °C (para cuajada de mesa, 36-38 °C); por encima de 45 °C pierde fuerza y hacia 60 °C se destruye.",
+   "La cuajada se corta en el punto en que rompe limpia y deja suero claro.",
+   "El ácido y el calor cuajan rápido; no remuevas en exceso.",
+   "Sal después de escurrir, no antes."
+  ],
+  "errors": [
+   {
+    "p": "Leche cortada en una salsa",
+    "fix": "Ácido o calor fuerte. Añade el ácido al final y templado, o liga con almidón."
+   },
+   {
+    "p": "Cuajada que no cuaja",
+    "fix": "Leche UHT o cuajo viejo. Cambia a leche pasteurizada y cuajo nuevo."
+   },
+   {
+    "p": "Requesón gomoso",
+    "fix": "Mucha cocción. Retira a 85-90 °C y escurre pronto."
+   },
+   {
+    "p": "Cuajada amarga",
+    "fix": "Mucho cuajo o demasiado tiempo. Ajusta la dosis."
+   }
+  ],
+  "history": "Cuajar la leche es de las prácticas más antiguas de la alimentación humana y está en el origen del queso y del yogur. Los métodos con cuajo animal o vegetal, y con ácido, se han usado desde siempre en el Mediterráneo.",
+  "uses": [
+   "Requesón y quesos frescos",
+   "Yogur y kéfir",
+   "Salsas con lácteos",
+   "Postres de cuajada",
+   "Quesos curados"
+  ],
+  "keep": "Los quesos frescos se guardan 4-7 días a 2-4 °C; la ricotta, 3-5 días. Lácteos sin pasteurizar, ten cuidado con la seguridad.",
+  "pro": "En servicio, prepara el cuajado en lotes pequeños y con termómetro. En platos con lácteos, añade ácido al final y a temperatura moderada para evitar cortes.",
+  "related": [
+   "coagulacion-de-proteinas",
+   "quesos-frescos-y-de-pasta-hilada",
+   "requeson-y-postres-de-queso-fresco",
+   "quesos-en-cocina",
+   "kefir-de-leche",
+   "cuajada-y-mato",
+   "panna-cotta-y-cuajadas"
+  ]
+ },
+ {
+  "id": "difusion-de-sal-y-sabor",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Difusión de sal y sabor",
+  "name_en": "Salt and flavour diffusion",
+  "aka": [
+   "penetración de la sal",
+   "salado en el centro",
+   "marinar",
+   "penetración del sabor",
+   "salt penetration"
+  ],
+  "summary": "La sal y los aromas penetran en la carne y el pescado muy despacio: el tiempo crece con el cuadrado del grosor.",
+  "what": "Cuando salas o marinas una pieza, la sal avanza hacia el centro por difusión, un movimiento lento que depende del grosor, la temperatura y el tipo de tejido. Un chuletón de 5 cm tarda varios días en quedar uniforme de sal (en 24-48 h ya está bien sazonado); un filete fino, unos minutos. Las moléculas de aroma grandes (hierbas, ajo, especias) entran mucho menos que la sal y quedan en la superficie. La [[sal-y-osmosis|ósmosis]] explica lo que pasa en la superficie (saca agua y luego la sal vuelve a entrar); aquí interesa cuánto tarda en repartirse y cómo planificarlo.",
+  "base": {
+   "for": "Tiempos orientativos de salado en frío (2-4 °C)",
+   "items": [
+    [
+     "Filete de pescado de 1-2 cm",
+     "15-30 min con sal seca"
+    ],
+    [
+     "Pieza de 3-4 cm (pollo, chuleta de cerdo)",
+     "6-12 h"
+    ],
+    [
+     "Chuletón de 5 cm o más",
+     "24-48 h, o salar un día antes"
+    ],
+    [
+     "Asado de 2 kg",
+     "24-48 h, o salmuera de 12-24 h"
+    ],
+    [
+     "Salmuera para ave troceada",
+     "1-2 h al 5-6 %"
+    ]
+   ],
+   "steps": [
+    "Pesa la sal: 8-10 g por kg de carne para salado en seco (aprox. 0,8-1 %).",
+    "Reparte por toda la superficie, sin montones.",
+    "Deja la pieza sobre rejilla en la nevera destapada: la superficie se seca y gana color.",
+    "Para marinadas, cuenta con que los aromas grandes solo entran unos milímetros, aun en un día; el resto es capa de superficie.",
+    "Para piezas gruesas, usa inyección o salmuera, que reparte la sal desde dentro o de forma pareja.",
+    "Retira de la nevera 30-60 minutos antes de cocinar y seca la superficie."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salado en seco",
+    "ratio": "8-10 g/kg, 1-2 días en piezas de más de 4 cm",
+    "note": "Tiempos largos."
+   },
+   {
+    "use": "Salmuera",
+    "ratio": "50-60 g/l (5-6 %), 1-2 h para ave troceada",
+    "note": "Mayor reparto."
+   },
+   {
+    "use": "Cura de pescado",
+    "ratio": "30-60 g de sal por kg, 20-40 min",
+    "note": "Fino y corto."
+   },
+   {
+    "use": "Marinada de aromas",
+    "ratio": "superficial, 2-24 h",
+    "note": "No llega al centro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sal-y-osmosis",
+    "name": "Sal y ósmosis",
+    "note": "Lo que ocurre en la superficie."
+   },
+   {
+    "id": "salmuera",
+    "name": "Salmuera",
+    "note": "Salado por inmersión."
+   },
+   {
+    "id": "salado-previo-a-la-brasa",
+    "name": "Salado previo a la brasa",
+    "note": "Cómo y cuándo salar."
+   },
+   {
+    "id": "sazonar-en-cada-etapa",
+    "name": "Sazonar en cada etapa",
+    "note": "Dónde sala cada paso."
+   }
+  ],
+  "keys": [
+   "Doble de grosor, cuatro veces el tiempo: planifica con antelación.",
+   "Salar justo antes de cocinar solo sazona la superficie.",
+   "La sal llega más lejos que los aromas.",
+   "Frío frena la difusión, pero conserva: no salgas de 2-4 °C.",
+   "En marinadas, el ácido ablanda la superficie sin llegar al centro."
+  ],
+  "errors": [
+   {
+    "p": "Centro soso y fuera salado",
+    "fix": "Se saló justo antes. Anticipa el salado o usa salmuera."
+   },
+   {
+    "p": "Superficie muy salada y seca",
+    "fix": "Demasiada sal o tiempo muy largo en seco. Ajusta a 8-10 g/kg."
+   },
+   {
+    "p": "Marinada que no sabe al centro",
+    "fix": "Los aromas no penetran. Usa inyección, corta o aliña después."
+   },
+   {
+    "p": "Pescado duro y salado",
+    "fix": "Salado demasiado largo. Corta a 15-30 minutos y aclara."
+   }
+  ],
+  "history": "El salado como conservación y sabor es de los usos más antiguos de la sal. La ciencia de cuánto avanza una sal en un tejido es moderna, pero explica por qué las recetas de curas y salazones piden días.",
+  "uses": [
+   "Chuletones y asados",
+   "Aves en salmuera",
+   "Pescados curados",
+   "Marinadas",
+   "Embutidos y salazones"
+  ],
+  "keep": "Una pieza salada con antelación se conserva en frío y destapada 1-2 días; no la dejes sin cocer más de 48 h. Anota la hora de salado.",
+  "pro": "Marca en cámara la hora de salado de cada pieza. En la brasa, salar de víspera da una costra más seca y un interior más sazonado.",
+  "related": [
+   "sal-y-osmosis",
+   "salmuera",
+   "salado-previo-a-la-brasa",
+   "sal-y-flor-de-sal",
+   "sazonar-en-cada-etapa"
+  ]
+ },
+ {
+  "id": "combustion-y-humo",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Combustión y humo",
+  "name_en": "Combustion and smoke",
+  "aka": [
+   "leña y brasa",
+   "humo de la leña",
+   "compuestos del humo",
+   "combustion",
+   "tipos de humo"
+  ],
+  "summary": "Una buena brasa es combustión completa y casi sin humo; el humo blanco y denso es combustión incompleta y deja sabor amargo.",
+  "what": "La leña pasa por fases. Primero se seca y sus gases se desprenden y arden en llama. Después queda el carbón, la brasa, que arde sin llama y con calor limpio y constante. En ese punto es cuando se cocina. El humo que sabe bien es fino, casi azul, y lleva aromas fenólicos (ahumado). El humo blanco y denso es combustión incompleta y deja una capa amarga y alquitranosa. Con más detalle en [[fuego-y-brasa]] y [[aromas-de-la-brasa]].",
+  "base": {
+   "for": "Cómo conseguir combustión limpia en la brasa (valores orientativos)",
+   "items": [
+    [
+     "Leña seca",
+     "menos de un 20 % de humedad aprox., tras 12-24 meses de secado"
+    ],
+    [
+     "Maderas",
+     "encina, olivo, almendro, algarrobo, frutales"
+    ],
+    [
+     "Evitar",
+     "pino y resinosas, y madera tratada, barnizada, pintada o de palé"
+    ],
+    [
+     "Brasa para cocinar",
+     "sin llama, cubierta de ceniza blanquecina"
+    ],
+    [
+     "Aire",
+     "entrada de aire regulada; sin ahogar el fuego"
+    ]
+   ],
+   "steps": [
+    "Enciende con fuego vivo y deja arder la leña hasta que desaparezca la llama.",
+    "Cuando la brasa esté rojiza y cubierta de ceniza blanquecina, extiéndela en capa uniforme.",
+    "Cocina sobre la brasa, nunca sobre la llama, salvo para dar color rápido.",
+    "Añade leña nueva en un lateral y deja que se queme antes de llevarla a la zona de cocina.",
+    "Para ahumado: pon astillas o trozos pequeños de madera sin resina, algo húmedos, sobre la brasa con la tapa casi cerrada, a 70-120 °C.",
+    "Ventila el local y mantén la campana con buen tiro: el monóxido de carbono no huele y es peligroso; con brasa en espacio cerrado, pon un detector de CO."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Brasa para carne gruesa",
+    "ratio": "zona de unos 250-350 °C a 10-15 cm",
+    "note": "Calor medio y constante."
+   },
+   {
+    "use": "Sellado rápido",
+    "ratio": "zona de unos 400-500 °C",
+    "note": "Pieza fina o dorado final."
+   },
+   {
+    "use": "Ahumado en caliente",
+    "ratio": "80-120 °C, 1-3 h",
+    "note": "Con tapa."
+   },
+   {
+    "use": "Humo en frío",
+    "ratio": "menos de 30 °C",
+    "note": "Quesos, mantequillas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fuego-y-brasa",
+    "name": "Fuego y brasa",
+    "note": "Control de la parrilla."
+   },
+   {
+    "id": "carbon-y-lenas-para-cocinar",
+    "name": "Carbón y leñas",
+    "note": "Elección de combustible."
+   },
+   {
+    "id": "aromas-de-la-brasa",
+    "name": "Aromas de la brasa",
+    "note": "Qué sabores da cada madera."
+   },
+   {
+    "id": "grasa-y-llamaradas",
+    "name": "Grasa y llamaradas",
+    "note": "Cuando gotea la grasa."
+   }
+  ],
+  "keys": [
+   "La llama da humo; la brasa da calor.",
+   "Humo blanco espeso es amargo: espera a que afine o ventila.",
+   "La leña húmeda enfría la brasa y ensucia el sabor; solo se humedecen las astillas del ahumado.",
+   "La grasa que gotea y arde produce hollín y compuestos no deseados.",
+   "Una brasa constante es mejor que una llama grande."
+  ],
+  "errors": [
+   {
+    "p": "Carne que sabe a amargo",
+    "fix": "Humo blanco o llama. Espera a brasa limpia y no cocines sobre la llama."
+   },
+   {
+    "p": "Costra negra y sabor a hollín",
+    "fix": "Llamaradas por grasa. Retira grasa, usa zona de brasa baja o rejilla inclinada."
+   },
+   {
+    "p": "Fuego que se apaga",
+    "fix": "Leña húmeda o falta de aire. Seca la leña y abre entrada de aire."
+   },
+   {
+    "p": "Aroma a resina",
+    "fix": "Madera de pino. Usa encina, olivo o frutal."
+   }
+  ],
+  "history": "Cocinar con brasa es de las técnicas más antiguas. Cada región usa la leña que tiene: en el Mediterráneo, encina, olivo, almendro y algarrobo. La combustión completa, la que da calor limpio, se conoce desde siempre aunque se explique con química moderna.",
+  "uses": [
+   "Carnes y pescados a la brasa",
+   "Verduras ahumadas",
+   "Ahumado de quesos y mantequillas",
+   "Hornos de leña",
+   "Asados"
+  ],
+  "keep": "Guarda la leña seca y bajo cubierto, con aire. La ceniza se retira en recipiente metálico y se deja enfriar 48-72 h antes de tirarla.",
+  "pro": "Regula el fuego con dos zonas: una de brasa fuerte y otra de brasa baja. Enciende con tiempo y prepara la brasa 40-60 minutos antes del pase; reponla en el lateral durante el servicio.",
+  "related": [
+   "fuego-y-brasa",
+   "carbon-y-lenas-para-cocinar",
+   "aromas-de-la-brasa",
+   "grasa-y-llamaradas",
+   "encender-y-gobernar-la-brasa",
+   "sabor-ahumado",
+   "ahumado"
+  ]
+ },
+ {
+  "id": "alcohol-en-cocina",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Alcohol en cocina",
+  "name_en": "Alcohol in cooking",
+  "aka": [
+   "flambear",
+   "cocinar con vino",
+   "evaporación del alcohol",
+   "alcohol residual",
+   "flambé"
+  ],
+  "summary": "El alcohol aporta sabor y disuelve aromas, pero no se evapora del todo ni deprisa: queda más de lo que se cree.",
+  "what": "El alcohol (etanol) hierve a 78 °C, antes que el agua, y disuelve compuestos aromáticos que el agua no extrae. Por eso un vino o un licor da sabor a un guiso o a una salsa. Pero no desaparece del todo: queda en la mezcla en proporción que depende del tiempo de cocción, del volumen y de la superficie. Flamear quema el alcohol de la superficie y reduce poco del contenido total. Usa [[vinos-y-licores]] con cabeza y avisa si hay comensales que no pueden consumirlo.",
+  "base": {
+   "for": "Alcohol que queda (orientativo, de pruebas de laboratorio; varía con el volumen, el recipiente y la tapa)",
+   "items": [
+    [
+     "Flambeado en sartén",
+     "queda cerca del 75 %"
+    ],
+    [
+     "15 minutos de cocción",
+     "queda cerca del 40 %"
+    ],
+    [
+     "1 hora de cocción",
+     "queda cerca del 25 %"
+    ],
+    [
+     "2,5 horas de cocción",
+     "queda alrededor del 5 %"
+    ],
+    [
+     "Añadido a una salsa en frío o a un postre",
+     "queda casi todo"
+    ]
+   ],
+   "steps": [
+    "Desglasa con el alcohol fuera de la llama y deja que hierva 1-2 minutos para quitarle el filo.",
+    "Para flamear: retira la sartén del fuego, añade el licor templado y acerca la llama con cuidado, lejos de la campana y de las manos.",
+    "Reduce a la mitad o a un tercio del volumen para quitar el filo áspero del alcohol; no lo elimina.",
+    "En platos que no se cuecen (sorbetes, sabayones, postres de cuchara), cuenta con todo el alcohol.",
+    "Anota los platos con alcohol y avisa a sala de las restricciones.",
+    "Guarda las botellas lejos de la llama; no flamees cerca de la grasa acumulada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa de vino tinto",
+    "ratio": "reducir a un tercio",
+    "note": "Elimina acidez y filo."
+   },
+   {
+    "use": "Guiso con vino",
+    "ratio": "150-200 ml por kg de carne",
+    "note": "Hervido 2-3 h."
+   },
+   {
+    "use": "Flambeado",
+    "ratio": "20-40 ml por ración",
+    "note": "Sabor, no efecto."
+   },
+   {
+    "use": "Postre con licor",
+    "ratio": "10-20 ml por ración",
+    "note": "Alcohol que queda."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vinos-y-licores",
+    "name": "Vinos y licores",
+    "note": "Cuáles usar y cuándo."
+   },
+   {
+    "id": "frutas-flambeadas",
+    "name": "Frutas flambeadas",
+    "note": "Una aplicación clásica."
+   },
+   {
+    "id": "estofados-al-vino",
+    "name": "Estofados al vino",
+    "note": "Cocción larga."
+   },
+   {
+    "id": "agua-y-evaporacion",
+    "name": "Agua y evaporación",
+    "note": "Qué ocurre al reducir."
+   }
+  ],
+  "keys": [
+   "Alcohol disuelve aromas: infusiona y desglasa bien.",
+   "No desaparece rápido: cuenta con el que queda en cada plato.",
+   "Flamear es sobre todo espectáculo y aroma; no limpia el alcohol.",
+   "Reducir ayuda a quitar lo áspero y concentrar.",
+   "Seguridad: sin llama cerca de grasa, botellas o campana."
+  ],
+  "errors": [
+   {
+    "p": "Salsa de vino con sabor áspero",
+    "fix": "No se redujo lo bastante. Hierve más y suma un punto de azúcar."
+   },
+   {
+    "p": "Plato que quema en el paladar",
+    "fix": "Alcohol sin cocer. Hierve 2-3 minutos más y prueba."
+   },
+   {
+    "p": "Llamarada al flamear",
+    "fix": "Botella cerca o grasa. Apártala y apaga con tapa."
+   },
+   {
+    "p": "Cliente que no puede tomar alcohol",
+    "fix": "Alcohol residual en el plato. Informa en carta y usa alternativas sin alcohol: ni un guiso largo lo deja a cero."
+   }
+  ],
+  "history": "Cocinar con vino y licores es tan antiguo como el vino mismo. Flamear se popularizó por su efecto en sala; el interés técnico es el aroma, no que elimine el alcohol.",
+  "uses": [
+   "Salsas de vino",
+   "Guisos y estofados",
+   "Postres flambeados",
+   "Marinadas",
+   "Desglasados"
+  ],
+  "keep": "Las salsas con alcohol aguantan igual que las normales. Los licores se guardan cerrados, lejos de calor y luz.",
+  "pro": "En servicio, ten el licor medido en jarra pequeña y el flambeado solo con la campana limpia. Avisa al equipo de sala de los platos con alcohol y de lo que queda.",
+  "related": [
+   "vinos-y-licores",
+   "frutas-flambeadas",
+   "estofados-al-vino",
+   "agua-y-evaporacion",
+   "salsas-de-vino",
+   "aromas-y-volatiles"
+  ]
+ },
+ {
+  "id": "retencion-de-agua-en-carnes",
+  "cat": "conceptos",
+  "group": "Fundamentos",
+  "name": "Retención de agua en carnes",
+  "name_en": "Water-holding in meat",
+  "aka": [
+   "jugosidad de la carne",
+   "carne jugosa",
+   "capacidad de retención de agua",
+   "water holding capacity",
+   "jugo de la carne"
+  ],
+  "summary": "La carne es jugosa si sus proteínas retienen agua; el calor excesivo la expulsa y la sal ayuda a retenerla.",
+  "what": "El músculo es más de un 70 % agua, retenida entre las fibras de proteína. Al calentar, las proteínas se contraen y sueltan agua: hacia 55-60 °C empieza a salir; a partir de 65-70 °C, la pérdida es grande y la carne se seca. La sal, en pequeña cantidad y con tiempo, hace que las proteínas retengan más agua, y por eso la [[salmuera]] da piezas más jugosas. El pH y la maduración también influyen. Con [[coagulacion-de-proteinas]] y [[colageno-y-gelatina]] se completa el cuadro.",
+  "base": {
+   "for": "Mejorar la jugosidad",
+   "items": [
+    [
+     "Salmuera para pollo o cerdo",
+     "50-60 g/l (5-6 %), 1-2 h"
+    ],
+    [
+     "Salado en seco previo",
+     "8-10 g/kg, 12-24 h"
+    ],
+    [
+     "Pechuga de ave",
+     "retirar a 70 °C; sube hasta 74 °C en el reposo (confírmalo con sonda)"
+    ],
+    [
+     "Temperatura final de cerdo",
+     "63 °C y 3 min de reposo"
+    ],
+    [
+     "Reposo tras cocinar",
+     "5-15 min según tamaño"
+    ]
+   ],
+   "steps": [
+    "Sala con antelación o usa salmuera para que la proteína retenga agua.",
+    "Cocina a temperatura moderada: cuanto más suave, menos agua sale.",
+    "Retira antes del punto final y cuenta con la [[coccion-por-inercia|inercia]].",
+    "Reposa la pieza en rejilla, sin tapar del todo, para que los jugos se repartan.",
+    "Corta a contrafibra para que cada bocado conserve más jugo.",
+    "Seguridad: aves, 74 °C en el centro de forma instantánea; menos solo con cocción mantenida validada (ver [[baja-temperatura]]). Cerdo en pieza entera, 63 °C con 3 minutos de reposo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salmuera de ave",
+    "ratio": "5-6 % de sal, 1-2 h",
+    "note": "Más jugosa y sazonada."
+   },
+   {
+    "use": "Salado en seco de chuletón",
+    "ratio": "8-10 g/kg, 1-2 días",
+    "note": "Menos exudado."
+   },
+   {
+    "use": "Carne picada con sal",
+    "ratio": "0,8-1 % de sal",
+    "note": "Liga y retiene más."
+   },
+   {
+    "use": "Roner",
+    "ratio": "54-60 °C para carnes rojas, con tiempo según grosor",
+    "note": "Menos pérdida de agua."
+   }
+  ],
+  "variants": [
+   {
+    "id": "salmuera",
+    "name": "Salmuera",
+    "note": "Para aves y cerdo."
+   },
+   {
+    "id": "punto-de-la-carne",
+    "name": "Punto de la carne",
+    "note": "Temperaturas por punto."
+   },
+   {
+    "id": "sellado-y-reposo",
+    "name": "Sellado y reposo",
+    "note": "Reposo y jugos."
+   },
+   {
+    "id": "rigor-mortis",
+    "name": "Rigor mortis",
+    "note": "El estado previo del músculo."
+   },
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "Tiempos y seguridad de las cocciones suaves."
+   }
+  ],
+  "keys": [
+   "Menos temperatura, menos agua perdida.",
+   "La sal con tiempo retiene agua; la sal tarde seca la superficie.",
+   "Retira antes y reposa.",
+   "No pinches la carne en la brasa; usa pinzas.",
+   "Carne descongelada con calma pierde menos agua."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca y fibrosa",
+    "fix": "Temperatura final muy alta. Retira antes y reposa."
+   },
+   {
+    "p": "Carne gris y con mucho jugo en la sartén",
+    "fix": "Sartén fría o llena. Cocina por tandas."
+   },
+   {
+    "p": "Pollo seco",
+    "fix": "Sin salmuera ni control. Salmuera 1-2 h, retira a 70 °C y deja subir a 74 °C en el reposo."
+   },
+   {
+    "p": "Jugo en la tabla al cortar",
+    "fix": "Poco reposo. Espera 5-10 minutos."
+   }
+  ],
+  "history": "El oficio sabe desde siempre que reposar la carne y salar con antelación da piezas más jugosas. La salmuera para aves y cerdo se usa en muchas cocinas tradicionales.",
+  "uses": [
+   "Aves a la brasa o al horno",
+   "Chuletas de cerdo",
+   "Hamburguesas",
+   "Asados",
+   "Carne al roner"
+  ],
+  "keep": "La carne salmuerada se cocina o se congela en 24 h. Lo cocido se conserva en su jugo, tapado, y se regenera hasta que el centro pase de 74 °C.",
+  "pro": "En servicio, deja las piezas gruesas saladas de víspera y mide con sonda; en el pase reposa en rejilla templada.",
+  "related": [
+   "salmuera",
+   "coagulacion-de-proteinas",
+   "colageno-y-gelatina",
+   "punto-de-la-carne",
+   "coccion-por-inercia",
+   "baja-temperatura"
+  ]
  }
 ]

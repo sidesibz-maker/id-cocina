@@ -41950,5 +41950,2168 @@
    "torta-del-casar",
    "quesos-azules"
   ]
+ },
+ {
+  "id": "aceite-de-oliva-por-variedades",
+  "name": "Aceites de oliva por variedades",
+  "name_en": "Olive oils by variety",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "aceite arbequina",
+   "aceite picual",
+   "aceite hojiblanca",
+   "aceite empeltre",
+   "aceites monovarietales",
+   "olive oil varieties"
+  ],
+  "summary": "Cómo cambian el sabor, la estabilidad al calor y el uso de un aceite según sea arbequina, picual, hojiblanca o empeltre, y cómo repartirlos en la cocina.",
+  "what": "Un aceite monovarietal sale de una sola variedad de aceituna y se parece a ella: más dulce, más amargo, más picante o más herbáceo. En [[aceite-de-oliva]] tienes la visión general; aquí, las cuatro variedades más habituales: arbequina, picual, hojiblanca y empeltre. No hay una mejor: hay una adecuada para cada plato.",
+  "method": [
+   "Cata cada aceite solo, en vaso pequeño tapado con la mano y templado con la palma. Huele, toma un sorbo corto y deja que baje: el amargor se nota en la lengua y el picor en la garganta.",
+   "Anota intensidad (suave, medio, intenso), dulzor, amargo y picante, y aroma dominante.",
+   "Prueba el aceite sobre el producto real: tomate, pan, pescado en crudo, patata cocida. Lo que en copa parece muy fuerte puede quedar justo en el plato.",
+   "Asigna un uso por variedad: uno para crudo delicado, otro para aliños y brasa, otro para fritura y cocciones largas."
+  ],
+  "ratios": [
+   {
+    "use": "Arbequina",
+    "ratio": "Suave y afrutado, dulce, notas de almendra, manzana y tomatera",
+    "note": "Para crudo delicado, pescado blanco, postres, mayonesas y alioli sin amargor. Menos estable al calor."
+   },
+   {
+    "use": "Picual",
+    "ratio": "Intenso, amargo y picante, hoja verde y tomatera",
+    "note": "Muy estable por su riqueza en polifenoles y ácido oleico: fritura, brasa, conservas, escabeches y carnes con carácter."
+   },
+   {
+    "use": "Hojiblanca",
+    "ratio": "Equilibrado, amargo y picante medios, hierba y almendra verde",
+    "note": "El comodín de aliño: verduras, legumbres, ensaladas, marinados y tostadas."
+   },
+   {
+    "use": "Empeltre",
+    "ratio": "Dulce, suave, fruta madura y almendra, casi sin picor",
+    "note": "Pescados, arroces, verduras y repostería; ideal donde el aceite no debe imponerse."
+   },
+   {
+    "use": "Mezcla para mayonesa o alioli",
+    "ratio": "1 parte de aceite de oliva suave por 1 de aceite neutro",
+    "note": "El amargor del picual se multiplica al emulsionar: úsalo solo si lo buscas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aceite-de-oliva",
+    "name": "Aceite de oliva",
+    "note": "Categorías, acidez, cata y conservación en general."
+   },
+   {
+    "id": "aceites-aromatizados",
+    "name": "Aceites aromatizados",
+    "note": "Un aceite suave es la mejor base para infusionar."
+   }
+  ],
+  "keys": [
+   "Cata siempre sobre el producto.",
+   "La estabilidad al calor la da la riqueza en polifenoles: los aceites intensos y amargos, como el picual, aguantan mejor fritura y brasa.",
+   "Los aceites suaves, como arbequina y empeltre, se reservan para crudo y para donde el aceite no debe tapar el producto.",
+   "El picor y el amargor son virtudes del aceite fresco, no defectos.",
+   "Compra por cosecha y consume el aceite en el año: el afrutado se apaga con los meses.",
+   "Sin alérgenos propios; si lo aromatizas con sésamo o frutos secos, decláralo."
+  ],
+  "errors": [
+   {
+    "p": "Freír con un aceite suave y caro",
+    "fix": "Pierdes aroma y dinero. Reserva el afrutado para crudo y fríe con una variedad estable."
+   },
+   {
+    "p": "Mayonesa amarga",
+    "fix": "Emulsionaste con aceite muy picante. Usa una parte de aceite suave o neutro, o prepárala con arbequina o empeltre."
+   },
+   {
+    "p": "Confundir amargor con aceite en mal estado",
+    "fix": "El defecto es rancio, tapadera, moho o metálico. Amargo y picante equilibrados indican fruta sana y fresca."
+   }
+  ],
+  "history": "El olivo se cultiva en el Mediterráneo desde hace milenios y cada zona ha fijado sus variedades. La picual domina en Jaén y el este de Andalucía, la hojiblanca en Córdoba, Sevilla y Málaga, la arbequina nació en Cataluña y hoy se planta también en Aragón y otras zonas, y la empeltre es tradicional en Aragón y se encuentra también en Baleares y otras zonas del este peninsular.",
+  "uses": [
+   "Aliño de ensaladas y verduras a la brasa",
+   "Mayonesas y alioli",
+   "Fritura y brasa (picual)",
+   "Pescado crudo y postres (arbequina, empeltre)",
+   "Tostadas y pan con tomate"
+  ],
+  "keep": "En lata o vidrio oscuro, entre 12 y 18 °C, sin luz y bien cerrado. Abierto, 2 a 3 meses para crudo. No lo guardes cerca del calor.",
+  "pro": "Con tres aceites cubres la carta: uno suave para crudo y postres, hojiblanca para aliño diario y picual o uno de fritura para calor. Etiqueta cosecha y fecha de apertura.",
+  "related": [
+   "aceite-de-oliva",
+   "aceites-aromatizados",
+   "aceite-de-fritura",
+   "vinagreta",
+   "mayonesa"
+  ]
+ },
+ {
+  "id": "concentrado-de-tomate",
+  "name": "Concentrado de tomate",
+  "name_en": "Tomato paste",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "pasta de tomate",
+   "doble concentrado de tomate",
+   "triple concentrado",
+   "tomato paste",
+   "tomato purée",
+   "concentrado de tomate tostado"
+  ],
+  "summary": "Tomate reducido a pasta densa: cómo elegir calidad, tostarlo para sacar dulzor y umami y usarlo en dosis justas en salsas, guisos y arroces.",
+  "what": "Es tomate triturado, colado y reducido hasta eliminar la mayor parte del agua. El doble concentrado ronda el 28-30 % de sólidos y el triple el 36-38 %. Aporta color, acidez, dulzor y mucho umami en poco volumen. Tostado en la sartén pierde la nota cruda y ácida y gana fondo de caramelo, como en un [[sofrito]] o una [[salsa-de-tomate]].",
+  "method": [
+   "Mide la dosis: 15 a 30 g por litro de salsa, guiso o caldo; 10 a 15 g por ración de arroz.",
+   "Calienta aceite en sartén o cacerola a fuego medio y sofríe antes la cebolla y el ajo.",
+   "Añade el concentrado y trabájalo con la espátula 2-3 minutos, aplastándolo contra el fondo.",
+   "Deja que pase de rojo vivo a rojo ladrillo y que huela dulce y tostado. Si se pega, desglasa ya con vino o caldo.",
+   "Sigue con el guiso y cuece al menos 10 minutos más para que no quede sabor a lata."
+  ],
+  "ratios": [
+   {
+    "use": "Salsa de tomate base",
+    "ratio": "30 g por kg de tomate de bote",
+    "note": "Refuerza color y cuerpo cuando el tomate es mediocre."
+   },
+   {
+    "use": "Guisos de carne y rabo",
+    "ratio": "20 a 30 g por kg de carne",
+    "note": "Se tuesta junto a la carne y las verduras."
+   },
+   {
+    "use": "Arroces y calderetas",
+    "ratio": "10 a 15 g por ración",
+    "note": "Con el sofrito, bien tostado."
+   },
+   {
+    "use": "Equivalencia en fresco",
+    "ratio": "5 a 6 kg de tomate por 1 kg de doble concentrado",
+    "note": "Por eso concentra tanto sabor."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pasta-de-tomate-y-polvo-de-tomate",
+    "name": "Polvo de tomate",
+    "note": "Concentrado secado y molido, para rebozados y sales."
+   },
+   {
+    "id": "tomate-triturado-casero",
+    "name": "Tomate triturado casero",
+    "note": "Base en tarro para salsas."
+   },
+   {
+    "id": "tomates-secos",
+    "name": "Tomates secos",
+    "note": "Otro concentrado de umami, en trozos."
+   }
+  ],
+  "keys": [
+   "Tuéstalo siempre: crudo sabe a metal y a lata; tostado, a fondo dulce.",
+   "Sofríe despacio y desglasa antes de que se queme.",
+   "Compra por porcentaje de sólidos y por lista de ingredientes: tomate y sal, nada más.",
+   "En tubo o en tarro se maneja mejor que en lata grande, porque dura más tiempo abierto.",
+   "Un toque pequeño basta: el exceso vuelve la salsa pastosa y dulzona."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a lata o metálico",
+    "fix": "No se tostó lo bastante. Sofríelo hasta rojo ladrillo antes de mojar."
+   },
+   {
+    "p": "Salsa amarga o quemada",
+    "fix": "Se pasó de tueste o faltó líquido. Reduce el fuego y desglasa a tiempo."
+   },
+   {
+    "p": "Salsa muy ácida",
+    "fix": "Una pizca de azúcar o una zanahoria rallada en el sofrito la equilibra."
+   },
+   {
+    "p": "Lata abierta que se enmohece",
+    "fix": "Pásalo a un bote, cúbrelo con aceite o congélalo en porciones de 15 g."
+   }
+  ],
+  "history": "Reducir tomate para conservarlo es una práctica antigua del Mediterráneo, sobre todo en el sur de Italia, donde se secaba al sol hasta formar una pasta oscura. La producción industrial en lata o tubo la hizo cotidiana en todas las cocinas.",
+  "uses": [
+   "Sofritos y guisos",
+   "Arroces y calderetas",
+   "Salsas de pasta y de brasa",
+   "Marinadas rojas",
+   "Caldos de carne tostados"
+  ],
+  "keep": "Sin abrir, en lugar fresco y seco, un par de años. Abierto, en frasco tapado con una capa de aceite en nevera, 1 a 2 semanas. Congela en cubos de 15 g y úsalos directamente en el sofrito.",
+  "pro": "Reparte porciones de 15 g congeladas en bandeja y pásalas a bolsa: así dosificas sin pesar. En el sofrito grande, añádelo cuando la cebolla ya esté pochada y no antes.",
+  "related": [
+   "sofrito",
+   "salsa-de-tomate",
+   "tomate-triturado-casero",
+   "tomates-secos",
+   "reaccion-de-maillard",
+   "pasta-de-tomate-y-polvo-de-tomate"
+  ]
+ },
+ {
+  "id": "balsamico-de-modena",
+  "name": "Balsámico de Módena",
+  "name_en": "Balsamic vinegar of Modena",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "vinagre balsámico",
+   "aceto balsamico di Modena",
+   "balsámico",
+   "balsámico IGP",
+   "reducción de balsámico",
+   "glaseado de balsámico"
+  ],
+  "summary": "Vinagre oscuro y dulce de mosto cocido y vinagre de vino: cómo distinguir tipos, reducirlo bien y usarlo con medida.",
+  "what": "El balsámico de Módena (IGP) es un vinagre hecho con mosto de uva cocido o concentrado y vinagre de vino, envejecido en madera; la IGP admite además colorante caramelo. Hay versiones jóvenes, de envejecimiento mínimo, y otras de tres años o más. No es lo mismo que el Aceto Balsamico Tradizionale de Módena (DOP): este se hace solo con mosto cocido, sin vinagre ni aditivos, envejece como mínimo 12 años en barricas de varias maderas y es un producto distinto, mucho más escaso y caro. Para cocinar a diario se usa el de Módena IGP. Para el resto de vinagres, mira [[vinagres]].",
+  "method": [
+   "Elige el tipo: un balsámico joven y barato solo vale para reducir; uno de más edad se usa en crudo, en gotas.",
+   "Para reducción, pon 500 ml en cazo ancho a fuego suave. No hiervas fuerte: los aromas se pierden y el azúcar se quema.",
+   "Reduce a un tercio o la mitad del volumen, unos 15 a 25 minutos, hasta que cubra el dorso de la cuchara.",
+   "Deja enfriar: espesa más al bajar la temperatura. Si queda duro, añade una cucharada de agua y calienta.",
+   "Guarda la reducción en biberón de salsa y úsala en hilo, no en baño."
+  ],
+  "ratios": [
+   {
+    "use": "Reducción básica",
+    "ratio": "500 ml dan 170 a 250 ml",
+    "note": "Más reducida, más dulce y menos ácida."
+   },
+   {
+    "use": "Vinagreta de balsámico",
+    "ratio": "1 parte de balsámico por 3 de aceite",
+    "note": "Misma base que una vinagreta clásica, pero con más dulzor y cuerpo; si queda dulce, sube el aceite."
+   },
+   {
+    "use": "Glaseado de carne o verduras",
+    "ratio": "2 cucharadas por 500 g",
+    "note": "Al final de la cocción, para que no queme."
+   },
+   {
+    "use": "Reducción con miel",
+    "ratio": "500 ml de balsámico por 50 g de miel",
+    "note": "Redondea la acidez, da brillo y cuerpo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vinagres",
+    "name": "Vinagres",
+    "note": "Visión general de acideces y usos."
+   },
+   {
+    "id": "reducciones",
+    "name": "Reducciones",
+    "note": "Técnica general de reducir líquidos."
+   },
+   {
+    "id": "vinagreta",
+    "name": "Vinagreta",
+    "note": "Proporciones base para aliños."
+   }
+  ],
+  "keys": [
+   "Mira la etiqueta: cuanto más mosto cocido y más edad, más denso y dulce.",
+   "Reduce a fuego suave y en cazo ancho; ventila la cocina porque el vapor pica.",
+   "El balsámico tiene azúcar: quema en la brasa si lo pincelas pronto.",
+   "Úsalo en gotas, como se usa una sal: acompañando, no inundando.",
+   "Combina bien con fresas, queso, tomate, higos y carnes rojas.",
+   "Lleva sulfitos (alérgeno): decláralo, también en las reducciones y glaseados."
+  ],
+  "errors": [
+   {
+    "p": "Reducción que sale dura como caramelo",
+    "fix": "Pasaste de punto. Añade agua caliente a cucharadas y remueve."
+   },
+   {
+    "p": "Quema el balsámico en la parrilla",
+    "fix": "Pincela al final, fuera del fuego fuerte."
+   },
+   {
+    "p": "Aliño demasiado dulce o pesado",
+    "fix": "Mezcla con vinagre de vino y baja la proporción."
+   },
+   {
+    "p": "Reducción que no espesa",
+    "fix": "Faltó tiempo o el balsámico era muy aguado. Sigue reduciendo y mira de nuevo en frío."
+   }
+  ],
+  "history": "La tradición del vinagre de mosto cocido envejecido en barricas de distintas maderas es antigua en la zona de Módena y Reggio Emilia, en el norte de Italia. El balsámico de Módena IGP es una versión industrial, más joven y accesible, y hoy es uno de los vinagres más extendidos.",
+  "uses": [
+   "Fresas y fruta",
+   "Queso curado y parmesano",
+   "Reducción para carne y verdura",
+   "Ensaladas de tomate",
+   "Helados y postres"
+  ],
+  "keep": "En botella cerrada, lugar fresco y sin luz, mucho tiempo. La reducción, en biberón y nevera, 2 a 3 semanas.",
+  "pro": "Prepara una reducción grande y guárdala en biberones: a servicio solo hay que dar un hilo. Para el pase, ten otra versión con miel para brillar carnes y verduras a la brasa.",
+  "related": [
+   "vinagres",
+   "reducciones",
+   "vinagreta",
+   "vinagres-de-arroz-y-de-fruta",
+   "tomates-a-la-brasa"
+  ]
+ },
+ {
+  "id": "vinagres-de-arroz-y-de-fruta",
+  "name": "Vinagres de arroz y de fruta",
+  "name_en": "Rice and fruit vinegars",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "vinagre de arroz",
+   "vinagre de manzana",
+   "vinagre de sidra",
+   "vinagre de frambuesa",
+   "vinagre negro chino",
+   "rice vinegar",
+   "fruit vinegars",
+   "vinagre de fruta"
+  ],
+  "summary": "Vinagres suaves y aromáticos de arroz y de fruta: sus acideces, perfiles y cuándo sustituyen al vinagre de vino.",
+  "what": "Los vinagres de arroz y de fruta tienen acidez más baja (suelen estar entre el 4 y el 5 %), más dulzor y notas propias: cereal, manzana, frambuesa, pera. Se usan cuando el vinagre de vino sería agresivo: sushi, escabeches finos, pickles rápidos, salsas de pescado crudo y aliños de fruta. Para la visión general mira [[vinagres]].",
+  "method": [
+   "Comprueba la acidez en la etiqueta: arroz y sidra, 4-5 %; vino, 6-7 %. Si cambias uno por otro, ajusta la cantidad.",
+   "Prueba solo y en crudo sobre un pedazo de pan o de tomate.",
+   "Elige el uso: arroz para sushi y encurtidos japoneses, manzana o sidra para escabeches y vinagretas, frambuesa o pera para ensaladas de hoja y fruta.",
+   "Para un pickle rápido, mezcla 1 parte de vinagre y 1 de agua, con 20 g de azúcar y 6 g de sal por cada 200 ml de líquido.",
+   "Añade el vinagre al final cuando cocines: el calor largo mata su aroma."
+  ],
+  "ratios": [
+   {
+    "use": "Arroz de sushi",
+    "ratio": "60 a 80 ml de vinagre de arroz por kg de arroz cocido",
+    "note": "Con 20-30 g de azúcar y 10-12 g de sal, disueltos en el vinagre tibio y mezclados con el arroz aún caliente."
+   },
+   {
+    "use": "Pickle rápido",
+    "ratio": "1 parte de vinagre, 1 de agua",
+    "note": "Con 20 g de azúcar y 6 g de sal por 200 ml; vale para cebolla, pepino y rábano."
+   },
+   {
+    "use": "Vinagreta suave",
+    "ratio": "2 partes de aceite por 1 de vinagre",
+    "note": "Menos aceite que la clásica 3:1, porque el vinagre es más débil; prueba y ajusta."
+   },
+   {
+    "use": "Salsa de fruta",
+    "ratio": "1 cucharada por 200 ml de salsa",
+    "note": "Para dar brillo a una salsa dulce sin aportar mucho vinagre."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vinagres",
+    "name": "Vinagres",
+    "note": "Visión general de vinagres de vino, jerez y otros."
+   },
+   {
+    "id": "alinos-japoneses-de-vinagre",
+    "name": "Alinos japoneses de vinagre",
+    "note": "Combinaciones de vinagre de arroz con soja y dashi."
+   },
+   {
+    "id": "encurtidos-rapidos",
+    "name": "Encurtidos rápidos",
+    "note": "Pickles en poco tiempo con este tipo de vinagres."
+   }
+  ],
+  "keys": [
+   "El de arroz es más suave y ligeramente dulce: ideal para pescado crudo y verduras tiernas.",
+   "El negro chino (Zhenjiang), de arroz glutinoso y cereales, madurado, aporta tostado y fondo; es otra cosa que el blanco y puede llevar trigo.",
+   "El vinagre de sidra y de manzana encaja con cerdo, queso y col.",
+   "Los de fruta, como frambuesa, se usan en gotas y para terminar, no para cocer.",
+   "Para conserva larga en tarro, el vinagre debe ser de 5 % de acidez o más y el pH final, por debajo de 4,2; con menos acidez, solo nevera y poco tiempo.",
+   "Alérgenos: los vinagres pueden llevar sulfitos, y el negro o el sazonado para sushi, gluten; revisa la etiqueta."
+  ],
+  "errors": [
+   {
+    "p": "Sustituir vino por arroz a partes iguales",
+    "fix": "La acidez baja. Sube la dosis un 20-30 % o ajusta con limón."
+   },
+   {
+    "p": "Hervir el vinagre de fruta",
+    "fix": "Se pierden aroma y fruta. Añádelo al final y fuera del fuego."
+   },
+   {
+    "p": "Sushi demasiado dulce o demasiado ácido",
+    "fix": "Pesa vinagre, azúcar y sal; disuélvelos en tibio y mezcla con el arroz aún caliente, abanicando para enfriar rápido."
+   },
+   {
+    "p": "Pickle que se queda blando",
+    "fix": "Verdura demasiado cocida o líquido caliente. Usa líquido templado y verdura fría y crujiente."
+   }
+  ],
+  "history": "El vinagre de arroz es base de la cocina del este de Asia desde hace siglos, y el de manzana y sidra tiene tradición en zonas de producción de sidra en Europa. Los vinagres de fruta se popularizaron como productos de despensa fina en las cocinas europeas en las últimas décadas.",
+  "uses": [
+   "Arroz de sushi",
+   "Encurtidos rápidos",
+   "Salsas de pescado crudo",
+   "Vinagretas de fruta",
+   "Escabeches ligeros"
+  ],
+  "keep": "En botella oscura y bien cerrada, en lugar fresco, un par de años. Los de fruta pierden aroma si se abren mucho; consúmelos en unos meses.",
+  "pro": "Ten uno de arroz para crudos y pickles, otro de manzana o sidra para vinagretas de uso diario, y uno de fruta para terminar platos fríos. Anota la acidez de cada uno en la ficha.",
+  "related": [
+   "vinagres",
+   "alinos-japoneses-de-vinagre",
+   "encurtidos-rapidos",
+   "arroz-japones-y-al-vapor",
+   "sushi-y-sashimi",
+   "balsamico-de-modena"
+  ]
+ },
+ {
+  "id": "alubias-por-variedades",
+  "name": "Alubias por variedades",
+  "name_en": "Beans by variety",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "alubias blancas",
+   "alubias pintas",
+   "caparrones",
+   "caparrones de Anguiano",
+   "judías secas",
+   "alubia pinta",
+   "judión",
+   "habichuelas",
+   "white beans",
+   "pinto beans"
+  ],
+  "summary": "Alubias blancas, pintas, caparrones y negras de Tolosa: cómo se distinguen, cuánto tardan y para qué guiso va cada una.",
+  "what": "Alubia, judía y habichuela son la misma semilla seca de la especie Phaseolus vulgaris. Cambian el tamaño, el grosor de la piel y la cremosidad. Las blancas son las más versátiles y neutras. Las pintas tienen piel fina y sabor más marcado. Los caparrones son alubias rojas oscuras de La Rioja, de piel fina y caldo espeso. Las negras de Tolosa, con su método propio, tienen ficha aparte: [[alubias-de-tolosa]]. Para el remojo y la técnica general, mira [[coccion-de-legumbres]].",
+  "method": [
+   "Revisa la partida, retira piedras y granos rotos y lava en agua fría.",
+   "Remoja 8 a 12 horas en agua fría, 3 veces su volumen. Las alubias grandes, como el judión, mejor 12 horas; las pintas y los caparrones, 8.",
+   "Escurre, cubre con agua fría limpia y lleva a ebullición. Hierve fuerte 10 minutos para destruir la toxina natural de la alubia cruda y desespuma.",
+   "Baja a fuego muy suave. Si se evaporan, añade agua fría poco a poco, que 'asusta' la alubia y mantiene la piel entera.",
+   "Cuece entre 1 y 2 horas según variedad y antigüedad. Sala cuando estén casi hechas y deja reposar en su caldo.",
+   "Prueba una alubia: debe estar cremosa por dentro, sin centro duro ni piel suelta."
+  ],
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg de alubia seca da 2,2 a 2,5 kg cocida",
+    "note": "Calcula 80-100 g secas por ración de plato principal."
+   },
+   {
+    "use": "Líquido de cocción",
+    "ratio": "3 partes de agua por 1 de alubia remojada",
+    "note": "Mantén siempre cubierta."
+   },
+   {
+    "use": "Blancas grandes (judión)",
+    "ratio": "1 h 30 a 2 h",
+    "note": "Cremosas, piel fina; para guisos y platos de cuchara."
+   },
+   {
+    "use": "Pintas",
+    "ratio": "1 h a 1 h 30",
+    "note": "Sabor más marcado; encajan con chorizo y tocino."
+   },
+   {
+    "use": "Caparrones",
+    "ratio": "1 h 30 a 2 h",
+    "note": "Se sirven con chorizo, oreja, tocino y morro, según costumbre local."
+   }
+  ],
+  "variants": [
+   {
+    "id": "alubias-de-tolosa",
+    "name": "Alubias de Tolosa",
+    "note": "Alubia negra con sacramentos, cocida muy despacio."
+   },
+   {
+    "id": "fabada-y-potajes",
+    "name": "Fabada y potajes",
+    "note": "Guisos de alubias con cerdo."
+   },
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Vista general de todas las legumbres secas."
+   }
+  ],
+  "keys": [
+   "Hierve fuerte 10 minutos al principio: la alubia cruda o mal cocida contiene una lectina que irrita; en olla lenta sin hervor previo no se elimina bien, y nunca comas alubias crudas.",
+   "Cocción suave para que no se rompan las pieles.",
+   "Alubia del año cuece más rápido y queda más cremosa; la vieja se endurece.",
+   "Sala cuando están casi tiernas, o con un fondo ya salado.",
+   "Deja reposar en el caldo: espesa y ablanda."
+  ],
+  "errors": [
+   {
+    "p": "Alubias duras tras horas",
+    "fix": "Agua muy dura, alubia vieja o ácido al inicio (tomate, vinagre). Añade sal y ácidos al final."
+   },
+   {
+    "p": "Pieles sueltas y alubia rota",
+    "fix": "Hervor fuerte tras el inicio. Baja a fuego suave y asusta con agua fría."
+   },
+   {
+    "p": "Caldo aguado",
+    "fix": "Machaca un par de cucharones de alubias y vuelve a añadirlos, o reduce a destapado."
+   },
+   {
+    "p": "Digestión pesada",
+    "fix": "Cambia el agua de remojo y cuece bien; un poco de comino o laurel ayuda."
+   }
+  ],
+  "history": "Las alubias llegaron de América en el siglo XVI y se adaptaron en pocas generaciones a las huertas del norte de España, donde cada valle fijó su variedad y su guiso. Hoy hay marcas de calidad y denominaciones protegidas para varias.",
+  "uses": [
+   "Platos de cuchara con cerdo",
+   "Ensaladas templadas",
+   "Cremas y purés",
+   "Guarnición de pescado y carne a la brasa",
+   "Potajes de vigilia"
+  ],
+  "keep": "Secas, en bote hermético, fresco y oscuro, hasta 1 año; después endurecen. Cocidas, en su caldo, 4 días en nevera; abatidas o congeladas, 3 meses.",
+  "pro": "Remoja de un día para otro en cubos y cuece por lotes. Reserva el caldo cremoso para ligar. En el pase, cuece las blancas con poca sal y termina con aceite y pimentón.",
+  "related": [
+   "coccion-de-legumbres",
+   "legumbres",
+   "alubias-de-tolosa",
+   "fabada-y-potajes",
+   "ensaladas-de-legumbre-y-cereal",
+   "lenteja-y-garbanzo-por-variedades"
+  ]
+ },
+ {
+  "id": "chufa",
+  "name": "Chufa seca, tostada y en harina",
+  "name_en": "Tiger nut",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "xufa",
+   "tigernut",
+   "harina de chufa",
+   "chufas remojadas",
+   "juncia avellanada",
+   "chufa seca",
+   "remojo de chufa"
+  ],
+  "summary": "La chufa como producto de despensa: cómo se remoja, cuándo se tuesta y cómo se usa en harina, en crudo y en platos que no son horchata.",
+  "what": "La chufa es el pequeño tubérculo de la juncia avellanada, dulce y con sabor a avellana y almendra. En seco es durísimo y se come hidratado. Se muele para harina, se tuesta para hacer una pasta o se infunde para leches y aceites. La bebida valenciana tiene su ficha propia, [[horchata-de-chufa]], y otra especie de tubérculo crujiente se explica en [[chufa-y-castana-de-agua]]. Aquí está la chufa como ingrediente.",
+  "method": [
+   "Lava la chufa seca en agua fría varias veces para quitar tierra y restos; si flota alguna vacía, retírala.",
+   "Remoja 8 a 12 horas en agua fría y en la nevera, cambiando el agua una vez. Casi duplican el volumen y quedan blandas y masticables.",
+   "Escurre y usa en crudo, picada, o seca en horno a 60-70 °C, varias horas (orientativo, según horno), hasta que queden quebradizas, si quieres moler.",
+   "Para tostar: hornea las chufas remojadas y secas a 160 °C, 8 a 10 minutos, hasta que huelan a fruto seco.",
+   "Para harina: muele en robot hasta polvo fino y tamiza; guarda en frío."
+  ],
+  "ratios": [
+   {
+    "use": "Remojo",
+    "ratio": "1 parte de chufa por 3 de agua",
+    "note": "8 a 12 horas en frío; más tiempo se agria."
+   },
+   {
+    "use": "Harina en bizcochos y galletas",
+    "ratio": "20 a 25 % de la harina total",
+    "note": "Aporta sabor dulce, sin gluten propio; el resto de harina sostiene la miga."
+   },
+   {
+    "use": "Crumble o praliné",
+    "ratio": "100 g de chufa tostada molida por 50 g de mantequilla y 50 g de azúcar",
+    "note": "Para decorar helados y postres."
+   },
+   {
+    "use": "Aceite de chufa",
+    "ratio": "100 g de chufa tostada por 300 ml de aceite suave",
+    "note": "Infusiona 2 h a 60 °C y cuela. Guárdalo en nevera y úsalo en 1-2 semanas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "horchata-de-chufa",
+    "name": "Horchata de chufa",
+    "note": "La bebida valenciana de chufa."
+   },
+   {
+    "id": "chufa-y-castana-de-agua",
+    "name": "Chufa y castaña de agua",
+    "note": "Otro tubérculo crujiente y la ficha general."
+   },
+   {
+    "id": "leches-vegetales",
+    "name": "Leches vegetales",
+    "note": "Técnicas de leche de frutos secos y semillas."
+   }
+  ],
+  "keys": [
+   "Remojo largo y con cambios de agua: sin él, la chufa es una piedra.",
+   "Tuesta para el aroma a avellana; cruda sabe a leche y almidón.",
+   "Es naturalmente sin gluten y no es un fruto seco, pero su harina se muele en molinillos que suelen compartirse: avisa de posible contaminación cruzada con frutos secos, sésamo y gluten.",
+   "La harina de chufa se enrancia pronto por su grasa: guárdala en frío.",
+   "Combina con cítricos, canela, café, chocolate blanco y cordero."
+  ],
+  "errors": [
+   {
+    "p": "Chufa seca y dura tras el remojo",
+    "fix": "Poco tiempo o poca agua. Remoja hasta 12 horas en frío con agua suficiente."
+   },
+   {
+    "p": "Harina con olor a rancio",
+    "fix": "Se oxidó. Muele en pequeñas cantidades y guarda en frío."
+   },
+   {
+    "p": "Sabor terroso",
+    "fix": "Chufa sin lavar bien. Lava y retira las defectuosas."
+   },
+   {
+    "p": "Masa que no sube",
+    "fix": "La harina de chufa no tiene gluten. No pases del 25 % de la mezcla."
+   }
+  ],
+  "history": "La chufa se cultiva desde la Antigüedad en el Mediterráneo y el norte de África. En Valencia, la Denominación de Origen protege la chufa de la huerta de l'Horta Nord, en suelos arenosos.",
+  "uses": [
+   "Harina para repostería",
+   "Crumbles y pralinés",
+   "Aceite aromático",
+   "Helados y cremas",
+   "Rebozados"
+  ],
+  "keep": "Seca, en bote hermético y oscuro, de 6 a 12 meses. Remojada, 2 días en nevera. La harina, en frío, 1 a 2 meses.",
+  "pro": "Remoja en tandas de 1 kg la víspera. Tuesta una bandeja grande de golpe y guarda molida en bolsas de vacío en nevera para repostería y salsas de servicio.",
+  "related": [
+   "horchata-de-chufa",
+   "chufa-y-castana-de-agua",
+   "leches-vegetales",
+   "tostado-de-frutos-secos",
+   "gachas-dulces"
+  ]
+ },
+ {
+  "id": "tomate-de-bote-pelado-y-triturado",
+  "name": "Tomate de bote: pelado y triturado",
+  "name_en": "Canned tomatoes: whole peeled and crushed",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "tomate pelado en lata",
+   "tomate triturado",
+   "tomate en conserva",
+   "tomate troceado",
+   "passata",
+   "canned tomatoes",
+   "tomate natural en lata"
+  ],
+  "summary": "Cómo elegir tomate en lata o bote, leer la etiqueta, corregir la acidez y usarlo en salsas, guisos y arroces durante todo el año.",
+  "what": "El tomate de bote es la despensa de tomate fuera de temporada. Se encuentra pelado entero, en dados, triturado o colado. Se envasa en el pico de madurez, así que un buen tomate en conserva suele superar a un tomate fresco mediocre de invierno. Para uno hecho en casa, mira [[tomate-triturado-casero]]. Para la salsa, [[salsa-de-tomate]].",
+  "method": [
+   "Abre el bote, huele y prueba una cucharada: debe saber a tomate dulce y ácido, sin sabor a metal ni a lata.",
+   "Escurre el líquido si es muy aguado y resérvalo para ajustar la salsa más adelante.",
+   "Tritura o aplasta los pelados a mano para una salsa rústica, o pasa por la turmix para una salsa lisa.",
+   "Sofríe cebolla y ajo, añade el tomate y cuece destapado 20 a 30 minutos, hasta que pierda el agua y el aceite asome en los bordes.",
+   "Corrige la acidez con una pizca de azúcar o una zanahoria rallada al principio; ajusta la sal al final."
+  ],
+  "ratios": [
+   {
+    "use": "Salsa de tomate",
+    "ratio": "1 kg de tomate de bote da unos 600 a 700 g de salsa",
+    "note": "Tras 25 minutos de cocción destapada."
+   },
+   {
+    "use": "Corregir acidez",
+    "ratio": "3 a 5 g de azúcar por kg",
+    "note": "O una zanahoria rallada pequeña en el sofrito."
+   },
+   {
+    "use": "Arroces y guisos",
+    "ratio": "100 a 150 g por ración de plato principal",
+    "note": "Mejor pelado o troceado, que se deshace en la cocción."
+   },
+   {
+    "use": "Pasta o pizza",
+    "ratio": "Triturado fino, sin cocer demasiado",
+    "note": "Para que mantenga frescura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tomate-triturado-casero",
+    "name": "Tomate triturado casero",
+    "note": "El mismo producto, hecho en casa y esterilizado."
+   },
+   {
+    "id": "concentrado-de-tomate",
+    "name": "Concentrado de tomate",
+    "note": "Para dar más fondo a una salsa."
+   },
+   {
+    "id": "pelar-tomates-y-pimientos",
+    "name": "Pelar tomates y pimientos",
+    "note": "Técnica para tomate fresco."
+   }
+  ],
+  "keys": [
+   "Lee la etiqueta: tomate y, a lo sumo, sal y ácido cítrico; menos ingredientes, mejor.",
+   "El pelado entero conserva mejor la textura y el sabor que el triturado industrial.",
+   "Prueba varias marcas a ciegas y elige por acidez y dulzor, no por precio.",
+   "Una lata abombada, oxidada o con fugas se desecha sin probarla.",
+   "Una cocción de 20-30 minutos quita el sabor a lata."
+  ],
+  "errors": [
+   {
+    "p": "Salsa ácida",
+    "fix": "Cuece más, añade azúcar con medida o zanahoria rallada y termina con un poco de aceite."
+   },
+   {
+    "p": "Salsa acuosa",
+    "fix": "Reduce destapada o escurre el líquido antes. Si usas pelado, saca las semillas."
+   },
+   {
+    "p": "Sabor metálico",
+    "fix": "Pasa el tomate a un bol inmediatamente tras abrir y no lo dejes en la lata abierta."
+   },
+   {
+    "p": "Textura de papilla",
+    "fix": "Triturado muy fino o cocción larga. Usa pelado o troceado y trabaja a mano."
+   }
+  ],
+  "history": "La conserva de tomate en lata se desarrolló desde finales del siglo XIX y se generalizó en el XX, y cambió las cocinas de invierno en todo el Mediterráneo. En Italia, ciertas zonas de Campania tienen tomates de conserva muy reputados, como el San Marzano, con denominación de origen.",
+  "uses": [
+   "Salsa de tomate",
+   "Sofritos y arroces",
+   "Guisos de carne y pescado",
+   "Pizza y pasta",
+   "Sopas y bases de caldereta"
+  ],
+  "keep": "Sin abrir, en lugar fresco y seco, de 1 a 2 años. Abierto, en recipiente de vidrio o plástico tapado, 3 a 4 días en nevera; congélalo en porciones de 250 g.",
+  "pro": "Compra bidones o latas grandes de calidad y reparte en recipientes con la fecha de apertura. Si abres una lata grande para la brigada, cuece la salsa base y guarda por pases.",
+  "related": [
+   "tomate-triturado-casero",
+   "salsa-de-tomate",
+   "sofrito",
+   "concentrado-de-tomate",
+   "pelar-tomates-y-pimientos",
+   "tomate"
+  ]
+ },
+ {
+  "id": "guisantes-secos-y-partidos",
+  "name": "Guisantes secos y partidos",
+  "name_en": "Dried and split peas",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "guisantes partidos",
+   "guisantes secos",
+   "split peas",
+   "yellow split peas",
+   "green split peas",
+   "guisante amarillo",
+   "guisante verde seco"
+  ],
+  "summary": "Guisantes de legumbre seca, enteros o partidos, para sopas, purés y guisos que se deshacen sin remojo.",
+  "what": "El guisante seco se cosecha maduro y se seca. Se vende entero o partido por la mitad y pelado; los partidos no necesitan remojo y se deshacen al cocer, de ahí que sean ideales para sopas y purés. Los verdes son más dulces y herbáceos; los amarillos, más suaves y almidonados. En el norte de Europa son la base de sopas espesas. Para la técnica general, mira [[coccion-de-legumbres]].",
+  "method": [
+   "Lava los guisantes y revisa que no haya piedras.",
+   "Partidos: sin remojo. Enteros: remoja 8 a 12 horas.",
+   "Cubre con agua fría o caldo, tres veces su volumen, y lleva a ebullición. Desespuma.",
+   "Cuece a fuego suave: partidos, 30 a 45 minutos; enteros, 1 h a 1 h 30. Remueve para que no se peguen.",
+   "Sala al final o cuando estén casi hechos; el ácido, al final.",
+   "Para puré, tritura con parte del caldo y termina con aceite o mantequilla."
+  ],
+  "ratios": [
+   {
+    "use": "Sopa espesa",
+    "ratio": "250 g de guisante partido por litro y medio de caldo",
+    "note": "Para 4 raciones; se deshace por sí solo."
+   },
+   {
+    "use": "Puré para guarnición",
+    "ratio": "1 parte de guisante cocido por 0,5 de caldo",
+    "note": "Se tritura y se pasa por colador."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg seco da 2,3 kg cocido",
+    "note": "Cuenta 60 a 80 g secos por ración."
+   },
+   {
+    "use": "Potaje",
+    "ratio": "100 g por ración con verduras",
+    "note": "Se añaden después de las verduras más duras."
+   }
+  ],
+  "variants": [
+   {
+    "id": "coccion-de-legumbres",
+    "name": "Cocción de legumbres",
+    "note": "Técnica general de remojo, cocción y sal."
+   },
+   {
+    "id": "lenteja-y-garbanzo-por-variedades",
+    "name": "Lentejas y garbanzos",
+    "note": "Otras legumbres de cocción parecida."
+   },
+   {
+    "id": "pures-de-verdura",
+    "name": "Purés de verdura",
+    "note": "Técnicas de purés lisos y brillantes."
+   }
+  ],
+  "keys": [
+   "Los partidos no se remojan: el remojo solo los hace papilla.",
+   "Remueve de vez en cuando; se pegan al fondo.",
+   "Sal tarde y ácidos al final.",
+   "Con jamón, hueso de jamón o panceta, y verduras de raíz, están en su salsa.",
+   "El puré aguanta muy bien un aceite de oliva potente y hierbas frescas."
+  ],
+  "errors": [
+   {
+    "p": "Sopa pegada al fondo",
+    "fix": "Fuego fuerte y poco líquido. Cuece a fuego suave, remueve y rellena con agua caliente."
+   },
+   {
+    "p": "Guisantes que no se ablandan",
+    "fix": "Ácido temprano o guisante viejo. Alarga la cocción y añade ácidos al final."
+   },
+   {
+    "p": "Puré gris",
+    "fix": "Cocción larga con tapa. Tritura enseguida y enfría rápido."
+   },
+   {
+    "p": "Sabor harinoso",
+    "fix": "Poca cocción. Dale 10 minutos más y termina con aceite o grasa."
+   }
+  ],
+  "history": "Los guisantes secos son una de las legumbres más antiguas de Europa y Oriente Próximo y fueron base de la alimentación durante siglos. Las sopas de guisante son tradicionales en el norte de Europa y en la India, donde se emplean en dal.",
+  "uses": [
+   "Sopas espesas con jamón",
+   "Purés para pescado a la brasa",
+   "Cremas frías con menta",
+   "Dal de guisante amarillo",
+   "Croquetas y fritos vegetales"
+  ],
+  "keep": "Secos, en bote hermético, en lugar fresco, hasta 1 año. Cocidos y en caldo, 4 días en nevera o abatidos 3 meses.",
+  "pro": "Cuece una olla grande y reparte en cubos para sopa, puré y croquetas. El puré se mantiene en el pase al baño maría a 65 °C con una película de aceite.",
+  "related": [
+   "coccion-de-legumbres",
+   "legumbres",
+   "pures-de-verdura",
+   "dal-y-curries-de-legumbre",
+   "untables-de-legumbre"
+  ]
+ },
+ {
+  "id": "altramuces-y-chochos",
+  "name": "Altramuces y chochos",
+  "name_en": "Lupin beans",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "altramuz",
+   "altramuces",
+   "chochos",
+   "tarwi",
+   "lupino",
+   "lupin beans",
+   "lupini",
+   "altramuces desamargados"
+  ],
+  "summary": "La legumbre amarga que se desamarga en agua: cómo se prepara, se aliña y se conserva con seguridad, y por qué es alérgeno de declaración obligatoria.",
+  "what": "El altramuz es la semilla de una leguminosa (Lupinus albus) que contiene alcaloides amargos y tóxicos: sin desamargar no se come. Se remoja, se cuece y se enjuaga en agua durante varios días hasta que pierde el amargor. Se sirve como aperitivo, en salmuera o aliñado. En algunas zonas se les llama chochos, y en los Andes, tarwi o chocho es otra especie. Importante: el altramuz es uno de los 14 alérgenos de declaración obligatoria y puede dar reacción cruzada con el cacahuete. Aparece también en harinas de panadería, pasta y productos vegetales.",
+  "method": [
+   "Remoja los altramuces secos 24 horas en agua fría, cambiando el agua dos veces.",
+   "Cuece en agua nueva 45 a 60 minutos hasta que estén blandos, sin que revienten.",
+   "Pasa a un recipiente grande con agua fría limpia, siempre en nevera. Cambia el agua 2 o 3 veces al día durante 4 a 6 días.",
+   "Prueba uno cada día: cuando no amargue nada, están listos. Si hay duda, sigue lavando; el amargo sin desamargar es tóxico.",
+   "Conserva en nevera, en salmuera de 30 a 40 g de sal por litro, o aliña con aceite, ajo, orégano y vinagre."
+  ],
+  "ratios": [
+   {
+    "use": "Remojo",
+    "ratio": "1 parte de altramuz por 4 de agua",
+    "note": "24 h; doblan el volumen."
+   },
+   {
+    "use": "Salmuera de aperitivo",
+    "ratio": "30 a 40 g de sal por litro",
+    "note": "Solo en frío y de vida corta, salvo envasado con proceso validado."
+   },
+   {
+    "use": "Aliño",
+    "ratio": "50 ml de aceite y 15 ml de vinagre por 500 g",
+    "note": "Con ajo, pimentón o guindilla."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg seco da unos 2,3 a 2,5 kg desamargado",
+    "note": "Ganan peso al hidratarse; luego se escurren bien."
+   }
+  ],
+  "variants": [
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Visión general de las legumbres secas."
+   },
+   {
+    "id": "legumbres-en-conserva-casera",
+    "name": "Legumbres en conserva casera",
+    "note": "Para tarros y salmueras con seguridad."
+   },
+   {
+    "id": "salmuera",
+    "name": "Salmuera",
+    "note": "Proporciones de sal y agua."
+   }
+  ],
+  "keys": [
+   "Nunca sirvas altramuces sin desamargar: los alcaloides son tóxicos y pueden dar síntomas digestivos y neurológicos.",
+   "Cambia el agua con frecuencia y mantén todo en frío para evitar fermentación.",
+   "Declara el altramuz como alérgeno en carta y comanda; reacción cruzada con el cacahuete. Usa utensilios separados.",
+   "Prueba cada día; el tiempo de desamargado varía según el lote.",
+   "Si los conservas, hazlo en salmuera y en nevera; no los cubras con aceite a temperatura ambiente (riesgo de botulismo)."
+  ],
+  "errors": [
+   {
+    "p": "Siguen amargos tras 6 días",
+    "fix": "Poco cambio de agua o cocción corta. Cuece 20 minutos más y sigue lavando."
+   },
+   {
+    "p": "Pieles duras o piel suelta",
+    "fix": "Cocción demasiado brusca. Cuece suave y deja remojar de nuevo."
+   },
+   {
+    "p": "Olor agrio o agua turbia",
+    "fix": "Fermentación indeseada por agua caliente. Tira el lote."
+   },
+   {
+    "p": "Aliño soso",
+    "fix": "Los altramuces absorben mal. Escúrrelos bien, aliña y reposa 24 horas en nevera; ajusta la sal de la salmuera."
+   }
+  ],
+  "history": "El altramuz se cultiva desde la Antigüedad en el Mediterráneo y se consumía en el mundo antiguo. En los Andes se cultiva otra especie, el tarwi, con un proceso de desamargado parecido. En España es un aperitivo tradicional de bares y chiringuitos.",
+  "uses": [
+   "Aperitivo de bar",
+   "Ensaladas de legumbre",
+   "Hummus alternativo",
+   "Salsa untable",
+   "Guarnición para pescado frito"
+  ],
+  "keep": "Desamargados caseros, en salmuera y nevera a 4 °C o menos, 5 a 7 días. Los envasados pasteurizados duran meses; una vez abiertos, 5 a 7 días.",
+  "pro": "Desamarga por tandas y etiqueta cada tanda con el día de inicio. Sirve en cuenco pequeño con aceite, pimentón y limón, y avisa del alérgeno a sala; si hay cliente alérgico al cacahuete, no los sirvas.",
+  "related": [
+   "legumbres",
+   "legumbres-en-conserva-casera",
+   "salmuera",
+   "ensaladas-de-legumbre-y-cereal",
+   "untables-de-legumbre"
+  ]
+ },
+ {
+  "id": "azuki-y-judias-de-asia",
+  "name": "Azuki y judías de Asia",
+  "name_en": "Azuki and Asian beans",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "azuki",
+   "adzuki",
+   "judía roja japonesa",
+   "judía mungo",
+   "mungo",
+   "judía verde mungo",
+   "frijol mungo",
+   "anko",
+   "red bean paste",
+   "mung beans"
+  ],
+  "summary": "Azuki y mungo, las judías pequeñas de Asia: cocción, pasta dulce, usos salados y arroces festivos.",
+  "what": "Las judías de Asia son semillas pequeñas de la familia Vigna. La azuki es roja oscura, dulce y almidonada; se hierve y se convierte en pasta dulce, anko, base de muchos dulces japoneses. La mungo es verde y pequeña; se cuece para sopas y dal, y germinada da el brote de soja de uso común (aunque no es soja). No se parecen a la judía común y se cuecen mucho más rápido: ver [[coccion-de-legumbres]] para la técnica general.",
+  "method": [
+   "Lava 200 g de azuki y retira las defectuosas.",
+   "Cubre con agua, lleva a ebullición 5 minutos y tira esa agua para quitar astringencia.",
+   "Cubre con agua nueva (3 veces el volumen) y cuece a fuego suave 45 a 60 minutos hasta que se aplasten con los dedos.",
+   "Para anko: escurre y añade 150 a 200 g de azúcar y una pizca de sal; cuece 10 a 15 minutos removiendo hasta que espese.",
+   "Para pasta fina, pasa por tamiz y retira la piel; para pasta rústica, aplasta a mano y deja trozos de piel.",
+   "Mungo: sin remojo, 30 a 40 minutos; se deshace y se usa en sopas y dal."
+  ],
+  "ratios": [
+   {
+    "use": "Pasta dulce (anko)",
+    "ratio": "200 g de azuki secas, 150 a 200 g de azúcar",
+    "note": "Da unos 500 g de pasta; el azúcar entra con las judías ya tiernas."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg de azuki seca da 2,3 kg cocida",
+    "note": "Sin remojo largo; 1 hora de remojo opcional."
+   },
+   {
+    "use": "Arroz con azuki",
+    "ratio": "10 a 15 % de azuki sobre el arroz cocido",
+    "note": "Se cuece aparte y su agua tiñe de rosa el arroz."
+   },
+   {
+    "use": "Mungo en sopa o dal",
+    "ratio": "60 a 80 g por ración; 1 litro de agua por 250 g",
+    "note": "Se deshace y espesa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "coccion-de-legumbres",
+    "name": "Cocción de legumbres",
+    "note": "Principios de cocción y sal."
+   },
+   {
+    "id": "dal-y-curries-de-legumbre",
+    "name": "Dal y curries de legumbre",
+    "note": "Donde se usa la mungo pelada."
+   },
+   {
+    "id": "brotes-y-legumbres-germinadas",
+    "name": "Brotes y legumbres germinadas",
+    "note": "Germinado de mungo."
+   }
+  ],
+  "keys": [
+   "El primer hervor de 5 minutos y el agua tirada quitan amargor y astringencia.",
+   "El azúcar va después de que las judías estén tiernas: si no, se endurecen.",
+   "La azuki no necesita remojo largo; la mungo menos aún.",
+   "La pasta dulce de azuki es sin gluten por sí misma y base de postres sin harina; mira la etiqueta si es comercial.",
+   "Un toque de sal realza el dulzor de la pasta."
+  ],
+  "errors": [
+   {
+    "p": "Azuki dura tras la cocción",
+    "fix": "Azúcar añadido pronto. Cuece primero y endulza después."
+   },
+   {
+    "p": "Pasta pegada y quemada",
+    "fix": "Fuego fuerte y poca agua. Cuece suave y remueve con espátula."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Faltó el primer hervor con agua tirada."
+   },
+   {
+    "p": "Confundir mungo con soja",
+    "fix": "El brote de soja de ensalada suele ser de mungo; la soja verdadera es otra legumbre."
+   }
+  ],
+  "history": "La azuki se cultiva desde hace siglos en Japón, China y Corea, y su pasta endulzada es tradicional en dulces de todas esas cocinas. La mungo es importante en la India y el sudeste asiático.",
+  "uses": [
+   "Pasta dulce para postres",
+   "Arroz festivo con azuki",
+   "Sopas dulces tibias",
+   "Dal de mungo",
+   "Brotes para ensaladas y salteados"
+  ],
+  "keep": "Secas, en bote hermético y oscuro, hasta 1 año. Cocidas, 4 días en nevera. La pasta dulce, 5 días en nevera o 2 meses congelada.",
+  "pro": "Cuece 2 kg de azuki de golpe, haz anko y congélalo en porciones de 200 g. Sirve con helado de té o con crema fría.",
+  "related": [
+   "coccion-de-legumbres",
+   "legumbres",
+   "dal-y-curries-de-legumbre",
+   "brotes-y-legumbres-germinadas",
+   "cocina-japonesa-principios"
+  ]
+ },
+ {
+  "id": "cebada-y-centeno",
+  "name": "Cebada y centeno",
+  "name_en": "Barley and rye",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "cebada perlada",
+   "cebada mondada",
+   "cebada malteada",
+   "malta",
+   "centeno en grano",
+   "orzotto",
+   "pearl barley",
+   "rye berries",
+   "copos de centeno",
+   "harina de centeno"
+  ],
+  "summary": "Cebada perlada, mondada y malteada, y centeno en grano y harina: tiempos, risottos, panes y malta.",
+  "what": "Son dos cereales con gluten, de granos duros y sabor terroso. La cebada perlada está pulida: cuece rápido, suelta almidón y queda cremosa. La mondada conserva más salvado y tarda más. La malteada ha germinado y se ha secado o tostado, y aporta dulzor y color. El centeno se usa en grano y sobre todo en harina para pan oscuro: [[pan-de-centeno]]. Para otros cereales, mira [[cereales-y-pseudocereales]].",
+  "method": [
+   "Lava el grano en colador bajo agua fría.",
+   "Cebada perlada: cubre con 3 veces su volumen de agua o caldo y cuece 30 a 40 minutos a fuego suave; sin remojo.",
+   "Cebada mondada: remoja 8 horas y cuece 50 a 60 minutos.",
+   "Centeno en grano: remoja 8 a 12 horas y cuece 50 a 70 minutos en 3 partes de agua; queda masticable.",
+   "Para orzotto: tuesta 80 g de cebada perlada en aceite, moja con caldo caliente por tandas y remueve 30 a 35 minutos, sin dejar de añadir caldo.",
+   "Escurre, enfría rápido y aliña para ensaladas."
+  ],
+  "ratios": [
+   {
+    "use": "Cebada perlada",
+    "ratio": "1 parte de grano por 3 de agua",
+    "note": "30-40 min; rinde 3 veces su volumen."
+   },
+   {
+    "use": "Centeno en grano",
+    "ratio": "1 parte por 3 de agua, tras remojo",
+    "note": "50-70 min; grano firme."
+   },
+   {
+    "use": "Orzotto",
+    "ratio": "80 g de cebada por ración, 300 a 350 ml de caldo",
+    "note": "Se parece al risotto, pero con grano firme."
+   },
+   {
+    "use": "Pan con centeno",
+    "ratio": "20 a 40 % de harina de centeno, el resto de trigo",
+    "note": "Más centeno exige masa madre y más agua."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-centeno",
+    "name": "Pan de centeno",
+    "note": "Masa oscura, ácida y densa."
+   },
+   {
+    "id": "risotto-y-arroces-cremosos",
+    "name": "Risotto y arroces cremosos",
+    "note": "La técnica base del orzotto."
+   },
+   {
+    "id": "cereales-y-pseudocereales",
+    "name": "Cereales y pseudocereales",
+    "note": "Otros granos enteros."
+   }
+  ],
+  "keys": [
+   "Perlada: sin remojo y con mucho caldo; suelta almidón y espesa.",
+   "Mondada y centeno piden remojo y más tiempo, pero dan más mordida.",
+   "Ambos contienen gluten, también la malta: avisa del alérgeno y no los uses para celíacos.",
+   "La cebada malteada se usa en pequeñas dosis; da dulzor y color.",
+   "Combinan con setas, caldos de carne, remolacha, cerdo y ahumados."
+  ],
+  "errors": [
+   {
+    "p": "Cebada pastosa",
+    "fix": "Cocción larga sin ajuste de líquido. Escurre al punto y enfría rápido."
+   },
+   {
+    "p": "Centeno duro",
+    "fix": "Poco remojo. Cuece más tiempo y con tapa suave."
+   },
+   {
+    "p": "Orzotto sin cremosidad",
+    "fix": "Poca agitación o caldo frío. Añade caldo caliente y mueve."
+   },
+   {
+    "p": "Pan de centeno denso",
+    "fix": "Poca hidratación o poca acidez. Sube agua y usa masa madre."
+   }
+  ],
+  "history": "Cebada y centeno son cultivos antiguos de climas fríos y suelos pobres en Europa y Asia. La cebada se usa desde hace milenios para pan, sopas y cerveza, y el centeno es la base de los panes oscuros del centro y el norte de Europa.",
+  "uses": [
+   "Sopas y estofados de invierno",
+   "Orzotto con setas",
+   "Ensaladas de grano",
+   "Pan de centeno",
+   "Malta en repostería"
+  ],
+  "keep": "En grano, en bote hermético y fresco, 1 año. Cocidos, 4 días en nevera o abatidos 3 meses. La harina de centeno enrancia más rápido: 3 a 4 meses.",
+  "pro": "Cuece la cebada por lotes, enfría sobre bandeja y guarda en bolsas. Para un orzotto en servicio, deja el grano al 80 % de cocción y termina por ración con caldo y mantequilla.",
+  "related": [
+   "cereales-y-pseudocereales",
+   "pan-de-centeno",
+   "risotto-y-arroces-cremosos",
+   "ensaladas-de-legumbre-y-cereal",
+   "kamut-y-trigo-khorasan"
+  ]
+ },
+ {
+  "id": "kamut-y-trigo-khorasan",
+  "name": "Trigo khorasan (Kamut)",
+  "name_en": "Khorasan wheat (Kamut)",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "trigo khorasan",
+   "kamut",
+   "khorasan wheat",
+   "trigo de Jorasán",
+   "Triticum turanicum",
+   "trigo antiguo",
+   "harina de kamut"
+  ],
+  "summary": "El trigo khorasan, conocido comercialmente como Kamut: un trigo antiguo de grano grande, con gluten; cocción en grano, ensaladas y harina.",
+  "what": "El trigo khorasan (Triticum turanicum) es un trigo antiguo de grano largo y grande, el doble que el trigo común, de sabor mantecoso y dulce. Kamut es una marca comercial registrada con la que se vende buena parte de este trigo, con ciertos requisitos de cultivo; es el mismo trigo khorasan. Contiene gluten y no sirve para celíacos, aunque su gluten es de otro tipo y algunas personas lo toleran mejor. Se cocina como grano entero, se usa en harina para pan y pasta y se hincha en copos. Para otros granos, mira [[cereales-y-pseudocereales]].",
+  "method": [
+   "Lava el grano y escurre.",
+   "Remoja 8 a 12 horas en agua fría; así cuece más rápido y queda más tierno.",
+   "Cubre con 3 veces su volumen de agua con sal y cuece a fuego suave 40 a 50 minutos si hubo remojo; 60 a 70 si no.",
+   "Prueba: debe ser masticable y con corazón blando, no harinoso.",
+   "Escurre, extiende en bandeja y enfría rápido.",
+   "Aliña con vinagreta mientras aún está templado: absorbe mejor."
+  ],
+  "ratios": [
+   {
+    "use": "Grano cocido",
+    "ratio": "1 parte de grano por 3 de agua",
+    "note": "Rinde 2,5 a 3 veces su volumen."
+   },
+   {
+    "use": "Ensalada",
+    "ratio": "60 a 80 g de grano seco por ración",
+    "note": "Con verduras a la brasa, queso y hierbas."
+   },
+   {
+    "use": "Pan con harina de khorasan",
+    "ratio": "30 a 50 % de la harina total",
+    "note": "Absorbe algo más agua que el trigo común: ajusta la hidratación a ojo; la masa es más extensible."
+   },
+   {
+    "use": "Pasta fresca",
+    "ratio": "100 % harina o mitad con trigo duro",
+    "note": "Da un color amarillo y sabor a fruto seco."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cereales-y-pseudocereales",
+    "name": "Cereales y pseudocereales",
+    "note": "Otros granos con tabla de tiempos."
+   },
+   {
+    "id": "cebada-y-centeno",
+    "name": "Cebada y centeno",
+    "note": "Cereales de grano masticable."
+   },
+   {
+    "id": "pan-integral-y-de-espelta",
+    "name": "Pan integral y de espelta",
+    "note": "Otro trigo antiguo para panadería."
+   }
+  ],
+  "keys": [
+   "El remojo ahorra tiempo y mejora la textura.",
+   "Cuece con sal desde el principio: el grano entero la absorbe bien.",
+   "Aliña templado y con ácido; el grano frío absorbe peor.",
+   "La harina es suave y mantecosa: mezcla con trigo común para dar estructura.",
+   "Es un trigo, con gluten: no vale para celíacos y debe declararse como alérgeno."
+  ],
+  "errors": [
+   {
+    "p": "Grano duro tras 1 hora",
+    "fix": "Sin remojo o agua muy dura. Alarga 15 minutos y vuelve a probar."
+   },
+   {
+    "p": "Ensalada pastosa",
+    "fix": "Cocción excesiva. Enfría rápido en bandeja."
+   },
+   {
+    "p": "Pan plano",
+    "fix": "Demasiada harina de khorasan. Mezcla con harina de fuerza y amasa con cuidado."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Tostado excesivo. Si lo tuestas antes de cocer, hazlo suave."
+   }
+  ],
+  "history": "Es un trigo antiguo cuyo nombre se asocia a la región histórica de Jorasán, en Asia central. En el siglo XX se empezó a comercializar en Estados Unidos con la marca Kamut y se ha popularizado en la cocina de grano entero.",
+  "uses": [
+   "Ensaladas de grano con verduras a la brasa",
+   "Guarnición de carnes",
+   "Sopas",
+   "Pan y pasta",
+   "Desayunos en copos"
+  ],
+  "keep": "En grano, hasta 1 año en bote hermético. Cocido, 4 días en nevera. La harina entera, 3 meses en frío.",
+  "pro": "Cuece en lote y reparte en bolsas para ensalada. Usa un chorro de aceite y vinagre justo al emplatar para mantener textura.",
+  "related": [
+   "cereales-y-pseudocereales",
+   "cebada-y-centeno",
+   "ensaladas-de-legumbre-y-cereal",
+   "pan-integral-y-de-espelta",
+   "guarniciones-de-arroz-y-cereal"
+  ]
+ },
+ {
+  "id": "lentejas-negras-y-corales",
+  "name": "Lentejas negras y corales",
+  "name_en": "Black and red lentils",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "lentejas beluga",
+   "lentejas negras",
+   "lentejas rojas",
+   "lentejas corales",
+   "lentejas peladas",
+   "lenteja roja partida",
+   "red lentils",
+   "black lentils",
+   "masoor dal"
+  ],
+  "summary": "Negras que aguantan y rojas que se deshacen: cocción, texturas y usos para cada una.",
+  "what": "Dos extremos de la lenteja. La negra, llamada beluga, es pequeña y brillante, con piel que se mantiene entera al cocer. La coral, roja o naranja, está pelada y partida: no necesita remojo y se deshace en minutos. Para otras variedades y los garbanzos, mira [[lenteja-y-garbanzo-por-variedades]]. Para técnica general, [[coccion-de-legumbres]].",
+  "method": [
+   "Lava las lentejas y revisa que no haya piedras.",
+   "Negras: sin remojo, cubre con 3 veces su volumen de agua, lleva a hervor suave y cuece 20 a 25 minutos hasta que estén tiernas y enteras.",
+   "Escurre, enfría y aliña tibias.",
+   "Corales: cubre con 2 veces su volumen de agua o caldo y cuece 8 a 12 minutos, removiendo, hasta que se deshagan.",
+   "Sala las negras al final de la cocción; las corales, cuando estén blandas.",
+   "Para negras crujientes: cuécelas, sécalas bien y fríe a 180 °C 2 a 3 minutos."
+  ],
+  "ratios": [
+   {
+    "use": "Negras cocidas",
+    "ratio": "1 parte de lenteja por 3 de agua",
+    "note": "20-25 min; rinde 2,5 veces su volumen."
+   },
+   {
+    "use": "Corales",
+    "ratio": "1 parte de lenteja por 2 a 2,5 de agua o caldo",
+    "note": "8-12 min; se deshacen en puré."
+   },
+   {
+    "use": "Ración de guarnición",
+    "ratio": "60 g secas",
+    "note": "Más para plato principal: 90 a 100 g."
+   },
+   {
+    "use": "Crema de corales",
+    "ratio": "200 g por litro de caldo",
+    "note": "Con cebolla, especias y un poco de limón."
+   }
+  ],
+  "variants": [
+   {
+    "id": "lenteja-y-garbanzo-por-variedades",
+    "name": "Lentejas y garbanzos",
+    "note": "Pardina, castellana y otras."
+   },
+   {
+    "id": "dal-y-curries-de-legumbre",
+    "name": "Dal y curries",
+    "note": "Uso clásico de las corales."
+   },
+   {
+    "id": "ensaladas-de-legumbre-y-cereal",
+    "name": "Ensaladas de legumbre y cereal",
+    "note": "Donde luce la negra."
+   }
+  ],
+  "keys": [
+   "Negras: sin remojo, cocción suave y enfriar sobre bandeja.",
+   "Corales: no las dejes sin vigilar; pasan de enteras a puré en un minuto.",
+   "Las negras llevan bien vinagreta, hierbas y queso fresco; las corales piden especias, coco y limón.",
+   "Un fondo de aceite y cebolla al inicio da base en las corales.",
+   "No añadas ácido al principio: endurece la piel de la negra."
+  ],
+  "errors": [
+   {
+    "p": "Negras blandas y rotas",
+    "fix": "Hervor fuerte o exceso de tiempo. Baja el fuego y prueba a los 18 minutos."
+   },
+   {
+    "p": "Corales pegadas",
+    "fix": "Poco líquido. Remueve y añade agua caliente."
+   },
+   {
+    "p": "Ensalada sin sabor",
+    "fix": "Se aliñó fría. Mezcla con el aliño tibio y deja reposar 20 minutos."
+   },
+   {
+    "p": "Corales pálidas",
+    "fix": "Cuece con cebolla dorada y una pizca de cúrcuma o pimentón."
+   }
+  ],
+  "history": "Las lentejas están entre las legumbres cultivadas más antiguas del Mediterráneo y de Oriente Próximo. Las rojas son básicas en la cocina de la India y de Oriente Medio. La negra se ha popularizado en la cocina de restaurante por su aspecto brillante.",
+  "uses": [
+   "Ensaladas templadas",
+   "Guarnición de pescado a la brasa",
+   "Cremas y sopas (corales)",
+   "Dal",
+   "Falafel y fritos de legumbre"
+  ],
+  "keep": "Secas, en bote hermético, 1 año. Cocidas, 4 días en nevera; abatidas, 3 meses.",
+  "pro": "Cuece la negra al 90 % y termina en el pase con aceite y vinagre. Con las corales haz una crema base en lote, reparte en cubos y adapta con especias.",
+  "related": [
+   "lenteja-y-garbanzo-por-variedades",
+   "coccion-de-legumbres",
+   "dal-y-curries-de-legumbre",
+   "lentejas-estofadas",
+   "ensaladas-de-legumbre-y-cereal"
+  ]
+ },
+ {
+  "id": "avena-y-copos",
+  "name": "Avena y copos",
+  "name_en": "Oats and flakes",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "copos de avena",
+   "avena cortada",
+   "harina de avena",
+   "salvado de avena",
+   "gachas",
+   "porridge",
+   "oats",
+   "rolled oats",
+   "steel cut oats",
+   "avena en grano"
+  ],
+  "summary": "Avena en grano, cortada, en copos gruesos y finos: gachas, panes, empanados y rebozados crujientes.",
+  "what": "La avena se vende en grano, cortada en trozos (steel cut), aplastada en copos gruesos o finos, o molida en harina. Aporta almidón, grasa y beta-glucanos que espesan y dan cuerpo. Es un cereal sin gluten propio, pero con riesgo de contaminación con trigo: para celíacos, solo con etiqueta específica. Para gachas dulces tienes [[gachas-dulces]]; aquí, la avena como ingrediente.",
+  "method": [
+   "Gachas con copos gruesos: 1 parte de copos por 4 de líquido, a fuego suave, 8 a 10 minutos removiendo de vez en cuando.",
+   "Avena cortada: 1 parte por 3 a 4 de líquido, 25 a 30 minutos.",
+   "Tuesta los copos en seco en horno a 150 °C, 10 a 12 minutos, removiendo, para dar sabor a fruto seco.",
+   "Para empanar: tritura copos finos en robot hasta grano medio y úsalos en lugar de pan rallado.",
+   "Para pan: remoja los copos 1 hora en igual peso de agua o leche y añádelos a la masa, 15 a 20 % del peso de harina.",
+   "Para leche de avena rápida: 1 parte de copos, 4 de agua fría, tritura 30 segundos y cuela sin exprimir."
+  ],
+  "ratios": [
+   {
+    "use": "Gachas",
+    "ratio": "1 parte de copos por 4 de leche o agua",
+    "note": "10 min; sal al principio y al final."
+   },
+   {
+    "use": "Pan de avena",
+    "ratio": "15 a 20 % de copos sobre la harina",
+    "note": "Remojados, para no robar agua a la masa."
+   },
+   {
+    "use": "Empanado",
+    "ratio": "Copos molidos y pan rallado a partes iguales",
+    "note": "Para pescado y pollo; da crujiente más rústico."
+   },
+   {
+    "use": "Crumble salado",
+    "ratio": "100 g de copos, 80 g de mantequilla, 50 g de queso rallado",
+    "note": "Se hornea a 170 °C, 15 min."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gachas-dulces",
+    "name": "Gachas dulces",
+    "note": "La preparación clásica con leche y canela."
+   },
+   {
+    "id": "leches-vegetales",
+    "name": "Leches vegetales",
+    "note": "Técnica de leche de avena."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Cómo crear costras crujientes."
+   }
+  ],
+  "keys": [
+   "Tuesta los copos: el sabor sube mucho.",
+   "No remuevas sin parar las gachas: pasan de cremosas a gomosas.",
+   "Pon sal al inicio: sin sal, la avena sabe a papel.",
+   "Copo grueso para textura, fino para espesar.",
+   "Si cocinas para celíacos, usa avena certificada sin gluten, y algunos celíacos no la toleran; la avena normal se declara con cuidado por contaminación con trigo, cebada y centeno."
+  ],
+  "errors": [
+   {
+    "p": "Gachas gomosas",
+    "fix": "Demasiada agitación o cocción larga. Cuece suave y añade líquido."
+   },
+   {
+    "p": "Empanado que se ablanda",
+    "fix": "Copos húmedos o aceite poco caliente. Tuesta antes y fríe a 175 °C."
+   },
+   {
+    "p": "Pan denso",
+    "fix": "Copos sin remojar roban agua. Remójalos."
+   },
+   {
+    "p": "Sabor rancio",
+    "fix": "La avena tiene grasa y se enrancia. Guarda en frío tras abrir y consume en 3 meses."
+   }
+  ],
+  "history": "La avena es un cereal de climas fríos y húmedos, básico en la cocina de las islas británicas y del norte de Europa desde hace siglos. Su consumo en gachas, galletas y panes planos es tradicional allí.",
+  "uses": [
+   "Gachas dulces y saladas",
+   "Pan y galletas",
+   "Empanados y rebozados",
+   "Crumbles salados",
+   "Leche de avena"
+  ],
+  "keep": "En bote hermético y fresco, 3 a 6 meses; copos tostados, 1 mes. La harina de avena, 2 meses en frío.",
+  "pro": "Tuesta una bandeja grande y guarda en bote para postres, crumbles y rebozados. Para el desayuno de servicio, prepara la base de gachas y recalienta con leche.",
+  "related": [
+   "gachas-dulces",
+   "leches-vegetales",
+   "rebozados-y-empanados",
+   "cereales-y-pseudocereales",
+   "tostado-de-frutos-secos"
+  ]
+ },
+ {
+  "id": "maiz-pozolero-y-cacahuazintle",
+  "name": "Maíz para pozole y tamales",
+  "name_en": "Hominy corn for pozole and tamales",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "maíz cacahuazintle",
+   "cacahuacintle",
+   "maíz pozolero",
+   "maíz nixtamalizado",
+   "maíz para tamales",
+   "hominy",
+   "maíz blanco de grano grande",
+   "maíz mote"
+  ],
+  "summary": "El maíz blanco de grano grande, nixtamalizado, que sirve para el pozole y, molido en masa, para los tamales: cómo se cuece y se prepara.",
+  "what": "Es un maíz harinoso, de grano muy grande y blanco, que se trata con cal (nixtamalizado) para ablandar la piel y liberar sabor y nutrientes. Cocido entero abre su extremo como una flor y se usa en pozole. Para masa de tamal o de tortilla se suele preferir un maíz de grano más pequeño, más fácil de moler fino. La técnica de la cal está en [[tortillas-de-maiz-y-nixtamal]]; los platos, en [[pozole]] y [[tamales]]. Para el maíz dulce y la polenta, mira [[maiz]].",
+  "method": [
+   "Nixtamalizar: por kg de maíz seco, 3 litros de agua y 10 g de cal comestible (hidróxido de calcio), disuelta en el agua antes de echar el maíz. Guantes y gafas: la cal irrita.",
+   "Hierve 30 a 45 minutos (hasta 60 según el maíz), hasta que la piel se suelte con los dedos. Apaga y deja reposar 8 a 12 horas.",
+   "Lava con guantes y frotando bajo agua fría hasta quitar la piel y la cal; el agua final debe salir limpia. Tira el agua alcalina de cocción con agua abundante.",
+   "Para pozole, cuece 2 a 3 horas y media en agua con ajo y cebolla hasta que los granos abran en flor. Si el maíz viene ya precocido, 1 a 1 h 30.",
+   "Para masa de tamal, muele el maíz húmedo con poca agua hasta masa fina y úsalo el mismo día (proporciones abajo)."
+  ],
+  "ratios": [
+   {
+    "use": "Nixtamalizado",
+    "ratio": "1 kg de maíz, 3 l de agua, 10 a 20 g de cal",
+    "note": "Entre el 1 y el 2 % del peso del maíz; 10 g es lo habitual."
+   },
+   {
+    "use": "Cocción para pozole",
+    "ratio": "1 parte de maíz por 4 de agua",
+    "note": "Rinde 2,5 a 3 veces su volumen y flor al abrirse."
+   },
+   {
+    "use": "Masa de tamal",
+    "ratio": "1 kg de masa, 300 a 350 g de manteca o grasa, 400 a 500 ml de caldo, 15 g de sal y 8 g de polvo de hornear",
+    "note": "Bate la grasa e incorpora la masa; una bolita que flota indica aire, pero juzga también la textura."
+   },
+   {
+    "use": "Tamal al vapor",
+    "ratio": "75 a 90 minutos",
+    "note": "Según el tamaño; está listo cuando la masa se despega de la hoja y el relleno pasa de 74 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tortillas-de-maiz-y-nixtamal",
+    "name": "Tortillas de maíz y nixtamal",
+    "note": "Técnica de masa y comal."
+   },
+   {
+    "id": "pozole",
+    "name": "Pozole",
+    "note": "El caldo con este maíz."
+   },
+   {
+    "id": "tamales",
+    "name": "Tamales",
+    "note": "Masa cocida al vapor en hojas."
+   }
+  ],
+  "keys": [
+   "Sin cal no hay nixtamal: la cal rompe la piel y cambia el sabor.",
+   "Lava bien: piel o cal que quedan dan amargor.",
+   "El pozole está listo cuando el grano abre en flor y el centro es blando.",
+   "Sala el pozole a media cocción, no al principio.",
+   "La masa se usa el día de moler: fermenta y se agria rápido.",
+   "Cal alimentaria (hidróxido cálcico): irrita piel, ojos y vías respiratorias; guárdala cerrada y seca, y no inhales el polvo."
+  ],
+  "errors": [
+   {
+    "p": "Grano duro tras horas",
+    "fix": "Nixtamalizado corto o maíz muy viejo. Alarga la cocción y deja reposar más horas."
+   },
+   {
+    "p": "Sabor a cal o jabonoso",
+    "fix": "Exceso de cal o poco lavado. Lava más y reduce la dosis."
+   },
+   {
+    "p": "Tamal pesado",
+    "fix": "Poca grasa batida o poca levadura. Bate la grasa y prueba la bolita en agua."
+   },
+   {
+    "p": "Pozole turbio",
+    "fix": "Grano mal lavado. Lava antes y desespuma."
+   }
+  ],
+  "history": "La nixtamalización es una técnica antigua de los pueblos de Mesoamérica y la base de la cocina del maíz de México y Centroamérica. El pozole y los tamales son platos de fiesta tradicionales en esa región.",
+  "uses": [
+   "Pozole rojo, blanco o verde",
+   "Masa de tamales",
+   "Tortillas",
+   "Guarnición de caldos",
+   "Sopas de maíz con carne"
+  ],
+  "keep": "Seco, en bote hermético, 1 año. Cocido, 4 días en nevera con su caldo; congelado, 3 meses. Masa fresca, 1 día en frío.",
+  "pro": "Cuece el maíz la víspera y resérvalo en su caldo. Para el pozole en servicio, calienta el maíz con caldo de cerdo y emplata con rábano, orégano y lima.",
+  "related": [
+   "tortillas-de-maiz-y-nixtamal",
+   "pozole",
+   "tamales",
+   "maiz",
+   "legumbres"
+  ]
+ },
+ {
+  "id": "sal-de-ibiza-y-sales-marinas",
+  "name": "Sal de Ibiza y sales marinas",
+  "name_en": "Ibiza salt and sea salts",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "sal de Ibiza",
+   "flor de sal de Ibiza",
+   "salinas de Ibiza",
+   "ses Salines",
+   "sal marina",
+   "sal gruesa marina",
+   "sal en escamas",
+   "sal fina marina"
+  ],
+  "summary": "La sal marina y la flor de sal de ses Salines de Ibiza, y cómo usar fina, gruesa, escama y flor de sal en la cocina de brasa.",
+  "what": "La sal marina se obtiene evaporando agua de mar en balsas poco profundas con sol y viento. En el sur de Ibiza, las salinas de ses Salines, dentro del Parque Natural de ses Salines de Ibiza y Formentera, son de origen muy antiguo y siguen produciendo sal marina y flor de sal, la capa fina de cristales que se recoge de la superficie. El formato (gruesa, fina, escama) lo decide el productor. Esta ficha trata del producto de la isla y de los tipos de sal marina; para los criterios generales de salado, mira [[sal-y-flor-de-sal]], y para la ciencia, [[sal-y-osmosis]].",
+  "method": [
+   "Sal fina marina para cocinar: disuelve rápido y se dosifica con precisión, ideal para salsas, caldos y masas.",
+   "Sal gruesa: para salar agua de pasta, salmueras y costras; en cocción larga no deja textura.",
+   "Escamas y flor de sal: solo al final, sobre el plato listo, porque su valor es la textura crujiente.",
+   "Para salmuera de verduras o carne, 30 a 50 g de sal por litro de agua; para agua de cocer marisco, 30 a 35 g por litro.",
+   "Para costra de sal, mezcla 1,2 a 1,5 kg de sal gruesa por kg de pescado entero con 2 claras y 50 ml de agua, cubre el pescado y hornea a 200 °C.",
+   "Guarda en recipiente tapado y seco, lejos del vapor de la cocina."
+  ],
+  "ratios": [
+   {
+    "use": "Agua de pasta y verdura hervida",
+    "ratio": "10 g de sal gruesa por litro",
+    "note": "Algo más para verdura verde que se quiere mantener firme."
+   },
+   {
+    "use": "Salar carne con tiempo",
+    "ratio": "10 a 15 g por kg",
+    "note": "De 40 minutos a varias horas antes."
+   },
+   {
+    "use": "Salmuera para pescado",
+    "ratio": "35 a 50 g por litro",
+    "note": "De 20 a 30 minutos, según grosor."
+   },
+   {
+    "use": "Costra de sal",
+    "ratio": "1,2 a 1,5 kg de sal gruesa por kg de pescado entero",
+    "note": "Con 2 claras para ligar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sal-y-flor-de-sal",
+    "name": "Sal y flor de sal",
+    "note": "Cuándo salar y con qué sal en general."
+   },
+   {
+    "id": "sal-y-osmosis",
+    "name": "Sal y ósmosis",
+    "note": "Cómo actúa la sal en los alimentos."
+   },
+   {
+    "id": "sal-de-verduras",
+    "name": "Sal de verduras",
+    "note": "Sal con verduras deshidratadas y molidas."
+   }
+  ],
+  "keys": [
+   "Elige por uso: fina para dosificar, gruesa para cocciones, escama y flor para terminar.",
+   "La flor de sal cuesta cara y se pierde si se disuelve: ponla al final.",
+   "Pesa la sal en vez de medirla a ojo; la sal gruesa y la fina pesan distinto por cucharada.",
+   "La sal del Mediterráneo suele llevar algo de humedad y minerales; no es más baja en sodio.",
+   "La sal de la isla combina bien con tomate, pescado a la brasa, ensaladas y postres.",
+   "Las sales aromatizadas y las mezclas pueden llevar apio, mostaza, sésamo o gluten: declara los alérgenos."
+  ],
+  "errors": [
+   {
+    "p": "Plato demasiado salado",
+    "fix": "Se salió por cucharadas. Pesa y reparte la sal en dos tandas."
+   },
+   {
+    "p": "Flor de sal derretida",
+    "fix": "Se puso sobre algo húmedo o caliente demasiado pronto. Pon justo al servir."
+   },
+   {
+    "p": "Sal apelmazada",
+    "fix": "Humedad. Guarda en bote cerrado, con granos de arroz, o seca en horno a 100 °C."
+   },
+   {
+    "p": "Pescado en costra seco",
+    "fix": "Cocción excesiva. Saca a 50-52 °C en el corazón y reposa."
+   }
+  ],
+  "history": "La explotación de sal en el sur de Ibiza es muy antigua y ha marcado la economía y el paisaje de la isla. Las salinas forman hoy parte de un espacio protegido y siguen produciendo sal marina.",
+  "uses": [
+   "Sal gruesa para costra y salmuera",
+   "Flor de sal para terminar tomate y carne",
+   "Sal fina para sazonar masas y salsas",
+   "Sal en escamas sobre pan y postres"
+  ],
+  "keep": "En bote hermético, seco y lejos del vapor; no caduca. Si se apelmaza, se seca en horno bajo y se rompe.",
+  "pro": "Ten tres sales en el pase: fina para cocinar, gruesa para parrilla y costra, flor de sal en recipientes pequeños para terminar. Reponlos a diario para que no se humedezcan.",
+  "related": [
+   "sal-y-flor-de-sal",
+   "sal-y-osmosis",
+   "sal-de-verduras",
+   "salmuera",
+   "salazones-y-huevas"
+  ]
+ },
+ {
+  "id": "pasta-de-tomate-y-polvo-de-tomate",
+  "name": "Polvo y pasta de tomate tostada",
+  "name_en": "Tomato powder",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "tomate en polvo",
+   "tomato powder",
+   "tierra de tomate",
+   "pasta de tomate tostada",
+   "sal de tomate",
+   "tomate deshidratado molido"
+  ],
+  "summary": "Tomate secado y molido, o pasta de tomate tostada, para dar umami y color a salsas, rebozados y sales.",
+  "what": "El polvo de tomate es sabor concentrado sin agua. Se hace secando tomate fresco, pieles o pasta de tomate a baja temperatura y moliendo. Se usa para dar color y fondo a rebozados, sales, mayonesas, caldos y arroces. Es higroscópico: absorbe humedad del aire y se apelmaza. Para el producto semiseco en trozos, mira [[tomates-secos]]; para el concentrado en pasta, [[concentrado-de-tomate]].",
+  "method": [
+   "Desde tomate fresco: corta en láminas de 3 a 4 mm y seca a 55-60 °C de 8 a 12 horas, con la puerta del horno entreabierta, hasta que quiebren. Tiempos y temperaturas, orientativos: depende de tu horno o deshidratador.",
+   "Desde pieles (sobrantes de escaldar): sécalas igual, 4 a 6 horas; salen más intensas y sin semilla.",
+   "Desde pasta de tomate: extiende una capa de 2 mm sobre papel de horno y seca a 90-100 °C, 60 a 90 minutos (orientativo), hasta que quiebre; el tueste le da sabor a caramelo, pero vigila que no amargue.",
+   "Deja enfriar del todo y muele en robot o molinillo hasta polvo fino; tamiza.",
+   "Mezcla con sal o azúcar si quieres una sal de tomate; guarda enseguida en bote hermético con desecante apto para alimentos."
+  ],
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg de tomate fresco da 40 a 60 g de polvo",
+    "note": "Un 95 % es agua."
+   },
+   {
+    "use": "Rebozados y masas",
+    "ratio": "5 a 10 % del peso de la harina",
+    "note": "Da color rojo anaranjado y sabor."
+   },
+   {
+    "use": "Salsas y caldos",
+    "ratio": "5 a 10 g por litro",
+    "note": "Refuerza el tomate sin añadir líquido."
+   },
+   {
+    "use": "Sal de tomate",
+    "ratio": "50 g de polvo, 50 g de flor de sal",
+    "note": "Para terminar crudos, tostadas y pescados a la brasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "concentrado-de-tomate",
+    "name": "Concentrado de tomate",
+    "note": "Pasta densa antes de secar."
+   },
+   {
+    "id": "tomates-secos",
+    "name": "Tomates secos",
+    "note": "Trozos secos para aceite y salsas."
+   },
+   {
+    "id": "deshidratados-y-crujientes",
+    "name": "Deshidratados y crujientes",
+    "note": "Técnicas de secado y crujientes."
+   }
+  ],
+  "keys": [
+   "Para polvo claro y fresco, seca por debajo de 70 °C: por encima el azúcar se tuesta y amarga. La pasta tostada es otra cosa: tueste buscado y vigilado.",
+   "La piel seca es la fuente más barata y de mayor sabor.",
+   "Muele solo cuando esté frío y totalmente seco; si se dobla, no está listo.",
+   "Guarda hermético y con desecante: el polvo se apelmaza en minutos.",
+   "Úsalo como condimento, no como base: el tomate en polvo es muy potente. Si el polvo está bien seco (la lámina quiebra, no se dobla), aguanta meses en seco."
+  ],
+  "errors": [
+   {
+    "p": "Polvo apelmazado o pegajoso",
+    "fix": "Humedad residual. Seca otra hora, enfría y muele de nuevo."
+   },
+   {
+    "p": "Sabor a quemado",
+    "fix": "Temperatura alta. Baja a 55-60 °C en tomate fresco y vigila; en la pasta, baja si oscurece más de lo buscado."
+   },
+   {
+    "p": "Color apagado",
+    "fix": "Tomate poco maduro o pasta sin tostar. Usa tomate maduro o tuesta la pasta."
+   },
+   {
+    "p": "Granos en el polvo",
+    "fix": "Tamiza y muele de nuevo; retira semillas antes de secar."
+   }
+  ],
+  "history": "Secar tomate al sol para conservarlo es práctica antigua del Mediterráneo, y molerlo en polvo es una forma moderna de aprovechar sobrantes y pieles en cocina de restaurante.",
+  "uses": [
+   "Rebozados rojos",
+   "Sal de tomate",
+   "Mayonesas y alioli de tomate",
+   "Arroces y caldos",
+   "Tierra de tomate para emplatar"
+  ],
+  "keep": "En bote hermético con desecante, en lugar seco y oscuro, 3 a 6 meses. Si se apelmaza, se vuelve a secar y moler. No lo guardes en nevera: la humedad lo apelmaza.",
+  "pro": "Reserva pieles de tomate de cada servicio, séquelas el mismo día y muélelas en lotes. Pasa el polvo por tamiz antes de usarlo en salsas finas.",
+  "related": [
+   "concentrado-de-tomate",
+   "tomates-secos",
+   "deshidratados-y-crujientes",
+   "sal-de-verduras",
+   "tomate-de-bote-pelado-y-triturado"
+  ]
+ },
+ {
+  "id": "brotes-y-legumbres-germinadas",
+  "name": "Brotes y legumbres germinadas",
+  "name_en": "Sprouts and germinated pulses",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "brotes germinados",
+   "germinados",
+   "germinar semillas",
+   "brotes de soja",
+   "brotes de mungo",
+   "brotes de alfalfa",
+   "legumbres germinadas",
+   "sprouts",
+   "bean sprouts"
+  ],
+  "summary": "Cómo germinar legumbres y semillas con seguridad, qué brotes se comen crudos o cocinados y cómo usarlos en cocina.",
+  "what": "Un brote es una semilla que ha empezado a germinar en agua y calor suaves. Cambia de sabor: más dulce, más fresco y con crujiente. Las legumbres germinadas cuecen más rápido. El riesgo es microbiológico: la humedad y la temperatura de 20-25 °C son ideales para bacterias como Salmonella, E. coli y Listeria, y la bacteria puede estar ya en la semilla. Por eso, en servicio, compra los brotes a un proveedor con control o cocínalos o escáldalos. No confundir con las hojas tiernas de [[hojas-y-brotes]].",
+  "method": [
+   "Compra semillas aptas para germinar (nunca de siembra tratada) y límpialas. Usa recipiente, agua y manos limpios.",
+   "Remoja 6 a 12 horas en agua fría potable. Escurre bien.",
+   "Pon en bote o germinador, boca abajo e inclinado para que drene, a 20-22 °C y sin sol directo.",
+   "Enjuaga 2 o 3 veces al día con agua fría limpia y escurre del todo.",
+   "Espera 2 a 5 días según semilla: lentejas y garbanzos, 2 a 3; mungo, 3 a 5; alfalfa, 5 a 6.",
+   "Enjuaga, escurre, seca bien y guarda a 4 °C o menos. Usa en 24 a 48 horas."
+  ],
+  "ratios": [
+   {
+    "use": "Mungo",
+    "ratio": "100 g de semilla dan 500 a 600 g de brotes",
+    "note": "3 a 5 días."
+   },
+   {
+    "use": "Lentejas y garbanzos",
+    "ratio": "100 g dan 200 a 250 g",
+    "note": "2 a 3 días; brote corto."
+   },
+   {
+    "use": "Remojo previo",
+    "ratio": "1 parte de semilla por 3 de agua",
+    "note": "6 a 12 horas."
+   },
+   {
+    "use": "Cocción rápida",
+    "ratio": "30 segundos a 2 minutos en agua hirviendo",
+    "note": "Para brotes de soja y de mungo; en colectividades, mejor cocinados del todo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "hojas-y-brotes",
+    "name": "Hojas y brotes",
+    "note": "Hojas tiernas, no germinados."
+   },
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Visión general de legumbres secas."
+   },
+   {
+    "id": "azuki-y-judias-de-asia",
+    "name": "Azuki y judías de Asia",
+    "note": "Mungo y azuki, base de brote."
+   }
+  ],
+  "keys": [
+   "Higiene absoluta: el germinado es un cultivo de microbios además de semillas.",
+   "Embarazadas, niños, mayores y personas inmunodeprimidas no deben tomarlos crudos; avisa o sírveles cocinados.",
+   "Alfalfa, mungo y soja son brotes de riesgo conocido si van crudos; en servicio, cocínalos siempre o compra con control.",
+   "No germines judía roja ni alubias: contienen fitohemaglutinina, tóxica en crudo, y no las comas nunca crudas ni germinadas.",
+   "Seca bien y guarda en frío.",
+   "Alérgenos: el brote de soja es soja, y hay brotes de mostaza, sésamo, fenogreco o altramuz; declara según la semilla."
+  ],
+  "errors": [
+   {
+    "p": "Brotes con olor agrio o limosos",
+    "fix": "Agua estancada o poco enjuague. Tira el lote."
+   },
+   {
+    "p": "Moho en el bote",
+    "fix": "Exceso de humedad y poca ventilación. Escurre bien y limpia el recipiente."
+   },
+   {
+    "p": "Brotes amargos",
+    "fix": "Demasiada luz o demasiado tiempo. Corta a los 2-3 días y guarda en frío."
+   },
+   {
+    "p": "Servir crudos en colectividad sin criterio",
+    "fix": "Cocínalos o escáldalos, o compra brotes de proveedor con control y avisa a clientes vulnerables."
+   }
+  ],
+  "history": "Germinar semillas para comerlas es costumbre muy antigua en la cocina de China y del sudeste asiático, donde los brotes de mungo son corrientes. En Europa se popularizaron en la cocina vegetal moderna.",
+  "uses": [
+   "Ensaladas templadas",
+   "Salteados rápidos",
+   "Sopas de fideos",
+   "Guarnición crujiente",
+   "Legumbres germinadas cocidas"
+  ],
+  "keep": "Frescos, a 5 °C o menos, 2 días; no los guardes húmedos. Cocinados, 24 horas. No se congelan bien.",
+  "pro": "En servicio, compra brotes de proveedor con control sanitario o escáldalos 30 segundos. No uses un germinador propio sin protocolo escrito de limpieza y lote.",
+  "related": [
+   "hojas-y-brotes",
+   "legumbres",
+   "azuki-y-judias-de-asia",
+   "coccion-de-legumbres",
+   "ensaladas-templadas"
+  ]
+ },
+ {
+  "id": "sake-y-mirin",
+  "name": "Sake y mirin",
+  "name_en": "Sake and mirin",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "sake de cocina",
+   "sake",
+   "vino de arroz japonés",
+   "mirin",
+   "hon mirin",
+   "mirin dulce",
+   "cooking sake",
+   "rice wine",
+   "mirin-fu"
+  ],
+  "summary": "El sake y el mirin como ingredientes de cocina: diferencias, cómo se usan en glaseados, marinados y caldos, y qué hacer con el alcohol.",
+  "what": "Son dos licores de arroz japoneses. El sake es seco, de 14-16 grados, fermentado a partir de arroz; en cocina suaviza olores de pescado y de carne. El mirin es dulce, de unos 14 grados, con azúcares del propio arroz; aporta brillo y dulzor. Existen mirines de imitación, con muy poco alcohol y jarabe añadido, que no se parecen. Para otros ingredientes de esa cocina, mira [[soja-y-derivados]] y [[cocina-japonesa-principios]].",
+  "method": [
+   "Para marinar pescado o carne: 50 ml de sake por kg, 15 a 30 minutos, con sal o soja.",
+   "Para glaseado teriyaki: mezcla a partes iguales soja, sake y mirin, con una pizca de azúcar si hace falta, y reduce a fuego suave hasta que nape la cuchara.",
+   "Para nimono (verdura o pescado cocidos a fuego suave): 2 partes de dashi, 1 de sake y 1 de mirin, con soja al gusto.",
+   "Para nimono (verdura o pescado cocidos a fuego suave): 10 partes de dashi, 1 de sake y 1 de mirin, con soja al gusto.",
+   "Pincela el glaseado al final de la brasa: el azúcar quema si se pone antes."
+  ],
+  "ratios": [
+   {
+    "use": "Glaseado teriyaki",
+    "ratio": "1 parte de soja, 1 de sake, 1 de mirin",
+    "note": "Se reduce a un tercio y brilla."
+   },
+   {
+    "use": "Nimono (cocido suave)",
+    "ratio": "10 partes de dashi, 1 de sake, 1 de mirin y soja",
+    "note": "Ajusta la soja al final."
+   },
+   {
+    "use": "Marinada de pescado",
+    "ratio": "50 ml de sake por kg",
+    "note": "Con poca sal; 15 a 30 minutos."
+   },
+   {
+    "use": "Alino japonés",
+    "ratio": "1 parte de mirin por 3 de vinagre de arroz",
+    "note": "Más ligero que una vinagreta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "teriyaki-y-glaseados-de-soja",
+    "name": "Teriyaki y glaseados de soja",
+    "note": "La reducción con sake y mirin."
+   },
+   {
+    "id": "vino-de-arroz-casero",
+    "name": "Vino de arroz casero",
+    "note": "Base de fermentación del arroz."
+   },
+   {
+    "id": "dashi",
+    "name": "Dashi",
+    "note": "El caldo de nimono y sopas."
+   }
+  ],
+  "keys": [
+   "Compra sake y mirin de verdad, no imitaciones: se nota en el glaseado y en la lista de ingredientes.",
+   "El sake de cocina suele llevar sal añadida; si la lleva, baja la sal del plato.",
+   "El mirin quema por el azúcar: usa fuego suave.",
+   "El alcohol no se evapora del todo: avisa si el plato es para quien no lo toma.",
+   "Un buen sake de beber también cocina bien, pero no hace falta uno caro.",
+   "Alérgenos: la soja y, a menudo, el trigo de las salsas de soja y teriyaki (soja y gluten); revisa la etiqueta de cada marca."
+  ],
+  "errors": [
+   {
+    "p": "Glaseado amargo y quemado",
+    "fix": "Fuego fuerte. Reduce lento y pincela al final."
+   },
+   {
+    "p": "Plato salado de más",
+    "fix": "Sake de cocina con sal. Ajusta la soja o la sal."
+   },
+   {
+    "p": "Sabor a alcohol crudo",
+    "fix": "No se hirvió. Hierve 1 a 2 minutos antes de usar."
+   },
+   {
+    "p": "Salsa que no brilla",
+    "fix": "Poco mirin o poca reducción. Añade mirin y reduce."
+   }
+  ],
+  "history": "El sake y el mirin tienen siglos de uso en la cocina japonesa, y de ellos nace el glaseado típico de la parrilla japonesa. Ambos se basan en arroz fermentado con koji.",
+  "uses": [
+   "Teriyaki y glaseados",
+   "Marinados de pescado y pollo",
+   "Nimono y caldos",
+   "Sopas de fideos",
+   "Alinos japoneses"
+  ],
+  "keep": "Sin abrir, lugar fresco y oscuro. Una vez abierto, el sake, 1 mes en nevera; el mirin, varios meses en nevera, bien cerrado.",
+  "pro": "Prepara una base teriyaki grande, reduce y guarda en biberón en nevera, 1 a 2 semanas. En brasa, pincela en las últimas pasadas, sin dejar el producto sobre llama.",
+  "related": [
+   "teriyaki-y-glaseados-de-soja",
+   "soja-y-derivados",
+   "dashi",
+   "vino-de-arroz-casero",
+   "miso-y-koji",
+   "cocina-japonesa-principios"
+  ]
+ },
+ {
+  "id": "katsuobushi-y-pescado-seco",
+  "name": "Katsuobushi y pescado seco",
+  "name_en": "Katsuobushi and dried fish",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "katsuobushi",
+   "bonito seco",
+   "virutas de bonito",
+   "hanakatsuo",
+   "bonito seco ahumado",
+   "niboshi",
+   "sardinas secas",
+   "dried bonito flakes",
+   "dried fish"
+  ],
+  "summary": "Bonito seco ahumado y otros pescados secos: cortes, caldos, polvos y usos para dar umami sin carne.",
+  "what": "El katsuobushi es filete de bonito listado cocido, ahumado, secado y madurado con moho hasta quedar duro como madera. Se ralla en virutas finas. Es la base del [[dashi]] y un potenciador de umami en muchos platos. Los pescados secos más pequeños, como las sardinas o anchoas secas (niboshi), dan caldos más intensos y amargos. Es una forma de conservar y concentrar sabor de pescado con una historia larga en Japón.",
+  "method": [
+   "Compra virutas en bolsa pequeña o un bloque con rallador: el bloque sabe más, pero exige esfuerzo; las virutas son prácticas.",
+   "Dashi básico: remoja 10 g de kombu en 1 litro de agua 30 minutos; calienta hasta 60-70 °C y retira el alga antes de hervir.",
+   "Lleva a ebullición suave, apaga, añade 20 a 30 g de virutas y deja reposar 1 a 2 minutos. Cuela sin apretar.",
+   "Para niboshi: quita cabeza y tripa, remoja 30 minutos en agua fría y calienta suave 5 minutos; cuela. Sabe más fuerte.",
+   "Para polvo: tuesta las virutas 5 minutos a 120 °C y muele en molinillo; sirve para espolvorear o mezclar con sal.",
+   "Finaliza el plato con virutas justo al servir: se mueven con el vapor y aportan aroma ahumado."
+  ],
+  "ratios": [
+   {
+    "use": "Dashi de bonito",
+    "ratio": "20 a 30 g de virutas y 10 g de kombu por litro",
+    "note": "2 a 3 % de virutas, 1 % de alga."
+   },
+   {
+    "use": "Dashi de niboshi",
+    "ratio": "20 a 30 g de pescado por litro",
+    "note": "Más intenso; se usa en sopas de miso y fideos."
+   },
+   {
+    "use": "Polvo de bonito",
+    "ratio": "5 g por ración en salsa o aliño",
+    "note": "Con aceite de oliva y limón."
+   },
+   {
+    "use": "Sal de bonito",
+    "ratio": "30 g de polvo por 100 g de flor de sal",
+    "note": "Para terminar verduras a la brasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dashi",
+    "name": "Dashi",
+    "note": "El caldo que nace de este producto."
+   },
+   {
+    "id": "dashi-de-sardina",
+    "name": "Dashi de sardina",
+    "note": "Versión con pescado azul seco."
+   },
+   {
+    "id": "atun-rojo-y-bonito",
+    "name": "Atún rojo y bonito",
+    "note": "El pescado fresco de origen."
+   }
+  ],
+  "keys": [
+   "No hiervas las virutas: dan amargor y sabor a pescado fuerte.",
+   "El katsuobushi se conserva por su sequedad: protégelo de la humedad.",
+   "Las virutas finas se mueven en caliente; las gruesas dan caldo.",
+   "Niboshi: retira cabeza y vísceras para no amargar.",
+   "Combina con verduras a la brasa, tomate, setas, arroz y mantequilla.",
+   "Es pescado, alérgeno de declaración obligatoria: avisa también en dashi, caldos y salsas que lo llevan."
+  ],
+  "errors": [
+   {
+    "p": "Caldo amargo y turbio",
+    "fix": "Se hirvió o se apretó al colar. Apaga antes y cuela por gravedad."
+   },
+   {
+    "p": "Virutas húmedas y apagadas",
+    "fix": "Bolsa abierta. Cierra bien o pasa a bote hermético."
+   },
+   {
+    "p": "Sabor demasiado pescadero",
+    "fix": "Poca kombu o demasiado tiempo de infusión. Reduce a 1 minuto."
+   },
+   {
+    "p": "Polvo que se apelmaza",
+    "fix": "Humedad. Tuesta de nuevo y guarda con desecante."
+   }
+  ],
+  "history": "Secar, ahumar y madurar el bonito para conservarlo es una técnica japonesa de siglos, y es la base de la cocina del dashi. En el Mediterráneo también hay tradición de secar pescado, como la mojama, aunque con un método distinto.",
+  "uses": [
+   "Dashi para sopas y nimono",
+   "Virutas sobre verdura a la brasa",
+   "Polvo para aliños",
+   "Mantequillas y salsas con umami",
+   "Arroces y huevos"
+  ],
+  "keep": "Bolsas cerradas y secas, en lugar fresco, hasta su fecha. Una vez abiertas, en bote hermético en nevera, 1 a 2 meses. Niboshi, en nevera o congelado.",
+  "pro": "Prepara dashi por litros, enfría en abatidor y usa en 3 días. Guarda las virutas ya usadas para furikake o caldo de segundo uso, que es más ligero.",
+  "related": [
+   "dashi",
+   "dashi-de-sardina",
+   "cocina-japonesa-principios",
+   "umami-y-fondo",
+   "atun-rojo-y-bonito",
+   "sake-y-mirin"
+  ]
  }
 ]

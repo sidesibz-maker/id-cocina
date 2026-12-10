@@ -56546,5 +56546,2027 @@
    "bisque",
    "extraer-carne-de-crustaceos"
   ]
+ },
+ {
+  "id": "curado-de-embutidos-secos",
+  "name": "Curado de embutidos secos",
+  "name_en": "Dry-cured sausage making",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "embutido seco",
+   "salchichón casero",
+   "fuet casero",
+   "chorizo curado casero",
+   "dry salami",
+   "salami"
+  ],
+  "summary": "Picar carne y grasa fría, salar con sal de curado, embutir y secar en cámara controlada hasta perder cerca de un tercio del peso: sal, acidez y secado controlado son lo que conserva.",
+  "what": "Un embutido seco es magro y grasa picados, con sal de curado y especias, embutidos en tripa y secados despacio. No lo conserva el frío sino la suma de sal, nitrito, acidez y baja actividad de agua, y solo es estable cuando ha perdido peso suficiente (orientativo: 30-35 % aquí; hasta 40-45 % en piezas muy secas). Es cerdo crudo: exige cámara de secado controlada (temperatura, humedad y aire) con registro, y sin ella no se hace. Chorizo en [[chorizo-y-embutidos-curados]], sobrasada en [[sobrasada-casera]], frescos en [[embutidos-caseros-frescos]].",
+  "method": [
+   "Carne y grasa muy frías, de cerdo de matadero con control veterinario (triquina): 70 % de magro (paleta o aguja) y 30 % de grasa dura de tocino o papada, casi congelada.",
+   "Pica por la placa de 6-8 mm; si la masa pasa de 8 °C, para y enfría.",
+   "Mezcla por kilo de masa: 20 g de sal nitrificante al 0,6 % (120 mg de nitrito por kg; ver [[sal-de-curado-y-nitritos]]), 6 g de sal común (2,6 % de sal en total), 3 g de dextrosa, 2 g de pimienta y ajo, y el cultivo iniciador en la dosis del fabricante. Pesa todo con báscula de precisión, nunca a ojo, y amasa 2-3 minutos hasta que la mezcla sea homogénea y se pegue a la mano.",
+   "Embute sin aire en tripa natural o de colágeno (35-40 mm para fuet, 55-60 mm para salchichón) y pincha las bolsas de aire.",
+   "Con cultivo iniciador, fermenta 24-48 horas a 20-22 °C y 85-90 % de humedad: se acidifica y se fija el color. Sin cultivo, sáltate esta fase templada.",
+   "Pasa a la cámara a 12-14 °C y 75-80 % de humedad, con aire suave ([[camara-de-curado-casera]]). Pesa cada pieza el primer día y anota temperatura y humedad.",
+   "Seca hasta perder 30-35 % del peso (orientativo; manda el peso con registro, no el calendario): unas 3-4 semanas en un fuet, 6-8 en un salchichón grueso."
+  ],
+  "ratios": [
+   {
+    "use": "Magro y grasa",
+    "ratio": "70 % magro / 30 % grasa",
+    "note": "700 g de magro y 300 g de tocino por kilo; más grasa, más lenta la pérdida de agua."
+   },
+   {
+    "use": "Sal de curado",
+    "ratio": "20 g de sal nitrificante + 6 g de sal común por kg de masa",
+    "note": "Nitrito: 120 mg por kg. Manda la etiqueta y la norma vigente; una mezcla al 6 % se dosifica diez veces menos."
+   },
+   {
+    "use": "Merma objetivo",
+    "ratio": "30-35 % del peso inicial (orientativo)",
+    "note": "Se controla pesando, no por días; calibre 35 mm: 3-4 semanas; 60 mm: 6-8."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sobrasada-casera",
+    "name": "Sobrasada",
+    "note": "Picado más grueso, mucho pimentón y curado muy corto."
+   },
+   {
+    "id": null,
+    "name": "Con cultivo iniciador",
+    "note": "Bacterias lácticas que bajan el pH; dan seguridad y regularidad."
+   }
+  ],
+  "keys": [
+   "Todo frío: carne, grasa, picadora y manos; la grasa untada no seca bien.",
+   "Pesa la sal de curado al gramo y mezcla homogéneo; mal medida, el producto no sirve o es peligroso.",
+   "Fermentación breve y húmeda con cultivo iniciador, luego secado lento: si secas rápido, se forma costra y el centro se queda húmedo.",
+   "Sin cámara controlada y con registro, no se hace."
+  ],
+  "errors": [
+   {
+    "p": "Costra dura y centro blando",
+    "fix": "Secado demasiado rápido o humedad baja. Sube la humedad a 80 % y alarga el curado."
+   },
+   {
+    "p": "Manchas de grasa y aspecto pastoso",
+    "fix": "Grasa templada al picar. Enfría grasa y cuchillas."
+   }
+  ],
+  "history": "Secar carne picada con sal es una forma antigua de conservarla en toda la cuenca mediterránea. Cada zona se ha quedado con su especia y su calibre.",
+  "uses": [
+   "Tabla de embutidos",
+   "Bocadillo y coca"
+  ],
+  "keep": "Entero y seco, en lugar fresco a 12-15 °C unas semanas; en nevera, envuelto en papel, 2-3 meses. Cortado, filmado en nevera 1-2 semanas.",
+  "pro": "Se trabaja por lotes, con registro de fecha, peso inicial, calibre, temperatura y humedad; no mezcles lotes frescos y secos en la cámara. Es carne cruda curada: no es para embarazadas, niños pequeños, mayores ni inmunodeprimidos. Alérgenos: revisa cultivos y aditivos (leche, sulfitos).",
+  "related": [
+   "sal-de-curado-y-nitritos",
+   "camara-de-curado-casera",
+   "embutidos-caseros-frescos",
+   "tripas-y-envolturas-para-embutir",
+   "mezclas-de-especias-para-embutidos"
+  ]
+ },
+ {
+  "id": "sobrasada-casera",
+  "name": "Sobrasada casera",
+  "name_en": "Homemade sobrasada",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "sobrassada",
+   "sobrasada mallorquina",
+   "sobrasada de Mallorca",
+   "sobrasada untable"
+  ],
+  "summary": "Embutido de cerdo picado con mucho pimentón, de textura untable, que se cura un par de meses en cámara fría y se usa en crudo y en caliente.",
+  "what": "La sobrasada es un embutido blando de magro y tocino de cerdo picados con sal, pimentón y pimienta, en tripa gruesa y de curado corto. El pimentón le da color y parte de la conservación. Es untable porque lleva mucha grasa y no se seca hasta ser dura. Es tradicional de Mallorca, con cerdo negro, y hay variantes en otras islas. El producto, en [[sobrasada-y-embutidos]].",
+  "method": [
+   "Para 5 kg de masa: 3 kg de magro de cerdo (jamón y paleta limpios de nervios) y 2 kg de tocino y panceta, de cerdo de matadero con control veterinario (triquina). Todo bien frío.",
+   "Pica el magro por la placa de 4-5 mm y el tocino por la de 6-8 mm, por separado y a baja velocidad.",
+   "Mezcla con 100 g de sal nitrificante al 0,6 % (20 g/kg, 120 mg de nitrito por kg; ver [[sal-de-curado-y-nitritos]]), 10 g de sal común (22 g/kg de sal en total), 200 g de pimentón dulce, 40 g de pimentón picante y 12 g de pimienta negra molida, y el cultivo iniciador en la dosis del fabricante. Pesa con báscula de precisión, nunca a ojo.",
+   "Amasa a mano o con amasadora a baja velocidad hasta que quede homogénea, rojiza y brillante. Prueba la sal friendo una bola pequeña; no pruebes la masa cruda.",
+   "Reposa la masa tapada en nevera 12-24 horas para hidratar el pimentón.",
+   "Embute en tripa gruesa (colon de cerdo, 70-90 mm) sin aire, ata cada pieza de unos 500 g a 1 kg y pincha.",
+   "Seca 2-4 semanas a 12-14 °C y 80 % de humedad ([[camara-de-curado-casera]]), luego otras 4-8 semanas a 12 °C y 75 % hasta que la pieza esté firme pero blanda al apretar. Solo con cámara controlada y registro de peso, temperatura y humedad."
+  ],
+  "ratios": [
+   {
+    "use": "Magro y grasa",
+    "ratio": "60 % magro / 40 % tocino",
+    "note": "3 kg y 2 kg en la tanda de 5 kg; es lo que da la untuosidad."
+   },
+   {
+    "use": "Pimentón",
+    "ratio": "4,8 % del peso (240 g en 5 kg)",
+    "note": "200 g dulce y 40 g picante."
+   },
+   {
+    "use": "Sal",
+    "ratio": "22 g por kg (110 g en 5 kg): 100 g de nitrificante + 10 g de común",
+    "note": "Nitrito a 120 mg por kg. Por debajo de 20 g de sal la conservación se queda corta."
+   },
+   {
+    "use": "Tiempo de curado",
+    "ratio": "2-3 meses en total",
+    "note": "Hasta perder 20-25 % del peso como mínimo (orientativo); el peso con registro marca el punto, no el calendario."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Cocinada, sin curado",
+    "note": "La masa se cuece hasta 72 °C y se usa como relleno o salsa; sin curado no se come cruda."
+   },
+   {
+    "id": "salsa-de-sobrasada",
+    "name": "Salsa de sobrasada",
+    "note": "Aprovecha la grasa para una salsa caliente."
+   }
+  ],
+  "keys": [
+   "El pimentón es una parte del producto: usa uno bueno, de color vivo y recién abierto.",
+   "Tocino blando y grasa dorsal fría; sin grasa fría la masa se unta mal.",
+   "Reposa la masa antes de embutir: el pimentón se hidrata y el color sale por igual.",
+   "Cerdo solo de matadero con control veterinario: triquina."
+  ],
+  "errors": [
+   {
+    "p": "Pieza seca y quebradiza",
+    "fix": "Demasiado tiempo o humedad baja. Cura menos y sube la humedad a 80 %."
+   },
+   {
+    "p": "Exudado de grasa por fuera",
+    "fix": "Masa caliente al amasar. Trabaja frío y baja la cámara."
+   }
+  ],
+  "history": "La sobrasada nace en las islas Baleares, ligada a la matanza del cerdo. El pimentón llegó de América y transformó el embutido.",
+  "uses": [
+   "Sobre pan con miel",
+   "Coca con sobrasada",
+   "Huevos rotos"
+  ],
+  "keep": "Pieza entera curada, en nevera, 3-4 meses; entera al vacío en nevera, 6 meses. Abierta y cortada, filmada en nevera 2-3 semanas.",
+  "pro": "Para servicio se trocea en el pase y se calienta unos segundos en la plancha; sírvela en lascas o cucharadas sin pasarte de calor para que no se separe la grasa. Es cerdo crudo de curado corto y más húmedo que un embutido duro: si se vende, analíticas; no es para embarazadas, niños pequeños, mayores ni inmunodeprimidos.",
+  "related": [
+   "sobrasada-y-embutidos",
+   "salsa-de-sobrasada",
+   "pimenton-y-noras",
+   "cerdo-negro-mallorquin",
+   "curado-de-embutidos-secos"
+  ]
+ },
+ {
+  "id": "bacon-casero",
+  "name": "Bacon casero",
+  "name_en": "Homemade bacon",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "panceta ahumada casera",
+   "tocino ahumado",
+   "bacon curado",
+   "beicon",
+   "streaky bacon"
+  ],
+  "summary": "Panceta curada en seco con sal nitrificante, azúcar y especias, secada y ahumada en frío o suave, lista para laminar y cocinar.",
+  "what": "El bacon es panceta de cerdo curada con sal y nitrito, reposada en frío y ahumada. Siempre se cocina antes de comer, de modo que no es un embutido de consumo en crudo. En casa se hace con una panceta de matadero con control veterinario, de 2-3 cm de grosor, un curado en seco en nevera de una semana y un ahumado suave. Se diferencia de la [[sobrasada-casera|sobrasada]] en que es pieza entera y se cocina siempre.",
+  "method": [
+   "Elige una panceta de cerdo con buena proporción de magro y grasa, piel o sin piel, de 2-3 cm de grosor. Recórtala rectangular para que cure por igual.",
+   "Pesa la pieza. Mezcla por kilo con báscula de precisión: 20 g de sal nitrificante al 0,6 % (120 mg de nitrito por kg; [[sal-de-curado-y-nitritos]]), 10 g de azúcar moreno, 3 g de pimienta negra y, si quieres, laurel, enebro o pimentón ahumado. Mezcla bien para que sea homogénea.",
+   "Frota la mezcla por todas las caras. Mete la pieza en una bolsa de vacío o de cierre y en nevera a 2-4 °C.",
+   "Cura 7 días, dándole la vuelta cada día y masajeando el líquido. Para piezas de más de 3 cm, 10 días.",
+   "Saca, enjuaga bien y seca con papel. Deja secar sin tapar 12-24 horas en nevera, hasta que la superficie esté mate y algo pegajosa: así el humo se pega.",
+   "Ahúma en frío por debajo de 25 °C durante 6-8 horas ([[ahumado]]), o en caliente suave hasta 65 °C en el centro. En los dos casos, el bacon se cocina siempre antes de comerlo.",
+   "Enfría en nevera, deja reposar 24 horas y lamina fino para cocinar."
+  ],
+  "ratios": [
+   {
+    "use": "Sal de curado",
+    "ratio": "20 g por kg",
+    "note": "2 % de sal nitrificante al 0,6 %: nitrito a 120 mg por kg. Manda la etiqueta y la norma vigente."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "10 g por kg (1 %)",
+    "note": "Redondea la sal y ayuda al dorado."
+   },
+   {
+    "use": "Tiempo de curado",
+    "ratio": "Unos 3 días por cm de grosor",
+    "note": "2,5 cm: 7 días; 3 cm: 9-10 días."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "85-90 % del peso",
+    "note": "Pierde algo de agua al curar y ahumar."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Bacon sin ahumar",
+    "note": "Misma panceta curada y secada, sin humo; se llama panceta curada."
+   },
+   {
+    "id": "lardo-casero",
+    "name": "Lardo",
+    "note": "Curado de la grasa dorsal sola, para laminar en crudo."
+   },
+   {
+    "id": null,
+    "name": "Con humo de brasa",
+    "note": "Se puede ahumar con serrín en el josper o parrilla cubierta."
+   }
+  ],
+  "keys": [
+   "Sal pesada al gramo; la medida a ojo no vale con nitrito.",
+   "La pieza seca y mate antes del humo, o no coge el ahumado.",
+   "Cura en frío por debajo de 4 °C.",
+   "Se cocina siempre: dorar lentamente en frío para fundir la grasa.",
+   "Lámina fría o semicongelada, con cuchillo largo o cortadora."
+  ],
+  "errors": [
+   {
+    "p": "Bacon demasiado salado",
+    "fix": "Curado excesivo o poco enjuague. Respeta los días y enjuaga bien; una pieza salada se remoja 1 hora en agua fría."
+   },
+   {
+    "p": "Color gris, sin rosa",
+    "fix": "No se usó sal de curado o se mezcló mal. Hay que pesarla y repartirla."
+   },
+   {
+    "p": "Sabor a humo amargo",
+    "fix": "Humo denso y sucio. Madera limpia, tiro suave y poco tiempo."
+   }
+  ],
+  "history": "Curar panceta con sal es antiguo en toda Europa y fue una de las formas básicas de conservar el cerdo. El ahumado se añadió por su efecto conservante y de sabor, y el nitrito mejoró el color y la seguridad.",
+  "uses": [
+   "Desayuno y brunch",
+   "Base de sofritos y guisos",
+   "Panceta crujiente para ensaladas",
+   "Envuelto para asar carnes magras",
+   "Carbonara"
+  ],
+  "keep": "Entera y envuelta, en nevera 2 semanas; laminada y al vacío, 3-4 semanas; congelada, 3 meses.",
+  "pro": "Se hace por piezas de 3-5 kg en una semana; se lamina y se porciona al vacío por 500 g. Dorar en plancha o horno a 180 °C y escurrir sobre papel: bacon crujiente de guarnición en bandeja. Alérgenos: ninguno en la receta base; revisa el pimentón o el humo líquido si los usas.",
+  "related": [
+   "sal-de-curado-y-nitritos",
+   "ahumado",
+   "lardo-casero",
+   "mantecas-y-grasas-animales",
+   "cerdo-de-capa-blanca",
+   "ahumar-en-frio-lacteos-y-grasas"
+  ]
+ },
+ {
+  "id": "jamon-cocido-casero",
+  "name": "Jamón cocido casero",
+  "name_en": "Homemade cooked ham",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "jamón de york",
+   "jamón york",
+   "fiambre de cerdo",
+   "cooked ham",
+   "jambon blanc"
+  ],
+  "summary": "Pierna o paletilla de cerdo curada en salmuera, moldeada y cocida a baja temperatura hasta 70 °C en el centro, enfriada rápido y prensada.",
+  "what": "El jamón cocido es una pieza de cerdo sin hueso, curada en salmuera para que sea jugosa y rosada y cocida en un molde para que se corte en lonchas. La clave es la salmuera, la temperatura de cocción y el enfriado rápido. Con roner o horno de vapor se hace con total control. Para el resultado de textura mira también [[baja-temperatura]].",
+  "method": [
+   "Pieza deshuesada de pierna o paletilla, 2-3 kg, quitada la piel y la grasa gruesa. Estará fría.",
+   "Salmuera por litro de agua: 160 g de sal nitrificante al 0,6 % ([[sal-de-curado-y-nitritos]]), 20 g de sal común, 20 g de azúcar, laurel, pimienta y clavo. Es una salmuera fuerte (alrededor del 15 % de sal), pensada para inyectar. Pesa con báscula de precisión, disuelve del todo y enfría a 4 °C.",
+   "Inyecta un 12 % del peso de la pieza (300 ml en una pieza de 2,5 kg) con jeringa por varios puntos ([[salmuera]]): quedan unos 115 mg de nitrito y unos 21 g de sal por kg de carne. Mete la pieza en bolsa, masajea y déjala 24-48 horas en nevera, dándole la vuelta, para que el curado se reparta.",
+   "Saca, escurre, seca y masajea 10 minutos. Mete en el molde (de acero o en bolsa de vacío), prensa suave y deja 12 horas en nevera.",
+   "Cuece en baño a 75 °C hasta 70 °C en el centro y mantén 10 minutos: unos 50-60 minutos por kilo como referencia. Mide con sonda en el punto más grueso.",
+   "Enfría cuanto antes en baño de agua con hielo en movimiento o en abatidor: de 65 a 10 °C en un máximo de 4 horas, mejor menos, y luego a 3 °C en nevera. Una pieza grande no enfría rápido: si no puedes, córtala en piezas menores antes de cocer.",
+   "Reposa en frío 12-24 horas antes de cortar en lonchas finas."
+  ],
+  "ratios": [
+   {
+    "use": "Salmuera",
+    "ratio": "160 g sal de curado + 20 g sal común + 20 g azúcar por litro",
+    "note": "Inyectada al 12 %: unos 115 mg de nitrito por kg de pieza, dentro del tope de 120 mg/kg. Manda la etiqueta y la norma vigente."
+   },
+   {
+    "use": "Inyección",
+    "ratio": "12 % del peso de la pieza",
+    "note": "300 ml para 2,5 kg; deja un 2 % de sal en la carne."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "75 °C de baño; 70 °C en el centro",
+    "note": "Cocinado seguro y jugoso, ~50-60 min por kg."
+   },
+   {
+    "use": "Enfriado",
+    "ratio": "De 65 a 10 °C en un máximo de 4 h",
+    "note": "Cuanto más rápido, mejor; es el tramo de riesgo."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Paletilla cocida",
+    "note": "Más jugosa y con más colágeno, más tosca de corte."
+   },
+   {
+    "id": "jamon-curado",
+    "name": "Jamón curado",
+    "note": "Producto distinto, curado de meses en seco."
+   },
+   {
+    "id": "galantina",
+    "name": "Piezas en molde",
+    "note": "Mismo molde y enfriado que una galantina."
+   }
+  ],
+  "keys": [
+   "Salmuera fría; pieza fría.",
+   "La sonda en el centro manda: 70 °C y no mucho más.",
+   "Prensado suave, no apretado: la pieza llena el molde sin exprimir jugo.",
+   "Enfriado rápido, sin atajos.",
+   "Corta tras 24 horas de reposo en frío."
+  ],
+  "errors": [
+   {
+    "p": "Jamón seco y desmenuzado",
+    "fix": "Cocción a más de 80 °C o demasiado tiempo. Baño a 75 °C y sonda."
+   },
+   {
+    "p": "Color gris por dentro",
+    "fix": "Curado insuficiente. Más tiempo en salmuera y bien pesada."
+   },
+   {
+    "p": "Agua suelta en el molde",
+    "fix": "Prensado demasiado fuerte o enfriado corto. Reposa y no aprietes."
+   }
+  ],
+  "history": "El jamón cocido es un clásico de la charcutería europea. Se sirve frío en lonchas y se aprovecha caliente en platos clásicos de la cocina francesa y española.",
+  "uses": [
+   "Bocadillos y croque",
+   "Croquetas",
+   "Rellenos y farsas",
+   "Lonchas para tabla"
+  ],
+  "keep": "Pieza entera en frío (3 °C) 5-7 días; loncheada y al vacío 5-7 días. Congelable en piezas hasta 2 meses, aunque pierde jugo.",
+  "pro": "Se hace por piezas grandes en baño con circulación y abatidor. Etiqueta fecha y hora de fin de cocción; lonchea al momento (el loncheado es el punto de riesgo de listeria). Alérgenos: ninguno en la receta base; fosfatos o proteínas comerciales, mira la etiqueta.",
+  "related": [
+   "salmuera",
+   "baja-temperatura",
+   "sal-de-curado-y-nitritos",
+   "jamon-fresco-y-paletilla-de-cerdo",
+   "deshuesar-y-enrollar-piezas",
+   "pasteurizacion-y-esterilizacion"
+  ]
+ },
+ {
+  "id": "galantina",
+  "name": "Galantina",
+  "name_en": "Galantine",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "galantine",
+   "ave rellena en frío",
+   "pollo relleno en gelatina",
+   "ballotine fría"
+  ],
+  "summary": "Ave deshuesada y rellena de farsa, cocida en caldo, enfriada en prensa y servida en lonchas con gelatina.",
+  "what": "La galantina es un ave deshuesada entera (pollo, pava o pato), rellena con una farsa de carne picada, enrollada en su piel y pochada en caldo. Se enfría prensada y se sirve fría, en lonchas, con gelatina de su propio caldo. Es una pieza de lucimiento y de aprovechamiento: del ave sale la galantina, y los huesos hacen el caldo y el aspic. Se parece al [[pate-en-croute]], pero sin masa.",
+  "method": [
+   "Deshuesa el ave por la espalda sin romper la piel ([[despiece-de-aves]], [[deshuesar-y-enrollar-piezas]]). Reserva el caldo con carcasa.",
+   "Extiende el ave abierta, piel abajo. Sazona la carne con sal y pimienta.",
+   "Farsa para 1,5 kg de pollo: 400 g de magro de cerdo, 250 g de panceta fresca, 150 g de hígado de pollo, 18 g de sal por kilo de farsa, 2 g de pimienta, 40 ml de coñac, 1 huevo ([[farsas-y-muselinas]]). Pica fino y mezcla frío.",
+   "Monta capas de farsa con tiras de pechuga, jamón cocido, lengua o pistachos. Cierra el ave sobre el relleno y haz un rollo apretado.",
+   "Envuelve en film, luego en un paño, y ata cada 3 cm. Pocha en caldo a 80-85 °C, sin hervir, hasta 74 °C en el centro del relleno: unas 1 h 15 min por kilo.",
+   "Saca y enfría enseguida en baño de agua con hielo hasta bajar de 10 °C en menos de 4 horas. Prensa entre dos tablas con un peso de 2 kg y baja a nevera a 3 °C, 12 horas.",
+   "Quita el paño y el film, glasea con aspic ([[fondo-para-aspic]]) en capas finas y lamina fría."
+  ],
+  "ratios": [
+   {
+    "use": "Farsa",
+    "ratio": "50 % magro, 30 % panceta, 20 % hígado",
+    "note": "400 + 250 + 150 g; da una masa firme y suave."
+   },
+   {
+    "use": "Sal en farsa",
+    "ratio": "18 g por kg",
+    "note": "Se prueba cocinando una bolita antes de rellenar."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "80-85 °C en el caldo; 74 °C en el centro",
+    "note": "Sonda en el centro de la farsa, sin tocar el hueso de la carcasa."
+   },
+   {
+    "use": "Gelatina de glaseado",
+    "ratio": "30 g de hojas por litro de aspic",
+    "note": "Cuajado firme que se pueda cortar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pate-en-croute",
+    "name": "Paté en croûte",
+    "note": "Mismo relleno, dentro de masa."
+   },
+   {
+    "id": "prensados-y-terrinas",
+    "name": "Terrina",
+    "note": "Mismo relleno, en molde sin piel de ave."
+   },
+   {
+    "id": null,
+    "name": "Ballotine",
+    "note": "Más pequeña, de muslo o pechuga, y a menudo caliente."
+   }
+  ],
+  "keys": [
+   "Piel entera y sin agujeros: es el envoltorio.",
+   "Farsa fría y bien sazonada: el frío es lo que le da textura.",
+   "Pochado suave en caldo, sin hervir, y enfriado rápido.",
+   "Prensa en frío; sin prensa se desmonta al cortar.",
+   "Glasea con gelatina fría y corta con cuchillo caliente."
+  ],
+  "errors": [
+   {
+    "p": "Piel rota",
+    "fix": "Se hizo con prisa. Usa cuchillo corto y trabaja pegado al hueso."
+   },
+   {
+    "p": "Farsa seca",
+    "fix": "Poca grasa. Mantén 30 % de panceta."
+   },
+   {
+    "p": "Se desmonta al cortar",
+    "fix": "No se prensó o se cortó caliente. Reposa 12-24 h en frío."
+   }
+  ],
+  "history": "La galantina es una pieza clásica de la cocina de banquete francesa y de la charcutería. Se hacía para exhibir en bufé. Hoy se hace más pequeña y ligera, pero la técnica es la misma.",
+  "uses": [
+   "Entrante frío",
+   "Bufé y tabla de charcutería",
+   "Bocadillo de lujo",
+   "Rellenos de fiesta"
+  ],
+  "keep": "Entera, en nevera 3-4 días a 3 °C; en lonchas con aspic, 2 días. No se congela bien.",
+  "pro": "Se prepara el día anterior; se glasea el mismo día. Para pase se cortan lonchas de 1 cm y se sirven con pan tostado, encurtidos y mostaza. Alérgenos: huevo, sulfitos (coñac, caldo), frutos secos (pistachos), gluten y mostaza según el acompañamiento. Loncheada, mejor el mismo día.",
+  "related": [
+   "pate-en-croute",
+   "farsas-y-muselinas",
+   "fondo-para-aspic",
+   "despiece-de-aves",
+   "deshuesar-y-enrollar-piezas",
+   "gelatinas-saladas"
+  ]
+ },
+ {
+  "id": "butifarra-casera",
+  "name": "Butifarra casera",
+  "name_en": "Homemade butifarra (fresh pork sausage)",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "botifarra",
+   "botifarra fresca",
+   "butifarra catalana",
+   "butifarra blanca"
+  ],
+  "summary": "Salchicha fresca de cerdo sazonada sencilla, embutida en tripa fina, que se escalda y se termina en brasa o plancha.",
+  "what": "La butifarra es una salchicha fresca de magro y grasa de cerdo, con sal, pimienta y poco más, embutida en tripa de cerdo de calibre medio. Es sencilla a propósito: el sabor es el de la carne. Se cocina siempre hecha, nunca cruda. Esta ficha es la receta y el método de la butifarra concreta; la técnica general de salchichas frescas está en [[embutidos-caseros-frescos]] y su uso con legumbres en [[botifarra-amb-mongetes]].",
+  "method": [
+   "Carne fría, de cerdo de matadero con control veterinario: 70 % de magro (paleta o aguja) y 30 % de panceta o papada. Pica por la placa de 8 mm.",
+   "Para 3 kg de masa: 54 g de sal (18 g/kg), 6 g de pimienta negra, 3 g de nuez moscada, 3 g de canela, 2 dientes de ajo machacados en 100 ml de vino blanco o agua helada.",
+   "Mezcla a mano o amasadora 2-3 minutos hasta que la masa esté pegajosa y ligada. Fríe una bolita y corrige.",
+   "Remoja la tripa de cerdo de 32-34 mm en agua tibia 30 minutos y enjuágala por dentro ([[tripas-y-envolturas-para-embutir]]).",
+   "Embute con embutidora, sin aire, y haz piezas de 12-15 cm girando y atando. Pincha las burbujas.",
+   "Reposa en nevera tapadas 12-24 horas para que se asiente el sabor.",
+   "Cocina: escalda en agua a 80 °C unos 15-20 minutos hasta 72 °C en el centro, seca y termina a la brasa o plancha para dorar. Si no la dorarás enseguida, enfría en agua con hielo y a nevera."
+  ],
+  "ratios": [
+   {
+    "use": "Magro y grasa",
+    "ratio": "70 % magro / 30 % grasa",
+    "note": "2,1 kg de magro y 900 g de grasa para 3 kg de masa."
+   },
+   {
+    "use": "Sal",
+    "ratio": "18 g por kg (1,8 %)",
+    "note": "54 g en la tanda de 3 kg."
+   },
+   {
+    "use": "Líquido frío",
+    "ratio": "30-35 ml por kg",
+    "note": "Vino blanco o agua helada; da jugosidad."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "80 °C, 15-20 min; 72 °C en el centro",
+    "note": "Después se dora."
+   }
+  ],
+  "variants": [
+   {
+    "id": "botifarra-amb-mongetes",
+    "name": "Con judías",
+    "note": "El plato clásico que se hace con esta salchicha."
+   },
+   {
+    "id": "morcilla-casera-de-cebolla",
+    "name": "Negra",
+    "note": "Con sangre en lugar de solo carne."
+   },
+   {
+    "id": "embutidos-caseros-frescos",
+    "name": "Salchicha fresca general",
+    "note": "Mismas bases con otras especias."
+   }
+  ],
+  "keys": [
+   "Frío en todo; la grasa no se unta.",
+   "Sazón sencilla; que se note el cerdo.",
+   "Escaldar antes de dorar evita que reviente y asegura el punto.",
+   "No pinches en la brasa: se escalda antes.",
+   "72 °C en el centro, siempre."
+  ],
+  "errors": [
+   {
+    "p": "Salchicha seca",
+    "fix": "Poca grasa o cocción larga. 30 % de grasa y sonda."
+   },
+   {
+    "p": "Revienta en la plancha",
+    "fix": "Fuego fuerte sin escaldar. Escalda y dora a fuego medio."
+   },
+   {
+    "p": "Textura pastosa",
+    "fix": "Amasado excesivo o masa templada. Para y enfría."
+   }
+  ],
+  "history": "La butifarra es una salchicha tradicional de la cocina catalana y balear, con versiones blancas, negras y con huevo. Cada casa tiene su especia. Es la salchicha de casa por excelencia en muchas zonas de la costa.",
+  "uses": [
+   "Butifarra con judías",
+   "Arroces y guisos",
+   "Brasa con alioli",
+   "Bocadillo",
+   "Relleno de pollo"
+  ],
+  "keep": "Fresca, en nevera 2-3 días; congelada, 3 meses. Escaldada, 4-5 días.",
+  "pro": "Se escalda y enfría por lotes y se termina en la brasa a la comanda. Un lote de 10 kg se hace en una mañana. Es fresca y sin nitrito: se trata como carne picada, cocinada siempre hasta el centro. Alérgenos: sulfitos (vino y algunas tripas conservadas); revisa las especias.",
+  "related": [
+   "embutidos-caseros-frescos",
+   "botifarra-amb-mongetes",
+   "tripas-y-envolturas-para-embutir",
+   "morcilla-casera-de-cebolla",
+   "mezclas-de-especias-para-embutidos",
+   "cerdo-de-capa-blanca"
+  ]
+ },
+ {
+  "id": "bresaola-y-lomo-curado",
+  "name": "Bresaola y lomo curado",
+  "name_en": "Bresaola and cured pork loin",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "bresaola",
+   "lomo embuchado",
+   "lomo curado",
+   "carne curada magra",
+   "cured loin"
+  ],
+  "summary": "Piezas magras enteras de vaca o cerdo, saladas en seco y secadas en cámara hasta perder más de un tercio del peso, para laminar fino.",
+  "what": "Son curados de corte entero y magro: la bresaola, de pieza de vacuno, y el lomo curado, de cerdo con adobo. No se pican, así que el interior está más protegido y el riesgo es menor que en un embutido, pero la superficie sí puede llevar bacterias y se trabaja con sal, frío y humedad controlados. El secado dura semanas y el resultado es una pieza densa y rosada que se lamina fina. Sin cámara controlada, no se hace. Para la cecina, con humo, mira [[cecina-casera]].",
+  "method": [
+   "Elige piezas magras, sin nervios gordos, de unos 1-2 kg y 6-8 cm de grosor: contra o redondo de ternera, lomo de cerdo de matadero con control veterinario (triquina).",
+   "Salado en seco, por kg y con báscula de precisión: 20 g de sal nitrificante al 0,6 % (120 mg de nitrito por kg; [[sal-de-curado-y-nitritos]]) y 10 g de sal común, 3 g de azúcar, pimienta, enebro, laurel y romero. No lo hagas sin nitrito en casa.",
+   "Frota, mete en bolsa de vacío o recipiente tapado en nevera a 2-4 °C. Cura de 7 a 10 días según grosor (orientativo: 1 día por cm), dando la vuelta a diario.",
+   "Lava, seca y deja 24 horas en nevera sin tapar para formar película.",
+   "Al lomo, adóbalo con pimentón, ajo y orégano 2-3 días. A la bresaola, pásala por pimienta y hierbas.",
+   "Embute en tripa o ata en red. Cuelga en cámara a 12-14 °C y 75 % de humedad ([[camara-de-curado-casera]]).",
+   "Seca 3-6 semanas hasta perder 30-35 % del peso (orientativo: algo más en la bresaola, menos en el lomo). Debe estar firme y sin corazón blando; manda el peso con registro.",
+   "Lamina muy fino con cuchilla o cortadora."
+  ],
+  "ratios": [
+   {
+    "use": "Sal",
+    "ratio": "30 g por kg (3 %): 20 g de nitrificante + 10 g de común",
+    "note": "Nitrito a 120 mg por kg. Manda la etiqueta y la norma vigente."
+   },
+   {
+    "use": "Curado",
+    "ratio": "1 día por cm de grosor (orientativo)",
+    "note": "6 cm: 6-7 días."
+   },
+   {
+    "use": "Merma bresaola",
+    "ratio": "35-40 % (orientativo)",
+    "note": "Más seca que el lomo."
+   },
+   {
+    "use": "Merma lomo",
+    "ratio": "30 %",
+    "note": "Algo más jugoso por la grasa del adobo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cecina-casera",
+    "name": "Cecina",
+    "note": "Vacuno con ahumado; más salada y seca."
+   },
+   {
+    "id": "cecina",
+    "name": "Cecina (producto)",
+    "note": "El producto y sus denominaciones."
+   },
+   {
+    "id": "magret-curado",
+    "name": "Magret curado",
+    "note": "Misma idea con carne de pato."
+   }
+  ],
+  "keys": [
+   "Pieza limpia de nervios y grasa externa; lo que queda se pudre o se rancia.",
+   "Peso inicial anotado y control semanal.",
+   "Película seca antes de colgar: si no, el moho entra.",
+   "Corte fino y frío.",
+   "Lámina con aceite y limón para servir."
+  ],
+  "errors": [
+   {
+    "p": "Corteza dura y centro blando",
+    "fix": "Secado rápido. Sube la humedad y alarga."
+   },
+   {
+    "p": "Muy salada",
+    "fix": "Curado largo o pieza fina. Calcula 1 día por cm."
+   },
+   {
+    "p": "Moho verde, negro o peludo",
+    "fix": "Humedad alta sin ventilación. Si es solo superficial, limpia con vinagre y baja a 70-75 %; si penetra o hay olor raro, descarta."
+   }
+  ],
+  "history": "La bresaola se asocia a los valles alpinos del norte de Italia y el lomo embuchado es un clásico de la matanza del cerdo en España. Ambos son una forma de conservar corte magro con sal y aire frío.",
+  "uses": [
+   "Carpaccio curado con rúcula",
+   "Tabla de embutidos",
+   "Ensaladas con parmesano",
+   "Bocadillo"
+  ],
+  "keep": "Pieza entera seca, colgada en fresco, varias semanas; al vacío en nevera 3-4 meses. Laminada, 1 semana.",
+  "pro": "Se hace por lotes de 5-10 piezas con un registro de peso, temperatura y humedad. Se lamina en el momento con cortadora a 1 mm y se sirve a 15 °C para que se note el aroma. Es carne cruda curada: no es para embarazadas, niños pequeños, mayores ni inmunodeprimidos. Alérgenos: ninguno en la receta base.",
+  "related": [
+   "cecina-casera",
+   "cecina",
+   "magret-curado",
+   "camara-de-curado-casera",
+   "sal-de-curado-y-nitritos",
+   "curado-de-embutidos-secos"
+  ]
+ },
+ {
+  "id": "cecina-casera",
+  "name": "Cecina casera",
+  "name_en": "Homemade cecina (cured beef)",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "cecina de vacuno",
+   "cecina ahumada",
+   "cecina de buey",
+   "tasajo casero",
+   "carne ahumada curada"
+  ],
+  "summary": "Pieza magra de vacuno salada, lavada, reposada, ahumada en frío y secada hasta ser compacta y oscura.",
+  "what": "La cecina casera es vacuno magro curado en seco con sal y ahumado suave, con un sabor intenso y un color casi caoba. A diferencia de la bresaola, lleva más sal, más tiempo y humo de madera. Es carne cruda curada: pide cámara controlada y registro de peso. El producto con su zona y su denominación está en [[cecina]]; aquí va la técnica casera, que es una versión sencilla y no pretende ser esa cecina.",
+  "method": [
+   "Pieza de contra o babilla de vacuno madurado, de 1,5 kg y unos 5 cm de grosor, sin grasa externa ni nervios.",
+   "Salado, por kg y con báscula de precisión: 45 g de sal en total, de los que 20 g son sal nitrificante al 0,6 % (120 mg de nitrito por kg; [[sal-de-curado-y-nitritos]]) y el resto sal gruesa. Sin nitrito, el ahumado en frío y el secado largo dejan más riesgo. Cubre la pieza por todas las caras, pon en bandeja con rejilla y nevera a 2-4 °C. Cura unos 5-6 días (orientativo: 1 día por cm de grosor), dándole la vuelta cada día.",
+   "Lava con agua fría, seca y deja reposar tapada en nevera 3 días para que la sal se reparta por el interior.",
+   "Seca 12 horas al aire frío hasta película mate.",
+   "Ahúma en frío por debajo de 25 °C con madera de roble o encina limpia, 6-10 horas en 2-3 sesiones ([[ahumado]]).",
+   "Cuelga en cámara a 12-14 °C y 70-75 % de humedad ([[camara-de-curado-casera]]) unas 6-10 semanas, hasta perder 40 % del peso (orientativo). Sin cámara controlada, no se hace.",
+   "Lamina muy fino a contrafibra."
+  ],
+  "ratios": [
+   {
+    "use": "Sal",
+    "ratio": "40-50 g por kg (4-5 %)",
+    "note": "20 g de ellos de sal nitrificante (120 mg de nitrito por kg); la etiqueta y la norma vigente mandan."
+   },
+   {
+    "use": "Salado",
+    "ratio": "Unos 5-6 días (1 día por cm, orientativo)",
+    "note": "5 cm: 5-6 días."
+   },
+   {
+    "use": "Merma",
+    "ratio": "40 % (orientativo)",
+    "note": "Pesar para dar por buena."
+   },
+   {
+    "use": "Ahumado",
+    "ratio": "6-10 h por debajo de 25 °C",
+    "note": "Madera limpia."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bresaola-y-lomo-curado",
+    "name": "Bresaola",
+    "note": "Más suave y sin humo."
+   },
+   {
+    "id": "cecina",
+    "name": "Cecina",
+    "note": "El producto de denominación."
+   },
+   {
+    "id": "cecina-y-tasajo-de-vacuno-curado",
+    "name": "Tasajo",
+    "note": "Curado más salado, sin humo."
+   }
+  ],
+  "keys": [
+   "Vacuno de buena maduración y poca grasa.",
+   "Lavado y reposo: sin ello queda salada por fuera.",
+   "Humo frío y limpio; con calor se cuece.",
+   "Pesa, no cuentes días.",
+   "Lámina muy fina a contrafibra."
+  ],
+  "errors": [
+   {
+    "p": "Muy salada",
+    "fix": "Reposo corto tras el lavado. Deja 3 días y remoja la lámina 5 minutos."
+   },
+   {
+    "p": "Sabor a humo áspero",
+    "fix": "Madera verde o humo caliente. Fuego limpio y baja temperatura."
+   },
+   {
+    "p": "Dura como suela",
+    "fix": "Corte grueso o merma excesiva. Lamina fino."
+   }
+  ],
+  "history": "La cecina es una forma de conservar vacuno ligada a zonas de montaña de España, con variantes que usan humo y otras sin él. Es una técnica antigua de ahorro de carne.",
+  "uses": [
+   "Con aceite y almendra",
+   "Con queso curado",
+   "Tostas con huevo",
+   "Ensaladas con naranja"
+  ],
+  "keep": "Pieza entera seca en lugar fresco 2-3 meses; al vacío en nevera 4 meses; laminada, 1 semana.",
+  "pro": "Se hace en lotes de piezas, pesadas semanalmente y con registro de cámara. Se sirve a temperatura ambiente, laminada fina, con aceite de oliva. Es carne cruda curada: no es para embarazadas, niños pequeños, mayores ni inmunodeprimidos. Alérgenos: ninguno en la receta base.",
+  "related": [
+   "cecina",
+   "bresaola-y-lomo-curado",
+   "ahumado",
+   "camara-de-curado-casera",
+   "sal-y-osmosis",
+   "sal-de-curado-y-nitritos"
+  ]
+ },
+ {
+  "id": "sal-de-curado-y-nitritos",
+  "name": "Sal de curado y nitritos",
+  "name_en": "Curing salt and nitrites",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "sal nitrificante",
+   "sal curante",
+   "sal de cura",
+   "nitrito sódico",
+   "cura rosa",
+   "curing salt",
+   "pink salt",
+   "prague powder"
+  ],
+  "summary": "Mezcla de sal con una pequeña cantidad de nitrito para curar carne con seguridad: dosis exacta, pesada al gramo y nunca a ojo.",
+  "what": "La sal de curado es sal común con un 0,6 % de nitrito sódico, normalmente teñida de rosa. Da color, sabor de curado y ayuda a frenar el botulismo; no sustituye al frío, la sal ni el secado. El nitrito puro es tóxico en dosis pequeñas, por eso se vende diluido. El tope legal de nitrito añadido se rebajó en la UE (Reglamento 2023/2108, desde octubre de 2025) y depende del producto: aquí, 120 mg de nitrito sódico por kg como máximo (el reglamento lo expresa como 80 mg/kg de ion nitrito en la mayoría de cárnicos), y manda la etiqueta del fabricante y la norma vigente. Base de [[curado-de-embutidos-secos]], [[bacon-casero]] y [[jamon-cocido-casero]].",
+  "method": [
+   "Comprueba la etiqueta: la sal nitrificante común lleva un 0,5-0,6 % de nitrito; en otros países hay mezclas al 6 %, que se dosifican diez veces menos. Calcula con el porcentaje real.",
+   "Pesa la carne y calcula: 20 g de mezcla al 0,6 % por kilo = 120 mg de nitrito por kg. Es la dosis de partida de estas fichas; ajusta al tope vigente de tu producto.",
+   "Pesa con báscula de precisión (0,1 g, o 0,01 g para cantidades pequeñas), no con cuchara. Mezcla con la sal y el azúcar antes de aplicar y remueve bien para que sea homogénea.",
+   "En salmuera de inyección: 160 g de mezcla por litro inyectada al 12 % dan unos 115 mg por kg. Con 200 g/l daría 144 mg/kg, por encima de la dosis.",
+   "Aplica al curado en frío (2-4 °C) y respeta los tiempos.",
+   "Guarda la sal rosa en un recipiente tapado, etiquetado y fuera del alcance de otras sales, lejos de la sal de cocina."
+  ],
+  "ratios": [
+   {
+    "use": "Embutido o curado en seco",
+    "ratio": "20 g/kg de mezcla al 0,6 %",
+    "note": "120 mg de nitrito por kg. Si el curado pide más sal, añade sal común aparte."
+   },
+   {
+    "use": "Salmuera para inyectar",
+    "ratio": "160 g por litro de agua, inyectando el 12 % del peso",
+    "note": "Da unos 115 mg de nitrito por kg de carne; con 200 g/l pasaría de 120 mg/kg."
+   },
+   {
+    "use": "Bacon y panceta",
+    "ratio": "20 g/kg",
+    "note": "Cura en seco 7-10 días."
+   },
+   {
+    "use": "Mezcla al 6 %",
+    "ratio": "2 g/kg",
+    "note": "Diez veces menos que la de 0,6 %; confirma etiqueta."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con nitrato",
+    "note": "Para curados de más de 45 días, el nitrato se transforma lentamente en nitrito; se emplea en jamones y embutidos largos y su dosis es menor y más estricta: la fija el fabricante y la norma vigente."
+   },
+   {
+    "id": null,
+    "name": "Sin nitrito",
+    "note": "Posible en cocidos pasteurizados con refrigeración, con color gris y menos seguridad."
+   },
+   {
+    "id": "sal-y-osmosis",
+    "name": "Sal común",
+    "note": "No sustituye al nitrito."
+   }
+  ],
+  "keys": [
+   "Pesa al gramo; no hay medida «a ojo».",
+   "Etiqueta bien: 0,6 % o 6 %, y no se mezclan.",
+   "No sustituyas por apio, remolacha ni «curado natural»: llevan nitrato en cantidad impredecible.",
+   "Teñida de rosa para no confundirla con sal de cocina.",
+   "Fuera del alcance de niños: tóxica en dosis altas."
+  ],
+  "errors": [
+   {
+    "p": "Dosis a cucharadas",
+    "fix": "Pesa siempre. Una cuchara se pasa de dosis con facilidad."
+   },
+   {
+    "p": "Confundir mezcla al 0,6 % con la de 6 %",
+    "fix": "Lee la etiqueta. Pon el nombre en el bote."
+   },
+   {
+    "p": "Echar de más para que quede más rosa",
+    "fix": "Más nitrito no es más seguridad: es más toxicidad y fuera de norma. Respeta la dosis."
+   }
+  ],
+  "history": "Se sabe desde hace siglos que ciertas sales impuras curaban mejor la carne; después se identificó el nitrito como el agente responsable. Hoy su dosis está limitada por ley.",
+  "uses": [
+   "Embutidos secos",
+   "Bacon y panceta",
+   "Jamón cocido",
+   "Magret y cecina"
+  ],
+  "keep": "En bote cerrado, seco y lejos de la luz, años. Etiquetado con fecha y concentración.",
+  "pro": "Una sola persona la dosifica y la anota en el registro de lote. Báscula de precisión al lado y bote de color diferente al de la sal de cocina. Las dosis de estas fichas son orientativas: revisa siempre la etiqueta del fabricante y la norma vigente.",
+  "related": [
+   "curado-de-embutidos-secos",
+   "bacon-casero",
+   "jamon-cocido-casero",
+   "sal-y-osmosis",
+   "salmuera",
+   "pasteurizacion-y-esterilizacion"
+  ]
+ },
+ {
+  "id": "camara-de-curado-casera",
+  "name": "Cámara de curado casera",
+  "name_en": "Home curing chamber",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "cámara de secado",
+   "secadero casero",
+   "nevera de curado",
+   "vinoteca de curado",
+   "dry aging box",
+   "curing chamber"
+  ],
+  "summary": "Nevera o vinoteca con termostato y control de humedad y aire para secar embutidos y curados a 12-14 °C y 70-80 % de humedad.",
+  "what": "Una cámara de curado casera es un espacio cerrado con temperatura baja y estable, humedad alta y poco movimiento de aire, donde se seca la carne despacio. Se monta con una nevera de segunda mano, un termostato externo, un higrómetro, un humidificador y un pequeño ventilador. Es la condición para los curados secos: sin cámara controlada (temperatura, humedad y aire) y con registro, no se hacen, porque fallan por secarse mal o por moho y el riesgo sanitario es real. Se usa en [[curado-de-embutidos-secos]] y [[bresaola-y-lomo-curado]].",
+  "method": [
+   "Elige una nevera con puerta cerrada y buen aislamiento, o una vinoteca. Límpiala con agua y vinagre y déjala ventilar.",
+   "Conecta la nevera a un termostato externo que la mantenga en 12-14 °C; el termostato de fábrica no está hecho para mantener esa temperatura.",
+   "Instala un higrómetro digital con sonda y un humidificador de agua pequeño o un recipiente con sal saturada; para bajar la humedad, una bandeja con sal gruesa.",
+   "Añade un ventilador pequeño dentro para mover el aire suave 5-10 minutos cada hora, y abre la puerta 2 veces por semana 1 minuto.",
+   "Cuelga las piezas con separación de 3-4 cm, sin que se toquen entre sí ni las paredes.",
+   "Anota temperatura y humedad a diario, o con un registrador. Humedad de entrada 85 % las primeras 48 horas si fermentas con cultivo iniciador, luego 75-80 %.",
+   "Pesa las piezas semanalmente y retira las que lleguen a la merma objetivo de su receta (orientativa: 30-45 % según el producto)."
+  ],
+  "ratios": [
+   {
+    "use": "Temperatura de secado",
+    "ratio": "12-14 °C",
+    "note": "Más baja, secado lento; más alta, riesgo de bacterias."
+   },
+   {
+    "use": "Humedad relativa",
+    "ratio": "75-80 %",
+    "note": "Subir a 85 % en fermentación."
+   },
+   {
+    "use": "Carga",
+    "ratio": "Máximo 40 % del volumen",
+    "note": "Para que circule el aire."
+   },
+   {
+    "use": "Ventilación",
+    "ratio": "5-10 min/hora",
+    "note": "Renovar sin resecar."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con cultivo de moho noble",
+    "note": "Se siembra el exterior con moho blanco para protegerlo."
+   },
+   {
+    "id": null,
+    "name": "Sótano o bodega",
+    "note": "Si tiene 12-15 °C estables, sirve sin motor."
+   },
+   {
+    "id": "curado-de-embutidos-secos",
+    "name": "Embutidos",
+    "note": "Uso principal."
+   }
+  ],
+  "keys": [
+   "La temperatura se controla con termostato, no con la rueda de la nevera.",
+   "La humedad es más importante que la temperatura: ni corteza ni moho.",
+   "Aire suave, nunca en chorro directo.",
+   "Todo el material, limpio y sin metal oxidado.",
+   "Un moho blanco fino y seco, propio del embutido, es normal; verde, negro, azul o peludo, no."
+  ],
+  "errors": [
+   {
+    "p": "Corteza dura",
+    "fix": "Humedad baja. Sube con humidificador a 80 %."
+   },
+   {
+    "p": "Moho verde o negro",
+    "fix": "Humedad alta y poco aire. Limpia con vinagre, ventila y baja a 75 %."
+   },
+   {
+    "p": "Olor ácido o pútrido",
+    "fix": "Descarta la pieza; no se recupera."
+   }
+  ],
+  "history": "Los curados se hacían en bodegas, desvanes y cuevas frescas de clima estable. La cámara casera imita esas condiciones con termostato y humedad medida.",
+  "uses": [
+   "Embutidos secos",
+   "Bresaola, lomo y cecina",
+   "Magret y lardo",
+   "Quesos de pasta dura en secado"
+  ],
+  "keep": "Limpia la cámara con vinagre cada tanda. Sin carga, déjala seca y ventilada.",
+  "pro": "En obrador se usan cámaras con control automático y registro, y entran en el plan de autocontrol. Una cámara casera de 200 l admite unos 10 kg de producto a la vez. No mezcles carne de distintas especies ni lotes crudos con secos.",
+  "related": [
+   "curado-de-embutidos-secos",
+   "bresaola-y-lomo-curado",
+   "cecina-casera",
+   "sal-y-osmosis",
+   "pasteurizacion-y-esterilizacion",
+   "magret-curado"
+  ]
+ },
+ {
+  "id": "mojama-casera",
+  "name": "Mojama casera",
+  "name_en": "Homemade mojama (salt-cured tuna loin)",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "mojama de atún",
+   "mojama de almadraba",
+   "atún salado y secado",
+   "salazón de atún",
+   "cured tuna loin"
+  ],
+  "summary": "Lomo de atún salado en seco y secado al aire frío durante semanas, que se lamina fino y se come con aceite y almendras.",
+  "what": "La mojama es lomo de atún curado con sal gruesa y secado hasta quedar compacto, de color rojo oscuro y sabor intenso. Se corta en lonchas muy finas y se aliña con aceite de oliva. La técnica es sencilla: sal, reposo en frío y aire. El peligro está en el pescado, no en el proceso: la sal no mata el anisakis, así que se congela antes, y el atún pide cadena de frío por la histamina. Producto relacionado: [[atun-rojo-y-bonito]] y [[salazones-y-huevas]].",
+  "method": [
+   "Lomos de atún rojo o de aleta amarilla muy frescos, de 4-5 cm de grosor, sin sangre ni piel. Si el atún no es de cadena de frío garantizada, no lo cures.",
+   "Congela a -20 °C al menos 24 horas (o lo que fije la norma) para eliminar el anisakis; la sal no lo mata. Descongela en nevera.",
+   "Cubre el fondo de una bandeja con sal gruesa, pon los lomos y tápalos por completo con más sal: unos 400 g de sal por kg de pescado.",
+   "Reposa en nevera a 2-4 °C 24 horas por cada 2 cm de grosor (unas 48 horas para 4-5 cm). Tira el líquido que suelte.",
+   "Lava rápido con agua fría y seca con papel. Pon a escurrir 12 horas en nevera sobre rejilla.",
+   "Cuelga o seca en cámara a 12-14 °C y 65-70 % de humedad con aire suave ([[camara-de-curado-casera]]), 2-3 semanas.",
+   "Listo cuando pierde 40-45 % del peso, está firme y se corta sin romperse. Envuelve en papel y deja 2 días para que se iguale la humedad."
+  ],
+  "ratios": [
+   {
+    "use": "Sal gruesa",
+    "ratio": "400 g por kg de atún",
+    "note": "Para cubrirlo por completo; la sal se tira."
+   },
+   {
+    "use": "Salado",
+    "ratio": "24 horas por cada 2 cm de grosor",
+    "note": "4-5 cm: 48 horas."
+   },
+   {
+    "use": "Secado",
+    "ratio": "2-3 semanas a 12-14 °C",
+    "note": "Hasta perder 40-45 % del peso."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "55-60 % del peso inicial",
+    "note": "Un lomo de 1 kg acaba en 550-600 g."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bottarga-casera",
+    "name": "Huevas",
+    "note": "La hueva del atún y del mújol se cura con una lógica parecida."
+   },
+   {
+    "id": "curado-de-pescado",
+    "name": "Curado de pescado",
+    "note": "Salazón y secado de otros pescados."
+   },
+   {
+    "id": "bacalao-casero-salado",
+    "name": "Bacalao",
+    "note": "Misma sal, lámina desalada."
+   }
+  ],
+  "keys": [
+   "Atún fresco de cadena de frío, y congelado antes.",
+   "Sal que lo cubra del todo; si falta, se pudre por zonas.",
+   "Secado a 12-14 °C con aire suave.",
+   "Pesa: el peso final marca el punto.",
+   "Lamina fino y corta a contrafibra."
+  ],
+  "errors": [
+   {
+    "p": "Mojama salada",
+    "fix": "Se pasó el tiempo de sal. Dale 24 horas por 2 cm y lávala."
+   },
+   {
+    "p": "Costra dura por fuera",
+    "fix": "Aire fuerte y poca humedad. Sube la humedad a 70 %."
+   },
+   {
+    "p": "Olor a pescado pasado",
+    "fix": "Pieza dudosa o secado cálido. Descarta; no se recupera."
+   }
+  ],
+  "history": "La mojama es salazón tradicional de las costas del sur de España, ligada a la pesca del atún con almadraba. Se ha conservado como producto de despensa y se sirve fina con almendras o aceite.",
+  "uses": [
+   "Lonchas con aceite y almendra",
+   "Ensalada de tomate",
+   "Rallada sobre huevos o pasta",
+   "Picada en salsas"
+  ],
+  "keep": "Pieza seca envuelta en papel en nevera 2-3 meses; al vacío 6 meses. Cortada, 1 semana.",
+  "pro": "Se hace por tandas de lomos en bandeja con rejilla. Lamina a máquina fina y sirve a 15-18 °C con aceite, almendra y sal en escamas. Alérgenos: pescado (y frutos secos si sirves con almendra).",
+  "related": [
+   "atun-rojo-y-bonito",
+   "salazones-y-huevas",
+   "curado-de-pescado",
+   "camara-de-curado-casera",
+   "sal-y-osmosis",
+   "bottarga-casera"
+  ]
+ },
+ {
+  "id": "bacalao-casero-salado",
+  "name": "Bacalao casero salado",
+  "name_en": "Homemade salt cod",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "salar bacalao",
+   "bacalao en salazón",
+   "bacalao seco casero",
+   "bacallà salat",
+   "salt cod"
+  ],
+  "summary": "Salar y secar lomos de bacalao fresco con sal gruesa para conservarlos y desalarlos a medida.",
+  "what": "Es la conversión de bacalao fresco en bacalao salado y semiseco, parecido al del comercio pero a pequeña escala. Se salan los lomos con sal gruesa en frío, se escurren y se secan al aire. Sale más suave y menos seco que el comercial, que lleva más sal y un secado largo, así que se guarda siempre en frío y no dura tanto. Se desala para brandada, ajoarriero o al pil-pil. Producto: [[bacalao]]; desalado: [[desalado-y-remojo]].",
+  "method": [
+   "Lomos de bacalao fresco de 3-4 cm de grosor, sin espinas, con o sin piel. Congela antes a -20 °C al menos 24 horas (o según la norma) por el anisakis; la sal no lo elimina.",
+   "Descongela en nevera. Seca con papel.",
+   "Cubre el fondo de una bandeja con 1 cm de sal gruesa, pon los lomos y cúbrelos con otra capa de 1 cm: unos 300 g de sal por kg de pescado.",
+   "Reposa en nevera a 2-4 °C 3-4 días (1 día por cada cm de grosor), con la bandeja inclinada para escurrir el líquido.",
+   "Saca, quita el exceso de sal con la mano sin lavar y apila con papel y peso suave 24 horas.",
+   "Seca en cámara a 10-14 °C con aire, 5-10 días, hasta que esté rígido y blanco ([[camara-de-curado-casera]]).",
+   "Para usar: desala en agua fría, en nevera, 24-36 horas con 3-4 cambios ([[desalado-y-remojo]])."
+  ],
+  "ratios": [
+   {
+    "use": "Sal gruesa",
+    "ratio": "300 g por kg de bacalao",
+    "note": "30 % del peso, en capas."
+   },
+   {
+    "use": "Salado",
+    "ratio": "1 día por cm de grosor",
+    "note": "3-4 cm: 3-4 días."
+   },
+   {
+    "use": "Secado",
+    "ratio": "5-10 días a 10-14 °C",
+    "note": "Merma de 35-40 % del peso (orientativa)."
+   },
+   {
+    "use": "Desalado",
+    "ratio": "24-36 h en agua fría",
+    "note": "3-4 cambios; probar la punta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bacalao",
+    "name": "Bacalao comercial",
+    "note": "Salado y seco industrial, más seco y salado."
+   },
+   {
+    "id": "mojama-casera",
+    "name": "Salazón de atún",
+    "note": "Misma técnica con carne roja."
+   },
+   {
+    "id": "brandada-de-bacalao",
+    "name": "Brandada",
+    "note": "Uso clásico del bacalao salado."
+   }
+  ],
+  "keys": [
+   "Pescado fresco, congelado antes.",
+   "Sal que cubra por completo, sin huecos.",
+   "Cámara fría con aire; el calor lo pudre.",
+   "Desala con la piel hacia arriba y agua fría, en nevera.",
+   "Prueba la punta antes de cocinar."
+  ],
+  "errors": [
+   {
+    "p": "Bacalao blando y con olor",
+    "fix": "Salado corto o calor. Mantén 2-4 °C y todo cubierto."
+   },
+   {
+    "p": "Demasiado salado al servir",
+    "fix": "Desalado corto. Alarga a 36 horas y cambia agua."
+   },
+   {
+    "p": "Lomos amarillentos",
+    "fix": "Oxidación por aire y demasiado tiempo. Seca menos y guarda al vacío."
+   }
+  ],
+  "history": "El bacalao salado y seco fue una de las grandes conservas de Europa, que permitía llevarlo lejos de las zonas de pesca. Su uso es tradicional en la cocina mediterránea y en la de las costas españolas.",
+  "uses": [
+   "Brandada",
+   "Bacalao a la llauna",
+   "Ensalada de bacalao",
+   "Pil-pil",
+   "Buñuelos"
+  ],
+  "keep": "Seco y bien envuelto, en nevera 1-2 meses; al vacío, 3-4 meses. Ya desalado, 2 días en frío.",
+  "pro": "Se desala por tandas la víspera, con rótulo de hora de inicio. Cada lomo se prueba antes de cocerlo. Alérgenos: pescado.",
+  "related": [
+   "bacalao",
+   "desalado-y-remojo",
+   "brandada-de-bacalao",
+   "bacalao-a-la-llauna",
+   "salazones-y-huevas",
+   "sal-y-osmosis"
+  ]
+ },
+ {
+  "id": "anchoas-caseras",
+  "name": "Anchoas caseras",
+  "name_en": "Homemade salted anchovies",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "anchoas en salazón",
+   "anchoas curadas",
+   "anxoves",
+   "salted anchovy",
+   "boquerones salados"
+  ],
+  "summary": "Boquerones frescos salados en capas con sal gruesa, prensados y madurados unos meses, que se limpian y se guardan en aceite.",
+  "what": "La anchoa es el boquerón (Engraulis encrasicolus) salado y madurado. La sal y el tiempo lo transforman: pierde la textura de pescado fresco, gana el color rosado oscuro y el sabor profundo. Se hace con pescado entero, en capas y con peso encima. Sale más suave que la de lata si respetas el tiempo. Mira también [[bagna-cauda-y-salsas-de-anchoa]] para el uso en salsas.",
+  "method": [
+   "Boquerones muy frescos, de unos 12-14 cm, enteros y sin lavar. Congela a -20 °C al menos 24 horas antes por el anisakis, y descongela en frío.",
+   "Quita la cabeza y las tripas con el pulgar, sin lavar. Seca con paño.",
+   "En un bote de cristal o cerámica, pon 1 cm de sal gruesa, una capa de boquerones en filas, otra de sal, y así hasta arriba. Relación: 1 parte de sal por 3 de pescado (unos 330 g de sal por kg).",
+   "Termina con sal, pon un disco y un peso de 0,5-1 kg por cada kg de pescado. El pescado soltará salmuera que lo debe cubrir.",
+   "Madura 3-4 meses a 10-15 °C en lugar oscuro. Las más finas llevan 5-6 meses.",
+   "Cuando estén listas: la carne debe ser rosa oscuro, firme y se separa de la espina. Lava rápido en salmuera suave, limpia la espina y quita la cola.",
+   "Seca con papel y envasa en aceite de oliva frío, en frasco, en nevera a 4 °C o menos."
+  ],
+  "ratios": [
+   {
+    "use": "Sal gruesa",
+    "ratio": "1 parte por 3 de pescado (33 %)",
+    "note": "En capas; la salmuera cubre."
+   },
+   {
+    "use": "Peso encima",
+    "ratio": "0,5-1 kg por kg de pescado",
+    "note": "Prensa suave y constante."
+   },
+   {
+    "use": "Maduración",
+    "ratio": "3-6 meses a 10-15 °C",
+    "note": "Más tiempo, más fino."
+   },
+   {
+    "use": "En aceite",
+    "ratio": "Cubiertas por 1 cm de aceite",
+    "note": "En nevera, 3-4 semanas como máximo."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Boquerones en vinagre",
+    "note": "Marinado ácido de pocas horas, distinto producto."
+   },
+   {
+    "id": "garum-y-salsas-de-pescado",
+    "name": "Garum y salsas",
+    "note": "Fermentación líquida del pescado."
+   },
+   {
+    "id": "curado-de-pescado",
+    "name": "Curado de pescado",
+    "note": "Otros pescados salados."
+   }
+  ],
+  "keys": [
+   "Pescado fresquísimo y congelado antes.",
+   "Sin lavar al salar.",
+   "Sal suficiente y peso para que la salmuera cubra.",
+   "Paciencia: menos de 3 meses sabe a pescado crudo salado.",
+   "Una vez limpias, siempre en frío y en aceite."
+  ],
+  "errors": [
+   {
+    "p": "Anchoa blanda y con mal olor",
+    "fix": "Poca sal o calor. Mantén 33 % de sal y 10-15 °C."
+   },
+   {
+    "p": "Muy saladas",
+    "fix": "Madurado largo. Remoja 10 minutos en agua fría antes de envasar."
+   },
+   {
+    "p": "Moho en la salmuera",
+    "fix": "Pescado sin cubrir. Retira, comprueba y vuelve a cubrir."
+   }
+  ],
+  "history": "La anchoa salada es una conserva antigua de toda la cuenca mediterránea y cantábrica, que se salaba en las zonas de pesca durante la temporada. Hoy la artesanal y la casera comparten método.",
+  "uses": [
+   "Con tomate y pan",
+   "Pizza y coca",
+   "Salsas y bagna cauda",
+   "Mantequilla de anchoa",
+   "Picada y aliños"
+  ],
+  "keep": "Madura en bote cerrado y fresco varios meses. Limpia en aceite y frío, 3-4 semanas. Nunca a temperatura ambiente.",
+  "pro": "Una tanda de 5 kg madura en un bote grande rotulado con fecha; se abre una vez maduro. Filetea la víspera y guarda por lotes pequeños. Alérgenos: pescado.",
+  "related": [
+   "bagna-cauda-y-salsas-de-anchoa",
+   "curado-de-pescado",
+   "salazones-y-huevas",
+   "pescado-azul",
+   "garum-y-salsas-de-pescado",
+   "sal-y-osmosis"
+  ]
+ },
+ {
+  "id": "bottarga-casera",
+  "name": "Bottarga casera",
+  "name_en": "Homemade bottarga",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "botarga",
+   "huevas de mújol curadas",
+   "hueva seca",
+   "bottarga di muggine",
+   "huevas de lisa",
+   "poutargue"
+  ],
+  "summary": "Sacos de huevas de mújol o atún salados, prensados y secados, que se rallan o laminan como un condimento potente.",
+  "what": "La bottarga es el saco de huevas de mújol (o de atún) curado con sal y secado hasta ser compacto, ámbar y con sabor intenso a mar. No se come en cantidad: se ralla sobre pasta, huevos o verduras, o se lamina fina. La técnica es corta y delicada porque el saco es frágil. Se trata dentro de [[salazones-y-huevas]] y [[huevas-de-pescado-frescas]].",
+  "method": [
+   "Sacos de hueva enteros, con la membrana intacta, de mújol de unos 150-300 g. Sin pinchazos ni sangre. Congela a -20 °C al menos 24 horas (o según la norma) por seguridad frente al anisakis; la sal no lo elimina.",
+   "Lava con cuidado en agua fría, seca y revisa. Si hay sangre en las venas, quítala con un palillo.",
+   "Cubre con sal gruesa en una bandeja: 1 cm debajo y 1 cm encima. Cura 12-14 horas en nevera para sacos de 150-200 g, 24 horas para los de 300 g.",
+   "Cepilla la sal, lava en agua fría y seca con papel.",
+   "Prensa suave entre dos tablas con un peso de 2 kg, 12-24 horas en nevera, para aplanar el saco.",
+   "Seca colgada en cámara a 12-14 °C y 65-70 % de humedad con aire suave, 2-4 semanas ([[camara-de-curado-casera]]).",
+   "Lista cuando esté firme, ámbar y sin zonas blandas, con una merma del 40-45 %. Guarda al vacío."
+  ],
+  "ratios": [
+   {
+    "use": "Sal gruesa",
+    "ratio": "Capa de 1 cm por cada cara",
+    "note": "Cubierta del todo."
+   },
+   {
+    "use": "Salado",
+    "ratio": "12-14 h para 150-200 g; 24 h para 300 g",
+    "note": "En nevera."
+   },
+   {
+    "use": "Prensado",
+    "ratio": "2 kg durante 12-24 h",
+    "note": "Suave, sin romper membrana."
+   },
+   {
+    "use": "Merma",
+    "ratio": "40-45 %",
+    "note": "Se pesa antes de salar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mojama-casera",
+    "name": "Mojama",
+    "note": "Misma técnica con lomo."
+   },
+   {
+    "id": "salazones-y-huevas",
+    "name": "Huevas",
+    "note": "Otras huevas curadas."
+   },
+   {
+    "id": null,
+    "name": "Sellada con cera",
+    "note": "En las piezas tradicionales se recubre de cera; en casa, al vacío."
+   }
+  ],
+  "keys": [
+   "Saco entero sin roturas: es el envase.",
+   "Salado corto; la hueva es delicada.",
+   "Prensado suave y secado lento.",
+   "Ralla sobre el plato, no antes.",
+   "Poca cantidad: el sabor es muy intenso."
+  ],
+  "errors": [
+   {
+    "p": "Interior blando",
+    "fix": "Secado corto. Sigue colgada hasta 40 % de merma."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Saco con sangre o mal lavado. Revisa y limpia."
+   },
+   {
+    "p": "Saco roto",
+    "fix": "Manipulación brusca. Trabaja con cuidado y prensa suave."
+   }
+  ],
+  "history": "La bottarga es un producto antiguo del Mediterráneo y se conoce con nombres parecidos en varios idiomas.",
+  "uses": [
+   "Pasta con aceite y limón",
+   "Huevos y verduras",
+   "Ensalada de tomate",
+   "Rallada sobre carpaccios"
+  ],
+  "keep": "Al vacío, en nevera, 3-6 meses; abierta y envuelta, 1-2 meses.",
+  "pro": "Se ralla fina con microplane en el pase y se lamina con cuchilla muy afilada. Siempre al final, sin calentarla. Alérgenos: pescado.",
+  "related": [
+   "salazones-y-huevas",
+   "huevas-de-pescado-frescas",
+   "mojama-casera",
+   "camara-de-curado-casera",
+   "curado-de-pescado",
+   "sal-y-osmosis"
+  ]
+ },
+ {
+  "id": "atun-en-aceite-casero",
+  "name": "Atún en aceite casero",
+  "name_en": "Homemade tuna in oil",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "atún en conserva",
+   "ventresca en aceite",
+   "bonito en aceite",
+   "atún confitado",
+   "tuna confit",
+   "tonno sott'olio"
+  ],
+  "summary": "Lomos de atún en salmuera y cocidos en aceite, de uso inmediato en frío o conservados esterilizados en autoclave.",
+  "what": "Es el atún cocido en aceite de oliva a baja temperatura y guardado cubierto. Hay dos caminos y no se mezclan. El primero, en nevera, dura pocos días y no es conserva. El segundo es la conserva esterilizada, que exige autoclave y una tabla de tiempos validada, porque el atún es un producto poco ácido y el botulismo no se vence con un baño maría. Nunca se guarda en aceite a temperatura ambiente sin ese proceso. Detalle del producto en [[atun-rojo-y-bonito]] y de las conservas en [[conservas-en-aceite]].",
+  "method": [
+   "Lomos de atún (o ventresca) fresco, de 4-5 cm de grosor, con cadena de frío. Congela a -20 °C al menos 24 horas (o según la norma) por el anisakis, y descongela en frío.",
+   "Salmuera al 5 %: 50 g de sal por litro de agua fría. Sumerge los lomos 2-3 horas en nevera, seca con papel.",
+   "Cuece en aceite de oliva a 70-75 °C, con laurel y pimienta, hasta 65 °C en el centro: 30-40 minutos en lomos de 4 cm ([[confitado]]).",
+   "Opción 1, en frío: escurre ligeramente, mete en frasco, cubre con aceite filtrado, tapa y a nevera a 4 °C o menos. Consume en 3 días y nunca lo guardes a temperatura ambiente.",
+   "Opción 2, conserva: pon los lomos crudos o precocidos en tarros de 250-500 ml, cúbrelos con aceite dejando 1 cm de espacio y cierra con tapa nueva.",
+   "Esteriliza en autoclave a 116-121 °C. Como orientación, 70-100 minutos según el tarro; el tiempo real lo da una tabla validada para tu tarro, tu producto y tu autoclave. Sin tabla validada, no lo hagas.",
+   "Enfría en el autoclave, etiqueta con fecha y deja reposar 2-3 semanas antes de abrir."
+  ],
+  "ratios": [
+   {
+    "use": "Salmuera",
+    "ratio": "50 g de sal por litro (5 %)",
+    "note": "2-3 horas; da jugosidad."
+   },
+   {
+    "use": "Cocción en aceite",
+    "ratio": "70-75 °C; 65 °C en el centro",
+    "note": "Punto jugoso, apenas rosado."
+   },
+   {
+    "use": "Relación aceite",
+    "ratio": "Lomo cubierto por 1 cm de aceite",
+    "note": "Sin bolsas de aire."
+   },
+   {
+    "use": "Esterilizado",
+    "ratio": "116-121 °C en autoclave, con tabla validada",
+    "note": "Nunca en baño maría para atún."
+   }
+  ],
+  "variants": [
+   {
+    "id": "conservas-de-pescado-y-marisco",
+    "name": "Conservas de pescado",
+    "note": "El producto comercial."
+   },
+   {
+    "id": "atun-encebollado",
+    "name": "Atún encebollado",
+    "note": "Plato de atún fresco."
+   },
+   {
+    "id": "pasteurizacion-y-esterilizacion",
+    "name": "Esterilizado",
+    "note": "Cómo funciona el tratamiento térmico."
+   }
+  ],
+  "keys": [
+   "La conserva de verdad necesita autoclave y tabla validada; sin ellos, solo nevera y pocos días.",
+   "Pescado fresco y congelado antes.",
+   "Aceite filtrado y limpio.",
+   "Tarro con espacio libre de 1 cm.",
+   "Reposo de 2-3 semanas para que el sabor se asiente."
+  ],
+  "errors": [
+   {
+    "p": "Atún seco",
+    "fix": "Cocción alta o larga. Aceite a 70-75 °C y sonda en el centro."
+   },
+   {
+    "p": "Tapa abombada",
+    "fix": "Descarta sin abrir; posible fermentación."
+   },
+   {
+    "p": "Esterilizar en baño maría",
+    "fix": "No sirve para producto poco ácido. Solo autoclave."
+   }
+  ],
+  "history": "Conservar el atún en aceite es una práctica tradicional del Mediterráneo, de la costa andaluza a Sicilia. Pasó de las casas a las fábricas con el autoclave.",
+  "uses": [
+   "Ensalada de tomate",
+   "Bocadillos y empanadas",
+   "Pasta",
+   "Pimientos rellenos",
+   "Tostas"
+  ],
+  "keep": "En frío: 3 días a 4 °C o menos, cubierto. Esterilizada con proceso validado: hasta 1-2 años en lugar fresco y oscuro (orientativo); tras abrir, 3 días en nevera.",
+  "pro": "Para servicio se hace la opción de nevera por tandas pequeñas, rotuladas por día. Si se quiere conserva real, se encarga a un obrador con autoclave. Alérgenos: pescado.",
+  "related": [
+   "atun-rojo-y-bonito",
+   "conservas-en-aceite",
+   "confitado",
+   "pasteurizacion-y-esterilizacion",
+   "conservas-de-pescado-y-marisco",
+   "esterilizado-en-frasco"
+  ]
+ },
+ {
+  "id": "lardo-casero",
+  "name": "Lardo casero",
+  "name_en": "Homemade lardo",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "lardo curado",
+   "tocino curado",
+   "lardo de hierbas",
+   "cured pork back fat",
+   "lardo aromatizado"
+  ],
+  "summary": "Tocino dorsal de cerdo curado en seco con sal, hierbas y especias en frío unas semanas, que se lamina fino y se come crudo sobre pan caliente.",
+  "what": "El lardo es la capa de grasa dorsal del cerdo, curada con sal y aromáticos hasta que queda sedosa y blanca, con un sabor suave a hierbas. Se corta en lonchas casi transparentes y se come en crudo o apoyado sobre algo caliente, que lo funde. Es de los curados más sencillos, pero exige tocino de buen cerdo y mucha limpieza. Para la grasa en general, [[mantecas-y-grasas-animales]].",
+  "method": [
+   "Tocino dorsal de cerdo (capa blanca o ibérico), de 3-4 cm de grosor, con piel o sin ella, de un animal de matadero con control veterinario de triquina. Corta en piezas rectangulares de 1 kg.",
+   "Mezcla para 1 kg de tocino: 70 g de sal gruesa, 10 g de azúcar, 5 g de pimienta negra machacada, romero, salvia, tomillo, laurel y 2 dientes de ajo picados.",
+   "Frota todas las caras con la mezcla, empezando por la piel. Pon en recipiente no metálico, con la capa de carne hacia arriba.",
+   "Cura en nevera a 2-4 °C 3 semanas, con un peso ligero encima, volteando y rociando con el líquido cada 3-4 días.",
+   "Lava ligeramente, seca con papel y quita el exceso de hierbas.",
+   "Cuelga en cámara a 12-14 °C y 75 % de humedad con aire suave 5-7 días para que se asiente ([[camara-de-curado-casera]]).",
+   "Envuelve en papel y deja en nevera una semana antes de cortar. Lamina fino con cuchilla muy afilada, con la pieza muy fría."
+  ],
+  "ratios": [
+   {
+    "use": "Sal",
+    "ratio": "70 g por kg (7 %)",
+    "note": "Cura en seco en frío."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "10 g por kg (1 %)",
+    "note": "Redondea."
+   },
+   {
+    "use": "Curado",
+    "ratio": "3 semanas a 2-4 °C",
+    "note": "Para piezas de 3-4 cm."
+   },
+   {
+    "use": "Aromáticos",
+    "ratio": "20-30 g por kg",
+    "note": "Hierbas y ajo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bacon-casero",
+    "name": "Bacon",
+    "note": "Panceta con magro, curada y ahumada para cocinar."
+   },
+   {
+    "id": null,
+    "name": "Lardo ahumado",
+    "note": "Con ahumado frío suave tras el curado."
+   },
+   {
+    "id": "mantecas-y-grasas-animales",
+    "name": "Mantecas",
+    "note": "Grasas de cerdo para cocinar."
+   }
+  ],
+  "keys": [
+   "Tocino blanco, firme y sin olor.",
+   "Sal que reparta por igual; voltea.",
+   "Curado en frío estricto.",
+   "Corte fino con la pieza muy fría.",
+   "Se sirve a 15-18 °C, sobre algo caliente."
+  ],
+  "errors": [
+   {
+    "p": "Grasa rancia",
+    "fix": "Tocino viejo o curado caliente. Usa tocino fresco y 2-4 °C."
+   },
+   {
+    "p": "Muy salado",
+    "fix": "Sal en exceso o curado largo. Mantén el 7 % y 3 semanas."
+   },
+   {
+    "p": "Corte irregular",
+    "fix": "Pieza templada. Enfría en nevera o congelador un rato."
+   }
+  ],
+  "history": "Curar la grasa del cerdo con sal es antiguo en Italia y en otras zonas de Europa. Hoy el lardo se hace con hierbas y se aprecia por la textura.",
+  "uses": [
+   "Sobre pan tostado caliente",
+   "Con pescado crudo",
+   "Envolver verduras a la brasa",
+   "Pizza y coca",
+   "Sobre pasta caliente"
+  ],
+  "keep": "Pieza curada en nevera envuelta en papel 2-3 meses; al vacío 6 meses. Laminado, 1 semana.",
+  "pro": "Se hace por piezas de 1-2 kg; lamina con cortadora en frío y sirve al momento sobre pan de brasa caliente, que lo funde. Es cerdo crudo curado: no es para embarazadas, niños pequeños, mayores ni inmunodeprimidos. Alérgenos: ninguno en la receta base.",
+  "related": [
+   "mantecas-y-grasas-animales",
+   "bacon-casero",
+   "camara-de-curado-casera",
+   "sal-y-osmosis",
+   "cerdo-de-capa-blanca",
+   "cerdo-iberico"
+  ]
+ },
+ {
+  "id": "yemas-curadas",
+  "name": "Yemas curadas",
+  "name_en": "Cured egg yolks",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "yema de huevo curada",
+   "yemas en sal y azúcar",
+   "yema curada en soja",
+   "cured yolk"
+  ],
+  "summary": "Yemas enteras curadas en sal y azúcar, secadas y rallables como una especie de parmesano de huevo, o curadas en soja para un punto gelatinoso.",
+  "what": "La yema curada es la yema cruda cuyo agua se extrae con sal y azúcar, o a la que se da sabor con soja. Cambia de textura: queda firme, elástica y rallable. Se usa como acabado, aportando umami y sabor a huevo. Es huevo crudo, con riesgo de salmonela: usa huevo fresco de máxima calidad, mejor pasteurizado, y no lo sirvas a embarazadas, niños pequeños, mayores ni inmunodeprimidos si no lo es. Esta es la técnica completa de la yema curada seca; [[huevos-de-guarnicion]] la trata más breve junto con otros huevos de acabado, y los puntos de cocción están en [[puntos-del-huevo]].",
+  "method": [
+   "Huevos extrafrescos, de calidad, bien conservados y, mejor, pasteurizados en cáscara. Separa las yemas con cuidado sin romperlas.",
+   "Mezcla a partes iguales sal fina y azúcar (250 g y 250 g para 6-8 yemas).",
+   "Forma una cama de 1 cm de mezcla en un recipiente. Haz pocillos con una cuchara y coloca las yemas. Cúbrelas con otra capa de 1 cm.",
+   "Tapa y deja en nevera a 2-4 °C 4 días para yemas blandas que se pueden cortar, 6-7 días si las quieres muy firmes.",
+   "Saca con cuidado, cepilla la mezcla y lava un instante en agua fría. Seca con papel.",
+   "Seca al horno a 60-65 °C con ventilador 1-1,5 horas, o en deshidratador a 60 °C 4-6 horas, o al aire en nevera 3 días, hasta que se pueda rallar.",
+   "Ralla fina con microplane al plato. Variante con soja: sumerge 24-48 horas en salsa de soja en nevera, sin secar; quedan gelatinosas y se laminan."
+  ],
+  "ratios": [
+   {
+    "use": "Mezcla de curado",
+    "ratio": "50 % sal / 50 % azúcar",
+    "note": "Quita el agua sin amargar."
+   },
+   {
+    "use": "Curado firme",
+    "ratio": "4-7 días a 2-4 °C",
+    "note": "4 días, textura de chicle; 7, dura."
+   },
+   {
+    "use": "Secado",
+    "ratio": "60-65 °C, 1-1,5 h; o 60 °C, 4-6 h",
+    "note": "Hasta que sea rallable."
+   },
+   {
+    "use": "Soja",
+    "ratio": "24-48 h cubiertas",
+    "note": "Textura gelatinosa, no rallable."
+   }
+  ],
+  "variants": [
+   {
+    "id": "huevos-de-guarnicion",
+    "name": "Huevos de guarnición",
+    "note": "Otras formas de yema para decorar."
+   },
+   {
+    "id": "puntos-del-huevo",
+    "name": "Puntos del huevo",
+    "note": "Cocciones de huevo entero."
+   },
+   {
+    "id": null,
+    "name": "Yema curada en miso",
+    "note": "Misma técnica con pasta de miso."
+   }
+  ],
+  "keys": [
+   "Huevo fresco de máxima calidad y con cadena de frío, mejor pasteurizado; se come crudo.",
+   "La mezcla sal y azúcar en partes iguales.",
+   "Yemas sin tocarse en el cajón.",
+   "Seca a baja temperatura para que se endurezca sin dorarse.",
+   "Ralla en frío justo al servir."
+  ],
+  "errors": [
+   {
+    "p": "Yemas que se rompen",
+    "fix": "Separación brusca. Usa cuchara y trabaja con huevos fríos."
+   },
+   {
+    "p": "Muy saladas",
+    "fix": "Curado largo. Respeta los días y lava."
+   },
+   {
+    "p": "Interior blando y húmedo",
+    "fix": "Secado corto. Prolonga y comprueba."
+   }
+  ],
+  "history": "Curar yemas con sal es una técnica antigua en varias cocinas, y la versión moderna con sal y azúcar se popularizó en cocinas de restaurante. Se parece al uso de yemas saladas en la cocina asiática.",
+  "uses": [
+   "Sobre pasta y arroces",
+   "Sobre verduras a la brasa",
+   "Con espárragos",
+   "Sobre carpaccios",
+   "Sobre patatas"
+  ],
+  "keep": "Secas, bien envueltas, en nevera 2-3 semanas; al vacío hasta 1 mes. Las de soja, 3-4 días.",
+  "pro": "Por tandas de 30 yemas, se curan la semana anterior. Las secas se guardan en frasco en nevera y se rallan al pase con microplane. Si el huevo no está pasteurizado, no es apto para clientes vulnerables (embarazadas, niños pequeños, mayores, inmunodeprimidos). Alérgenos: huevo; la variante de soja lleva soja y gluten (trigo).",
+  "related": [
+   "huevos-de-guarnicion",
+   "puntos-del-huevo",
+   "huevos",
+   "sal-y-osmosis",
+   "salmuera",
+   "huevos-encurtidos-y-marinados"
+  ]
+ },
+ {
+  "id": "magret-curado",
+  "name": "Magret curado",
+  "name_en": "Cured duck breast",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "magret seco",
+   "jamón de pato",
+   "pechuga de pato curada",
+   "magret de pato curado",
+   "duck prosciutto"
+  ],
+  "summary": "Pechuga de pato (magret) salada, secada colgada y laminada fina, con la grasa convertida en lonchas sedosas.",
+  "what": "El magret curado es la pechuga de pato de engorde, con su capa de grasa, curada con sal, especias y aire frío hasta firme y rojo oscuro. Se lamina fino y se come crudo. Es pato crudo curado, con riesgo de salmonela: exige pato de origen controlado, cámara controlada y la merma como criterio de punto. La grasa lo protege y le da untuosidad. Es un curado de pieza entera, con buen aprovechamiento de [[pato-mulard]]. No se recomienda a embarazadas, niños pequeños, mayores ni inmunodeprimidos.",
+  "method": [
+   "Magret entero de pato mulard de 400-500 g, piel y grasa intactas, de origen controlado y proveedor fiable. Congelarlo no sustituye al origen, la cámara ni la merma.",
+   "Mezcla por kilo, con báscula de precisión: 20 g de sal nitrificante al 0,6 % (120 mg de nitrito por kg; [[sal-de-curado-y-nitritos]]), 10 g de sal común, 8 g de azúcar, 3 g de pimienta, enebro, tomillo y laurel triturados.",
+   "Quita el exceso de nervios del lado de la carne. Reparte la mezcla por todas las caras.",
+   "Pon en bolsa de vacío o recipiente tapado en nevera 2-4 °C, unos 3 días (orientativo: 1 día por cm de grosor de carne).",
+   "Lava, seca y deja 12 horas al aire en nevera hasta que esté pegajoso.",
+   "Envuelve en gasa, ata y cuelga en cámara controlada a 12-14 °C y 75 % de humedad con aire suave, 2-3 semanas ([[camara-de-curado-casera]]), con registro de peso.",
+   "Listo con una merma de 30-35 % (orientativa), firme al tacto. Reposa una semana al vacío y lamina fino a contrafibra."
+  ],
+  "ratios": [
+   {
+    "use": "Sal de curado",
+    "ratio": "20 g de nitrificante + 10 g de común por kg (3 %)",
+    "note": "Nitrito a 120 mg por kg. Manda la etiqueta y la norma vigente."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "8 g por kg",
+    "note": "Equilibra."
+   },
+   {
+    "use": "Curado en sal",
+    "ratio": "1 día por cm de carne (orientativo)",
+    "note": "Magret de 3 cm, 3 días."
+   },
+   {
+    "use": "Merma",
+    "ratio": "30-35 % (orientativa)",
+    "note": "2-3 semanas colgado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bresaola-y-lomo-curado",
+    "name": "Bresaola y lomo",
+    "note": "Curado de corte magro entero."
+   },
+   {
+    "id": "pato-mulard",
+    "name": "Pato mulard",
+    "note": "El tipo de pato usado."
+   },
+   {
+    "id": null,
+    "name": "Magret ahumado",
+    "note": "Con ahumado frío tras el secado."
+   }
+  ],
+  "keys": [
+   "Magret de pato de engorde y sin heridas.",
+   "Sal de curado pesada y mezclada homogénea.",
+   "Si lo cuelgas con la grasa hacia afuera, el aire seca despacio.",
+   "Merma 30-35 %, con registro; sin cámara controlada, no se hace.",
+   "Lamina fino y frío."
+  ],
+  "errors": [
+   {
+    "p": "Interior blando",
+    "fix": "Secado corto o humedad alta. Cuelga más."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Curado largo. Respeta 1 día por cm."
+   },
+   {
+    "p": "Grasa rancia",
+    "fix": "Pieza vieja o temperatura alta. Frío y fresco."
+   }
+  ],
+  "history": "Curar el magret de pato es una práctica de la cocina del suroeste de Francia, ligada al pato de engorde. Su versión en crudo curado se ha extendido en la cocina moderna.",
+  "uses": [
+   "Tabla de curados",
+   "Ensaladas con fruta",
+   "Tostas",
+   "Pasta",
+   "Rollos con queso"
+  ],
+  "keep": "Pieza seca envuelta en nevera 1 mes; al vacío 3 meses; laminado, 1 semana.",
+  "pro": "Se hace por tandas de magrets y se lamina en pase. Calidad de la grasa: cortar fino para que se funda al contacto. Es pato crudo curado: no lo ofrezcas a clientes vulnerables y, si se vende, con plan de autocontrol y analíticas. Alérgenos: ninguno en la receta base.",
+  "related": [
+   "pato-mulard",
+   "pato",
+   "bresaola-y-lomo-curado",
+   "sal-de-curado-y-nitritos",
+   "camara-de-curado-casera",
+   "pato-a-la-brasa"
+  ]
+ },
+ {
+  "id": "pate-en-croute",
+  "name": "Paté en croûte",
+  "name_en": "Pâté en croûte",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "paté en costra",
+   "pâté en croûte",
+   "paté en masa",
+   "terrina en masa",
+   "pie de carne frío"
+  ],
+  "summary": "Farsa de carne con inserto, horneada dentro de una masa en molde, enfriada y rellena de gelatina.",
+  "what": "Es una farsa de cerdo con relleno, cocinada dentro de una caja de masa quebrada en un molde. Cuando se enfría se rellena con aspic por una chimenea, para llenar el hueco que deja la merma. Se corta en lonchas con corteza y gelatina. Es un trabajo largo, de dos días, que luce en tabla o entrante frío. Comparte farsa con [[galantina]] y el relleno de [[prensados-y-terrinas]].",
+  "method": [
+   "Masa: 500 g de harina, 200 g de mantequilla fría, 1 huevo, 90 ml de agua fría y 10 g de sal. Amasa sin calentar y reposa 2 horas en frío ([[masa-quebrada]]).",
+   "Farsa: 500 g de magro de cerdo, 400 g de panceta fresca, 100 g de hígado de pollo, 18 g de sal por kg de farsa, pimienta, 40 ml de coñac. Pica fino y enfría ([[farsas-y-muselinas]]).",
+   "Forra un molde de 25 cm engrasado con la masa de 3-4 mm. Rellena con la mitad de la farsa, pon el inserto (pechuga de pato, lomo, pistachos) y cubre con el resto.",
+   "Tapa con masa, sella los bordes, pinta con huevo y haz dos chimeneas de 1 cm. Reposa 30 minutos en frío.",
+   "Hornea a 200 °C 15 minutos, baja a 160 °C y continúa hasta 72 °C en el centro de la farsa (74 °C si el inserto es de ave): 60-75 minutos.",
+   "Enfría al aire como máximo 1 hora y pasa a nevera a 3 °C, 12 horas, de modo que baje de 10 °C en menos de 4 horas.",
+   "Infla el aspic tibio por las chimeneas hasta rellenar los huecos (gelatina de 30 g de hojas por litro, ver [[fondo-para-aspic]]). Reposa 12 horas y corta."
+  ],
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "500 g harina : 200 g mantequilla : 90 ml agua",
+    "note": "Quebrada, firme y sin elasticidad."
+   },
+   {
+    "use": "Farsa",
+    "ratio": "50 % magro / 40 % panceta / 10 % hígado",
+    "note": "500 + 400 + 100 g."
+   },
+   {
+    "use": "Horno",
+    "ratio": "200 °C 15 min; 160 °C hasta 72 °C",
+    "note": "Sonda en el centro."
+   },
+   {
+    "use": "Aspic",
+    "ratio": "30 g de hojas por litro",
+    "note": "Firme en frío."
+   }
+  ],
+  "variants": [
+   {
+    "id": "galantina",
+    "name": "Galantina",
+    "note": "Misma farsa con ave y sin masa."
+   },
+   {
+    "id": "prensados-y-terrinas",
+    "name": "Terrina",
+    "note": "Mismo relleno en molde de cerámica."
+   },
+   {
+    "id": "pates-de-higado",
+    "name": "Paté de hígado",
+    "note": "Para untar, sin masa."
+   }
+  ],
+  "keys": [
+   "Masa fría y fina, sin burbujas.",
+   "Farsa fría y bien sazonada.",
+   "Sella bien las costuras para que no salga jugo.",
+   "Sonda en el centro: 72 °C como mínimo.",
+   "El aspic se inyecta frío-tibio en un paté frío."
+  ],
+  "errors": [
+   {
+    "p": "Masa blanda",
+    "fix": "Horno poco caliente o relleno húmedo. Empieza a 200 °C."
+   },
+   {
+    "p": "Huecos entre masa y farsa",
+    "fix": "Merma de la farsa. Rellena con aspic."
+   },
+   {
+    "p": "Corteza que se rompe al cortar",
+    "fix": "Enfriado corto. Reposa 24 h y corta con cuchillo de sierra."
+   }
+  ],
+  "history": "El paté en croûte es una pieza de la charcutería y la cocina clásica francesas, de presentación espectacular. Hoy se hace en versiones más ligeras.",
+  "uses": [
+   "Entrante frío",
+   "Tabla de charcutería",
+   "Picnic de lujo",
+   "Menú de fiesta"
+  ],
+  "keep": "Entero en nevera 3-4 días a 3 °C; en lonchas, 2 días. No se congela bien.",
+  "pro": "Se hace en dos días: masa y farsa el primero, hornear y aspic el segundo. Se corta con cuchillo de sierra en rodajas de 1,5 cm. Alérgenos: gluten, huevo, leche (mantequilla), sulfitos (coñac, gelatina con vino), frutos secos (pistachos) y mostaza si se sirve.",
+  "related": [
+   "galantina",
+   "farsas-y-muselinas",
+   "prensados-y-terrinas",
+   "masa-quebrada",
+   "fondo-para-aspic",
+   "pates-de-higado"
+  ]
+ },
+ {
+  "id": "morcilla-casera-de-cebolla",
+  "name": "Morcilla casera de cebolla",
+  "name_en": "Homemade onion blood sausage",
+  "cat": "tecnicas",
+  "group": "Conservar y transformar",
+  "aka": [
+   "morcilla de cebolla",
+   "morcilla de Burgos",
+   "botifarra de ceba",
+   "morcilla de arroz",
+   "blood sausage"
+  ],
+  "summary": "Embutido de sangre de cerdo con cebolla pochada, arroz y grasa, embutido en tripa gruesa y cocido en agua.",
+  "what": "La morcilla de cebolla, al estilo de Burgos, combina sangre, mucha cebolla, arroz y grasa de cerdo. La cebolla y el arroz dan el volumen y la textura suave. Se embute en tripa gruesa y se cuece en agua, no se cura. Es una morcilla fresca que se come hecha. Trata el origen de la materia prima en [[sangre-de-cerdo-y-cordero]] y las morcillas en [[morcilla-y-embutidos-de-sangre]].",
+  "method": [
+   "Para unos 4 kg de masa. Cuece 140 g de arroz en agua y escurre al dente (unos 400 g cocido).",
+   "Pica 2,5 kg de cebolla muy fina y pocha en 300 g de manteca o grasa de cerdo 40 minutos a fuego bajo, sin dorar, hasta que esté muy blanda: quedan unos 1,7 kg con la grasa.",
+   "Cuela 1,3 l de sangre fresca de cerdo, de matadero autorizado, mantenida a 4 °C o menos y usada en 24-48 horas (si no, congélala), con 20 g de sal, removiendo para que no coagule.",
+   "Mezcla cebolla templada, arroz, 400 g de tocino en dados de 5 mm, la sangre, 60 g de sal en total (incluye los 20 g de la sangre), 15 g de pimentón dulce, 6 g de pimienta, clavo y orégano.",
+   "Fríe una cucharada para probar sal y especias.",
+   "Embute en tripa gruesa de 55-60 mm, floja (la masa hincha), sin aire y atando cada 20 cm ([[tripas-y-envolturas-para-embutir]]).",
+   "Cuece en agua a 80-85 °C 45-60 minutos hasta 72 °C en el centro, pinchando si se hincha. Enfría enseguida en agua con hielo y luego en nevera a 3 °C."
+  ],
+  "ratios": [
+   {
+    "use": "Cebolla cruda",
+    "ratio": "2,5 kg para 4 kg de masa",
+    "note": "Tras pochar quedan unos 1,4 kg; es el cuerpo de la morcilla."
+   },
+   {
+    "use": "Sangre",
+    "ratio": "1,3 l (cerca de un tercio de la masa)",
+    "note": "Liga con la cocción."
+   },
+   {
+    "use": "Grasa",
+    "ratio": "400 g de tocino en dados, más 300 g de manteca",
+    "note": "Unos 700 g de grasa en total."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "80-85 °C, 45-60 min; 72 °C en el centro",
+    "note": "Sin hervir."
+   }
+  ],
+  "variants": [
+   {
+    "id": "butifarra-casera",
+    "name": "Butifarra fresca",
+    "note": "Embutido de carne sin sangre."
+   },
+   {
+    "id": "morcilla-y-embutidos-de-sangre",
+    "name": "Morcillas",
+    "note": "Otras formas de embutido de sangre."
+   },
+   {
+    "id": "arroz-de-matanzas",
+    "name": "Arroz de matanzas",
+    "note": "Plato donde se usa."
+   }
+  ],
+  "keys": [
+   "Cebolla muy cocida: si está cruda amarga y fermenta.",
+   "Sangre fresca, de matadero autorizado, en frío y usada pronto.",
+   "Tripa floja: el arroz hincha.",
+   "Cocer sin hervir: la tripa revienta.",
+   "Enfría rápido en agua fría tras cocer."
+  ],
+  "errors": [
+   {
+    "p": "Tripa que revienta",
+    "fix": "Relleno apretado o agua en ebullición. Tripa floja y 80-85 °C."
+   },
+   {
+    "p": "Morcilla seca",
+    "fix": "Poca grasa. Mantén el tocino y la manteca de la receta."
+   },
+   {
+    "p": "Sabor ácido",
+    "fix": "Cebolla sin cocer. Poche bien."
+   }
+  ],
+  "history": "La morcilla con cebolla y arroz es tradicional en la matanza del cerdo en Castilla y otras zonas de España. Los embutidos de sangre son un aprovechamiento clásico del animal entero.",
+  "uses": [
+   "A la brasa o plancha",
+   "Con huevo frito",
+   "En arroces y guisos",
+   "Tapa con pimiento",
+   "Cocidos"
+  ],
+  "keep": "Cocida y fría a 3 °C, 5-7 días; al vacío 2 semanas; congelada, 3 meses.",
+  "pro": "Se hace con sangre de matadero autorizado, fría y usada pronto. Se corta y se dora en plancha o brasa a la comanda. Alérgenos: ninguno en la receta base; revisa especias y tripa (sulfitos).",
+  "related": [
+   "morcilla-y-embutidos-de-sangre",
+   "sangre-de-cerdo-y-cordero",
+   "tripas-y-envolturas-para-embutir",
+   "butifarra-casera",
+   "arroz-de-matanzas",
+   "cebolla-y-ajo"
+  ]
  }
 ]
