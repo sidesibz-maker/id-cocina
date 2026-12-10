@@ -21050,5 +21050,2475 @@
    "tomate-alinado",
    "ph-y-acidez"
   ]
+ },
+ {
+  "id": "tomate-triturado-casero",
+  "name": "Tomate triturado casero",
+  "name_en": "Homemade crushed tomato (passata)",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "tomate triturado",
+   "tomate natural triturado",
+   "passata",
+   "pulpa de tomate",
+   "tomate en conserva casero"
+  ],
+  "summary": "Pulpa de tomate maduro escaldada, pelada y esterilizada en frasco para tener una base de tomate todo el año.",
+  "what": "Es tomate de temporada, pelado, sin semillas duras y cocido lo justo, envasado y esterilizado. Sirve de base para [[salsa-de-tomate]], [[sofrito]], guisos y arroces. El tomate está en el límite de acidez: para que la conserva sea segura hay que acidificarla con limón o ácido cítrico en dosis concreta (pH por debajo de 4,6; aquí se busca 4,2) y esterilizar según [[esterilizado-en-frasco]]. Cuenta el tomate: maduro, carnoso y poco acuoso.",
+  "base": {
+   "for": "5 frascos de 500 ml (unos 2,5 l)",
+   "items": [
+    [
+     "Tomate de pera o de colgar muy maduro",
+     "4 kg"
+    ],
+    [
+     "Sal fina",
+     "20 g"
+    ],
+    [
+     "Zumo de limón embotellado (o 2,5 g de ácido cítrico)",
+     "75 ml (15 ml por frasco)"
+    ],
+    [
+     "Albahaca (opcional)",
+     "5 hojas"
+    ]
+   ],
+   "steps": [
+    "Lava el tomate, quita el pedúnculo y marca una cruz en la base. Escalda 30-40 segundos en agua hirviendo y pasa a agua con hielo.",
+    "Pela, parte en cuartos y quita las semillas y el agua si el tomate es acuoso. Salen unos 2,7 kg de pulpa.",
+    "Tritura a grueso con la batidora o pasa por el pasapurés de disco grueso. Lleva a fuego medio y cuece 10 minutos, removiendo, hasta que rompa el hervor y se concentre un poco. Prueba y añade la sal.",
+    "Pon en cada frasco caliente 15 ml de zumo de limón (o 0,5 g de ácido cítrico) y una hoja de albahaca. Llena con la pulpa hirviendo dejando 1,5 cm de cámara.",
+    "Limpia el borde, cierra con tapa nueva y esteriliza 35 minutos a 100 °C (45 el frasco de 1 l), desde que el agua vuelve a hervir con los frascos dentro. Deja enfriar sin mover 12-24 horas y comprueba el vacío. Orientativo: manda la tabla validada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Acidez",
+    "ratio": "15 ml de zumo de limón por frasco de 500 ml (30 ml por litro)",
+    "note": "75 ml en 5 frascos. Objetivo pH por debajo de 4,2 y nunca por encima de 4,6: mide un frasco del lote"
+   },
+   {
+    "use": "Sal",
+    "ratio": "6-8 g por kilo de pulpa",
+    "note": "20 g en 2,7 kg"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "65-70 % del peso del tomate",
+    "note": "4 kg dan 2,7 kg de pulpa, unos 2,5 l cocida"
+   },
+   {
+    "use": "Esterilizado",
+    "ratio": "35 min el frasco de 500 ml, 45 min el de 1 l",
+    "note": "a 100 °C, contados desde que el agua vuelve a hervir; orientativo, manda la tabla validada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "note": "Pasa 400 g de triturado por sofrito y cuece 20 minutos."
+   },
+   {
+    "id": null,
+    "name": "Tomate triturado a trozos",
+    "note": "Sin pasar por el pasapurés, para guisos y pizzas."
+   },
+   {
+    "id": "tomate-confitado",
+    "name": "Tomate confitado",
+    "note": "Otra vía de conservar el tomate, en aceite y en frío."
+   }
+  ],
+  "keys": [
+   "Tomate maduro y poco acuoso: de un tomate verde sale ácido y aguado.",
+   "Acidifica siempre, aunque el tomate sea ácido: la acidez cambia de una partida a otra y está en el límite.",
+   "El vacío se comprueba: la tapa tiene que quedar hundida y no ceder al pulsar."
+  ],
+  "errors": [
+   {
+    "p": "Triturado aguado que suelta agua en el frasco",
+    "fix": "Tomate poco maduro o sin escurrir. Cuece 5 minutos más o escurre el agua de las semillas antes."
+   },
+   {
+    "p": "Frasco que se hincha o la tapa salta",
+    "fix": "Mala esterilización o cierre sucio. Tíralo entero, no lo pruebes."
+   }
+  ],
+  "history": "Conservar tomate en frasco es una tradición doméstica del Mediterráneo, ligada al final del verano. Hoy se acidifica siempre, porque su acidez varía.",
+  "uses": [
+   "Base de salsa de tomate",
+   "Guisos y arroces fuera de temporada",
+   "Pizza y pasta"
+  ],
+  "keep": "Sin abrir, en lugar oscuro y fresco, hasta 12 meses. Abierto, en nevera tapado, 5 días. Con fecha en la etiqueta. Tapa abombada, turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Se hace en dos o tres sesiones al final del verano. Parte va en bolsas de vacío congeladas para el pase y parte en frasco.",
+  "related": [
+   "salsa-de-tomate",
+   "esterilizado-en-frasco",
+   "sofrito",
+   "tomate",
+   "pasteurizacion-y-esterilizacion"
+  ]
+ },
+ {
+  "id": "pimientos-asados-en-conserva",
+  "name": "Pimientos asados en conserva",
+  "name_en": "Roasted peppers, home-preserved",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "pimientos asados en frasco",
+   "pimientos asados en aceite",
+   "pimientos al horno en conserva",
+   "pimientos asados escaldados"
+  ],
+  "summary": "Pimientos rojos asados a la brasa, pelados y conservados en frasco, con la salvedad de acidificar o usar autoclave.",
+  "what": "Es el pimiento rojo asado y pelado, envasado. La conserva industrial se esteriliza en autoclave a más de 115 °C, algo que un baño a 100 °C no cubre en un producto poco ácido. Aquí hay dos rutas: nevera (7 días), o acidificado con vinagre y limón y pH medido por debajo de 4,6 (aquí, 4,2) para despensa. El aceite solo no conserva. Para el uso inmediato mira [[pimientos-asados-alinados]].",
+  "base": {
+   "for": "7 frascos de 500 ml (unos 250 g de pimiento por frasco)",
+   "items": [
+    [
+     "Pimiento rojo carnoso",
+     "3 kg"
+    ],
+    [
+     "Vinagre de vino blanco de 5 % de acidez",
+     "700 ml (100 ml por frasco)"
+    ],
+    [
+     "Zumo de limón embotellado",
+     "210 ml (30 ml por frasco)"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "280 ml (40 ml por frasco)"
+    ],
+    [
+     "Sal fina",
+     "20 g"
+    ],
+    [
+     "Ajo laminado (opcional)",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Asa los pimientos enteros en el josper o en el horno a 250 °C hasta que la piel quede negra y ampollada, unos 20 minutos.",
+    "Pasa a un recipiente cerrado 15 minutos para que suden y se despegue la piel.",
+    "Pela sin lavar para no perder jugo, quita pedúnculo y semillas y parte en tiras anchas. Salen unos 1,75 kg. Cuela y reserva el jugo.",
+    "Mezcla las tiras con la sal. Llena los frascos calientes con unos 250 g de tira y 3 g de ajo laminado. Añade 100 ml de vinagre y 30 ml de limón y completa con el jugo colado hasta cubrir, con 2 cm de cámara. Termina con 40 ml de aceite: sella, pero la acidez la pone el líquido.",
+    "Cierra y esteriliza 25 minutos a 100 °C desde que el agua vuelve a hervir (orientativo; manda la tabla validada). A las 24 horas mide el pH de un frasco del lote: menos de 4,2, nunca más de 4,6. Si no, todo a nevera, 7 días."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "55-60 % del peso en crudo",
+    "note": "3 kg dan unos 1,75 kg de tira"
+   },
+   {
+    "use": "Acidificación",
+    "ratio": "100 ml de vinagre de 5 % y 30 ml de limón por frasco de 500 ml",
+    "note": "es la acidez del líquido lo que lo hace estable, no el aceite; el pH final debe ser menor de 4,2"
+   },
+   {
+    "use": "Aceite de cobertura",
+    "ratio": "40 ml por frasco",
+    "note": "280 ml entre 7 frascos; sella la superficie, no conserva"
+   },
+   {
+    "use": "Esterilizado",
+    "ratio": "25 min a 100 °C el frasco de 500 ml",
+    "note": "solo si está acidificado y con pH medido; orientativo"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pimientos-asados-alinados",
+    "name": "Alinados",
+    "note": "Asados con aceite, ajo y perejil, para consumir en 5 días en nevera."
+   },
+   {
+    "id": "pimientos-en-vinagre",
+    "name": "En vinagre",
+    "note": "Más ácido y con más vinagre; dura más."
+   },
+   {
+    "id": null,
+    "name": "En congelado",
+    "note": "Tiras en bolsa de vacío a -18 °C, 8 meses."
+   }
+  ],
+  "keys": [
+   "Asa hasta que la piel esté negra de verdad, pero sin quemar la carne.",
+   "No laves los pimientos pelados: el agua se lleva sabor, y hay que aprovechar su jugo.",
+   "Acidifica y mide el pH: sin pH medido el frasco va a la nevera, 7 días."
+  ],
+  "errors": [
+   {
+    "p": "Pimientos blandos y descoloridos",
+    "fix": "Asado largo o esterilizado excesivo. Asa más fuerte y rápido y no pases de 25 minutos."
+   },
+   {
+    "p": "Aceite blanco en nevera",
+    "fix": "Es normal: solidifica en frío. Atempera antes de servir."
+   }
+  ],
+  "history": "Asar el pimiento en brasa o en horno y guardarlo es una práctica muy común en España. Las conservas industriales se esterilizan en autoclave.",
+  "uses": [
+   "Ensaladas y escalibadas",
+   "Tostas con anchoa",
+   "Guarnición de carne a la brasa"
+  ],
+  "keep": "Acidificado y con pH medido por debajo de 4,2, 6-12 meses en despensa fresca. Sin acidificar, en nevera cubierto de aceite, 7 días; congelado, 8 meses. Abierto, 7 días en nevera. Con fecha en la etiqueta. Tapa abombada, turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Se asa en josper en tandas grandes. Tiras en bolsas de vacío porcionadas; el jugo, para vinagretas.",
+  "related": [
+   "pimientos-asados-alinados",
+   "pimientos",
+   "esterilizado-en-frasco",
+   "pimientos-en-vinagre",
+   "vinagreta-de-pimiento-asado"
+  ]
+ },
+ {
+  "id": "alcachofas-en-conserva",
+  "name": "Alcachofas en conserva",
+  "name_en": "Home-preserved artichokes",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "alcachofas en aceite",
+   "corazones de alcachofa en conserva",
+   "alcachofas en frasco",
+   "artichokes in oil"
+  ],
+  "summary": "Corazones de alcachofa cocidos en agua con vinagre y limón y guardados en salmuera ácida con un velo de aceite.",
+  "what": "La alcachofa es poco ácida: conservarla en frasco exige acidificar el líquido que queda dentro, no solo el de cocción, y esterilizar. Se trabajan los corazones tiernos y limpios, cocidos en un baño ácido que los mantiene claros y cubiertos con salmuera mitad vinagre y mitad agua y un velo de aceite. Para despensa, pH medido por debajo de 4,6 (aquí, 4,2); si no, nevera, 7 días.",
+  "base": {
+   "for": "5 frascos de 370 ml (200 g de corazón por frasco)",
+   "items": [
+    [
+     "Alcachofas medianas",
+     "3 kg"
+    ],
+    [
+     "Agua de cocción",
+     "1,5 l"
+    ],
+    [
+     "Vinagre blanco de 5 % de acidez, para la cocción",
+     "250 ml"
+    ],
+    [
+     "Zumo de limón",
+     "100 ml"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Laurel",
+     "2 hojas"
+    ],
+    [
+     "Pimienta en grano",
+     "5 g"
+    ],
+    [
+     "Vinagre blanco de 5 %, para la salmuera de cobertura",
+     "250 ml"
+    ],
+    [
+     "Agua, para la salmuera de cobertura",
+     "250 ml"
+    ],
+    [
+     "Aceite de oliva",
+     "75 ml (15 ml por frasco)"
+    ]
+   ],
+   "steps": [
+    "Limpia las alcachofas quitando hojas duras hasta llegar al corazón; pela el tallo y corta el extremo. Pasa cada pieza por agua con limón para que no oxide. Salen unos 1 kg de corazón.",
+    "Pon el agua, el vinagre, el limón, la sal, el laurel y la pimienta a hervir.",
+    "Cuece los corazones 12-15 minutos, hasta que el cuchillo entre sin forzar pero sin deshacerse. Escurre y seca en una rejilla 30 minutos.",
+    "Coloca 200 g de corazón en cada frasco caliente y cubre con 100 ml de salmuera caliente (mitad vinagre, mitad agua), sin bolsas de aire. Termina con 15 ml de aceite por encima y 1,5 cm de cámara. Pincha para sacar el aire.",
+    "Cierra y esteriliza 30 minutos a 100 °C desde que el agua vuelve a hervir, según [[esterilizado-en-frasco]] (orientativo; manda la tabla validada). A las 24 horas mide el pH de un frasco del lote: menos de 4,2, nunca más de 4,6. Si no, todo a nevera, 7 días."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "30-35 % del peso en crudo",
+    "note": "3 kg dan 1 kg de corazón limpio"
+   },
+   {
+    "use": "Líquido de cocción",
+    "ratio": "6 de agua : 1 de vinagre, con 4 % de limón",
+    "note": "1,5 l de agua, 250 ml de vinagre y 100 ml de limón"
+   },
+   {
+    "use": "Salmuera de cobertura",
+    "ratio": "1 de vinagre de 5 % : 1 de agua, 100 ml por frasco",
+    "note": "500 ml para 5 frascos; más 15 ml de aceite de sello por frasco"
+   },
+   {
+    "use": "Cocción",
+    "ratio": "12-15 min a hervor suave",
+    "note": "según tamaño de la alcachofa"
+   }
+  ],
+  "variants": [
+   {
+    "id": "alcachofas",
+    "name": "Alcachofa fresca",
+    "note": "Ficha del producto, con temporadas y variedades."
+   },
+   {
+    "id": "caldo-de-alcachofas",
+    "name": "Caldo con los restos",
+    "note": "Con las hojas descartadas, caldo ligero de sabor amargo."
+   },
+   {
+    "id": null,
+    "name": "En escabeche",
+    "note": "Corazones cocidos en escabeche, con más vinagre y laurel."
+   }
+  ],
+  "keys": [
+   "Corazones tiernos y bien limpios: la fibra dura se queda por mucha cocción que lleve.",
+   "Antes y durante la cocción, limón: la alcachofa se oxida en minutos.",
+   "Seca bien antes de poner el aceite: el agua es lo que más acorta la vida del frasco.",
+   "El ácido es lo que conserva, no el aceite: el líquido del frasco lleva vinagre a partes iguales con el agua."
+  ],
+  "errors": [
+   {
+    "p": "Alcachofas negras o grises",
+    "fix": "Oxidación en limpieza. Pon cada pieza en agua con limón de inmediato."
+   },
+   {
+    "p": "Corazones duros",
+    "fix": "Alcachofa vieja o poco hervida. Alarga 3-4 minutos."
+   }
+  ],
+  "history": "La alcachofa se cría desde hace siglos en el Mediterráneo y la conserva en aceite es tradicional en varios países, entre ellos España e Italia.",
+  "uses": [
+   "Ensaladas y entrantes",
+   "Guarnición de pescados y arroces",
+   "Pizza y focaccia"
+  ],
+  "keep": "Acidificados y con pH medido, 6-12 meses en despensa fresca. Sin esterilizar, en nevera 7 días. Abiertos, 7 días en nevera. Con fecha en la etiqueta. Tapa abombada, turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Es trabajo de pelar: planifica una tarde con dos personas. El aceite del frasco sirve para vinagretas y sofritos.",
+  "related": [
+   "alcachofas",
+   "caldo-de-alcachofas",
+   "esterilizado-en-frasco",
+   "conservas-en-aceite",
+   "escabeche",
+   "alcachofas-a-la-brasa"
+  ]
+ },
+ {
+  "id": "legumbres-en-conserva-casera",
+  "name": "Legumbres en conserva casera",
+  "name_en": "Home-canned pulses",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "garbanzos en conserva casera",
+   "legumbre cocida en frasco",
+   "alubias en frasco",
+   "legumbre en bote"
+  ],
+  "summary": "Legumbre remojada, cocida y envasada en su propio caldo, lista para usar; solo estable con autoclave.",
+  "what": "Es la legumbre cocida y metida en frasco con su líquido de cocción. Ahorra horas en el servicio y da una legumbre homogénea, pero tiene un riesgo que no se puede ignorar: es un producto poco ácido y rico en almidón, y a 100 °C no se destruyen las esporas del botulismo. Solo es estable con esterilización a presión (autoclave, 116-121 °C) y un proceso validado: la tabla del fabricante del equipo o una guía oficial. Sin autoclave, se guarda en nevera o en congelado. Para la cocción en sí mira [[coccion-de-legumbres]].",
+  "base": {
+   "for": "8 frascos de 500 ml (300 g de legumbre + 200 ml de caldo)",
+   "items": [
+    [
+     "Garbanzos secos",
+     "1 kg"
+    ],
+    [
+     "Agua de remojo",
+     "3 l"
+    ],
+    [
+     "Sal para el remojo",
+     "30 g"
+    ],
+    [
+     "Agua de cocción",
+     "3 l"
+    ],
+    [
+     "Cebolla",
+     "1 (150 g)"
+    ],
+    [
+     "Laurel",
+     "2 hojas"
+    ],
+    [
+     "Sal de cocción",
+     "25 g"
+    ]
+   ],
+   "steps": [
+    "Remoja los garbanzos 12 horas en agua con la sal del remojo, en nevera si hace calor. Escurre: pesan unos 2,2 kg.",
+    "Cuece en agua nueva con cebolla y laurel, a fuego suave, de 60 a 90 minutos según el garbanzo, hasta que se aplasten sin esfuerzo. Sala al final. Salen unos 2,4 kg de garbanzo cocido y unos 1,6 l de caldo.",
+    "Cuela y descarta cebolla y laurel. Llena los frascos con 300 g de legumbre y cubre con 200 ml del caldo caliente, dejando 2 cm de cámara.",
+    "Cierra. Para despensa, esteriliza en autoclave a 116-121 °C, siguiendo la tabla validada del equipo para frasco de 500 ml. Los tiempos que circulan son largos: las guías oficiales dan del orden de 75 minutos a 115-116 °C para legumbre hidratada en frasco de 500 ml, y 40 minutos no valen. Nunca en baño a 100 °C.",
+    "Sin autoclave, enfría rápido en el abatidor y guarda en nevera a 3 °C hasta 5 días, o congela porcionado. Etiqueta con fecha."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Remojo",
+    "ratio": "1 kg de legumbre en 3 l de agua con 1 % de sal (10 g por litro)",
+    "note": "la sal ablanda la piel; mejor 12 h"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "2,3-2,4 veces el peso seco",
+    "note": "1 kg seco da unos 2,4 kg cocido"
+   },
+   {
+    "use": "Llenado",
+    "ratio": "60 % legumbre : 40 % líquido",
+    "note": "300 g y 200 ml en frasco de 500 ml"
+   },
+   {
+    "use": "Sal en caldo",
+    "ratio": "8-10 g por litro",
+    "note": "25 g en 3 l de agua de cocción; la conserva se concentra al esterilizar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "lenteja-y-garbanzo-por-variedades",
+    "name": "Otras legumbres",
+    "note": "Lentejas: cocción más corta, 25-35 min; alubias, 60-80 min."
+   },
+   {
+    "id": null,
+    "name": "Legumbre en bolsa de vacío",
+    "note": "Cocida y pasteurizada a 90 °C al núcleo, enfriada rápido y guardada a 3 °C o menos: 10 días como máximo. Más tiempo, solo congelada."
+   },
+   {
+    "id": "caldo-de-legumbre-y-aquafaba",
+    "name": "Caldo de legumbre",
+    "note": "El líquido sobrante, para sopas y aquafaba."
+   }
+  ],
+  "keys": [
+   "Legumbre sin romper: cuece suave y retira cuando se aplasta con el dedo, sin deshacerse.",
+   "El almidón del caldo es útil, pero obliga a dejar cámara de 2 cm en frasco.",
+   "Sin autoclave y proceso validado, no hay despensa: nevera o congelador.",
+   "Agua de remojo siempre tirada: lleva compuestos indeseados."
+  ],
+  "errors": [
+   {
+    "p": "Piel suelta y legumbre rota",
+    "fix": "Hervor fuerte o legumbre vieja. Cocción suave y legumbre del año."
+   },
+   {
+    "p": "Caldo turbio y espeso en el frasco",
+    "fix": "Normal en parte; si hay burbujas y olor ácido, tíralo."
+   },
+   {
+    "p": "Frasco con tapa abombada",
+    "fix": "Posible contaminación. Nunca pruebes, descártalo."
+   }
+  ],
+  "history": "La legumbre cocida en bote es un producto industrial muy extendido en España; el uso doméstico del frasco se basa en el mismo principio, aunque sin autoclave no tiene su seguridad.",
+  "uses": [
+   "Ensaladas de legumbre",
+   "Cremas y hummus",
+   "Guisos rápidos",
+   "Guarnición de pescado a la brasa"
+  ],
+  "keep": "Esterilizado en autoclave con proceso validado, 12 meses en despensa. Sin esterilizar, en nevera 5 días o 3 meses congelado en porciones. Etiqueta cada frasco con fecha. Tapa abombada, líquido turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Para el servicio es mejor cocer en olla grande, abatir y porcionar en bolsas de vacío, que son más sencillas que el frasco y no necesitan autoclave.",
+  "related": [
+   "coccion-de-legumbres",
+   "legumbres",
+   "esterilizado-en-frasco",
+   "untables-de-legumbre",
+   "ensaladas-de-legumbre-y-cereal",
+   "caldo-de-legumbre-y-aquafaba"
+  ]
+ },
+ {
+  "id": "esterilizado-en-frasco",
+  "name": "Esterilizado en frasco",
+  "name_en": "Jar sterilizing / water-bath canning",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "esterilizar frascos",
+   "baño maría de conservas",
+   "apertizado",
+   "conservas al baño maría",
+   "canning"
+  ],
+  "summary": "Cierre hermético y calor de 100 °C para productos ácidos, o de 116-121 °C a presión para los poco ácidos.",
+  "what": "Es calentar el frasco ya cerrado para destruir lo que pueda estropear el contenido y crear vacío. La regla que manda es la acidez: por debajo de pH 4,6 (tomate acidificado, frutas, encurtidos) basta el baño a 100 °C; por encima (verduras, setas, legumbre, carne) hace falta autoclave, o no se guarda en despensa. Los tiempos y temperaturas de esta ficha son orientativos: manda siempre una tabla validada (la del equipo o una guía oficial). Ver [[pasteurizacion-y-esterilizacion]] para el fundamento.",
+  "base": {
+   "for": "6 frascos de 500 ml",
+   "items": [
+    [
+     "Frascos de 500 ml con tapa nueva",
+     "6"
+    ],
+    [
+     "Agua para el baño",
+     "8 l"
+    ],
+    [
+     "Vinagre blanco para el baño (evita cal)",
+     "50 ml"
+    ],
+    [
+     "Paño limpio para el fondo de la olla",
+     "1"
+    ],
+    [
+     "Producto envasado en caliente",
+     "unos 2,5 l"
+    ]
+   ],
+   "steps": [
+    "Lava los frascos y las tapas y sumérgelos 10 minutos en agua hirviendo para tenerlos calientes y limpios.",
+    "Llena con el producto hirviendo, a 85-90 °C como mínimo, dejando 1,5 cm de cámara. Quita las burbujas con una espátula y limpia el borde.",
+    "Cierra con tapa nueva, apretando con la mano sin forzar. Coloca los frascos sobre el paño en la olla; no deben tocarse.",
+    "Cubre con agua caliente 3 cm por encima. Cuenta el tiempo desde que el agua vuelve a hervir con los frascos dentro: 35 minutos el tomate acidificado en frasco de 500 ml, o el que marque la receta. No pares el hervor.",
+    "Apaga, deja 5 minutos, saca y enfría sobre un paño sin mover. Pasadas 12 horas la tapa debe estar hundida y sin ceder. Los que no, a nevera y a consumir. Una tapa abombada se tira sin probar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "500 ml, tomate acidificado",
+    "ratio": "35 min a 100 °C",
+    "note": "con limón o ácido cítrico añadido; desde que vuelve a hervir"
+   },
+   {
+    "use": "1 l, tomate acidificado",
+    "ratio": "45 min a 100 °C",
+    "note": "el tiempo sube con el tamaño"
+   },
+   {
+    "use": "250-500 ml, mermelada y encurtido ácido",
+    "ratio": "10-20 min a 100 °C",
+    "note": "el de la receta, siempre con pH por debajo de 4,6"
+   },
+   {
+    "use": "Productos poco ácidos",
+    "ratio": "116-121 °C en autoclave",
+    "note": "tiempo según tabla validada del producto (por ejemplo, unos 75 min a 115-116 °C la legumbre en frasco de 500 ml); el baño a 100 °C no basta"
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Esterilización a presión",
+    "note": "Autoclave: la única vía para verduras, legumbres y setas en despensa."
+   },
+   {
+    "id": null,
+    "name": "Pasteurizado en bolsa",
+    "note": "90 °C, 20-40 min en roner; se guarda en nevera, 10 días como máximo, no en despensa."
+   },
+   {
+    "id": "vacio-equipo-y-seguridad",
+    "name": "Vacío en bolsa",
+    "note": "Alarga la vida en frío, pero no esteriliza."
+   }
+  ],
+  "keys": [
+   "Tapa nueva siempre: la goma gastada no hace vacío.",
+   "Cuenta el tiempo desde que hierve, no desde que enciendes.",
+   "Frasco y producto calientes: un choque térmico rompe el cristal.",
+   "Todo lo que no sea ácido va a autoclave, nevera o congelador."
+  ],
+  "errors": [
+   {
+    "p": "Frasco roto en la olla",
+    "fix": "Choque térmico o frascos tocándose. Agua del baño caliente y paño al fondo."
+   },
+   {
+    "p": "La tapa no se hunde",
+    "fix": "Cierre sucio o poco tiempo. Nevera y consumo en pocos días."
+   },
+   {
+    "p": "Producto que sale por la tapa",
+    "fix": "Demasiada llenada. Respeta 1,5 cm de cámara."
+   }
+  ],
+  "history": "El esterilizado en frasco apareció a principios del siglo XIX, cuando se descubrió que calentar un envase cerrado conservaba los alimentos. Es la base de la conserva doméstica e industrial.",
+  "uses": [
+   "Tomate triturado y zumo",
+   "Mermeladas y compotas",
+   "Encurtidos ácidos",
+   "Salsas ácidas"
+  ],
+  "keep": "Productos ácidos esterilizados, entre 12 y 18 meses en lugar oscuro. Frasco abierto en nevera. Frasco con vacío roto o tapa abombada, nunca se consume; líquido turbio, burbujas, olor raro o chorro al abrir, tampoco: se tira sin probar.",
+  "pro": "Registra fecha y lote en cada frasco con rotulador al agua y anota el pH de la tanda. Una olla alta con rejilla sirve para 12 frascos de 500 ml.",
+  "related": [
+   "pasteurizacion-y-esterilizacion",
+   "tomate-triturado-casero",
+   "vacio-equipo-y-seguridad",
+   "pectina-y-textura-vegetal",
+   "pimientos-asados-en-conserva"
+  ]
+ },
+ {
+  "id": "setas-en-aceite",
+  "name": "Setas en aceite",
+  "name_en": "Mushrooms preserved in oil",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "setas en conserva",
+   "champiñones en aceite",
+   "boletus en aceite",
+   "hongos en aceite",
+   "setas al aceite"
+  ],
+  "summary": "Setas cocidas en agua y vinagre, bien secas y cubiertas de aceite; conserva fría de corta vida.",
+  "what": "Es una conserva de setas (boletus, níscalos, champiñón, setas de cardo) cocidas en un baño ácido, escurridas y metidas en aceite con aromáticos. Es un producto delicado: las setas son poco ácidas y el aceite sin aire crea el ambiente en el que prospera el botulismo. Por eso aquí es conserva de nevera, con cocción ácida y vida corta, y solo con autoclave y proceso validado entra en despensa. Para guardarlas con vinagre largo mira [[setas-en-escabeche]].",
+  "base": {
+   "for": "4 frascos de 370 ml (150 g de seta por frasco)",
+   "items": [
+    [
+     "Setas limpias y troceadas",
+     "1 kg"
+    ],
+    [
+     "Agua",
+     "500 ml"
+    ],
+    [
+     "Vinagre de vino blanco de 5 % de acidez",
+     "500 ml"
+    ],
+    [
+     "Sal",
+     "15 g"
+    ],
+    [
+     "Ajo laminado",
+     "10 g"
+    ],
+    [
+     "Tomillo",
+     "4 ramitas"
+    ],
+    [
+     "Guindilla",
+     "1"
+    ],
+    [
+     "Aceite de oliva",
+     "400 ml"
+    ]
+   ],
+   "steps": [
+    "Limpia las setas con un paño seco o un cepillo, sin remojarlas. Corta las grandes en trozos de 2-3 cm.",
+    "Hierve el agua, el vinagre y la sal. Cuece las setas 8-10 minutos; escurre y pierden un 40 %, quedan unos 600 g.",
+    "Extiende en rejilla y seca 1 hora, o con paño, hasta que no suelten ni gota.",
+    "Reparte en frascos con ajo, tomillo y guindilla. Cubre con 100 ml de aceite por frasco, dando golpes suaves para sacar burbujas, hasta 1 cm por encima.",
+    "Cierra y guarda en nevera a 3 °C. Deja 3 días antes de abrir para que el aroma se asiente. Consume en 5 días; hasta 14 solo si mides el pH de un frasco del lote (menos de 4,2 pasadas 24 horas)."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cocción ácida",
+    "ratio": "1 de vinagre : 1 de agua, 15 g de sal por litro",
+    "note": "con el vinagre el interior de la seta se acidifica"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "60 % del peso crudo",
+    "note": "1 kg se reduce a 600 g"
+   },
+   {
+    "use": "Aceite",
+    "ratio": "100 ml por 150 g de seta",
+    "note": "queda cubierta por completo"
+   },
+   {
+    "use": "Duración",
+    "ratio": "5 días en nevera a 3 °C; 14 días solo con pH medido por debajo de 4,2",
+    "note": "más tiempo, solo con autoclave y proceso validado, o congelación"
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas-en-escabeche",
+    "name": "En escabeche",
+    "note": "Con más vinagre y cocción larga; dura más en nevera."
+   },
+   {
+    "id": "setas",
+    "name": "Producto",
+    "note": "Elegir y limpiar setas según su tipo."
+   },
+   {
+    "id": null,
+    "name": "Setas confitadas",
+    "note": "En aceite a 80 °C, para consumo inmediato y 5 días de nevera."
+   }
+  ],
+  "keys": [
+   "Setas limpias y secas: el agua en el frasco es lo que estropea el conjunto.",
+   "Cocción ácida siempre: nunca metas setas crudas o solo hervidas en agua.",
+   "Aceite que cubra por completo; si baja, rellena.",
+   "Nevera, con fecha en el frasco, y a consumir pronto."
+  ],
+  "errors": [
+   {
+    "p": "Setas que sueltan agua en el aceite",
+    "fix": "Mal escurridas. Seca más antes de envasar."
+   },
+   {
+    "p": "Aceite turbio",
+    "fix": "Normal en frío; si además huele raro o hay burbujas, descártalo."
+   },
+   {
+    "p": "Amargor ácido",
+    "fix": "Exceso de vinagre. Si lo suavizas (1 de vinagre por 2 de agua), la acidez baja: consume en 5 días y no confíes en los 14."
+   }
+  ],
+  "history": "Las setas se conservaban tradicionalmente en vinagre, en aceite o secas en las zonas de monte. Los aceites aromáticos con setas son habituales en la cocina de mercado.",
+  "uses": [
+   "Tostas y aperitivos",
+   "Ensaladas templadas",
+   "Guarnición de carne a la brasa",
+   "Arroces secos"
+  ],
+  "keep": "En nevera a 3 °C, 5 días; 14 días solo con pH medido por debajo de 4,2. Aceite sobrante para vinagretas, en nevera y usado en 5 días. Solo con autoclave a 116-121 °C y proceso validado se guarda en despensa. Etiqueta con fecha; si hay burbujas, olor raro o el frasco hincha, se tira sin probar.",
+  "pro": "Se hace por tandas pequeñas: lo que más se vende en una semana. Etiqueta con fecha y descarta a los 5 días (14 si has medido el pH) sin dudar.",
+  "related": [
+   "setas",
+   "setas-en-escabeche",
+   "conservas-en-aceite",
+   "esterilizado-en-frasco",
+   "guarniciones-de-setas"
+  ]
+ },
+ {
+  "id": "confit-de-ajo",
+  "name": "Confit de ajo",
+  "name_en": "Garlic confit",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "ajo confitado",
+   "ajos confitados",
+   "confit de ajos",
+   "garlic confit"
+  ],
+  "summary": "Dientes de ajo cocinados despacio en aceite, dulces y blandos; solo se guardan en frío, nunca a temperatura ambiente.",
+  "what": "Son dientes de ajo pelados y cocinados sumergidos en aceite a unos 85-90 °C hasta quedar blandos, dulces y sin picor. El aceite se queda con el aroma y se usa por separado. Es muy práctico, pero ajo en aceite es un riesgo clásico de botulismo si se deja fuera de la nevera: aquí se guarda siempre en frío o congelado. Es una versión del [[confitado]] aplicada al ajo; para el ajo asado entero mira [[crema-ajo-asado]].",
+  "base": {
+   "for": "300 g de ajo (unos 400 ml de aceite)",
+   "items": [
+    [
+     "Ajos pelados",
+     "300 g"
+    ],
+    [
+     "Aceite de oliva suave",
+     "400 ml"
+    ],
+    [
+     "Tomillo",
+     "3 ramitas"
+    ],
+    [
+     "Sal",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Pela los ajos y córtales la base. Si tienen germen verde, quítalo, que amarga.",
+    "Pon ajos, sal, tomillo y aceite en un cazo pequeño o en un recipiente de horno; el aceite debe cubrir por completo.",
+    "Cuece a 85-90 °C durante 45-60 minutos. Deben verse burbujas finas sueltas, sin hervir. Están en su punto cuando un cuchillo los atraviesa sin resistencia.",
+    "Enfría en un baño de hielo. Guarda ajos y aceite en un recipiente cerrado, con todo cubierto, y llévalos a nevera a 3 °C.",
+    "Consume en 5 días, o congela porciones de 50 g de ajo con aceite en cubitera y pásalas a bolsa. Descongela en nevera y usa en 24-48 horas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Proporción",
+    "ratio": "1 de ajo : 1,3 de aceite en volumen",
+    "note": "300 g de ajo con 400 ml cubren con margen"
+   },
+   {
+    "use": "Temperatura",
+    "ratio": "85-90 °C",
+    "note": "por encima de 100 °C se frien y amargan"
+   },
+   {
+    "use": "Duración",
+    "ratio": "5 días en nevera, 3 meses congelado",
+    "note": "nunca a temperatura ambiente"
+   },
+   {
+    "use": "Equivalencia",
+    "ratio": "1 diente confitado ≈ 1 diente fresco",
+    "note": "pero sin picor ni aliento"
+   }
+  ],
+  "variants": [
+   {
+    "id": "alino-de-ajo-negro",
+    "name": "Ajo negro",
+    "note": "Maduración larga a 60-70 °C; es otro producto y se guarda mejor."
+   },
+   {
+    "id": "crema-ajo-asado",
+    "name": "Ajo asado",
+    "note": "Cabezas enteras al horno en papel; crema para pan o salsa."
+   },
+   {
+    "id": null,
+    "name": "Confit de chalota",
+    "note": "Mismo método con chalotas peladas."
+   }
+  ],
+  "keys": [
+   "Aceite que cubra, y temperatura baja: el ajo no debe dorarse.",
+   "Enfría rápido en cuanto termine: no lo dejes enfriar en la encimera.",
+   "Nevera por debajo de 4 °C, con fecha, y 5 días como máximo (ajo en aceite: ni despensa ni encimera).",
+   "El aceite también es de nevera y de 5 días."
+  ],
+  "errors": [
+   {
+    "p": "Ajos marrones y amargos",
+    "fix": "Aceite demasiado caliente. Mantén 85-90 °C y comprueba con sonda."
+   },
+   {
+    "p": "Ajos duros por dentro",
+    "fix": "Poco tiempo o piezas muy grandes. Alarga 10 minutos o parte en dos."
+   },
+   {
+    "p": "Frasco guardado en despensa",
+    "fix": "Riesgo de botulismo. Tíralo entero."
+   }
+  ],
+  "history": "Cocinar en grasa a baja temperatura es una técnica clásica de conservación de la cocina francesa, y se aplica al ajo y a la cebolla por su dulzor.",
+  "uses": [
+   "Puré para untar en pan",
+   "Aliño de vinagretas",
+   "Platos de carne a la brasa",
+   "Base de salsas y cremas"
+  ],
+  "keep": "Nevera a 3 °C, 5 días; congelado en cubitos, 3 meses. Descongelado, 24-48 horas en nevera. Sin esterilizar, nunca a temperatura ambiente. El aceite de cocción sigue la misma norma que los ajos.",
+  "pro": "Se hace en cantidades de 1-2 kg en horno a 90 °C en gastronorm cubierto, y se congela en cubitos para sacar lo del turno.",
+  "related": [
+   "confitado",
+   "crema-ajo-asado",
+   "alino-de-ajo-negro",
+   "cebolla-y-ajo",
+   "grasas-infusionadas",
+   "aceites-aromatizados"
+  ]
+ },
+ {
+  "id": "ajo-y-cebolla-deshidratados",
+  "name": "Ajo y cebolla deshidratados",
+  "name_en": "Dehydrated garlic and onion",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "ajo en polvo",
+   "cebolla en polvo",
+   "ajo deshidratado",
+   "cebolla deshidratada",
+   "ajo y cebolla secos"
+  ],
+  "summary": "Láminas finas de ajo y cebolla secadas a 55-60 °C hasta quedar quebradizas, y molidas a polvo.",
+  "what": "Son láminas finas secadas lentamente hasta quitarles casi toda el agua. Se usan enteras, como crujiente, o molidas a polvo para rubs, panes y salsas. El secado concentra el dulzor y quita el picor, y el polvo se dosifica sin agua extra. Aquí interesa que el secado sea completo: lo que queda húmedo se enmohece. Mira [[deshidratados-y-crujientes]] para la técnica general.",
+  "base": {
+   "for": "1 kg de cebolla y 300 g de ajo (unos 220 g de producto seco)",
+   "items": [
+    [
+     "Cebolla pelada",
+     "1 kg"
+    ],
+    [
+     "Ajo pelado",
+     "300 g"
+    ]
+   ],
+   "steps": [
+    "Corta la cebolla en láminas de 2-3 mm con mandolina. Corta el ajo en láminas de 2 mm. Cada género va en su bandeja, para no mezclar aromas.",
+    "Extiende en una sola capa, sin solapar, en rejillas o bandejas con silpat perforado.",
+    "Seca en horno ventilado o deshidratador a 55-60 °C: unas 10-14 horas la cebolla, 6-8 horas el ajo. La puerta entreabierta ayuda a evacuar el vapor.",
+    "Están listos cuando se parten con chasquido, sin doblarse. Deja enfriar 30 minutos antes de guardar.",
+    "Para polvo, tritura en el robot o molinillo en tandas cortas y pasa por colador. Guarda en frasco hermético, lejos de luz y calor."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento cebolla",
+    "ratio": "10-12 % del peso fresco",
+    "note": "1 kg da 100-120 g"
+   },
+   {
+    "use": "Rendimiento ajo",
+    "ratio": "35-40 % del peso fresco",
+    "note": "300 g dan unos 110 g"
+   },
+   {
+    "use": "Equivalencia cebolla",
+    "ratio": "1 g de polvo ≈ 8-10 g de cebolla fresca",
+    "note": "aproximado: varía con el secado; empieza por menos y prueba"
+   },
+   {
+    "use": "Equivalencia ajo",
+    "ratio": "1 g de polvo ≈ 6-8 g de ajo fresco (un diente pequeño)",
+    "note": "aproximado; el ajo seco es fuerte, dosifica a menos y prueba"
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Crujiente de cebolla",
+    "note": "Láminas de 1 mm freídas a 150 °C, dos minutos; es otro producto."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Sal aromática",
+    "note": "Mezcla el polvo con sal gorda y hierbas."
+   },
+   {
+    "id": null,
+    "name": "Hojuelas",
+    "note": "Sin moler: para rehidratar en caldo."
+   }
+  ],
+  "keys": [
+   "Láminas del mismo grosor: las gruesas se queman por fuera y quedan húmedas por dentro.",
+   "Temperatura por debajo de 60 °C: más y se tuesta y amarga.",
+   "Secado completo: si no chasquea, sigue.",
+   "Guardar en frasco con cierre hermético y, si puedes, con sobre antihumedad."
+  ],
+  "errors": [
+   {
+    "p": "Polvo apelmazado",
+    "fix": "Humedad residual. Seca más y no cierres el frasco caliente."
+   },
+   {
+    "p": "Sabor amargo o tostado",
+    "fix": "Temperatura alta o secado excesivo. Baja a 55 °C."
+   },
+   {
+    "p": "Moho en el bote",
+    "fix": "No debe consumirse. Seca mejor la próxima vez."
+   }
+  ],
+  "history": "Secar alimentos al sol o con calor suave es de los métodos de conservación más antiguos. El ajo y la cebolla secos y en polvo son hoy básicos de cualquier despensa.",
+  "uses": [
+   "Rubs para carnes a la brasa",
+   "Pan, focaccia y masa",
+   "Caldos y salsas",
+   "Crujiente para decorar"
+  ],
+  "keep": "En frasco hermético y bien seco, lejos de la luz, 6-12 meses. Si se apelmaza, ya ha cogido humedad: sécalo otra vez o tíralo. Con moho, a la basura.",
+  "pro": "Aprovecha los recortes de producción de cebolla y ajo para secar; no sirven los brotados ni los mohosos. Hornos nocturnos a 55 °C.",
+  "related": [
+   "deshidratados-y-crujientes",
+   "cebolla-y-ajo",
+   "sales-aromaticas",
+   "sal-y-osmosis",
+   "sal-de-verduras"
+  ]
+ },
+ {
+  "id": "frutas-deshidratadas",
+  "name": "Frutas deshidratadas",
+  "name_en": "Dried fruit (dehydrated)",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "fruta seca casera",
+   "fruta deshidratada",
+   "chips de fruta",
+   "fruta desecada",
+   "dried fruit"
+  ],
+  "summary": "Fruta en láminas finas secada a 55-65 °C, flexible o crujiente según el uso, para decorar, infusionar o cocinar.",
+  "what": "Es fruta cortada fina y secada con calor suave y aire hasta perder entre el 80 y el 90 % de su agua. Se concentran el azúcar y el aroma. Sirve para decorar, para infusionar, para cocinar en guisos y salsas y para hacer polvos. El secado controla dos cosas: grosor y temperatura. Un corte irregular o un horno fuerte dan fruta tostada fuera y húmeda dentro. Se relaciona con [[deshidratados-y-crujientes]] y con [[frutas-escarchadas]].",
+  "base": {
+   "for": "1 kg de manzana (unos 140 g de fruta seca)",
+   "items": [
+    [
+     "Manzana",
+     "1 kg"
+    ],
+    [
+     "Agua",
+     "500 ml"
+    ],
+    [
+     "Zumo de limón",
+     "50 ml"
+    ]
+   ],
+   "steps": [
+    "Lava la fruta. Pela solo si la piel es dura. Quita el corazón y corta en rodajas de 3 mm con mandolina.",
+    "Sumerge 2 minutos en el agua con el limón para que no oxide y escurre sobre paño.",
+    "Extiende en rejillas, sin solapar, y seca en horno ventilado o deshidratador a 60 °C durante 6-10 horas, girando las bandejas a mitad.",
+    "Para fruta flexible, saca cuando no suelte jugo al presionar pero siga blanda. Para crujiente, sigue hasta que se parta con chasquido.",
+    "Deja enfriar 30 minutos sobre rejilla y guarda en frasco hermético; revisa al día siguiente que no haya humedad."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grosor",
+    "ratio": "3 mm flexible, 2 mm crujiente",
+    "note": "frutas con más azúcar (plátano, mango) a 4 mm"
+   },
+   {
+    "use": "Temperatura",
+    "ratio": "55-65 °C",
+    "note": "por encima se carameliza y se endurece por fuera"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "12-15 % del peso fresco",
+    "note": "1 kg de manzana da 120-150 g"
+   },
+   {
+    "use": "Antioxidante",
+    "ratio": "100 ml de agua con 10 ml de limón",
+    "note": "en proporción 1 de limón a 10 de agua"
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Chips de fruta",
+    "note": "Láminas de 1,5 mm con velo de almíbar, 100 °C en horno unos 60-90 minutos."
+   },
+   {
+    "id": "frutos-rojos-y-fruta-de-hueso",
+    "name": "Frutos rojos",
+    "note": "Fresa a 3 mm; frambuesa entera, se rompe fácil."
+   },
+   {
+    "id": "citricos-confitados",
+    "name": "Cítricos",
+    "note": "Cáscara de naranja, en láminas de 2 mm."
+   }
+  ],
+  "keys": [
+   "Grosor homogéneo con mandolina: mandolina o cuchillo muy afilado.",
+   "Fruta madura pero firme: la muy blanda se pega a la bandeja.",
+   "Nada de solapar y circulación de aire: la humedad necesita salir.",
+   "El frasco se revisa: la fruta flexible que suda al día siguiente debe volver al horno."
+  ],
+  "errors": [
+   {
+    "p": "Fruta pegajosa tras guardar",
+    "fix": "Humedad residual. Vuelve a 60 °C una hora."
+   },
+   {
+    "p": "Colores oscuros",
+    "fix": "Oxidación o horno fuerte. Antioxidante y 60 °C."
+   },
+   {
+    "p": "Centro húmedo y borde duro",
+    "fix": "Corte grueso y calor alto. Más fino y más suave."
+   }
+  ],
+  "history": "Secar fruta al sol y a la sombra es de las conservaciones más viejas del Mediterráneo: higos, pasas, orejones. El deshidratador eléctrico permite hacerlo en cualquier estación.",
+  "uses": [
+   "Decoración de postres y cócteles",
+   "Infusiones y agua aromatizada",
+   "Polvos de fruta",
+   "Salsas agridulces y chutneys"
+  ],
+  "keep": "Flexible: frasco hermético, hasta 3 meses, y mejor en sitio fresco. Crujiente: frasco con sobre antihumedad, 2-3 meses; con humedad pierde el crujiente. Bien secas y cerradas; con moho, se tira todo el frasco.",
+  "pro": "Se seca de noche, aprovechando el horno apagado a 60 °C. Con la fruta crujiente, haz polvo para rebozar y espolvorear.",
+  "related": [
+   "deshidratados-y-crujientes",
+   "frutas-escarchadas",
+   "citricos-confitados",
+   "frutos-rojos-y-fruta-de-hueso",
+   "datiles-y-frutas-secas"
+  ]
+ },
+ {
+  "id": "sofrito-en-conserva",
+  "name": "Sofrito en conserva",
+  "name_en": "Preserved sofrito",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "sofrito casero conservado",
+   "sofrito congelado",
+   "sofrito para arroces",
+   "sofregit",
+   "base de sofrito"
+  ],
+  "summary": "Sofrito de cebolla, pimiento y tomate cocinado a fondo y porcionado para congelar o guardar en frasco.",
+  "what": "Es el [[sofrito]] hecho en tanda para congelar o guardar en nevera. Se cuece más que el de servicio, para que concentre y no suelte agua al descongelar. En congelado y en bolsa de vacío es muy fiable. En frasco para despensa no es una ruta segura: lleva aceite, cebolla, pimiento y ajo, que son poco ácidos, y solo valdría con autoclave y un proceso validado. Por eso aquí es congelado o nevera. Es la base de arroces, guisos y salsas, y ahorra una hora de fuego.",
+  "base": {
+   "for": "1,5 kg de sofrito (15 porciones de 100 g)",
+   "items": [
+    [
+     "Cebolla en brunoise",
+     "1 kg"
+    ],
+    [
+     "Pimiento verde en brunoise",
+     "300 g"
+    ],
+    [
+     "Ajo picado",
+     "60 g"
+    ],
+    [
+     "Tomate triturado",
+     "800 g"
+    ],
+    [
+     "Aceite de oliva",
+     "200 ml"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Laurel",
+     "2 hojas"
+    ]
+   ],
+   "steps": [
+    "Sofríe la cebolla y el pimiento con el aceite y la mitad de la sal a fuego medio-bajo 25-30 minutos, hasta que estén blandos y dorados.",
+    "Añade el ajo y 2 minutos más. Echa el tomate y el laurel.",
+    "Cuece 30-40 minutos a fuego suave, removiendo, hasta que el aceite aflore y el sofrito pierda toda el agua. Salen unos 1,5 kg. Retifica de sal.",
+    "Enfría rápido en gastronorm bajo, en abatidor, hasta 3 °C en 90 minutos.",
+    "Porciona en bolsas de vacío de 100-150 g y congela, o guarda en nevera hasta 5 días."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Tomate : cebolla",
+    "ratio": "0,8 : 1 en peso",
+    "note": "más tomate, más ácido; más cebolla, más dulce"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "unos 62 % del peso de partida",
+    "note": "2,16 kg de verdura y tomate más 200 ml de aceite (unos 2,4 kg) dan 1,5 kg"
+   },
+   {
+    "use": "Aceite",
+    "ratio": "8-9 % del peso de la verdura, unos 20 ml por 250 g",
+    "note": "sirve para sellar y para el sabor"
+   },
+   {
+    "use": "Para arroz",
+    "ratio": "120 g por cada 330 g de arroz",
+    "note": "y un litro de caldo; ajusta a la receta"
+   }
+  ],
+  "variants": [
+   {
+    "id": "sofrito",
+    "name": "Sofrito de servicio",
+    "note": "El que se hace al momento para un plato concreto."
+   },
+   {
+    "id": null,
+    "name": "Sofrito de tomate y cebolla",
+    "note": "Sin pimiento, para guisos y carnes."
+   },
+   {
+    "id": "picada",
+    "name": "Con picada",
+    "note": "Se añade al final del plato, no al sofrito."
+   }
+  ],
+  "keys": [
+   "Cocción larga y sin prisa: el agua que queda es la que lo estropea al congelar.",
+   "Abate, no dejes enfriar al aire.",
+   "Bolsas planas para descongelar rápido.",
+   "Porciones pequeñas: se saca solo lo necesario."
+  ],
+  "errors": [
+   {
+    "p": "Sofrito aguado al descongelar",
+    "fix": "Faltó reducción. Cuece hasta que el aceite aflore."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Ajo quemado o tomate verde. Añade el ajo tarde y baja el fuego."
+   },
+   {
+    "p": "Frasco que se hincha",
+    "fix": "No se guarda en frasco de despensa. Tíralo sin probar y pasa a congelado."
+   }
+  ],
+  "history": "El sofrito es la base de la cocina catalana y de otras mediterráneas y se prepara de forma casera en grandes cantidades desde hace mucho.",
+  "uses": [
+   "Arroces y fideuás",
+   "Guisos de carne y pescado",
+   "Salsas de tomate",
+   "Legumbres"
+  ],
+  "keep": "Congelado en vacío, 6 meses. Nevera, 5 días. No se guarda en frasco a temperatura ambiente salvo autoclave con proceso validado. Etiqueta con fecha.",
+  "pro": "Una olla de 10 kg a la semana cubre el servicio de arroces. Etiqueta lote y fecha. Descongela en nevera 12 horas.",
+  "related": [
+   "sofrito",
+   "salsa-de-tomate",
+   "tomate-triturado-casero",
+   "pisto-y-sanfaina",
+   "esterilizado-en-frasco",
+   "congelacion-y-cristales-de-hielo"
+  ]
+ },
+ {
+  "id": "caldo-en-polvo-casero",
+  "name": "Caldo en polvo casero",
+  "name_en": "Homemade bouillon powder",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "caldo concentrado casero",
+   "caldo deshidratado",
+   "caldo de verduras en polvo",
+   "bouillon casero",
+   "sazonador de verduras"
+  ],
+  "summary": "Verduras secas molidas con sal, para hacer un caldo rápido sin glutamato añadido.",
+  "what": "Es una mezcla de verduras deshidratadas, sal y hierbas, molida en polvo fino. Se disuelve en agua caliente y da un caldo ligero, limpio, sin nada artificial. También sazona. No sustituye a un buen caldo, pero resuelve el apuro de última hora y las salsas rápidas. La clave es secar bien las verduras antes de moler, o se apelmaza. Se diferencia de la [[sal-de-verduras]]: aquí manda la verdura (en torno al 55 %) y el polvo se disuelve en agua; allí manda la sal.",
+  "base": {
+   "for": "unos 180 g de polvo",
+   "items": [
+    [
+     "Zanahoria",
+     "300 g"
+    ],
+    [
+     "Cebolla",
+     "300 g"
+    ],
+    [
+     "Puerro",
+     "200 g"
+    ],
+    [
+     "Apio",
+     "100 g"
+    ],
+    [
+     "Tomate",
+     "100 g"
+    ],
+    [
+     "Sal fina",
+     "80 g"
+    ],
+    [
+     "Perejil seco",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Corta las verduras en láminas de 2-3 mm o en dados finos de 5 mm. El tomate sin semillas.",
+    "Seca en horno ventilado o deshidratador a 55-60 °C de 8 a 12 horas, hasta que chasqueen. Salen unos 90 g de verdura seca.",
+    "Deja enfriar del todo. Tritura con el perejil en tandas, hasta polvo fino, y mezcla con la sal.",
+    "Pasa por colador; lo que quede, vuelve al molinillo.",
+    "Guarda en frasco hermético, con sobre antihumedad si lo tienes."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Proporción",
+    "ratio": "45 % de sal sobre el polvo final",
+    "note": "80 g de sal en 180 g"
+   },
+   {
+    "use": "Dosis",
+    "ratio": "8-10 g por litro de agua",
+    "note": "unos 4 g de sal por litro; ajusta con sal"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "9 % del peso fresco de verdura",
+    "note": "1 kg de verdura da 90 g seco"
+   },
+   {
+    "use": "Sustituir caldo",
+    "ratio": "1 cucharadita rasa (5 g) por 500 ml",
+    "note": "para sazonar guisos y arroces"
+   }
+  ],
+  "variants": [
+   {
+    "id": "caldo-de-verduras",
+    "name": "Caldo de verduras",
+    "note": "Versión líquida y fresca; mejor sabor, vida corta."
+   },
+   {
+    "id": "sal-de-verduras",
+    "name": "Sal de verduras",
+    "note": "Más sal y menos verdura; sazona."
+   },
+   {
+    "id": null,
+    "name": "Con setas secas",
+    "note": "Añade 20 g de seta seca molida, más umami."
+   }
+  ],
+  "keys": [
+   "Secado completo, chasquido en cada pieza.",
+   "Molino seco y limpio: cualquier gota apelmaza.",
+   "Sal después de moler, para controlar la dosis.",
+   "Prueba: ajusta la mezcla a tu caldo de referencia."
+  ],
+  "errors": [
+   {
+    "p": "Polvo apelmazado",
+    "fix": "Verduras húmedas o frasco abierto. Seca otra vez y guarda con antihumedad."
+   },
+   {
+    "p": "Salado en exceso",
+    "fix": "Dosis alta. Reduce a 6 g por litro y sala al final."
+   },
+   {
+    "p": "Caldo turbio",
+    "fix": "Es polvo; cuela si hace falta."
+   }
+  ],
+  "history": "Los concentrados de caldo industriales existen desde hace más de un siglo. La versión casera usa solo verdura seca y sal.",
+  "uses": [
+   "Caldos rápidos",
+   "Sazonar arroces y guisos",
+   "Rubs ligeros",
+   "Base de sopas de pasta"
+  ],
+  "keep": "En frasco hermético y seco, 6 meses. Si se apelmaza, cambia de color o huele a humedad, tíralo.",
+  "pro": "Se hace con los recortes de verdura de producción, secados en horno nocturno a 55 °C. Útil en carta de menú del día.",
+  "related": [
+   "caldo-de-verduras",
+   "sal-de-verduras",
+   "deshidratados-y-crujientes",
+   "ajo-y-cebolla-deshidratados",
+   "sales-aromaticas"
+  ]
+ },
+ {
+  "id": "sal-de-verduras",
+  "name": "Sal de verduras",
+  "name_en": "Vegetable salt",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "sal vegetal",
+   "sal de hierbas y verduras",
+   "sal aromática de verduras",
+   "vegetable salt"
+  ],
+  "summary": "Verduras picadas finas maceradas en sal, secadas y molidas, para sazonar con aroma.",
+  "what": "Es sal gruesa mezclada con verduras frescas y hierbas, secada y molida. La sal extrae el agua de las verduras, aromatiza y conserva. Sirve para sazonar a mano carnes, pescados y verduras a la brasa con un sabor más redondo que la sal sola. Se diferencia del [[caldo-en-polvo-casero]]: aquí manda la sal y no se disuelve en caldo: para eso está el polvo de verdura. Ver [[sal-y-osmosis]].",
+  "base": {
+   "for": "unos 190 g de sal de verduras",
+   "items": [
+    [
+     "Apio",
+     "150 g"
+    ],
+    [
+     "Puerro",
+     "100 g"
+    ],
+    [
+     "Zanahoria",
+     "100 g"
+    ],
+    [
+     "Cebolla",
+     "100 g"
+    ],
+    [
+     "Perejil",
+     "50 g"
+    ],
+    [
+     "Sal gorda",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Pica las verduras muy finas, en trozos de 2 mm; el robot en pulsos cortos vale.",
+    "Mezcla con la sal y deja macerar 12 horas en nevera, tapado. No escurras: el líquido lleva sal y se seca con el resto.",
+    "Extiende en una capa fina sobre silpat y seca a 60 °C de 8 a 12 horas, removiendo cada hora, hasta que quede seco y sin grumos.",
+    "Deja enfriar. Tritura en molinillo a gusto, fina o con textura.",
+    "Guarda en frasco hermético y seco."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal sobre verdura",
+    "ratio": "30 % del peso fresco",
+    "note": "150 g de sal por 500 g de verdura"
+   },
+   {
+    "use": "Contenido en sal",
+    "ratio": "unos 79 % de sal en el producto final",
+    "note": "150 g en 190 g"
+   },
+   {
+    "use": "Para sazonar",
+    "ratio": "1,25 g por cada gramo de sal fina",
+    "note": "porque no es sal pura"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "29 % del peso inicial total",
+    "note": "650 g de partida dan 190 g"
+   }
+  ],
+  "variants": [
+   {
+    "id": "sales-aromaticas",
+    "name": "Sales aromáticas",
+    "note": "Con cítricos, hierbas o pimentón."
+   },
+   {
+    "id": null,
+    "name": "Sal de setas",
+    "note": "Con seta seca, para carnes."
+   },
+   {
+    "id": "caldo-en-polvo-casero",
+    "name": "Caldo en polvo",
+    "note": "Para disolver."
+   }
+  ],
+  "keys": [
+   "Verdura picada fina y sal suficiente: es lo que conserva.",
+   "Seca hasta que se rompa con el dedo.",
+   "Molienda fina para sazonar; gruesa para acabar.",
+   "No mezcles con sal fina hasta el final."
+  ],
+  "errors": [
+   {
+    "p": "Sal húmeda y apelmazada",
+    "fix": "Secado corto. Vuelve al horno 1 hora y remueve."
+   },
+   {
+    "p": "Sabor a quemado",
+    "fix": "Horno alto. 60 °C máximo."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Cuenta su sal: descuéntala de la receta y empieza por 1,25 g por cada gramo de sal fina que sustituye; no añadas más sal."
+   }
+  ],
+  "history": "La sal es conservante desde siempre; mezclarla con hierbas y verduras es práctica casera extendida.",
+  "uses": [
+   "Rub para carnes a la brasa",
+   "Sazonar verduras y pescados",
+   "Borde de vasos",
+   "Pan y masas saladas"
+  ],
+  "keep": "Frasco hermético y seco, 6 meses. Si se apelmaza, tritura y seca otra vez; con moho, se tira.",
+  "pro": "Útil como sal de acabado de la casa. Se hace con recortes y se guarda en bote de especiero.",
+  "related": [
+   "sales-aromaticas",
+   "sal-y-osmosis",
+   "caldo-en-polvo-casero",
+   "sal-y-flor-de-sal",
+   "deshidratados-y-crujientes"
+  ]
+ },
+ {
+  "id": "jalea-de-pimientos",
+  "name": "Jalea de pimientos",
+  "name_en": "Pepper jelly",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "jalea de pimiento",
+   "gelatina de pimiento",
+   "mermelada de pimiento",
+   "pepper jelly"
+  ],
+  "summary": "Jalea de pimiento rojo con azúcar, vinagre y pectina, dulce y ácida, para quesos y carnes.",
+  "what": "Es una jalea de pimiento rojo, azúcar y vinagre, ligada con pectina hasta quedar transparente y de textura firme. Tiene un punto picante si lleva guindilla. Se usa con quesos, patés, carnes a la brasa y bocadillos. El vinagre y el azúcar la hacen estable, por lo que se puede esterilizar en baño a 100 °C. Se emparenta con las [[confituras-y-mermeladas]] y las [[chutneys-y-compotas-saladas]].",
+  "base": {
+   "for": "unos 900 g (4 frascos de 250 ml)",
+   "items": [
+    [
+     "Pimiento rojo limpio, sin semillas",
+     "600 g"
+    ],
+    [
+     "Guindilla fresca",
+     "5 g"
+    ],
+    [
+     "Azúcar",
+     "450 g"
+    ],
+    [
+     "Pectina amarilla",
+     "8 g"
+    ],
+    [
+     "Azúcar para la pectina",
+     "50 g"
+    ],
+    [
+     "Vinagre de manzana",
+     "150 ml"
+    ],
+    [
+     "Zumo de limón",
+     "50 ml"
+    ]
+   ],
+   "steps": [
+    "Tritura finamente el pimiento y la guindilla con el vinagre y el limón.",
+    "Lleva a un cazo ancho y hierve 10 minutos a fuego medio.",
+    "Mezcla la pectina con los 50 g de azúcar. Añádela en lluvia con el hervor, removiendo, y cuece 1 minuto.",
+    "Echa el resto del azúcar, vuelve a hervir y cuece hasta 105 °C, unos 8-10 minutos. Quita la espuma.",
+    "Reparte en frascos calientes con 1 cm de cámara, cierra y esteriliza 15 minutos a 100 °C. Enfría sin mover y deja reposar 24 horas para que cuaje."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Azúcar",
+    "ratio": "0,8 de azúcar por 1 de pimiento",
+    "note": "500 g de azúcar por 600 g de pimiento"
+   },
+   {
+    "use": "Pectina",
+    "ratio": "0,9 % del peso final",
+    "note": "8 g en unos 900 g"
+   },
+   {
+    "use": "Punto",
+    "ratio": "105 °C o 65 °Brix",
+    "note": "a esa temperatura la jalea cuaja al enfriar"
+   },
+   {
+    "use": "Con queso",
+    "ratio": "20-30 g por ración",
+    "note": "al lado, no encima"
+   }
+  ],
+  "variants": [
+   {
+    "id": "mermelada-de-tomate-y-pimiento",
+    "name": "Mermelada de tomate y pimiento",
+    "note": "Pasta untuosa y opaca, sin pectina añadida y con tomate."
+   },
+   {
+    "id": null,
+    "name": "Jalea de pimiento verde",
+    "note": "Con pimiento verde y un poco de lima."
+   },
+   {
+    "id": "chutneys-y-compotas-saladas",
+    "name": "Chutney de pimiento",
+    "note": "Con cebolla y especias, más espeso."
+   }
+  ],
+  "keys": [
+   "Pimiento triturado fino: la jalea se ve limpia.",
+   "Pectina dispersa en azúcar antes de añadir, para evitar grumos.",
+   "Punto de 105 °C, comprobado con termómetro.",
+   "Reposo de 24 horas antes de abrir; cuaja al enfriar. Mide el pH si cambias dosis: debe quedar por debajo de 4,0."
+  ],
+  "errors": [
+   {
+    "p": "No cuaja",
+    "fix": "Poca pectina o punto bajo. Vuelve a hervir con 2 g de pectina por 450 g."
+   },
+   {
+    "p": "Se pone dura y gomosa",
+    "fix": "Hervida de más. Para otra vez, para en 105 °C."
+   },
+   {
+    "p": "Cristaliza",
+    "fix": "Azúcar en exceso o salpicaduras. Limpia las paredes del cazo."
+   }
+  ],
+  "history": "Las jaleas de fruta con pectina son clásicas en la cocina de conserva; la de pimiento es una variante salada y dulce muy usada como acompañamiento.",
+  "uses": [
+   "Quesos curados y de cabra",
+   "Carnes a la brasa",
+   "Foie y patés",
+   "Bocadillos y tostas"
+  ],
+  "keep": "Esterilizada, 12 meses en despensa fresca. Abierta, en nevera 4 semanas. Etiqueta cada frasco con fecha. Tapa abombada, líquido turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Se prepara en tandas de 3-4 kg en cazo ancho. Se sirve atemperada, en quenelle o en cucharada junto al queso.",
+  "related": [
+   "confituras-y-mermeladas",
+   "pectina-y-textura-vegetal",
+   "chutneys-y-compotas-saladas",
+   "pimientos",
+   "esterilizado-en-frasco",
+   "salsa-de-queso-de-cabra-y-miel"
+  ]
+ },
+ {
+  "id": "ghee-y-mantequilla-clarificada",
+  "name": "Ghee y mantequilla clarificada",
+  "name_en": "Ghee and clarified butter",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "ghee",
+   "mantequilla clarificada",
+   "manteca clarificada",
+   "mantequilla derretida y filtrada",
+   "clarified butter"
+  ],
+  "summary": "Mantequilla sin agua ni suero, sin tostar (clarificada) o tostada (ghee); aguanta más calor y se conserva mejor.",
+  "what": "Es mantequilla a la que se le quita el agua y los sólidos de la leche. La clarificada se hace a baja temperatura, sin color, y es limpia y neutra. El ghee se deja cocer hasta que los sólidos se doran y le dan un olor a avellana. Las dos son más estables al calor que la mantequilla normal. Para el uso en sartén mira [[mantequilla-clarificada-y-grasas-de-sarten]]; aquí se explica como conserva para tener grasa lista en el pase. Comparte base con [[mantequilla-noisette]].",
+  "base": {
+   "for": "1 kg de mantequilla (unos 780 g de grasa)",
+   "items": [
+    [
+     "Mantequilla sin sal, 82 % de materia grasa",
+     "1 kg"
+    ]
+   ],
+   "steps": [
+    "Funde la mantequilla en cazo de fondo grueso a fuego bajo. No remuevas.",
+    "Para la clarificada: mantén a 80-90 °C 30 minutos. Se separa en espuma arriba, grasa transparente en medio y suero blanco abajo. Retira la espuma, vierte la grasa sin remover el fondo.",
+    "Para ghee: sigue a 110-120 °C. Primero hierve con espuma densa; cuando la espuma baje y los sólidos del fondo se doren (30-45 minutos para 1 kg), apaga. Debe oler a avellana.",
+    "Deja reposar 5 minutos y cuela por estameña o paño limpio y seco en un frasco caliente y seco.",
+    "Deja enfriar destapado hasta que solidifique y cierra. Sin agua residual."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "76-80 % del peso de la mantequilla",
+    "note": "1 kg de mantequilla da 760-800 g"
+   },
+   {
+    "use": "Temperatura de humo",
+    "ratio": "unos 190-220 °C la clarificada y el ghee",
+    "note": "muy superior a la mantequilla (150 °C)"
+   },
+   {
+    "use": "Para saltear",
+    "ratio": "un 30 % menos de cantidad que de mantequilla",
+    "note": "la grasa es pura"
+   },
+   {
+    "use": "Para brasa",
+    "ratio": "pincelado con brocha sobre la carne al sacar",
+    "note": "añade sabor sin quemar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "mantequilla-noisette",
+    "name": "Noisette",
+    "note": "Mantequilla tostada con sólidos, para salsas y acabados."
+   },
+   {
+    "id": null,
+    "name": "Ghee con especias",
+    "note": "Con comino, cardamomo o laurel en la fase de dorado."
+   },
+   {
+    "id": "mantequillas-compuestas",
+    "name": "Mantequillas compuestas",
+    "note": "No se hacen con clarificada, que no liga con otros ingredientes."
+   }
+  ],
+  "keys": [
+   "Fuego bajo y sin remover: la separación depende del reposo.",
+   "Para ghee, para cuando los sólidos tomen color y el olor sea a avellana; más es amargo.",
+   "Cuela caliente, pero con paño seco.",
+   "Frasco seco y limpio: el agua acorta la vida."
+  ],
+  "errors": [
+   {
+    "p": "Ghee amargo",
+    "fix": "Sólidos quemados. Baja el fuego y para antes."
+   },
+   {
+    "p": "Grasa turbia",
+    "fix": "Suero mezclado. Deja reposar y vuelve a colar."
+   },
+   {
+    "p": "Moho en el frasco",
+    "fix": "Agua residual. Tira el frasco entero y usa recipiente seco."
+   }
+  ],
+  "history": "El ghee es la grasa clarificada de la cocina de la India y de otras cocinas del sur de Asia, usada desde hace siglos para cocinar y conservar en climas cálidos. La mantequilla clarificada se usa en la cocina francesa clásica.",
+  "uses": [
+   "Saltear y dorar piezas",
+   "Pincelar carnes a la brasa",
+   "Pan y masas",
+   "Arroces y legumbres con especias"
+  ],
+  "keep": "Frasco hermético y seco: la clarificada, en nevera hasta 3 meses; el ghee, en nevera 6 meses o en sitio fresco y oscuro 2-3 meses. Congela en bandejas. Si huele a rancio o hay moho, se tira.",
+  "pro": "Hazla en tandas de 5 kg en gastronorm al horno a 90 °C. Pincelada sobre el pescado a la brasa, evita que se pegue.",
+  "related": [
+   "mantequilla-clarificada-y-grasas-de-sarten",
+   "mantequilla-noisette",
+   "mantequillas-compuestas",
+   "leche-nata-y-mantequilla",
+   "mantequilla-casera"
+  ]
+ },
+ {
+  "id": "manteca-colorada",
+  "name": "Manteca colorada",
+  "name_en": "Manteca colorada (paprika-seasoned lard)",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "manteca de cerdo con pimentón",
+   "manteca colorá",
+   "manteca roja",
+   "adobo de manteca"
+  ],
+  "summary": "Manteca de cerdo con pimentón, ajo y especias; se unta en pan o se usa como grasa de cocina.",
+  "what": "Es manteca de cerdo ablandada y mezclada con pimentón, ajo y orégano, y a veces comino. Se pone en pan caliente, en torreznos y en platos de carne. El pimentón se infunde en la grasa tibia, nunca caliente, porque con calor se amarga. Para otras grasas animales mira [[mantecas-y-grasas-animales]]; para el pimentón [[pimenton-y-noras]]. Lleva ajo crudo en grasa: es un producto de nevera y de vida corta.",
+  "base": {
+   "for": "unos 560 g",
+   "items": [
+    [
+     "Manteca de cerdo",
+     "500 g"
+    ],
+    [
+     "Pimentón dulce",
+     "40 g"
+    ],
+    [
+     "Pimentón picante",
+     "5 g"
+    ],
+    [
+     "Ajo machacado",
+     "15 g"
+    ],
+    [
+     "Orégano seco",
+     "3 g"
+    ],
+    [
+     "Comino molido",
+     "2 g"
+    ],
+    [
+     "Sal fina",
+     "5 g"
+    ]
+   ],
+   "steps": [
+    "Funde la manteca a 60-70 °C, sin que humee. Retira del fuego.",
+    "Añade el ajo machacado y deja 5 minutos para que se suavice con el calor residual.",
+    "Incorpora el pimentón, el orégano, el comino y la sal, y remueve. La grasa debe estar a unos 60 °C; no debe freír el pimentón.",
+    "Mezcla 2 minutos con varillas y deja reposar 30 minutos en tibio para que infunda.",
+    "Vierte en un tarro o en molde, enfría y guarda en nevera. Consume en 5 días o congela en porciones."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pimentón",
+    "ratio": "9 % del peso de la manteca",
+    "note": "45 g en 500 g"
+   },
+   {
+    "use": "Sal",
+    "ratio": "1 % de la manteca",
+    "note": "5 g en 500 g"
+   },
+   {
+    "use": "Ajo",
+    "ratio": "3 % de la manteca",
+    "note": "15 g en 500 g"
+   },
+   {
+    "use": "Temperatura de infusión",
+    "ratio": "60-70 °C",
+    "note": "más y el pimentón amarga"
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Manteca blanca",
+    "note": "La manteca sin pimentón."
+   },
+   {
+    "id": "pimenton-y-noras",
+    "name": "Con pimentón ahumado",
+    "note": "Más aroma a brasa."
+   },
+   {
+    "id": null,
+    "name": "Con ñora",
+    "note": "Pulpa de ñora rehidratada en lugar de parte del pimentón."
+   }
+  ],
+  "keys": [
+   "Pimentón con grasa tibia, no caliente: a 120 °C se quema en segundos.",
+   "Calidad de manteca: buena, blanca y sin olor a rancio.",
+   "Reposo de una noche antes de usar para redondear sabor.",
+   "Ajo bien machacado, mejor que picado."
+  ],
+  "errors": [
+   {
+    "p": "Amargor y color pardo",
+    "fix": "Pimentón quemado. Baja la temperatura y repite."
+   },
+   {
+    "p": "Grasa que se separa",
+    "fix": "Enfriada demasiado rápido. Remueve al enfriar."
+   },
+   {
+    "p": "Olor a rancio",
+    "fix": "Manteca vieja o calor excesivo. No la uses."
+   }
+  ],
+  "history": "La manteca de cerdo con pimentón es tradicional en distintas zonas de España y se untaba en pan como alimento de campo.",
+  "uses": [
+   "Pan tostado o bocadillos",
+   "Torreznos",
+   "Sofreír carnes",
+   "Base de arroces y guisos rústicos"
+  ],
+  "keep": "Nevera, 5 días en tarro tapado (lleva ajo crudo en grasa); congelada en porciones, 3 meses. Atempera 30 minutos antes de usar para untarla.",
+  "pro": "Se hace en bloques de 500 g y se congela en porciones de 25 g. En el pase sirve para pincelar el pan que sale de la brasa.",
+  "related": [
+   "mantecas-y-grasas-animales",
+   "pimenton-y-noras",
+   "cebolla-y-ajo",
+   "mantequilla-clarificada-y-grasas-de-sarten",
+   "grasas-infusionadas"
+  ]
+ },
+ {
+  "id": "mermelada-de-tomate-y-pimiento",
+  "name": "Mermelada de tomate y pimiento",
+  "name_en": "Tomato and pepper jam",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "mermelada de tomate",
+   "mermelada de pimiento y tomate",
+   "confitura de tomate y pimiento",
+   "tomato jam"
+  ],
+  "summary": "Tomate y pimiento rojo cocidos despacio con azúcar y vinagre hasta quedar melosos; salada y dulce a la vez.",
+  "what": "Es una mermelada salada y dulce con tomate y pimiento asado. Se cuece despacio hasta que concentre y brille. El azúcar y la acidez la conservan y el vinagre de jerez le da profundidad. Acompaña quesos, carnes, pescados a la brasa y bocadillos. A diferencia de la [[jalea-de-pimientos]] es una pasta untuosa, no transparente. Ver [[confituras-y-mermeladas]].",
+  "base": {
+   "for": "unos 830 g (3 frascos de 250 ml)",
+   "items": [
+    [
+     "Tomate pelado y sin semillas",
+     "1 kg"
+    ],
+    [
+     "Pimiento rojo asado y pelado",
+     "300 g"
+    ],
+    [
+     "Azúcar",
+     "450 g"
+    ],
+    [
+     "Vinagre de jerez",
+     "60 ml"
+    ],
+    [
+     "Zumo de limón",
+     "40 ml"
+    ],
+    [
+     "Sal",
+     "4 g"
+    ],
+    [
+     "Canela en rama",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Trocea el tomate y el pimiento en dados de 1 cm. Mézclalos con azúcar, vinagre, limón, sal y canela y deja macerar 1 hora.",
+    "Pon a fuego medio hasta que hierva, y cuece a fuego suave 60-75 minutos removiendo cada 5 minutos para que no se pegue.",
+    "Cuando espese y la cuchara deje surco en el fondo, comprueba: 104-105 °C, o una gota sobre plato frío que no corra.",
+    "Retira la canela. Si quieres textura fina, pasa 10 segundos con batidora.",
+    "Envasa caliente en frascos de 250 ml con 1 cm de cámara y esteriliza 15 minutos a 100 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Azúcar",
+    "ratio": "35 % sobre la fruta (tomate + pimiento)",
+    "note": "450 g sobre 1,3 kg"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "45 % del peso de partida",
+    "note": "1,85 kg bajan a 830 g"
+   },
+   {
+    "use": "Acidez",
+    "ratio": "100 ml de vinagre y limón por 1,3 kg",
+    "note": "el objetivo es un pH por debajo de 4,2: mide un frasco del lote"
+   },
+   {
+    "use": "Punto",
+    "ratio": "104-105 °C",
+    "note": "si se pasa se endurece"
+   }
+  ],
+  "variants": [
+   {
+    "id": "jalea-de-pimientos",
+    "name": "Jalea de pimientos",
+    "note": "Transparente y firme, con pectina añadida."
+   },
+   {
+    "id": "tomate-confitado",
+    "name": "Tomate confitado",
+    "note": "Más tierno y jugoso, sin azúcar."
+   },
+   {
+    "id": null,
+    "name": "Con jengibre o guindilla",
+    "note": "Un toque picante para carnes."
+   }
+  ],
+  "keys": [
+   "Tomate maduro y bien escurrido: mucha agua alarga la cocción.",
+   "Fuego suave: el azúcar se quema pronto en el fondo.",
+   "Prueba en frío: caliente parece más fluida.",
+   "Acidez final medida (pH por debajo de 4,2), para guardar en despensa."
+  ],
+  "errors": [
+   {
+    "p": "Se quema y amarga",
+    "fix": "Fuego alto. Cuece suave y remueve."
+   },
+   {
+    "p": "Queda líquida",
+    "fix": "Corta de cocción. Sigue hasta 104-105 °C."
+   },
+   {
+    "p": "Cristales de azúcar",
+    "fix": "Azúcar en el borde. Limpia con pincel mojado."
+   }
+  ],
+  "history": "Hacer conserva de tomate con azúcar y vinagre es una práctica antigua de las cocinas mediterráneas, con múltiples variantes regionales.",
+  "uses": [
+   "Quesos curados y frescos",
+   "Carnes y aves a la brasa",
+   "Tostas y bocadillos",
+   "Pescado azul asado"
+  ],
+  "keep": "Esterilizada y con el pH medido, 12 meses en despensa fresca. Abierta, 3-4 semanas en nevera. Etiqueta cada frasco con fecha. Tapa abombada, líquido turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Hazla en tandas de 3 kg en cazo ancho. Se sirve atemperada, en cucharada sobre carne asada justo al sacar.",
+  "related": [
+   "confituras-y-mermeladas",
+   "jalea-de-pimientos",
+   "tomate",
+   "pimientos",
+   "esterilizado-en-frasco",
+   "chutneys-y-compotas-saladas"
+  ]
+ },
+ {
+  "id": "membrillo-casero",
+  "name": "Membrillo casero",
+  "name_en": "Homemade quince paste",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "dulce de membrillo",
+   "carne de membrillo",
+   "pasta de membrillo",
+   "membrillo",
+   "quince paste"
+  ],
+  "summary": "Pasta firme de membrillo cocido y azúcar, cortable en porciones, para quesos y postres.",
+  "what": "Es la pulpa de membrillo cocida con su mismo peso de azúcar hasta quedar tan densa que se corta en bloque. El color pasa del amarillo al rojo anaranjado por la cocción. Es el acompañamiento clásico del queso curado y se usa en rellenos y postres. La pectina natural del membrillo hace el cuajado, así que no necesita añadir más. Mira [[granada-y-membrillo]] para el producto.",
+  "base": {
+   "for": "unos 2,1 kg (dos moldes de 1 l)",
+   "items": [
+    [
+     "Membrillo maduro",
+     "2 kg"
+    ],
+    [
+     "Agua",
+     "1,5 l"
+    ],
+    [
+     "Azúcar",
+     "1,4 kg"
+    ],
+    [
+     "Zumo de limón",
+     "50 ml"
+    ]
+   ],
+   "steps": [
+    "Lava y frota el membrillo para quitar la pelusa. Pela, quita el corazón y las semillas y trocea. Salen unos 1,5 kg.",
+    "Cuece en el agua con limón 30-40 minutos hasta que esté blando. Escurre y tritura hasta puré fino; salen unos 1,4 kg.",
+    "Pon el puré con el azúcar en cazo ancho. Cuece a fuego medio-bajo 40-50 minutos, removiendo siempre, hasta que se vea el fondo del cazo al pasar la espátula. Cuidado: salta y quema.",
+    "Vierte en moldes forrados con papel, alisa y deja enfriar en lugar fresco.",
+    "Tapa con papel y deja curar 24-48 horas hasta que esté firme. Desmolda y corta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Azúcar : pulpa",
+    "ratio": "1 : 1 en peso, hasta 0,8 : 1 más suave",
+    "note": "1,4 kg de azúcar por 1,4 kg de pulpa"
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "unos 105 % del peso bruto del membrillo",
+    "note": "2 kg de membrillo y 1,4 kg de azúcar dan unos 2,1 kg de pasta"
+   },
+   {
+    "use": "Punto",
+    "ratio": "105-108 °C",
+    "note": "con termómetro o prueba del fondo del cazo"
+   },
+   {
+    "use": "Con queso",
+    "ratio": "30-40 g por ración",
+    "note": "en lámina de 5 mm"
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Membrillo en gelatina",
+    "note": "Se cuela el jugo de cocción, y con él se hace una jalea transparente."
+   },
+   {
+    "id": null,
+    "name": "Con vino dulce",
+    "note": "Cocido en parte con moscatel."
+   },
+   {
+    "id": "pan-de-higo-y-dulces-de-fruta-seca",
+    "name": "Dulces de fruta seca",
+    "note": "Mismo concepto de bloque curado."
+   }
+  ],
+  "keys": [
+   "Membrillo maduro y amarillo: el verde es áspero.",
+   "Hay que remover sin parar al final: salta y se pega.",
+   "Cura en frío 24-48 horas antes de cortar.",
+   "No tapar mientras está caliente: el vapor lo humedece."
+  ],
+  "errors": [
+   {
+    "p": "Queda blando",
+    "fix": "Corta de cocción. Vuelve al cazo 10 minutos."
+   },
+   {
+    "p": "Granulado",
+    "fix": "Poca trituración. Pásalo por pasapurés antes de cocer."
+   },
+   {
+    "p": "Moho en la superficie",
+    "fix": "Humedad al guardar. Tira la pieza entera, no solo la capa de arriba; envuelve el siguiente bloque bien seco."
+   }
+  ],
+  "history": "El dulce de membrillo es muy antiguo en la cocina del Mediterráneo y en España acompaña tradicionalmente al queso.",
+  "uses": [
+   "Con queso curado y manchego",
+   "Rellenos de hojaldre",
+   "Salsas para carnes",
+   "Postres de cuchara"
+  ],
+  "keep": "Bloque envuelto en film, nevera 6 meses; en despensa fresca, 3 meses. Esterilizado en frasco, 12 meses. Etiqueta cada frasco con fecha. Tapa abombada, líquido turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Se hace en otoño en cazo grande con ayuda de dos personas. Se corta con cuchillo mojado en lonchas finas.",
+  "related": [
+   "granada-y-membrillo",
+   "pectina-y-textura-vegetal",
+   "confituras-y-mermeladas",
+   "quesos-curados-de-oveja",
+   "miel-y-azucares"
+  ]
+ },
+ {
+  "id": "zumo-de-tomate-casero",
+  "name": "Zumo de tomate casero",
+  "name_en": "Homemade tomato juice",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "zumo de tomate",
+   "jugo de tomate",
+   "tomato juice",
+   "agua de tomate",
+   "zumo de tomate natural"
+  ],
+  "summary": "Zumo de tomate maduro extraído en caliente, colado y esterilizado en frascos, para bebidas, salsas y bloody mary.",
+  "what": "Es el jugo del tomate maduro, extraído tras un calentamiento breve, colado y envasado. El calor inicial inactiva las enzimas que rompen la pectina, así que el zumo queda más espeso y no se separa. Sirve de base para gazpachos, sopas, aperitivos y coctelería. Se puede filtrar sin calor para obtener un agua clara de tomate. El tomate está en el límite de acidez, así que lleva limón añadido. Mira [[tomate]] y [[salsa-de-tomate]].",
+  "base": {
+   "for": "unos 2 l de zumo (4 frascos de 500 ml)",
+   "items": [
+    [
+     "Tomate maduro",
+     "3 kg"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ],
+    [
+     "Zumo de limón embotellado (o 3 g de ácido cítrico)",
+     "60 ml (15 ml por frasco)"
+    ],
+    [
+     "Azúcar (opcional)",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Lava y trocea el tomate sin pelar. Calienta en cazo a 85 °C durante 5 minutos, removiendo.",
+    "Pasa por pasapurés de disco fino y luego por colador, presionando. Descarta piel y semillas. Salen unos 2 l.",
+    "Si quieres zumo limpio, deja reposar 30 minutos y decanta el líquido de arriba.",
+    "Añade sal y azúcar. Lleva a hervor y pon 15 ml de limón (o 0,75 g de ácido cítrico) en cada frasco caliente; envasa caliente en frascos de 500 ml con 1,5 cm de cámara.",
+    "Esteriliza 35 minutos a 100 °C (45 minutos el frasco de 1 l), contados desde que el agua vuelve a hervir. Orientativo: manda la tabla validada. Enfría sin mover y comprueba el vacío."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "65-70 % del peso del tomate",
+    "note": "3 kg dan unos 2 l"
+   },
+   {
+    "use": "Acidez",
+    "ratio": "15 ml de limón por 500 ml",
+    "note": "30 ml por litro; objetivo pH por debajo de 4,2, nunca más de 4,6"
+   },
+   {
+    "use": "Sal",
+    "ratio": "6 g por litro",
+    "note": "12 g en 2 l"
+   },
+   {
+    "use": "Bloody mary",
+    "ratio": "150 ml de zumo por copa",
+    "note": "con limón, salsa picante y pimienta"
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Agua de tomate clara",
+    "note": "Tomate triturado en bolsa de filtrado, sin calor, toda la noche en nevera."
+   },
+   {
+    "id": "sorbete-de-tomate",
+    "name": "Sorbete",
+    "note": "Con zumo, azúcar y limón."
+   },
+   {
+    "id": "tomate-triturado-casero",
+    "name": "Triturado",
+    "note": "Con la pulpa en lugar del jugo."
+   }
+  ],
+  "keys": [
+   "Tomate muy maduro y de buena variedad: no aporta más de lo que tiene.",
+   "Calor inicial a 85 °C: sin él, el zumo se separa.",
+   "Sin semillas ni piel: dan amargor.",
+   "Acidificar siempre."
+  ],
+  "errors": [
+   {
+    "p": "Se separa el agua en el frasco",
+    "fix": "Sin calentamiento previo. Agita antes de servir, o calienta primero."
+   },
+   {
+    "p": "Sabe a cocido",
+    "fix": "Hervor excesivo. No pases de 5 minutos."
+   },
+   {
+    "p": "Color pardo",
+    "fix": "Mucho tiempo al calor. Cuece menos."
+   }
+  ],
+  "history": "El zumo de tomate se popularizó como bebida en el siglo XX, y desde entonces es base de aperitivos y coctelería.",
+  "uses": [
+   "Bebida y coctelería",
+   "Gazpachos y sopas frías",
+   "Base de salsas y arroces",
+   "Sorbetes salados"
+  ],
+  "keep": "Esterilizado, 12 meses en despensa fresca. Abierto, 4 días en nevera. Etiqueta cada frasco con fecha. Tapa abombada, líquido turbio, burbujas, olor raro o chorro al abrir: se tira sin probar.",
+  "pro": "Se hace en tandas a final de verano. El agua clara de tomate sirve para vinagretas y cócteles.",
+  "related": [
+   "tomate",
+   "salsa-de-tomate",
+   "esterilizado-en-frasco",
+   "sorbete-de-tomate",
+   "tomate-triturado-casero"
+  ]
+ },
+ {
+  "id": "hierbas-secas-y-secado-casero",
+  "name": "Hierbas secas y secado casero",
+  "name_en": "Dried herbs (home drying)",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "secar hierbas",
+   "hierbas aromáticas secas",
+   "secado de hierbas",
+   "tomillo y romero secos",
+   "dried herbs"
+  ],
+  "summary": "Secado lento de hierbas leñosas colgadas o en horno suave, para guardar su aroma todo el año.",
+  "what": "Las hierbas de tallo leñoso (romero, tomillo, orégano, laurel, salvia) aguantan bien el secado y concentran su aroma. Las blandas (albahaca, perejil, cilantro, menta) lo pierden y mejor se congelan, ver [[congelacion-de-hierbas-y-pesto]]. El secado es lento y a poca temperatura: calor fuerte volatiliza el aceite esencial y deja paja. Para el producto en fresco mira [[hierbas-frescas]] y [[laurel-oregano-y-hierbas-secas]].",
+  "base": {
+   "for": "unos 100 g de hierba seca",
+   "items": [
+    [
+     "Tomillo en ramas",
+     "100 g"
+    ],
+    [
+     "Romero en ramas",
+     "100 g"
+    ],
+    [
+     "Orégano en ramas",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Corta por la mañana, cuando se haya secado el rocío. Descarta hojas amarillas o dañadas. No laves, o sécalas con cuidado.",
+    "Haz manojos pequeños de 20-30 g y cuélgalos boca abajo en un sitio oscuro, seco y ventilado, a 25-30 °C, 7-10 días.",
+    "En horno: bandeja con papel, una capa, a 40-45 °C con la puerta entreabierta, 2-4 horas, hasta que la hoja se rompa al apretar.",
+    "Deja enfriar. Desprende las hojas con la mano, y desecha tallos duros.",
+    "Deja enfriar del todo, guarda enteras en frasco opaco o de cristal oscuro, bien cerrado, y muele solo al usar. Si al día siguiente hay vaho dentro del frasco, vuelve a secar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "30-35 % del peso fresco",
+    "note": "300 g dan unos 100 g"
+   },
+   {
+    "use": "Equivalencia",
+    "ratio": "1 parte seca = 3 partes frescas",
+    "note": "en tomillo, romero y orégano"
+   },
+   {
+    "use": "Temperatura en horno",
+    "ratio": "40-45 °C",
+    "note": "por encima pierde aroma"
+   },
+   {
+    "use": "Dosis en rubs",
+    "ratio": "1 g por 100 g de carne",
+    "note": "ajusta al gusto"
+   }
+  ],
+  "variants": [
+   {
+    "id": "laurel-oregano-y-hierbas-secas",
+    "name": "Laurel y orégano",
+    "note": "Producto y variedades."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Hierbas con sal",
+    "note": "Con sal gorda para carnes."
+   },
+   {
+    "id": null,
+    "name": "Hierbas provenzales",
+    "note": "Mezcla de tomillo, orégano y romero secos."
+   }
+  ],
+  "keys": [
+   "Corta antes de la floración o poco después, cuando más aceite esencial tienen.",
+   "Secado oscuro: la luz les quita color y aroma.",
+   "Guarda enteras y muele al momento.",
+   "Rompe una hoja: si se dobla, aún tiene agua."
+  ],
+  "errors": [
+   {
+    "p": "Hierba mohosa",
+    "fix": "Humedad al guardar. Descarta y seca mejor."
+   },
+   {
+    "p": "Sin aroma",
+    "fix": "Calor alto o mucho tiempo guardada. Seca más suave y cambia cada año."
+   },
+   {
+    "p": "Color pardo",
+    "fix": "Luz o calor. Seca a la sombra."
+   }
+  ],
+  "history": "Colgar manojos de hierbas para secarlas es práctica doméstica muy antigua en el Mediterráneo. Las hierbas de monte bajo son típicas de la cocina ibérica y balear.",
+  "uses": [
+   "Rubs para carnes a la brasa",
+   "Marinadas y adobos",
+   "Sales y aceites aromáticos",
+   "Infusiones y caldos"
+  ],
+  "keep": "Enteras, bien secas y en frasco opaco y hermético, 12 meses. Molidas, 3-4 meses. Si hay moho, se tira todo el frasco.",
+  "pro": "Compra por manojos en temporada y seca el sobrante. Ramas de romero y tomillo secas sirven de aroma sobre la brasa.",
+  "related": [
+   "hierbas-frescas",
+   "laurel-oregano-y-hierbas-secas",
+   "ahumado-con-hierbas",
+   "sales-aromaticas",
+   "deshidratados-y-crujientes"
+  ]
+ },
+ {
+  "id": "congelacion-de-hierbas-y-pesto",
+  "name": "Congelación de hierbas y pesto",
+  "name_en": "Freezing herbs and pesto",
+  "cat": "bases",
+  "group": "Conservas caseras",
+  "aka": [
+   "congelar hierbas",
+   "cubitos de hierbas",
+   "pesto congelado",
+   "hierbas congeladas",
+   "freezing herbs"
+  ],
+  "summary": "Hierbas blandas picadas con aceite en cubitos y pesto sin queso, para congelar y conservar color y aroma.",
+  "what": "Las hierbas blandas pierden casi todo al secarse, pero se congelan bien. Picadas y mezcladas con aceite en cubitera dan porciones listas. El pesto se congela sin queso ni piñón tostado, y se termina al descongelar. El aceite protege del aire y de la oxidación. Importante: hierbas en aceite solo se guardan congeladas, nunca a temperatura de nevera más de unos días. Mira [[pesto]] y [[hierbas-frescas]].",
+  "base": {
+   "for": "unos 430 g de pesto base (17 cubos de 25 g)",
+   "items": [
+    [
+     "Albahaca fresca sin tallos",
+     "200 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "200 ml"
+    ],
+    [
+     "Piñones",
+     "40 g"
+    ],
+    [
+     "Ajo",
+     "10 g"
+    ],
+    [
+     "Sal",
+     "4 g"
+    ]
+   ],
+   "steps": [
+    "Limpia la albahaca sin lavar demasiado: seca con paño. Si la lavas, seca del todo.",
+    "Tritura albahaca, piñones, ajo, sal y la mitad del aceite en pulsos cortos, para no calentar la pasta. Añade el resto del aceite.",
+    "Reparte en cubetera de silicona de 25 g, sin llenar hasta arriba. Cubre cada cubito con un velo de aceite.",
+    "Congela a -18 °C o menos durante 6 horas. Pasa los cubitos congelados a bolsa de vacío o a un frasco y etiqueta con fecha.",
+    "Para usar, descongela en nevera y añade 20 g de parmesano rallado por cada 100 g de base, o el queso del plato."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pesto base",
+    "ratio": "1 de albahaca : 1 de aceite, en peso aproximado",
+    "note": "200 g de albahaca y 200 ml de aceite dan una pasta untuosa"
+   },
+   {
+    "use": "Hierbas con aceite",
+    "ratio": "3 de hierba : 1 de aceite en peso",
+    "note": "perejil, cilantro, cebollino, menta"
+   },
+   {
+    "use": "Cubito",
+    "ratio": "25 g, una ración de pasta",
+    "note": "15 g para vinagretas"
+   },
+   {
+    "use": "Duración",
+    "ratio": "6 meses a -18 °C",
+    "note": "con velo de aceite"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pesto",
+    "name": "Pesto clásico",
+    "note": "Con queso y piñón, para consumir fresco."
+   },
+   {
+    "id": null,
+    "name": "Cubos de perejil y ajo",
+    "note": "Para guisos y mantequillas."
+   },
+   {
+    "id": "pesto-trapanese",
+    "name": "Pesto de tomate y almendras",
+    "note": "Se congela sin tomate fresco."
+   }
+  ],
+  "keys": [
+   "Sin queso: el queso cambia de textura al congelar.",
+   "Triturar corto, para no calentar y no oscurecer.",
+   "Velo de aceite en superficie: evita oxidación.",
+   "Nunca guardes pesto con aceite a temperatura ambiente."
+  ],
+  "errors": [
+   {
+    "p": "Pesto negro",
+    "fix": "Oxidación. Aceite que cubra y poco tiempo en triturar."
+   },
+   {
+    "p": "Cubitos con escarcha",
+    "fix": "Mal envuelto. Bolsa de vacío o frasco bien cerrado."
+   },
+   {
+    "p": "Hierba aguada al descongelar",
+    "fix": "Hierba mal escurrida. Seca antes de picar."
+   }
+  ],
+  "history": "El pesto es una salsa de Génova y su región, elaborada tradicionalmente en mortero. La congelación casera de hierbas se usa para ganar tiempo en cocinas de mercado.",
+  "uses": [
+   "Pasta y gnocchi",
+   "Aliños de pescado y verduras",
+   "Mantequillas de hierbas",
+   "Sopas y guisos"
+  ],
+  "keep": "Congelado a -18 °C, 6 meses. Descongelado en nevera, fuera de la bolsa de vacío, 3 días como máximo y sin recongelar. Hierbas y pesto con ajo y aceite: nunca a temperatura ambiente.",
+  "pro": "Prepara tandas de 2 kg en verano, cuando la albahaca está en su mejor momento. Cubitos de hierbas picadas listos para cada turno.",
+  "related": [
+   "pesto",
+   "hierbas-frescas",
+   "congelacion-y-cristales-de-hielo",
+   "pesto-trapanese",
+   "emulsiones-de-hierbas",
+   "aceites-aromatizados"
+  ]
  }
 ]
