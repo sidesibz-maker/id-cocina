@@ -65638,5 +65638,2996 @@
    "jamon-cocido-casero",
    "absorcion-de-aceite-en-fritura"
   ]
+ },
+ {
+  "id": "risotto-ai-funghi",
+  "name": "Risotto ai funghi",
+  "name_en": "Mushroom risotto",
+  "aka": [
+   "risotto de setas",
+   "risotto de boletus",
+   "risotto de hongos",
+   "risotto ai porcini",
+   "mushroom risotto"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Risotto de setas frescas salteadas y boletus secos hidratados, con caldo de setas, tostado, vino y mantecado final.",
+  "what": "Versión a fondo del risotto de setas: setas frescas salteadas aparte para que doren, boletus secos hidratados que dan el aroma y caldo de setas en lugar de caldo neutro. La técnica general está en [[risotto-y-arroces-cremosos]]; aquí se trata el equilibrio entre arroz y setas.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Arroz carnaroli o vialone nano",
+     "320 g"
+    ],
+    [
+     "Setas frescas variadas (champiñón, seta de cardo, shiitake, rebozuelo)",
+     "400 g"
+    ],
+    [
+     "Boletus secos",
+     "20 g"
+    ],
+    [
+     "Chalota o cebolla fina picada",
+     "60 g"
+    ],
+    [
+     "Ajo",
+     "1 diente"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "30 ml"
+    ],
+    [
+     "Mantequilla",
+     "20 g para el sofrito y 40 g para mantecar"
+    ],
+    [
+     "Vino blanco seco",
+     "100 ml"
+    ],
+    [
+     "Caldo de setas caliente (con el agua colada de los boletus)",
+     "1,1 l"
+    ],
+    [
+     "Parmigiano reggiano rallado",
+     "60 g"
+    ],
+    [
+     "Perejil picado, sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Hidrata los boletus en 300 ml de agua tibia 30 minutos, exprímelos, pícalos y cuela el agua por un paño; suma esa agua al caldo de setas y mantenlo a 90 °C.",
+    "Corta las setas en trozos de 1,5 cm y saltéalas en dos tandas, en sartén muy caliente con aceite, 4-5 minutos hasta dorar. Sala al final con el ajo laminado y reserva.",
+    "Sofríe la chalota en la mantequilla y 15 ml de aceite 4 minutos sin color. Añade el arroz y tuéstalo 2 minutos.",
+    "Desglasa con el vino hasta que se evapore del todo. Añade los boletus picados y moja con caldo, un cazo cada vez, removiendo con frecuencia.",
+    "A los 16-18 minutos el grano debe estar al dente y la mezcla fluida. Fuera del fuego, incorpora las setas, la mantequilla fría y el parmigiano; bate 30 segundos.",
+    "Tapa 1 minuto, ajusta de sal y sirve en plato llano con perejil."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz por ración",
+    "ratio": "80 g",
+    "note": "320 g para 4 raciones"
+   },
+   {
+    "use": "Caldo total",
+    "ratio": "3,4 ml por g de arroz",
+    "note": "1,1 l para 320 g, contando el agua de los boletus"
+   },
+   {
+    "use": "Setas",
+    "ratio": "1,25 g de seta fresca por g de arroz",
+    "note": "400 g para 320 g de arroz"
+   },
+   {
+    "use": "Boletus secos",
+    "ratio": "6 g por 100 g de arroz",
+    "note": "equivalen a unos 150-200 g de boletus frescos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas",
+    "name": "Setas",
+    "note": "Cómo limpiar y saltear cada especie."
+   },
+   {
+    "id": "caldo-de-setas",
+    "name": "Caldo de setas",
+    "note": "Base líquida del risotto."
+   },
+   {
+    "id": "boletus",
+    "name": "Boletus",
+    "note": "Fresco y seco."
+   },
+   {
+    "id": "parmigiano-y-grana",
+    "name": "Parmigiano y grana",
+    "note": "Queso para mantecar."
+   }
+  ],
+  "keys": [
+   "Saltea las setas aparte, a fuego fuerte y sin sal hasta el final; si van al arroz crudas, sueltan agua y quedan grises.",
+   "El agua de remojo de los boletus es la parte más aromática: cuélala bien por si lleva arena.",
+   "Caldo siempre caliente; si entra frío, se corta la cocción y el almidón no suelta igual.",
+   "Vino que se evapore del todo antes del caldo, o el risotto sabrá a ácido.",
+   "Setas silvestres solo de un proveedor que garantice la identificación, y siempre bien cocinadas; nunca crudas."
+  ],
+  "errors": [
+   {
+    "p": "Setas grises y aguadas",
+    "fix": "Sartén más caliente, menos cantidad por tanda y no salar hasta el final."
+   },
+   {
+    "p": "Arroz pastoso",
+    "fix": "Pasaste de 18 minutos o añadiste demasiado caldo de golpe; retira cuando aún muerda un poco, el calor residual termina."
+   },
+   {
+    "p": "Sabor a arena",
+    "fix": "Boletus secos mal colados; filtra el agua por un paño doblado."
+   }
+  ],
+  "history": "Es un plato del norte de Italia, donde el risotto con setas de bosque es clásico de otoño; la costumbre de secar boletus para tenerlos todo el año es antigua y generalizada en toda la zona.",
+  "uses": [
+   "Primero de otoño",
+   "Guarnición de caza",
+   "Base de arancini"
+  ],
+  "keep": "Mejor al momento. Para adelantar, cuécelo 12 minutos, extiéndelo en bandeja fina y enfría en abatidor hasta 4 °C o menos; 2 días en nevera. Termina con caldo caliente y mantecado.",
+  "pro": "Se precuece 12 minutos y se acaba al pedido en 6-7 minutos con caldo caliente. Las setas salteadas van aparte y entran al final; las firmes (seta de cardo, shiitake) pueden marcarse antes en el josper. Alérgenos: lácteos (mantequilla y parmigiano) y sulfitos del vino; avisa de apio si el caldo lo lleva.",
+  "related": [
+   "risotto-y-arroces-cremosos",
+   "setas",
+   "caldo-de-setas",
+   "boletus",
+   "parmigiano-y-grana"
+  ]
+ },
+ {
+  "id": "cannelloni-de-ricotta-y-espinacas",
+  "name": "Canelones de ricotta y espinacas",
+  "name_en": "Spinach and ricotta cannelloni",
+  "aka": [
+   "cannelloni ricotta e spinaci",
+   "canelones de espinacas",
+   "canelones vegetarianos",
+   "cannelloni"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Placas de pasta fresca rellenas de ricotta y espinacas, cubiertas de bechamel y tomate y gratinadas al horno.",
+  "what": "Canelón de pasta fresca con relleno de queso y espinacas, cubierto de salsa y gratinado. Todo el éxito está en que el relleno no suelte agua: la espinaca se exprime hasta quedar seca, la ricotta se escurre y el huevo solo ata. La versión de carne está en [[canelones-de-asado]]; esta es la versión sin carne.",
+  "base": {
+   "for": "12 canelones (4 raciones)",
+   "items": [
+    [
+     "Placas de pasta fresca de 10 x 12 cm (unos 200 g de [[pasta-fresca]])",
+     "12"
+    ],
+    [
+     "Espinacas frescas",
+     "600 g"
+    ],
+    [
+     "Ricotta escurrida",
+     "400 g"
+    ],
+    [
+     "Parmigiano reggiano rallado",
+     "60 g + 30 g para gratinar"
+    ],
+    [
+     "Huevo",
+     "1 (55 g)"
+    ],
+    [
+     "Nuez moscada, sal y pimienta",
+     "sal 6 g"
+    ],
+    [
+     "Bechamel ligera",
+     "600 ml"
+    ],
+    [
+     "Salsa de tomate",
+     "300 ml"
+    ],
+    [
+     "Mantequilla para la fuente",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Escurre la ricotta 2 horas en un colador con paño. Escalda las espinacas 30 segundos, enfría en agua con hielo, exprime con fuerza hasta unos 250 g y pica fino.",
+    "Mezcla ricotta, espinacas, 60 g de parmigiano, huevo, nuez moscada, sal y pimienta. Para probar el punto de sal, cuece una cucharadita en sartén (lleva huevo crudo); debe estar algo sabroso, porque el horno lo suaviza. Pasa a manga.",
+    "Cuece las placas de 1 en 1 durante 1 minuto en agua con 10 g de sal por litro, enfría y seca sobre paño.",
+    "Pon 65 g de relleno en un borde de cada placa y enrolla apretando.",
+    "Cubre el fondo de una fuente con 150 ml de tomate. Coloca los canelones con la junta hacia abajo, sin apretar demasiado.",
+    "Cubre con 600 ml de bechamel (30 g de mantequilla y 30 g de harina por 600 ml de leche), el resto del tomate en franjas y el queso restante.",
+    "Hornea a 190 °C con aire 20-25 minutos y gratina 3-4 minutos a 230 °C. El relleno debe pasar de 74 °C en el centro. Reposa 5 minutos antes de servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno por canelón",
+    "ratio": "65 g",
+    "note": "12 canelones: unos 780 g de relleno"
+   },
+   {
+    "use": "Bechamel",
+    "ratio": "50 ml por canelón",
+    "note": "600 ml para 12"
+   },
+   {
+    "use": "Relación ricotta y espinaca",
+    "ratio": "400 g de ricotta por 250 g de espinaca cocida",
+    "note": "espinaca de 600 g en crudo"
+   },
+   {
+    "use": "Roux de la bechamel",
+    "ratio": "100 g de roux por litro",
+    "note": "30 g de mantequilla y 30 g de harina para 600 ml"
+   }
+  ],
+  "variants": [
+   {
+    "id": "canelones-de-asado",
+    "name": "Canelones de asado",
+    "note": "Versión de carne."
+   },
+   {
+    "id": "bechamel",
+    "name": "Bechamel",
+    "note": "Salsa de cobertura."
+   },
+   {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "note": "Fondo y franjas."
+   },
+   {
+    "id": "lasana-y-pasta-al-horno",
+    "name": "Lasaña y pasta al horno",
+    "note": "Misma lógica de capas y gratinado."
+   }
+  ],
+  "keys": [
+   "Exprime las espinacas en un paño hasta que no gotee: decide casi todo el resultado.",
+   "Ricotta escurrida; si se usa de tarro, tamizada y seca.",
+   "Fuente con salsa debajo, para que la pasta no se pegue ni se seque.",
+   "Cobertura generosa: la pasta fresca bebe líquido en el horno.",
+   "Reposo de 5 minutos para que corte limpio."
+  ],
+  "errors": [
+   {
+    "p": "Relleno líquido en el fondo de la fuente",
+    "fix": "Espinacas poco exprimidas o ricotta sin escurrir."
+   },
+   {
+    "p": "Pasta dura en los extremos",
+    "fix": "Poca salsa en los bordes; cubre del todo o tapa con papel los primeros 15 minutos."
+   },
+   {
+    "p": "Canelones abiertos",
+    "fix": "Colócalos con la unión hacia abajo y no los apiles."
+   },
+   {
+    "p": "Bechamel con grumos",
+    "fix": "Leche tibia sobre roux frío o al revés; bate con varilla."
+   }
+  ],
+  "history": "Los canelones con relleno de queso y verdura se hacen en varias regiones del centro y sur de Italia; la versión con ricotta y espinacas es muy común en la cocina de casa y de trattoria.",
+  "uses": [
+   "Primero o plato único sin carne",
+   "Menú de pasta al horno",
+   "Banquetes de racionado fácil"
+  ],
+  "keep": "Montados y sin hornear aguantan 24 horas en frío, cubiertos. Hechos, 3 días en nevera; recalienta tapados a 170 °C 15-20 minutos y gratina al final. Se congelan crudos montados.",
+  "pro": "Montaje en bandeja gastronorm con 24 unidades; se hornean al pedido en raciones de 3 canelones en cazuela de barro. Gratina 1 minuto en la boca del horno de leña. Alérgenos: gluten, huevo y lácteos. El parmigiano lleva cuajo animal: no es apto para vegetarianos estrictos.",
+  "related": [
+   "pasta-fresca",
+   "canelones-de-asado",
+   "bechamel",
+   "salsa-de-tomate",
+   "lasana-y-pasta-al-horno",
+   "espinacas"
+  ]
+ },
+ {
+  "id": "ravioli-de-ricotta",
+  "name": "Ravioli de ricotta",
+  "name_en": "Ricotta and lemon ravioli",
+  "aka": [
+   "ravioli de ricotta y limón",
+   "ravioli ricotta e limone",
+   "raviolis de ricotta",
+   "ravioles de ricota"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Ravioli cuadrados de masa al huevo rellenos de ricotta y limón, cerrados sin aire y cocidos 2-3 minutos en agua casi hirviendo.",
+  "what": "Pasta rellena de dos láminas con un relleno fresco de ricotta, parmigiano y piel de limón. Es un plato de pocos componentes donde cuenta el grosor de la lámina, el cierre sin aire y la cocción justa. La masa es la de [[pasta-fresca]]; la cocción y el mantecado siguen [[coccion-de-pasta-y-noquis]]. Se sirve casi desnudo, con mantequilla.",
+  "base": {
+   "for": "32 ravioli (4 raciones)",
+   "items": [
+    [
+     "Harina 00",
+     "300 g"
+    ],
+    [
+     "Yemas",
+     "4 (70 g)"
+    ],
+    [
+     "Huevos enteros",
+     "2 (100 g)"
+    ],
+    [
+     "Aceite de oliva",
+     "10 ml"
+    ],
+    [
+     "Ricotta muy escurrida",
+     "300 g"
+    ],
+    [
+     "Parmigiano reggiano",
+     "50 g"
+    ],
+    [
+     "Ralladura fina de limón",
+     "de 1 limón"
+    ],
+    [
+     "Yema pasteurizada",
+     "1 (20 g)"
+    ],
+    [
+     "Nuez moscada, sal, pimienta blanca",
+     "sal 4 g"
+    ],
+    [
+     "Mantequilla para el fondo",
+     "80 g"
+    ],
+    [
+     "Salvia, zumo de limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, yemas, huevos y aceite 8-10 minutos hasta masa lisa y firme. Envuelve y reposa 30 minutos a temperatura ambiente.",
+    "Mezcla ricotta escurrida (2 horas), parmigiano, ralladura, yema pasteurizada, sal, pimienta y nuez moscada. Debe quedar espeso, sin soltar agua. Pasa a manga y enfría.",
+    "Estira la masa en máquina hasta 1 mm (el penúltimo punto), en dos láminas largas de 12 cm de ancho.",
+    "Pon montoncitos de 12 g cada 6 cm sobre una lámina, humedece los huecos con agua y cubre con la otra. Presiona alrededor del relleno sacando el aire con la yema de los dedos.",
+    "Corta con ruedecilla en cuadrados de 6 cm y deja sobre sémola, sin que se toquen, hasta 1 hora.",
+    "Cuece en agua a 95 °C con 10 g de sal por litro, 2-3 minutos, hasta que suban y los bordes den resistencia al morder.",
+    "Saltea mantequilla con salvia hasta avellana, añade 3 cucharadas de agua de cocción y pasa los ravioli 30 segundos; termina con zumo de limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "57 g de huevo por 100 g de harina",
+    "note": "170 g de huevo y yema para 300 g de harina"
+   },
+   {
+    "use": "Relleno",
+    "ratio": "12 g por ravioli",
+    "note": "unos 370 g de relleno para 32 piezas"
+   },
+   {
+    "use": "Ración",
+    "ratio": "8 ravioli, unos 170 g",
+    "note": "como primero"
+   },
+   {
+    "use": "Agua de cocción",
+    "ratio": "5 l por 500 g de pasta",
+    "note": "con 50 g de sal"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pasta-fresca",
+    "name": "Pasta fresca",
+    "note": "Masa base."
+   },
+   {
+    "id": "mantequilla-noisette",
+    "name": "Mantequilla noisette",
+    "note": "Fondo de servicio."
+   },
+   {
+    "id": "coccion-de-pasta-y-noquis",
+    "name": "Cocción de pasta",
+    "note": "Agua y mantecado."
+   },
+   {
+    "id": "quesos-frescos-y-de-pasta-hilada",
+    "name": "Quesos frescos",
+    "note": "Elegir y escurrir la ricotta."
+   }
+  ],
+  "keys": [
+   "Ricotta bien escurrida: si suelta suero, el ravioli revienta.",
+   "Lámina de 1 mm y borde sellado de 1-1,5 cm: es lo que se muerde, sin bolsas de aire.",
+   "Elimina el aire con la yema del dedo; una burbuja explota al hervir.",
+   "Agua casi a punto de hervir, no a borbotones, para no abrirlos.",
+   "Mantecar en la sartén con agua de cocción: sin ella la mantequilla queda separada."
+  ],
+  "errors": [
+   {
+    "p": "Ravioli abiertos",
+    "fix": "Aire en el cierre o agua en exceso; humedece solo un poco y aprieta."
+   },
+   {
+    "p": "Masa gruesa por los bordes",
+    "fix": "Corta más cerca del relleno; deja 1 cm de borde."
+   },
+   {
+    "p": "Relleno apagado",
+    "fix": "Falta sal y ácido; sube la ralladura y añade pimienta blanca."
+   },
+   {
+    "p": "Se pegan entre sí",
+    "fix": "Sémola abundante en la bandeja y no apilar."
+   }
+  ],
+  "history": "La pasta rellena de queso fresco tiene larga tradición en las cocinas del centro y del sur de Italia; la combinación con limón es una variante ligera de hoy, no una receta fija de una región.",
+  "uses": [
+   "Primero con mantequilla y salvia",
+   "Con tomate fresco y albahaca",
+   "Con guisante o espárrago en primavera",
+   "Con almejas o gamba"
+  ],
+  "keep": "Crudos, en bandeja con sémola, 1 hora a temperatura ambiente o 24 horas tapados en nevera. Congélalos en bandeja y pasa a bolsa; se cuecen sin descongelar, 1 minuto más.",
+  "pro": "Prepara 8-10 ravioli por ración y cuece a pedido. En el pase solo hace falta mantequilla noisette y agua de cocción. Si la ricotta llega muy húmeda, escúrrela con un peso ligero en nevera toda la noche. Alérgenos: gluten, huevo y lácteos.",
+  "related": [
+   "pasta-fresca",
+   "coccion-de-pasta-y-noquis",
+   "mantequilla-noisette",
+   "quesos-frescos-y-de-pasta-hilada",
+   "limon-de-sorrento-y-limones-de-autor"
+  ]
+ },
+ {
+  "id": "puttanesca",
+  "name": "Pasta alla puttanesca",
+  "name_en": "Pasta alla puttanesca",
+  "aka": [
+   "espaguetis a la puttanesca",
+   "spaghetti alla puttanesca",
+   "vermicelli alla puttanesca",
+   "pasta puttanesca"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Pasta con salsa de tomate, anchoa, alcaparras y aceitunas negras, hecha en 15 minutos con la sal ajustada al final.",
+  "what": "Receta a fondo de la puttanesca, con cantidades por ración y el control de sal que decide el plato. Las tres piezas conservadas (anchoa, alcaparra y aceituna) ya son saladas, así que la sal sale de ellas y el agua de la pasta va corta. La visión de conjunto con la arrabbiata está en [[puttanesca-y-arrabbiata]]; aquí solo la puttanesca. Su origen exacto es discutido y se cuenta de varias formas: es una receta de despensa del centro y sur de Italia.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Espaguetis, linguine o vermicelli",
+     "360 g"
+    ],
+    [
+     "Tomate pelado (entero, triturado a mano)",
+     "600 g"
+    ],
+    [
+     "Filetes de anchoa en aceite",
+     "8 (30 g)"
+    ],
+    [
+     "Alcaparras desaladas",
+     "30 g"
+    ],
+    [
+     "Aceitunas negras deshuesadas",
+     "80 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Guindilla seca",
+     "1"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Perejil picado",
+     "1 cucharada"
+    ],
+    [
+     "Agua de cocción",
+     "80 ml"
+    ]
+   ],
+   "steps": [
+    "Pon el aceite y el ajo laminado en sartén fría; calienta a fuego bajo 2-3 minutos hasta que huela, sin dorar. Añade la guindilla.",
+    "Añade las anchoas y aplástalas con la cuchara 1-2 minutos hasta que se deshagan en el aceite.",
+    "Incorpora el tomate. Cuece a fuego vivo 10-12 minutos hasta que el aceite asome en los bordes y la salsa esté espesa.",
+    "Suma alcaparras y aceitunas los últimos 3 minutos; no las cuezas más, o se vuelven blandas y amargas.",
+    "Cuece la pasta en 4 l de agua con 24 g de sal (6 g por litro), 2 minutos menos que el paquete.",
+    "Pasa la pasta a la sartén con 80 ml de agua de cocción y mantea 1-2 minutos a fuego vivo hasta que ligue. Prueba, corrige con pimienta y perejil, y sirve."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Por ración",
+    "ratio": "90 g de pasta, 150 g de tomate, 2 anchoas, 8 g de alcaparras y 20 g de aceitunas",
+    "note": "multiplicar por 4"
+   },
+   {
+    "use": "Sal del agua",
+    "ratio": "6 g por litro",
+    "note": "reducida frente a los 10 g por litro habituales: anchoa, alcaparra y aceituna ya salan"
+   },
+   {
+    "use": "Salsa por ración",
+    "ratio": "140 g de salsa por 90 g de pasta seca",
+    "note": "debe cubrir sin charco"
+   },
+   {
+    "use": "Anchoa",
+    "ratio": "2 filetes por ración",
+    "note": "más: domina y amarga"
+   }
+  ],
+  "variants": [
+   {
+    "id": "puttanesca-y-arrabbiata",
+    "name": "Puttanesca y arrabbiata",
+    "note": "Visión conjunta de las dos salsas."
+   },
+   {
+    "id": "aceitunas-y-alcaparras",
+    "name": "Aceitunas y alcaparras",
+    "note": "Variedades y desalado."
+   },
+   {
+    "id": "anchoa-del-cantabrico",
+    "name": "Anchoa del Cantábrico",
+    "note": "La anchoa de la receta."
+   },
+   {
+    "id": "tomate-de-bote-pelado-y-triturado",
+    "name": "Tomate de bote",
+    "note": "Elegir bien el tomate."
+   }
+  ],
+  "keys": [
+   "Ajusta la sal al final: anchoa, alcaparra y aceituna ya aportan mucha.",
+   "Fundir la anchoa en el aceite caliente; no debe frirse ni dorarse.",
+   "Alcaparras y aceitunas, al final, para conservar textura.",
+   "Termina la pasta en la sala, con agua de cocción, y no la sirvas con la salsa aparte.",
+   "Pasta de grano largo (espagueti o linguine), que recoge esta salsa espesa."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado salada",
+    "fix": "Desala las alcaparras 20 minutos en agua; reduce la anchoa y baja la sal del agua a 4-5 g por litro."
+   },
+   {
+    "p": "Amarga",
+    "fix": "Ajo quemado o aceitunas cocidas en exceso; empieza el ajo en frío."
+   },
+   {
+    "p": "Salsa líquida y roja",
+    "fix": "Faltó reducción; sube el fuego y espera a que el aceite asome."
+   },
+   {
+    "p": "Aceitunas negras con hueso",
+    "fix": "Comprueba antes de picar; si son de lata de baja calidad, cámbialas."
+   }
+  ],
+  "history": "Es una receta de despensa del sur de Italia, hecha con conservas y pasta seca. Se cuentan varias historias sobre el origen del nombre, ninguna comprobada, así que mejor no darlas por seguras.",
+  "uses": [
+   "Primero rápido",
+   "Pasta de menú del día",
+   "Base de bacalao o rape en salsa puttanesca"
+  ],
+  "keep": "La salsa sola (sin pasta) aguanta 4 días en nevera y 3 meses congelada. Recalienta y mantea la pasta al momento.",
+  "pro": "Prepara la salsa en una tanda de 3 litros; en servicio, 150 g por ración en la sartén más la pasta. Compra: anchoa en aceite de filete grueso y limpio, y alcaparra en sal antes que en vinagre. Las alcaparras fritas encima dan textura. Alérgenos: pescado (anchoa), gluten y sulfitos de las conservas.",
+  "related": [
+   "puttanesca-y-arrabbiata",
+   "pasta-seca",
+   "aceitunas-y-alcaparras",
+   "anchoa-del-cantabrico",
+   "salsa-de-tomate"
+  ]
+ },
+ {
+  "id": "penne-all-arrabbiata",
+  "name": "Penne all'arrabbiata",
+  "name_en": "Penne arrabbiata",
+  "aka": [
+   "penne arrabbiata",
+   "penne a la arrabiata",
+   "pasta arrabbiata",
+   "arrabbiata"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Penne con salsa de tomate, ajo y guindilla que pica de verdad; se gobierna la guindilla y se acaba la pasta en la salsa.",
+  "what": "La arrabbiata («enfadada») es una salsa de tomate con ajo y guindilla, la más directa de la pasta italiana. Esta ficha baja al detalle de una sola receta: cuánto pica la guindilla según cómo la cortes, cuándo entra, cuánto cuece el tomate y cómo se termina el penne. Visión conjunta con la puttanesca en [[puttanesca-y-arrabbiata]]. Es una receta típica de Roma y su entorno, que se hace con pasta seca.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Penne rigate",
+     "360 g"
+    ],
+    [
+     "Tomate pelado",
+     "600 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Guindilla seca pequeña",
+     "2"
+    ],
+    [
+     "Perejil de hoja plana",
+     "1 cucharada"
+    ],
+    [
+     "Pecorino romano rallado (opcional)",
+     "40 g"
+    ],
+    [
+     "Agua de cocción",
+     "80 ml"
+    ],
+    [
+     "Sal",
+     "40 g en 4 l de agua (10 g por litro) y al gusto en la salsa"
+    ]
+   ],
+   "steps": [
+    "Machaca los ajos sin pelar o lamínalos. Ponlos con el aceite y las guindillas en sartén fría. Calienta a fuego bajo 3 minutos hasta que el ajo dore apenas y el aceite coja el picante.",
+    "Añade el tomate triturado a mano (pelado de bote). Sube el fuego y cuece 12-14 minutos hasta que espese y el aceite aflore. Sala.",
+    "Retira las guindillas si ya picó lo suficiente; si quieres más fuego, déjalas o rómpelas.",
+    "Cuece el penne en 4 l de agua con 40 g de sal (10 g por litro) hasta 2 minutos antes del punto indicado (unos 9-10 minutos).",
+    "Pasa el penne a la sartén con 80 ml de agua de cocción. Mantea a fuego vivo 2 minutos hasta que la salsa se pegue al tubo.",
+    "Fuera del fuego, perejil y un hilo de aceite crudo. Pecorino en la mesa si se desea."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ración",
+    "ratio": "90 g de penne y 150 g de tomate",
+    "note": "salsa justa para que cubra"
+   },
+   {
+    "use": "Picante moderado",
+    "ratio": "1 guindilla seca entera por 300 g de tomate",
+    "note": "se saca antes de mezclar"
+   },
+   {
+    "use": "Picante fuerte",
+    "ratio": "2 guindillas troceadas con semillas por 300 g",
+    "note": "deja las semillas dentro"
+   },
+   {
+    "use": "Aceite",
+    "ratio": "15 ml por ración",
+    "note": "más aceite crudo al servir"
+   }
+  ],
+  "variants": [
+   {
+    "id": "puttanesca-y-arrabbiata",
+    "name": "Puttanesca y arrabbiata",
+    "note": "Visión conjunta."
+   },
+   {
+    "id": "chiles-secos-y-frescos",
+    "name": "Chiles secos y frescos",
+    "note": "Qué guindilla usar."
+   },
+   {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "note": "Base de tomate."
+   },
+   {
+    "id": "pastas-romanas",
+    "name": "Pastas romanas",
+    "note": "Misma cocina romana."
+   }
+  ],
+  "keys": [
+   "El picante lo controlas con el corte: entera pica poco; troceada con semillas, mucho.",
+   "Ajo y guindilla en aceite frío y a fuego bajo; si el ajo se quema, la salsa amarga.",
+   "Tomate pelado de buena calidad; 12-14 minutos bastan, no necesita horas.",
+   "Penne rigate para que la salsa se agarre al surco.",
+   "Termina la pasta en la salsa con agua de cocción."
+  ],
+  "errors": [
+   {
+    "p": "Pica y no sabe a nada más",
+    "fix": "Falta sal y acidez; prueba el tomate antes y ajusta con una pizca de azúcar si es ácido."
+   },
+   {
+    "p": "Ajo amargo",
+    "fix": "Se quemó; descarta y empieza en frío."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "No reduciste lo suficiente o no mantecaste la pasta."
+   },
+   {
+    "p": "Pica solo al final",
+    "fix": "Guindilla añadida en el último momento; infúsala desde el principio."
+   }
+  ],
+  "history": "Se asocia a la cocina romana y del Lazio: una receta de casa, sencilla y de despensa, con ingredientes que siempre están a mano. No se conoce con certeza quién la creó.",
+  "uses": [
+   "Primero picante",
+   "Base de huevo poché o de mejillones",
+   "Salsa para cerdo a la plancha"
+  ],
+  "keep": "La salsa, 5 días en nevera y 3 meses congelada. La pasta hecha, mejor no guardarla.",
+  "pro": "Prepara la salsa en volumen y pica la guindilla a mano por tanda, con guantes. En servicio, 150 g de salsa por ración y 90 g de penne cocido en 9-10 minutos. Un hilo de aceite de guindilla seca, infusionado en caliente y guardado en nevera (una semana), redondea el picante. Alérgenos: gluten y lácteos (pecorino).",
+  "related": [
+   "puttanesca-y-arrabbiata",
+   "chiles-secos-y-frescos",
+   "salsa-de-tomate",
+   "pasta-seca",
+   "pastas-romanas"
+  ]
+ },
+ {
+  "id": "risotto-alla-milanese",
+  "name": "Risotto alla milanese",
+  "name_en": "Saffron risotto Milanese style",
+  "aka": [
+   "risotto milanés",
+   "risotto al azafrán",
+   "risotto allo zafferano",
+   "risotto de azafrán",
+   "risotto giallo"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Risotto de azafrán con cebolla sofrita en tuétano o mantequilla, caldo de carne, mantecado con parmigiano y color amarillo intenso.",
+  "what": "El risotto de Milán, amarillo, con azafrán en infusión. Es la receta concreta de azafrán; la técnica general del arroz cremoso está en [[risotto-y-arroces-cremosos]]. Se sofríe cebolla en mantequilla, a menudo con tuétano, y se moja con caldo de carne. Es el acompañamiento clásico del [[ossobuco]], aunque también se sirve solo.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Arroz carnaroli",
+     "320 g"
+    ],
+    [
+     "Cebolla muy fina",
+     "50 g"
+    ],
+    [
+     "Tuétano de ternera (opcional)",
+     "40 g"
+    ],
+    [
+     "Mantequilla",
+     "20 g para el sofrito y 50 g para mantecar"
+    ],
+    [
+     "Vino blanco seco",
+     "80 ml"
+    ],
+    [
+     "Caldo de carne caliente",
+     "1,1 l"
+    ],
+    [
+     "Azafrán en hebras",
+     "0,4 g (unas 150-200 hebras)"
+    ],
+    [
+     "Parmigiano reggiano rallado",
+     "70 g"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Machaca el azafrán entre dos dedos y déjalo en 100 ml de caldo caliente 15 minutos; ese líquido será el color.",
+    "Saca el tuétano de los huesos tras 2 horas en agua fría con sal y funde los 40 g con la mantequilla del sofrito a fuego bajo; si no hay, solo mantequilla.",
+    "Sofríe la cebolla 6 minutos sin color. Añade el arroz y tuéstalo 2 minutos hasta que esté caliente y translúcido en el borde.",
+    "Desglasa con el vino, deja que se evapore y empieza a mojar con caldo, un cazo cada vez, removiendo con frecuencia, 12 minutos.",
+    "Añade el caldo de azafrán y termina otros 5-6 minutos; el arroz debe quedar al dente y fluido.",
+    "Fuera del fuego, mantecar con la mantequilla fría en dados y el parmigiano; bate 30 segundos, tapa 1 minuto y sirve en plato llano."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz",
+    "ratio": "80 g por ración",
+    "note": "320 g para 4"
+   },
+   {
+    "use": "Caldo total",
+    "ratio": "3,4 ml por g de arroz",
+    "note": "1,1 l para 320 g"
+   },
+   {
+    "use": "Azafrán",
+    "ratio": "0,1 g por ración",
+    "note": "más es amargo y no da más color"
+   },
+   {
+    "use": "Mantecado",
+    "ratio": "50 g de mantequilla y 70 g de queso por 320 g de arroz",
+    "note": "cremoso sin nata"
+   }
+  ],
+  "variants": [
+   {
+    "id": "risotto-y-arroces-cremosos",
+    "name": "Risotto y arroces cremosos",
+    "note": "Técnica general."
+   },
+   {
+    "id": "ossobuco",
+    "name": "Ossobuco",
+    "note": "Su acompañamiento clásico."
+   },
+   {
+    "id": "azafran",
+    "name": "Azafrán",
+    "note": "Calidad y uso."
+   },
+   {
+    "id": "tuetano-y-huesos",
+    "name": "Tuétano y huesos",
+    "note": "Sacar y fundir."
+   }
+  ],
+  "keys": [
+   "Infusiona el azafrán en caldo caliente antes de añadirlo; en seco no tiñe bien.",
+   "Añádelo en los últimos 6 minutos para conservar el aroma.",
+   "Caldo de carne suave, sin exceso de sal ni de tomate.",
+   "Tuétano de huesos largos de ternera, nunca de columna; da sabor profundo. Sin él, algo más de mantequilla.",
+   "Mantecado fuera del fuego con mantequilla fría."
+  ],
+  "errors": [
+   {
+    "p": "Color pálido",
+    "fix": "Azafrán sin infusionar o añadido tarde; infusiona 15 minutos."
+   },
+   {
+    "p": "Sabor medicinal o amargo",
+    "fix": "Demasiado azafrán; 0,1 g por ración basta."
+   },
+   {
+    "p": "Arroz hecho puré",
+    "fix": "Pasaste de 18 minutos; para cuando aún muerda."
+   },
+   {
+    "p": "Grasa separada",
+    "fix": "Mantecado con el fuego encendido; hazlo fuera y con mantequilla fría."
+   }
+  ],
+  "history": "Es el risotto emblemático de Milán y la guarnición tradicional del ossobuco. Con ese plato forma pareja clásica en la cocina lombarda.",
+  "uses": [
+   "Acompañamiento de ossobuco",
+   "Primero solo",
+   "Base de arancini",
+   "Con vieiras o gambas"
+  ],
+  "keep": "Mejor al momento. El sobrante, extendido y frío, sirve para arancini o para tortitas fritas en sartén. Nevera 2 días.",
+  "pro": "Cuece 12 minutos y enfría extendido en bandeja, en abatidor hasta 4 °C o menos; termina a pedido con caldo de azafrán caliente en 6 minutos. En una brasa, el azafrán se infusiona sobre la parte tibia del fuego. Alérgenos: lácteos y sulfitos del vino; apio si el caldo lo lleva.",
+  "related": [
+   "risotto-y-arroces-cremosos",
+   "ossobuco",
+   "azafran",
+   "tuetano-y-huesos",
+   "parmigiano-y-grana"
+  ]
+ },
+ {
+  "id": "cotoletta-alla-milanese",
+  "name": "Cotoletta alla milanese",
+  "name_en": "Veal Milanese cutlet",
+  "aka": [
+   "chuleta milanesa de ternera",
+   "costoletta alla milanese",
+   "milanesa italiana",
+   "veal milanese"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Chuleta de ternera con hueso, aplanada, empanada con huevo y pan rallado y frita en mantequilla clarificada hasta dorar por fuera y quedar jugosa dentro.",
+  "what": "Plato de Lombardía: una chuleta de ternera con el hueso, aplanada a unos 8-10 mm, empanada sin harina (huevo y pan rallado) y frita en mantequilla clarificada. Se sirve sin salsa, con limón. Se parece al [[wiener-schnitzel]], pero la pieza es más gruesa, lleva hueso y la costra se pega a la carne en vez de separarse en ondas. El empanado general está en [[rebozados-y-empanados]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Chuletas de ternera con hueso (lomo con costilla), de 2 cm",
+     "4 (unos 250 g cada una)"
+    ],
+    [
+     "Huevos batidos con sal",
+     "3 (150 g) y 4 g de sal"
+    ],
+    [
+     "Pan rallado fino y seco",
+     "150 g"
+    ],
+    [
+     "Mantequilla clarificada",
+     "200 g"
+    ],
+    [
+     "Sal fina",
+     "6 g"
+    ],
+    [
+     "Limón",
+     "1"
+    ],
+    [
+     "Mantequilla (opcional, para terminar)",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Quita la grasa externa y corta el nervio en dos puntos. Aplana entre film hasta 8-10 mm con el lado plano del mazo, sin romper la fibra, empezando desde el hueso.",
+    "Sala 10 minutos antes de empanar. Pasa por huevo sin escurrir demasiado y presiona en el pan rallado hasta cubrir bien.",
+    "Calienta la mantequilla clarificada a 160-170 °C en sartén ancha, con un fondo de 3-4 mm; fríe de una en una o de dos en dos.",
+    "Fríe 2,5-3 minutos por lado, moviendo la sartén para que la grasa bañe la superficie, hasta dorado intenso. Interior a 63-65 °C.",
+    "Escurre sobre rejilla 2 minutos (no papel, que humedece la base). Sala la superficie y sirve con medio limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grosor",
+    "ratio": "8-10 mm con hueso",
+    "note": "más fino se seca"
+   },
+   {
+    "use": "Huevo",
+    "ratio": "3 huevos por 4 chuletas",
+    "note": "el sobrante cubre el pan"
+   },
+   {
+    "use": "Pan rallado",
+    "ratio": "35-40 g por chuleta",
+    "note": "fino, sin apretar en exceso"
+   },
+   {
+    "use": "Grasa de fritura",
+    "ratio": "50 g de mantequilla clarificada por chuleta",
+    "note": "fondo de 3-4 mm en sartén ancha"
+   }
+  ],
+  "variants": [
+   {
+    "id": "wiener-schnitzel",
+    "name": "Wiener schnitzel",
+    "note": "Sin hueso, más fino, costra ondulada."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Empanados",
+    "note": "Técnica de capas."
+   },
+   {
+    "id": "mantequilla-clarificada-y-grasas-de-sarten",
+    "name": "Mantequilla clarificada",
+    "note": "Grasa de fritura."
+   },
+   {
+    "id": "filetes-y-escalopes-de-ternera",
+    "name": "Filetes y escalopes",
+    "note": "Cortes de ternera."
+   }
+  ],
+  "keys": [
+   "Mantequilla clarificada: aguanta 170 °C sin quemarse.",
+   "Aplanado parejo desde el hueso; si no, se cocina desigual.",
+   "Sin harina: el huevo pega directamente al pan y la costra queda más fina.",
+   "Grasa a 160-170 °C en capa pareja: la chuleta fríe, no se quema.",
+   "Reposo en rejilla para que la base no se ablande."
+  ],
+  "errors": [
+   {
+    "p": "Costra que se despega",
+    "fix": "Carne húmeda al empanar o poca presión; seca con papel y aprieta el pan."
+   },
+   {
+    "p": "Grasa y quemado",
+    "fix": "Mantequilla sin clarificar o sartén sobre 180 °C; baja el fuego."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Más de 65 °C; saca antes, el reposo termina."
+   },
+   {
+    "p": "Costra aceitosa",
+    "fix": "Sartén fría; la grasa debe chisporrotear al entrar."
+   }
+  ],
+  "history": "Es un plato de la cocina de Lombardía. Existe también en versión sin hueso muy fina; el parecido con el escalope vienés ha dado lugar a muchas discusiones que no están resueltas, así que no conviene dar un origen cerrado.",
+  "uses": [
+   "Segundo con limón",
+   "Con rúcula y tomate encima",
+   "Sándwich de cotoletta"
+  ],
+  "keep": "Mejor al momento; hecha, recalienta 5 minutos a 180 °C en rejilla, nunca en film o tapada.",
+  "pro": "Compra la chuleta de ternera clara, con costilla, de 2 cm. Empana en mise en place, separado por papel en bandeja y frío; no reutilices el huevo sobrante. La fritura a pedido, 6 minutos; las hechas esperan en rejilla a 80-90 °C como mucho 10 minutos. Alérgenos: gluten, huevo y lácteos.",
+  "related": [
+   "wiener-schnitzel",
+   "rebozados-y-empanados",
+   "mantequilla-clarificada-y-grasas-de-sarten",
+   "filetes-y-escalopes-de-ternera",
+   "ternera-lechal"
+  ]
+ },
+ {
+  "id": "gnocchi-alla-romana",
+  "name": "Gnocchi alla romana",
+  "name_en": "Roman semolina gnocchi",
+  "aka": [
+   "ñoquis a la romana",
+   "ñoquis de sémola",
+   "gnocchi di semolino",
+   "semolina gnocchi"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Sémola cocida en leche, enfriada en bandeja, cortada en discos y gratinada con mantequilla y parmigiano.",
+  "what": "Ñoquis sin patata: una masa de sémola cocida en leche, enriquecida con yema y queso, extendida en frío y cortada en discos que se solapan en la fuente y se gratinan. Se parecen más a una polenta de sémola que a un ñoqui de patata, por eso no se cuecen en agua. La cocción de los ñoquis de masa está en [[coccion-de-pasta-y-noquis]]. Es un plato de Lazio.",
+  "base": {
+   "for": "6 raciones (unos 45 discos)",
+   "items": [
+    [
+     "Leche entera",
+     "1 l"
+    ],
+    [
+     "Sémola de trigo duro fina",
+     "250 g"
+    ],
+    [
+     "Mantequilla",
+     "50 g en la masa y 60 g para gratinar"
+    ],
+    [
+     "Yemas",
+     "2"
+    ],
+    [
+     "Parmigiano reggiano rallado",
+     "50 g en la masa y 50 g para gratinar"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Nuez moscada",
+     "una pizca"
+    ]
+   ],
+   "steps": [
+    "Calienta la leche con sal, nuez moscada y 50 g de mantequilla hasta 90 °C, sin que hierva fuerte.",
+    "Añade la sémola en lluvia con varilla, batiendo para evitar grumos. Cuece a fuego muy bajo 10-12 minutos removiendo, hasta que la masa se despegue del cazo.",
+    "Fuera del fuego, incorpora las yemas y 50 g de parmigiano. Mezcla rápido.",
+    "Extiende de inmediato sobre una bandeja de 30 x 40 cm engrasada o con papel, a 1 cm de grosor. Alisa con espátula húmeda.",
+    "Enfría 2 horas en nevera (30 minutos en abatidor) hasta que esté firme.",
+    "Corta discos de 5 cm con cortapastas y coloca solapados en fuente. Rocía la mantequilla fundida y el parmigiano restante.",
+    "Hornea a 220 °C 12-15 minutos hasta dorar. Deja 3 minutos antes de servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sémola",
+    "ratio": "250 g por litro de leche",
+    "note": "25%; más y queda duro, menos y no se corta"
+   },
+   {
+    "use": "Grosor de corte",
+    "ratio": "1 cm",
+    "note": "si es más fino se seca"
+   },
+   {
+    "use": "Mantequilla",
+    "ratio": "110 g por litro de leche",
+    "note": "50 g en la masa y 60 g encima"
+   },
+   {
+    "use": "Ración",
+    "ratio": "6-8 discos de 5 cm",
+    "note": "unos 130-160 g"
+   }
+  ],
+  "variants": [
+   {
+    "id": "coccion-de-pasta-y-noquis",
+    "name": "Cocción de pasta y ñoquis",
+    "note": "Ñoquis de patata y de masa."
+   },
+   {
+    "id": "gratinado",
+    "name": "Gratinado",
+    "note": "Dorar sin secar."
+   },
+   {
+    "id": "polenta-cremosa",
+    "name": "Polenta cremosa",
+    "note": "Técnica similar con maíz."
+   },
+   {
+    "id": "quesos-en-cocina",
+    "name": "Quesos en cocina",
+    "note": "Cómo funden."
+   }
+  ],
+  "keys": [
+   "Sémola en lluvia con varilla, para que no haga bolas.",
+   "Masa firme que se despega del cazo; si queda blanda, no se corta.",
+   "Enfriada del todo antes de cortar.",
+   "Los discos se solapan para que la mantequilla se meta por debajo.",
+   "Gratinado fuerte y breve: corteza dorada y interior cremoso."
+  ],
+  "errors": [
+   {
+    "p": "Grumos en la masa",
+    "fix": "Sémola añadida de golpe; bate con varilla y pásala por colador si hace falta."
+   },
+   {
+    "p": "Discos que se deshacen",
+    "fix": "Poca sémola o poco enfriado; deja 2 horas."
+   },
+   {
+    "p": "Superficie seca",
+    "fix": "Poca mantequilla o tiempo de horno largo; sube la temperatura y acorta."
+   },
+   {
+    "p": "Sabor pasteloso",
+    "fix": "Falta sal y queso; sala la leche y no escatimes parmigiano."
+   }
+  ],
+  "history": "Es un plato tradicional de la cocina romana y de Lazio, hecho con ingredientes de despensa. No lleva patata: solo comparte el nombre con los ñoquis de patata.",
+  "uses": [
+   "Primero gratinado",
+   "Guarnición de estofados",
+   "Con salsa de tomate o de setas"
+  ],
+  "keep": "La masa fría y cortada, 3 días en nevera, tapada. Los ñoquis gratinados, recalentados a 180 °C.",
+  "pro": "Una bandeja de 30 x 40 cm con 1 cm de masa da unos 45 discos (6 raciones); corta con cortapastas y guarda en frío. Con los recortes, gratina una cazuelita aparte. A pedido, 6-8 discos en cazuela y al horno o josper 10 minutos. Alérgenos: gluten, huevo y lácteos.",
+  "related": [
+   "coccion-de-pasta-y-noquis",
+   "gratinado",
+   "polenta-cremosa",
+   "quesos-en-cocina",
+   "parmigiano-y-grana"
+  ]
+ },
+ {
+  "id": "pasta-alla-genovese",
+  "name": "Pasta alla genovese",
+  "name_en": "Neapolitan genovese sauce",
+  "aka": [
+   "genovese napolitana",
+   "salsa genovese",
+   "ziti alla genovese",
+   "genovese de cebolla",
+   "pasta con cebolla y ternera"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Salsa napolitana de ternera y mucha cebolla cocida lentamente, tapada y sin tomate, hasta quedar una crema melosa.",
+  "what": "A pesar del nombre, es una salsa tradicional de Nápoles: ternera cocinada lentamente con una cantidad enorme de cebolla, sin tomate. La cebolla suelta su agua, se deshace y liga con la carne en una crema dulce y sabrosa. Se sirve con pasta (ziti o mezzani) y la carne desmenuzada, o como segundo. El método es de [[braseado]] con la [[cebolla-y-ajo|cebolla]] como protagonista.",
+  "base": {
+   "for": "4 raciones (100 g de pasta cada una)",
+   "items": [
+    [
+     "Ternera de morcillo o aguja en 2 piezas",
+     "600 g"
+    ],
+    [
+     "Cebolla amarilla",
+     "1,2 kg"
+    ],
+    [
+     "Zanahoria y apio en brunoise",
+     "80 g y 60 g"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ],
+    [
+     "Panceta (opcional)",
+     "50 g"
+    ],
+    [
+     "Vino blanco seco",
+     "150 ml"
+    ],
+    [
+     "Ziti partido o mezzani",
+     "400 g"
+    ],
+    [
+     "Pecorino o parmigiano",
+     "60 g"
+    ],
+    [
+     "Sal y pimienta",
+     "10 g de sal"
+    ]
+   ],
+   "steps": [
+    "Corta la cebolla en juliana fina. Rehoga la panceta en una olla pesada con el aceite, añade zanahoria y apio 3 minutos.",
+    "Sala la carne y ponla encima con toda la cebolla; la cebolla debe cubrirla.",
+    "Tapa y cuece a fuego mínimo (o en horno a 130 °C) 1 hora sin remover; la cebolla suelta su agua.",
+    "Destapa, remueve y sube un poco el fuego (en horno, 150 °C) 20 minutos, hasta que dore ligeramente.",
+    "Añade el vino, reduce 5 minutos y tapa de nuevo 1 hora más (a 130 °C en horno). La carne se desmenuza con tenedor.",
+    "Retira la carne, desmenúzala. Destapa y reduce la cebolla 20 minutos hasta crema espesa; devuelve la carne.",
+    "Cuece la pasta al dente en agua con 10 g de sal por litro, pásala a la salsa con 80 ml de agua de cocción y mantea 1 minuto con el queso."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cebolla y carne",
+    "ratio": "2 partes de cebolla por 1 de carne",
+    "note": "1,2 kg por 600 g"
+   },
+   {
+    "use": "Cocción total",
+    "ratio": "2,5-3 horas",
+    "note": "hasta que la carne se deshaga"
+   },
+   {
+    "use": "Ración",
+    "ratio": "100 g de pasta y unos 150 g de salsa",
+    "note": "con carne aparte"
+   },
+   {
+    "use": "Vino",
+    "ratio": "125 ml por kg de cebolla",
+    "note": "la cebolla aporta casi toda el agua"
+   }
+  ],
+  "variants": [
+   {
+    "id": "braseado",
+    "name": "Braseado",
+    "note": "Técnica base."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Guisos largos",
+    "note": "Tiempos y puntos."
+   },
+   {
+    "id": "cebolla-y-ajo",
+    "name": "Cebolla y ajo",
+    "note": "Variedades."
+   },
+   {
+    "id": "pasta-seca",
+    "name": "Pasta seca",
+    "note": "Elegir formato."
+   }
+  ],
+  "keys": [
+   "Cebolla en proporción 2:1 con la carne; menos y no hay salsa.",
+   "Tapada y a fuego mínimo (o a 130 °C) casi todo el tiempo: la cebolla se estofa en su agua, no se fríe.",
+   "Sal la carne al principio, no la cebolla en exceso.",
+   "Reducir sin tapa al final para ligar.",
+   "Pasta con tubo ancho para recoger la crema."
+  ],
+  "errors": [
+   {
+    "p": "Salsa acuosa",
+    "fix": "Falta reducción final; destapa y reduce 20 minutos."
+   },
+   {
+    "p": "Cebolla amarga o quemada",
+    "fix": "Fuego alto; usa horno a 130 °C y olla pesada."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Cocción corta; la ternera de morcillo necesita 2,5 horas."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Poca sal o vino; añade un chorro de vinagre al final."
+   }
+  ],
+  "history": "Es una receta tradicional de Nápoles y de su zona. El nombre «genovese» no es claro: se cuentan varias explicaciones y ninguna está cerrada.",
+  "uses": [
+   "Primero con pasta",
+   "Segundo con la carne desmenuzada",
+   "Relleno de pastel o de hojaldre"
+  ],
+  "keep": "Mejor al día siguiente. Nevera 4 días, congela hasta 3 meses; recalienta con un poco de agua.",
+  "pro": "En olla de 10 l: 2 kg de carne y 4 kg de cebolla, horno a 130 °C unas 3-3,5 horas. Se enfría en abatidor y se porciona. En el pase, mantear con pasta y queso. Alérgenos: gluten, lácteos, apio y sulfitos del vino.",
+  "related": [
+   "braseado",
+   "guisos-largos",
+   "cebolla-y-ajo",
+   "pasta-seca",
+   "ternera-lechal"
+  ]
+ },
+ {
+  "id": "focaccia-genovesa",
+  "name": "Focaccia genovesa",
+  "name_en": "Ligurian focaccia",
+  "aka": [
+   "focaccia ligur",
+   "focaccia di Genova",
+   "focaccia alla genovese",
+   "focaccia con salmuera",
+   "fugassa"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Focaccia alta e hidratada al 70%, con hoyuelos, salmuera de agua, aceite y sal vertida antes de hornear y corteza dorada con miga alveolada.",
+  "what": "La focaccia de Liguria es una masa de pan blanda, de unos 1,5 cm, aceitosa y con hoyuelos, rociada antes del horno con una emulsión de agua, aceite y sal. Esa salmuera superficial es lo que la distingue: llena los hoyos, da corteza fina y miga húmeda. La masa general está en [[pan-y-focaccia]]; esta ficha es la receta concreta, con la lógica de la [[panes-de-alta-hidratacion|alta hidratación]].",
+  "base": {
+   "for": "1 bandeja de 40 x 30 cm (12 raciones)",
+   "items": [
+    [
+     "Harina de fuerza (W 280-320)",
+     "500 g"
+    ],
+    [
+     "Agua",
+     "350 g (70%)"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "40 g en la masa + 30 g en la bandeja"
+    ],
+    [
+     "Sal fina",
+     "11 g"
+    ],
+    [
+     "Levadura fresca",
+     "6 g"
+    ],
+    [
+     "Malta o miel",
+     "5 g"
+    ],
+    [
+     "Salmuera de cobertura: agua 50 g, aceite 40 g, sal 5 g",
+     "95 g"
+    ],
+    [
+     "Sal en escamas",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Mezcla harina, agua, malta y levadura 3 minutos; reposa 20 minutos. Añade sal y aceite y amasa 6-8 minutos hasta masa lisa y elástica.",
+    "Reposa 40 minutos y haz 2 series de pliegues cada 30 minutos para dar fuerza sin amasar de más.",
+    "Engrasa la bandeja con 30 g de aceite, estira la masa con las manos aceitadas hasta los bordes (si se encoge, espera 10 minutos) y deja fermentar 60 minutos a 24 °C.",
+    "Bate la salmuera con tenedor hasta emulsionar. Marca hoyuelos con la yema de los dedos hasta tocar el fondo y vierte la salmuera por encima.",
+    "Deja reposar 20-30 minutos más hasta que doble el volumen.",
+    "Hornea a 230 °C 15-18 minutos, hasta dorar bien. Desmolda enseguida sobre rejilla y sala con escamas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "70%",
+    "note": "350 g de agua por 500 g de harina"
+   },
+   {
+    "use": "Sal en masa",
+    "ratio": "2,2%",
+    "note": "11 g por 500 g"
+   },
+   {
+    "use": "Levadura fresca",
+    "ratio": "1,2%",
+    "note": "con reposos largos"
+   },
+   {
+    "use": "Salmuera de cobertura",
+    "ratio": "10 g por 100 g de masa",
+    "note": "agua, aceite y sal"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-y-focaccia",
+    "name": "Pan y focaccia",
+    "note": "Masa general."
+   },
+   {
+    "id": "panes-de-alta-hidratacion",
+    "name": "Panes de alta hidratación",
+    "note": "Manejo de masas blandas."
+   },
+   {
+    "id": "gluten-y-reposo-de-masas",
+    "name": "Gluten y reposo",
+    "note": "Por qué los pliegues."
+   },
+   {
+    "id": "horno-de-lena",
+    "name": "Horno de leña",
+    "note": "Hornear a alta temperatura."
+   }
+  ],
+  "keys": [
+   "Hidratación alta: la masa se maneja con manos mojadas y pliegues, no con harina.",
+   "Aceite abundante en la bandeja para fritura suave por debajo.",
+   "Hoyuelos hasta el fondo: si no, se cierran al fermentar.",
+   "La salmuera debe estar emulsionada y fría; se vierte tras marcar los hoyuelos, antes del último reposo.",
+   "Desmoldar caliente para que no sude y se ablande."
+  ],
+  "errors": [
+   {
+    "p": "Miga densa",
+    "fix": "Poca fermentación o poca hidratación; deja subir bien antes de hornear."
+   },
+   {
+    "p": "Corteza dura",
+    "fix": "Horno demasiado fuerte o tiempo largo; 230 °C y 15-18 minutos."
+   },
+   {
+    "p": "Hoyuelos desaparecen",
+    "fix": "Marcados poco profundos o fermentación tras marcar excesiva."
+   },
+   {
+    "p": "Sabor soso",
+    "fix": "Falta sal en la masa o en la salmuera; sube 1 g en la salmuera."
+   }
+  ],
+  "history": "La focaccia es un pan plano de aceite muy extendido en Liguria, donde forma parte del desayuno y de la merienda. Hay variantes con cebolla o queso en la zona, y de ellas conviene no atribuir orígenes concretos.",
+  "uses": [
+   "Desayuno ligur, mojada en capuchino",
+   "Pan de mesa",
+   "Sándwich",
+   "Con embutidos y verduras a la brasa"
+  ],
+  "keep": "El mismo día es lo mejor. Envuelta, 24 horas; recalienta a 200 °C 4 minutos. Se congela en porciones.",
+  "pro": "Dos bandejas de 40 x 30 cm en el horno de convección, con fermentación en cámara a 24 °C. Para el servicio, corta en cuadrados y regenera a 220 °C en 3 minutos; con aceite de oliva de Ibiza, hierbas de la zona y sal. Alérgenos: gluten.",
+  "related": [
+   "pan-y-focaccia",
+   "panes-de-alta-hidratacion",
+   "gluten-y-reposo-de-masas",
+   "aceite-de-oliva",
+   "horno-de-lena"
+  ]
+ },
+ {
+  "id": "involtini-di-pesce-spada",
+  "name": "Involtini di pesce spada",
+  "name_en": "Swordfish rolls",
+  "aka": [
+   "rollitos de pez espada",
+   "involtini de pez espada",
+   "involtini siciliani",
+   "swordfish involtini"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Lonchas finas de pez espada enrolladas con pan rallado, piñones, pasas y alcaparras, y asadas a la brasa o a la plancha.",
+  "what": "Rollitos de pez espada en láminas finas rellenos de pan rallado condimentado y asados con laurel entre pieza y pieza. Son típicos de Sicilia, donde el pez espada es producto de tradición. El pescado en lonchas de 5 mm se hace en 6-8 minutos y el relleno se mantiene húmedo con aceite y zumo de naranja. Para conocer el pescado, mira [[pez-espada-y-emperador]]; para la técnica de la brasa, [[pescado-en-filete-a-la-brasa]].",
+  "base": {
+   "for": "4 raciones (12 involtini)",
+   "items": [
+    [
+     "Pez espada en lonchas de 5-6 mm, 12 de unos 12 x 8 cm",
+     "600 g"
+    ],
+    [
+     "Pan rallado de pan del día",
+     "60 g"
+    ],
+    [
+     "Piñones",
+     "15 g"
+    ],
+    [
+     "Pasas sin pepitas, hidratadas",
+     "15 g"
+    ],
+    [
+     "Alcaparras desaladas",
+     "10 g"
+    ],
+    [
+     "Pecorino rallado",
+     "20 g"
+    ],
+    [
+     "Perejil picado, ralladura de naranja",
+     "1 cucharada y 1 naranja"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml en el relleno y 20 ml para pincelar"
+    ],
+    [
+     "Zumo de naranja",
+     "20 ml"
+    ],
+    [
+     "Hojas de laurel y pinchos",
+     "12 y 4"
+    ],
+    [
+     "Sal",
+     "4 g"
+    ]
+   ],
+   "steps": [
+    "Quita la piel y la parte oscura del pescado. Si el centro va a quedar por debajo de 60 °C, congélalo antes (-20 °C, 24 horas como mínimo en toda la pieza) o compra pescado ya tratado, por el anisakis. Corta lonchas de 5 mm y aplánalas entre film hasta 4 mm.",
+    "Tuesta el pan rallado en sartén seca 2 minutos, mézclalo con piñones, pasas, alcaparras, pecorino, perejil, ralladura, aceite y zumo hasta obtener una pasta que se agarre al apretarla.",
+    "Sala las lonchas, pon 1 cucharada de relleno (15 g) en un extremo y enrolla apretado. Ensarta 3 rollitos por pincho, con una hoja de laurel entre ellos.",
+    "Pincela con aceite. Asa a la brasa fuerte (brasa viva, a 8-10 cm del fuego) 6-8 minutos en total, girando, o en plancha a 250 °C.",
+    "El interior debe llegar a 60-63 °C, sin zona translúcida en el centro; por encima de 66 °C se seca. Avisa de que el laurel no se come. Sirve con limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pescado por ración",
+    "ratio": "150 g (3 involtini)",
+    "note": "600 g para 4"
+   },
+   {
+    "use": "Relleno por rollito",
+    "ratio": "15 g",
+    "note": "unos 180 g en total"
+   },
+   {
+    "use": "Relleno",
+    "ratio": "1 parte de relleno por 3 de pescado",
+    "note": "más y queda pasta"
+   },
+   {
+    "use": "Cocción",
+    "ratio": "6-8 minutos en total",
+    "note": "brasa viva, rollo de 3 cm de grosor, girando"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pez-espada-y-emperador",
+    "name": "Pez espada y emperador",
+    "note": "Producto y compra."
+   },
+   {
+    "id": "pescado-en-filete-a-la-brasa",
+    "name": "Pescado en filete a la brasa",
+    "note": "Técnica de brasa."
+   },
+   {
+    "id": "uva-y-pasas",
+    "name": "Uva y pasas",
+    "note": "Pasas del relleno."
+   },
+   {
+    "id": "pinon-mediterraneo-y-chino",
+    "name": "Piñón",
+    "note": "Cómo comprar y tostar."
+   }
+  ],
+  "keys": [
+   "Lonchas de 4-5 mm, aplanadas para enrollar sin romper.",
+   "Relleno con humedad justa: ni pasta ni polvo.",
+   "Laurel entre rollitos: aromatiza y evita que se peguen.",
+   "Brasa fuerte y poco tiempo, 6-8 minutos en total.",
+   "Pescado muy fresco; el pez espada se seca si se pasa.",
+   "Mercurio: no lo sirvas a embarazadas, lactantes ni niños pequeños; avísalo en carta."
+  ],
+  "errors": [
+   {
+    "p": "Rollitos secos",
+    "fix": "Cocción larga o brasa floja; saca a 60-63 °C."
+   },
+   {
+    "p": "Se abren al asar",
+    "fix": "Enrollar apretado y pinchar atravesando dos vueltas."
+   },
+   {
+    "p": "Relleno seco",
+    "fix": "Más aceite y zumo; el pan debe estar húmedo sin ser pasta."
+   },
+   {
+    "p": "Pescado con sabor fuerte",
+    "fix": "Quita la parte oscura de la loncha antes de enrollar."
+   }
+  ],
+  "history": "Es un plato tradicional de Sicilia, donde el pez espada pesa mucho en la cocina de costa. La versión con pan rallado, pasas y piñones es habitual en la isla; hay otras con tomate y aceitunas.",
+  "uses": [
+   "Segundo de pescado",
+   "Tapa de pincho a la brasa",
+   "Con ensalada de naranja e hinojo"
+  ],
+  "keep": "Montados, 24 horas en frío. Cocidos, mejor al momento; fríos, sirven en ensalada.",
+  "pro": "Montar los pinchos de mise en place y asar a pedido en el josper o la parrilla. Cuatro pinchos por bandeja, 6-8 minutos. Regenerar no vale la pena. Alérgenos: pescado, gluten, frutos secos (piñón), lácteos (pecorino) y sulfitos de las pasas.",
+  "related": [
+   "pez-espada-y-emperador",
+   "pescado-en-filete-a-la-brasa",
+   "uva-y-pasas",
+   "pinon-mediterraneo-y-chino",
+   "encender-y-gobernar-la-brasa"
+  ]
+ },
+ {
+  "id": "pappa-al-pomodoro",
+  "name": "Pappa al pomodoro",
+  "name_en": "Tuscan tomato and bread soup",
+  "aka": [
+   "sopa de tomate y pan toscana",
+   "pappa de tomate",
+   "pappa col pomodoro",
+   "sopa de pan y tomate"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Sopa espesa toscana de pan duro, tomate maduro, ajo y albahaca, cocida 30 minutos y terminada con mucho aceite crudo.",
+  "what": "Plato de aprovechamiento de Toscana: pan duro sin sal que se deshace en una base de tomate, ajo y aceite hasta hacerse una especie de puré espeso. Se sirve templada, con albahaca y un chorro generoso de aceite virgen crudo. Se parece al [[gazpacho-y-salmorejo|salmorejo]] y a las [[sopas-de-ajo|sopas de pan]], pero se cuece. Aprovecha [[pan-del-dia-y-pan-viejo|pan duro]].",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Pan toscano sin sal o pan de hogaza, de 2-3 días",
+     "300 g"
+    ],
+    [
+     "Tomate maduro pelado y troceado (o pelado en conserva)",
+     "1 kg"
+    ],
+    [
+     "Caldo de verduras o agua",
+     "800 ml"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml para cocer y 60 ml para servir"
+    ],
+    [
+     "Albahaca",
+     "1 manojo (20 g)"
+    ],
+    [
+     "Guindilla (opcional)",
+     "1"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ]
+   ],
+   "steps": [
+    "Quita la corteza dura y corta el pan en trozos de 2 cm. Si es muy blando, tuéstalo 5 minutos a 180 °C.",
+    "Sofríe el ajo laminado en 60 ml de aceite a fuego bajo 2 minutos, sin dorar. Añade el tomate y la guindilla y cuece 10 minutos.",
+    "Añade el caldo caliente y la sal; cuando hierva, incorpora el pan y la mitad de la albahaca.",
+    "Cuece a fuego bajo 20-25 minutos, removiendo, hasta que el pan se deshaga y la mezcla espese como un puré suelto.",
+    "Aplasta con el batidor o con la cuchara de madera; no la pases por la batidora, debe tener textura.",
+    "Reposa tapada 10 minutos. Sirve templada, con albahaca fresca y 10 ml de aceite crudo por ración."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pan y líquido",
+    "ratio": "1 parte de pan por 6 de tomate y caldo",
+    "note": "300 g de pan por 1,8 kg de líquido antes de reducir"
+   },
+   {
+    "use": "Tomate",
+    "ratio": "3,3 g por g de pan",
+    "note": "1 kg por 300 g"
+   },
+   {
+    "use": "Aceite crudo final",
+    "ratio": "10 ml por ración",
+    "note": "virgen extra de calidad"
+   },
+   {
+    "use": "Textura",
+    "ratio": "Espesa, cae en cinta lenta",
+    "note": "se espesa al reposar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "gazpacho-y-salmorejo",
+    "name": "Salmorejo",
+    "note": "Versión fría con pan."
+   },
+   {
+    "id": "sopas-de-ajo",
+    "name": "Sopas de pan",
+    "note": "Familia de sopas."
+   },
+   {
+    "id": "pan-del-dia-y-pan-viejo",
+    "name": "Pan del día y pan viejo",
+    "note": "Aprovechar el pan duro."
+   },
+   {
+    "id": "tomate",
+    "name": "Tomate",
+    "note": "Maduro y de temporada."
+   }
+  ],
+  "keys": [
+   "Pan de miga cerrada y sin sal; el de miga abierta se deshace sin dar cuerpo.",
+   "Tomate muy maduro; en invierno, pelado de buena marca.",
+   "Aceite virgen extra crudo al servir, es parte del plato.",
+   "Fuego bajo: el pan debe deshacerse, no pegarse.",
+   "Mejor templada o a temperatura ambiente; fría, espesa demasiado."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado espesa",
+    "fix": "Añade caldo caliente al servir; espesa al reposar."
+   },
+   {
+    "p": "Aguada",
+    "fix": "Poco pan o poco reposo; cuece 10 minutos más."
+   },
+   {
+    "p": "Sabe ácida",
+    "fix": "Tomate poco maduro; sube el sofrito y suma una pizca de azúcar."
+   },
+   {
+    "p": "Pan pegado al fondo",
+    "fix": "Fuego muy fuerte; remueve y baja."
+   }
+  ],
+  "history": "Es una sopa tradicional de Toscana, de cocina de aprovechamiento. Es un plato de verano con tomate maduro, aunque se hace también con conserva el resto del año.",
+  "uses": [
+   "Sopa templada",
+   "Base de huevo escalfado",
+   "Acompañamiento de pescado a la brasa",
+   "Entrante de verano"
+  ],
+  "keep": "Enfriada rápido, nevera 3 días; espesa mucho; recalienta con caldo. Se congela sin la albahaca.",
+  "pro": "Tanda de 5 kg para el servicio, en cazuela baja; se mantiene a más de 65 °C hasta 2 horas y se sirve templada. Aceite de oliva de Ibiza y albahaca fresca al pase. Alérgenos: gluten.",
+  "related": [
+   "gazpacho-y-salmorejo",
+   "sopas-de-ajo",
+   "pan-del-dia-y-pan-viejo",
+   "tomate",
+   "aceite-de-oliva"
+  ]
+ },
+ {
+  "id": "bollito-misto",
+  "name": "Bollito misto",
+  "name_en": "Mixed boiled meats",
+  "aka": [
+   "hervido mixto italiano",
+   "bollito",
+   "carnes hervidas italianas",
+   "bollito misto piemontese"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Surtido de carnes hervidas (ternera, lengua, gallina, cotechino) servido con su caldo y salsas verde, de rábano y de tomate.",
+  "what": "Plato de fiesta del norte de Italia: varias carnes cocidas por separado en agua con verduras, cortadas en la mesa y servidas con salsas. Las carnes que se sirven entran en agua hirviendo para conservar su sabor; el caldo se hace aparte, con huesos y recortes, en agua fría. Es el equivalente italiano del [[cocido]] y se acompaña de [[salsa-verde-italiana]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Aguja o falda de ternera",
+     "800 g"
+    ],
+    [
+     "Lengua de ternera",
+     "800 g"
+    ],
+    [
+     "Gallina o capón limpios",
+     "1,2 kg"
+    ],
+    [
+     "Cotechino crudo",
+     "400 g"
+    ],
+    [
+     "Cebolla, zanahoria y apio",
+     "2, 2 y 2 ramas"
+    ],
+    [
+     "Laurel, granos de pimienta, clavo",
+     "2, 10 y 2"
+    ],
+    [
+     "Sal gruesa",
+     "10 g por litro de agua"
+    ],
+    [
+     "Agua",
+     "6 l para las carnes y 3 l para el caldo"
+    ]
+   ],
+   "steps": [
+    "Cuece la lengua primero: 2,5-3 horas a 90 °C en agua hirviendo con una cebolla, laurel y sal. Pela la piel caliente.",
+    "En otra olla de agua hirviendo con verduras, sal y especias, mete la aguja y la falda; cuando recupere el hervor, baja a 90 °C y deja 2-2,5 horas.",
+    "Añade la gallina a la misma olla las últimas 1,5-2 horas, hasta que el muslo se mueva con facilidad y pase de 75 °C en el centro.",
+    "Pincha el cotechino y cuécelo aparte en agua a 85-90 °C 2-2,5 horas (si es precocido, 20-30 minutos según indique el producto).",
+    "Con huesos y recortes de cada carne, más verduras, haz un caldo claro con agua fría: 2 horas a 85 °C, espuma y cuela.",
+    "Corta en la mesa, moja con caldo caliente y sirve con salsa verde, salsa de rábano, mostarda de fruta y salsa roja de tomate."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Agua para carnes",
+    "ratio": "2 l por kg de carne",
+    "note": "hirviendo para sellar; 6 l para unos 3,2 kg"
+   },
+   {
+    "use": "Sal del agua",
+    "ratio": "10 g por litro",
+    "note": "las carnes llevan la sal"
+   },
+   {
+    "use": "Caldo claro",
+    "ratio": "2 kg de carne y huesos por 3 l de agua fría",
+    "note": "2 horas a 85 °C"
+   },
+   {
+    "use": "Ración",
+    "ratio": "250 g de carne variada",
+    "note": "3-4 tipos en cada plato"
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocido",
+    "name": "Cocido",
+    "note": "Familia de hervidos."
+   },
+   {
+    "id": "salsa-verde-italiana",
+    "name": "Salsa verde italiana",
+    "note": "Acompañamiento clave."
+   },
+   {
+    "id": "caldo-corto",
+    "name": "Caldo corto",
+    "note": "Base de cocción."
+   },
+   {
+    "id": "lengua-de-vacuno",
+    "name": "Lengua de vacuno",
+    "note": "Cocer y pelar."
+   }
+  ],
+  "keys": [
+   "Carnes a servir en agua hirviendo salada; el caldo, de otras carnes en agua fría.",
+   "Cada carne por separado: las duras primero, el cotechino aparte.",
+   "Nunca hervir fuerte: 85-90 °C, que la carne no se deshilache.",
+   "Servir caliente en su caldo y cortar en la mesa.",
+   "Mínimo 3 salsas: verde, rábano y roja (o mostarda)."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca y deshilachada",
+    "fix": "Fuego fuerte; baja a 90 °C y deja en el caldo."
+   },
+   {
+    "p": "Caldo turbio",
+    "fix": "Hervor fuerte o sin espumar; espuma al empezar."
+   },
+   {
+    "p": "Cotechino reventado",
+    "fix": "Hierve fuerte; pínchalo y cuece suave a 85-90 °C."
+   },
+   {
+    "p": "Lengua dura",
+    "fix": "Poca cocción; hasta que un cuchillo entre sin resistencia."
+   }
+  ],
+  "history": "Es un plato tradicional del norte de Italia, sobre todo de Piamonte, Lombardía y Emilia, ligado a las fiestas de invierno. Cada zona usa sus cortes y salsas.",
+  "uses": [
+   "Plato de fiesta",
+   "Caldo para tortellini",
+   "Sándwich con salsa verde",
+   "Carne desmenuzada para relleno"
+  ],
+  "keep": "Carnes en su caldo, nevera 3 días, enfriadas rápido; recalienta a más de 75 °C sin hervor fuerte. Congela el caldo.",
+  "pro": "En carro caliente o en baño maría a 75 °C, las carnes aguantan 2 horas. Cortadas en el momento. El caldo sirve para tortellini y risotto. Alérgenos: apio, mostaza (mostarda y salsa de rábano), pescado y gluten (salsa verde con anchoa y pan) y sulfitos.",
+  "related": [
+   "cocido",
+   "salsa-verde-italiana",
+   "caldo-corto",
+   "lengua-de-vacuno",
+   "aguja-de-ternera",
+   "caldo-de-gallina"
+  ]
+ },
+ {
+  "id": "trippa-alla-fiorentina",
+  "name": "Trippa alla fiorentina",
+  "name_en": "Florentine tripe",
+  "aka": [
+   "callos a la florentina",
+   "trippa alla toscana",
+   "tripe florentine",
+   "trippa al pomodoro"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Tripa de vacuno cocida previamente y guisada con sofrito y tomate, terminada con parmigiano, más ligera que los callos españoles.",
+  "what": "Plato toscano de tripa de vacuno en tiras, guisada en un sofrito de cebolla, zanahoria y apio con tomate y un poco de caldo. La tripa se cuece antes en agua y después se termina en la salsa, que se liga con el tomate, no con la gelatina de patas y morros. Se sirve con parmigiano rallado por encima. Para los callos españoles, mira [[callos]]; para el producto, [[casqueria]].",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Tripa de vacuno (libro, bonete) limpia y blanqueada",
+     "1 kg"
+    ],
+    [
+     "Cebolla",
+     "150 g"
+    ],
+    [
+     "Zanahoria",
+     "100 g"
+    ],
+    [
+     "Apio",
+     "80 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "50 ml"
+    ],
+    [
+     "Tomate triturado",
+     "400 g"
+    ],
+    [
+     "Caldo de carne o agua de la cocción",
+     "300 ml"
+    ],
+    [
+     "Salvia y laurel",
+     "4 hojas y 1 hoja"
+    ],
+    [
+     "Parmigiano reggiano rallado",
+     "50 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Lava la tripa en agua fría, frota con sal gruesa y vinagre (20 ml por litro) y enjuaga. Blanquéala 15 minutos en agua hirviendo y escurre.",
+    "Cuece la tripa con una cebolla, una zanahoria y laurel en agua 1,5-2 horas a 90 °C, hasta que un cuchillo entre con poca resistencia. Enfría en su caldo y corta en tiras de 1 x 5 cm.",
+    "Sofríe la cebolla, la zanahoria y el apio en brunoise en el aceite 10 minutos a fuego bajo, sin dorar.",
+    "Añade la tripa, la salvia y el laurel y rehoga 5 minutos. Suma el tomate, el caldo y sal.",
+    "Cuece tapada a fuego mínimo 45-60 minutos, removiendo cada 15 minutos, hasta que la tripa esté tierna y la salsa, espesa.",
+    "Retira laurel y salvia, termina con pimienta y 30 g de parmigiano; sirve con el resto en la mesa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Tripa y salsa",
+    "ratio": "1 kg de tripa por 400 g de tomate",
+    "note": "salsa justa"
+   },
+   {
+    "use": "Sofrito",
+    "ratio": "330 g de verdura por kg de tripa",
+    "note": "cebolla, zanahoria y apio"
+   },
+   {
+    "use": "Cocción previa",
+    "ratio": "1,5-2 horas",
+    "note": "más 45-60 minutos de guiso"
+   },
+   {
+    "use": "Ración",
+    "ratio": "170 g de tripa cocida y 60 g de salsa",
+    "note": "con pan tostado"
+   }
+  ],
+  "variants": [
+   {
+    "id": "callos",
+    "name": "Callos y guisos de casquería",
+    "note": "Versión española con chorizo y pimentón."
+   },
+   {
+    "id": "casqueria",
+    "name": "Casquería",
+    "note": "Producto y limpieza."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Guisos largos",
+    "note": "Tiempos de estofado."
+   },
+   {
+    "id": "parmigiano-y-grana",
+    "name": "Parmigiano y grana",
+    "note": "Queso de terminación."
+   }
+  ],
+  "keys": [
+   "Tripa blanqueada y limpia: sin olor fuerte.",
+   "Cocción previa aparte para controlar la ternura.",
+   "Sofrito ligero, sin picante ni chorizo.",
+   "Tomate y poco caldo; la salsa se liga por reducción.",
+   "Parmigiano por encima en el último minuto."
+  ],
+  "errors": [
+   {
+    "p": "Tripa gomosa",
+    "fix": "Poca cocción previa; hasta que ceda al cuchillo."
+   },
+   {
+    "p": "Olor fuerte",
+    "fix": "Mal lavado; sal, vinagre y blanqueado."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "Falta reducción; destapa 10 minutos."
+   },
+   {
+    "p": "Plato pesado",
+    "fix": "Demasiada grasa; usa solo 50 ml de aceite."
+   }
+  ],
+  "history": "Es un plato clásico de la cocina popular de Toscana, que se vende tradicionalmente en puestos callejeros de Florencia, en bocadillo. Se hace desde hace mucho tiempo con tripa de vacuno.",
+  "uses": [
+   "Plato de cuchara",
+   "Bocadillo (lampredotto, de otra tripa)",
+   "Segundo con pan tostado"
+  ],
+  "keep": "Mejor al día siguiente. Nevera 3 días, congela 3 meses; recalienta con un chorro de caldo hasta más de 75 °C.",
+  "pro": "En 5 kg de tripa, haz la cocción previa en olla a presión (35-45 minutos según la olla) y termina en cazuela. En el pase, 2 minutos al calor con parmigiano. Alérgenos: lácteos, apio y sulfitos del vinagre.",
+  "related": [
+   "callos",
+   "casqueria",
+   "guisos-largos",
+   "parmigiano-y-grana",
+   "salsa-de-tomate"
+  ]
+ },
+ {
+  "id": "tortellini-in-brodo",
+  "name": "Tortellini in brodo",
+  "name_en": "Tortellini in broth",
+  "aka": [
+   "tortellini en caldo",
+   "tortellini de Bolonia",
+   "tortellini emilianos"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Pasta rellena de cerdo, jamón crudo, mortadela y parmigiano, cerrada en anillo y servida en un caldo claro de gallina y ternera.",
+  "what": "Pasta rellena típica de Emilia: pequeñas anillas de masa al huevo con un relleno de carne de cerdo, jamón crudo, mortadela y queso, servidas en un caldo claro de capón o gallina. Es un plato de fiesta. Dos trabajos: la pasta rellena, que se dobla a mano, y el caldo, que debe ser transparente. La masa está en [[pasta-fresca]]; el caldo se parece al de [[caldo-de-gallina]] y [[caldo-corto]].",
+  "base": {
+   "for": "6 raciones (unos 180 tortellini)",
+   "items": [
+    [
+     "Harina 00",
+     "300 g"
+    ],
+    [
+     "Huevos",
+     "3 (unos 160 g)"
+    ],
+    [
+     "Lomo de cerdo",
+     "150 g"
+    ],
+    [
+     "Jamón crudo",
+     "90 g"
+    ],
+    [
+     "Mortadela",
+     "90 g"
+    ],
+    [
+     "Parmigiano reggiano",
+     "100 g"
+    ],
+    [
+     "Yema pasteurizada, nuez moscada, sal",
+     "1 yema, una pizca y 2 g"
+    ],
+    [
+     "Mantequilla para dorar el cerdo",
+     "15 g"
+    ],
+    [
+     "Caldo de gallina y ternera",
+     "2,4 l"
+    ],
+    [
+     "Para el caldo: gallina",
+     "1,5 kg"
+    ],
+    [
+     "Para el caldo: morcillo y huesos de ternera",
+     "500 g y 500 g"
+    ],
+    [
+     "Para el caldo: cebolla, zanahoria, apio",
+     "1, 1 y 1 rama"
+    ]
+   ],
+   "steps": [
+    "Caldo: pon gallina, morcillo, huesos y verduras en 3,5 l de agua fría con 10 g de sal. Calienta lento hasta 85-90 °C y mantén 3-3,5 horas sin hervir, espumando. Cuela y desgrasa; deben quedar unos 2,5 l.",
+    "Relleno: dora el cerdo en mantequilla 6-8 minutos hasta que esté hecho (más de 63 °C). Pica con jamón y mortadela en robot, añade parmigiano, yema pasteurizada y nuez moscada hasta pasta fina, y enfría antes de rellenar.",
+    "Masa: amasa harina y huevos 8-10 minutos, reposa 30 minutos y estira a 0,8 mm. Corta cuadrados de 4,5 cm.",
+    "Pon 2-3 g de relleno (una bolita como una avellana) en el centro. Dobla en triángulo, sella los bordes, une los dos extremos del triángulo alrededor del dedo y presiona.",
+    "Deja secar los tortellini sobre sémola 30 minutos.",
+    "Cuécelos en el caldo hirviendo suave 3-4 minutos, hasta que floten y el pliegue dé resistencia. Sirve en plato hondo con el caldo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "1 huevo por 100 g de harina",
+    "note": "300 g de harina y 3 huevos, como en la pasta fresca"
+   },
+   {
+    "use": "Relleno",
+    "ratio": "2-3 g por tortellino",
+    "note": "unos 400 g para 180 piezas"
+   },
+   {
+    "use": "Caldo por ración",
+    "ratio": "400 ml con 30 tortellini",
+    "note": "2,4 l para 6; son unos 120 g de pasta por plato"
+   },
+   {
+    "use": "Caldo claro",
+    "ratio": "unos 2,5 l de caldo final por 1,5 kg de gallina y 1 kg de ternera",
+    "note": "cocción 3-3,5 horas a 85-90 °C"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pasta-fresca",
+    "name": "Pasta fresca",
+    "note": "Masa base."
+   },
+   {
+    "id": "caldo-de-gallina",
+    "name": "Caldo de gallina",
+    "note": "Caldo claro."
+   },
+   {
+    "id": "caldo-corto",
+    "name": "Caldo corto",
+    "note": "Cocciones en agua."
+   },
+   {
+    "id": "farsas-y-muselinas",
+    "name": "Farsas y muselinas",
+    "note": "Rellenos picados."
+   }
+  ],
+  "keys": [
+   "Caldo a 85-90 °C, sin hervor: es lo que lo mantiene transparente.",
+   "Relleno finísimo y salado justo; con el caldo no se corrige.",
+   "2-3 g de relleno por pieza, una bolita como una avellana; más, y revienta al cerrar.",
+   "Cuece los tortellini en el propio caldo para que compartan sabor.",
+   "Masa tapada con paño siempre, que no se seque."
+  ],
+  "errors": [
+   {
+    "p": "Caldo turbio",
+    "fix": "Hervor fuerte o poca espuma; empieza en frío y mantén a 85-90 °C."
+   },
+   {
+    "p": "Tortellini abiertos",
+    "fix": "Aire o humedad en el cierre; sella bien."
+   },
+   {
+    "p": "Relleno seco",
+    "fix": "Cerdo pasado o sin yema; no pases del punto."
+   },
+   {
+    "p": "Caldo soso",
+    "fix": "Poca gallina o sal; reduce o añade más hueso."
+   }
+  ],
+  "history": "Es un plato emiliano, asociado a Bolonia y Módena, que se sirve en fiestas como Navidad. El relleno cambia según la casa, y se cuentan varias historias sobre su origen, ninguna comprobada.",
+  "uses": [
+   "Primero de fiesta",
+   "Menú de Navidad",
+   "Con mantequilla y salvia o con nata en otras versiones"
+  ],
+  "keep": "Los tortellini crudos se congelan en bandeja y pasan a bolsa 3 meses; se cuecen sin descongelar, 1 minuto más. El caldo, 3 días en nevera o congelado.",
+  "pro": "Es un producto de mise en place: 30 tortellini por bolsa (una ración), congelados. El caldo se mantiene a más de 80 °C en servicio. En brasa, el caldo gana tostando antes los huesos y la gallina. Alérgenos: gluten, huevo, lácteos y apio; algunas mortadelas llevan pistacho.",
+  "related": [
+   "pasta-fresca",
+   "caldo-de-gallina",
+   "caldo-corto",
+   "farsas-y-muselinas",
+   "parmigiano-y-grana"
+  ]
+ },
+ {
+  "id": "baccala-alla-vicentina",
+  "name": "Baccalà alla vicentina",
+  "name_en": "Vicenza-style salt cod",
+  "aka": [
+   "bacalao a la vicentina",
+   "stoccafisso alla vicentina",
+   "bacalao con leche y cebolla"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Bacalao desalado cocido muy lento en olla con cebolla, anchoa, leche y aceite, sin remover, hasta quedar meloso.",
+  "what": "Guiso del Véneto: pescado cocido durante horas, muy suave, con cebolla, anchoa, leche y aceite, sin prisa y sin remover. Ojo con el nombre: en Vicenza el «baccalà» es en realidad estocafís (pescado seco al aire, sin sal) remojado varios días; en España se hace igual con bacalao salado y desalado. Es el plato donde más importa el [[desalado-y-remojo]]. Es pariente del [[bacalao]] a la vizcaína, pero sin tomate ni pimiento.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Lomos de bacalao desalado (o estocafís remojado)",
+     "800 g"
+    ],
+    [
+     "Cebolla en juliana",
+     "400 g"
+    ],
+    [
+     "Filetes de anchoa",
+     "4"
+    ],
+    [
+     "Leche entera",
+     "500 ml"
+    ],
+    [
+     "Aceite de oliva",
+     "100 ml"
+    ],
+    [
+     "Harina",
+     "40 g"
+    ],
+    [
+     "Parmigiano reggiano",
+     "40 g"
+    ],
+    [
+     "Perejil picado",
+     "1 cucharada"
+    ],
+    [
+     "Pimienta, sal",
+     "solo si hace falta"
+    ]
+   ],
+   "steps": [
+    "Desala el bacalao salado 36-48 horas en nevera (4 °C), con agua abundante y 3-4 cambios, uno cada 8-12 horas; el estocafís se remoja 2-3 días en frío, cambiando el agua dos veces al día, según el grosor. Prueba un trozo antes de seguir. Quita piel y espinas y corta en trozos de 100 g.",
+    "Pocha la cebolla en 50 ml de aceite 15 minutos a fuego bajo, sin color. Añade las anchoas y deja que se deshagan.",
+    "Pasa los trozos de bacalao por harina y colócalos en una olla de barro o cazuela baja, en una sola capa sobre la cebolla.",
+    "Cubre a media altura con la leche, añade el resto del aceite y espolvorea el parmigiano. No remuevas.",
+    "Cuece tapado a 90 °C (fuego mínimo o horno a 130 °C) 60-90 minutos para el bacalao salado, 2,5-3 horas si es estocafís, hasta que el pescado se separe en lascas.",
+    "Mueve la olla por las asas para ligar la salsa, sin cuchara. Prueba la sal al final y sirve con perejil y polenta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cebolla",
+    "ratio": "1 parte por 2 de pescado",
+    "note": "400 g por 800 g"
+   },
+   {
+    "use": "Leche",
+    "ratio": "60 ml por 100 g de bacalao",
+    "note": "para cubrir a medias"
+   },
+   {
+    "use": "Aceite",
+    "ratio": "125 ml por kg de pescado",
+    "note": "emulsiona con la leche"
+   },
+   {
+    "use": "Desalado del salado",
+    "ratio": "36-48 h, 4 cambios",
+    "note": "el estocafís 2-3 días"
+   }
+  ],
+  "variants": [
+   {
+    "id": "desalado-y-remojo",
+    "name": "Desalado y remojo",
+    "note": "Controlar la sal."
+   },
+   {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "note": "Producto y cortes."
+   },
+   {
+    "id": "caldo-de-bacalao",
+    "name": "Caldo de bacalao",
+    "note": "Aprovechar espinas."
+   },
+   {
+    "id": "polenta-cremosa",
+    "name": "Polenta cremosa",
+    "note": "Acompañamiento clásico."
+   }
+  ],
+  "keys": [
+   "Desalado completo y probado antes de cocinar; no hay forma de quitar la sal después.",
+   "Una sola capa y sin remover; mover la olla por las asas.",
+   "90 °C, ni hervor ni burbujeo fuerte.",
+   "Anchoa para dar fondo, no para salar.",
+   "Servir con polenta blanda o tostada."
+  ],
+  "errors": [
+   {
+    "p": "Salado",
+    "fix": "Desalado insuficiente; prueba un trozo crudo antes."
+   },
+   {
+    "p": "Leche cortada",
+    "fix": "Cebolla ácida o hervor fuerte; calienta lento y baja el fuego."
+   },
+   {
+    "p": "Pescado deshecho",
+    "fix": "Remover o cocer más de 90 minutos si es bacalao salado."
+   },
+   {
+    "p": "Salsa aceitosa",
+    "fix": "Falta ligar; menea la olla y añade un chorro de leche."
+   }
+  ],
+  "history": "Es un plato muy asociado a Vicenza, donde la cofradía del baccalà lo defiende en su versión con estocafís. En el Véneto el pescado seco entró por el comercio marítimo desde el norte de Europa.",
+  "uses": [
+   "Plato principal",
+   "Sobre polenta",
+   "Relleno de tostas o de empanadas"
+  ],
+  "keep": "Mejor al día siguiente. Nevera 3 días en su salsa; recalienta suave por encima de 75 °C.",
+  "pro": "Cocción en horno a 130 °C en cazuelas de barro por tandas, sin vigilar. En el pase, 6 minutos al calor con polenta cremosa. Alérgenos: pescado (bacalao y anchoa), lácteos y gluten (harina).",
+  "related": [
+   "desalado-y-remojo",
+   "bacalao",
+   "caldo-de-bacalao",
+   "polenta-cremosa",
+   "bacalao-casero-salado"
+  ]
+ },
+ {
+  "id": "fegato-alla-veneziana",
+  "name": "Fegato alla veneziana",
+  "name_en": "Venetian liver and onions",
+  "aka": [
+   "hígado a la veneciana",
+   "fegato e cipolle",
+   "hígado con cebolla veneciano",
+   "liver Venetian style"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Hígado de ternera en tiras finas con cebolla muy pochada, salteado 1-2 minutos para que no se endurezca y servido con polenta o puré.",
+  "what": "Plato de Venecia: mucha cebolla cocida despacio hasta quedar dulce y sedosa, y tiras finas de hígado de ternera pasadas por la sartén a fuego fuerte al final. El truco es el tiempo corto: el hígado se endurece y se vuelve granuloso si se pasa. Producto en [[higado-de-ternera-y-cordero]]; la cebolla es de [[cebolla-confitada]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Hígado de ternera limpio",
+     "600 g"
+    ],
+    [
+     "Cebolla blanca",
+     "600 g"
+    ],
+    [
+     "Aceite de oliva",
+     "40 ml"
+    ],
+    [
+     "Mantequilla",
+     "30 g"
+    ],
+    [
+     "Agua o caldo",
+     "100 ml"
+    ],
+    [
+     "Vino blanco o vinagre de vino",
+     "30 ml"
+    ],
+    [
+     "Perejil picado",
+     "1 cucharada"
+    ],
+    [
+     "Sal fina y pimienta",
+     "al final"
+    ]
+   ],
+   "steps": [
+    "Quita la membrana y los nervios del hígado. Corta en tiras de 5 x 1 cm, de 3-4 mm de grosor, y mantén en frío.",
+    "Corta la cebolla en juliana muy fina. Cuécela en el aceite y la mitad de la mantequilla a fuego bajo con el agua 30-35 minutos, tapada, hasta que esté dulce y casi deshecha, sin dorar.",
+    "Destapa y deja evaporar el líquido. Sube a fuego fuerte y empuja la cebolla a un lado.",
+    "Seca el hígado con papel. Echa las tiras en tandas de 150-200 g en la sartén muy caliente, 1 minuto, sin sal, removiendo.",
+    "Añade el vino o vinagre, mezcla con la cebolla 30 segundos, apaga. Para el cliente sano, el hígado queda rosado y jugoso, a unos 60-63 °C en el centro.",
+    "Sala, añade la mantequilla fría y el perejil y sirve enseguida."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cebolla y hígado",
+    "ratio": "1:1 en peso",
+    "note": "600 g y 600 g"
+   },
+   {
+    "use": "Corte",
+    "ratio": "tiras de 3-4 mm",
+    "note": "si se hacen más gruesas tardan y se secan"
+   },
+   {
+    "use": "Salteado",
+    "ratio": "1-2 minutos",
+    "note": "sartén muy caliente"
+   },
+   {
+    "use": "Ración",
+    "ratio": "150 g de hígado crudo",
+    "note": "con 150 g de cebolla"
+   }
+  ],
+  "variants": [
+   {
+    "id": "higado-de-ternera-y-cordero",
+    "name": "Hígado de ternera y cordero",
+    "note": "Producto."
+   },
+   {
+    "id": "cebolla-confitada",
+    "name": "Cebolla confitada",
+    "note": "Cocción de la cebolla."
+   },
+   {
+    "id": "polenta-cremosa",
+    "name": "Polenta cremosa",
+    "note": "Acompañamiento clásico."
+   },
+   {
+    "id": "casqueria",
+    "name": "Casquería",
+    "note": "Familia de productos."
+   }
+  ],
+  "keys": [
+   "Hígado de ternera muy fresco, sin membrana; es lo que decide.",
+   "Cebolla cocinada despacio, sin dorar, hasta casi deshacerse.",
+   "Sal al final: salado antes suelta jugo y dificulta el sellado.",
+   "Sartén muy caliente y poca cantidad por tanda.",
+   "Saca rosado: el calor residual termina.",
+   "Clientes vulnerables (embarazadas, niños, mayores, inmunodeprimidos): hígado bien hecho, a 70 °C y sin rosa; en embarazadas, mejor evitarlo por su vitamina A."
+  ],
+  "errors": [
+   {
+    "p": "Hígado duro y granuloso",
+    "fix": "Pasaste del minuto; sartén más caliente y menos tiempo."
+   },
+   {
+    "p": "Cebolla amarga",
+    "fix": "Se dora; fuego bajo y tapa con un poco de agua."
+   },
+   {
+    "p": "Plato aguado",
+    "fix": "Hígado húmedo; sécalo con papel y fríe en tandas."
+   },
+   {
+    "p": "Sabor fuerte",
+    "fix": "Hígado de baja calidad o con membrana; límpialo bien."
+   }
+  ],
+  "history": "Es un plato tradicional de Venecia, de cocina de casa y de trattoria. Se sirve desde hace mucho con polenta blanda.",
+  "uses": [
+   "Segundo con polenta",
+   "Con puré de patata",
+   "Sobre pan tostado"
+  ],
+  "keep": "No admite espera. La cebolla se guarda 3 días en nevera y se recalienta; el hígado se saltea al pedido.",
+  "pro": "Cebolla en mise en place en tanda grande; hígado cortado y frío. A pedido, 2 minutos en sartén o plancha de hierro muy caliente con la cebolla ya caliente. Alérgenos: lácteos y sulfitos del vino o vinagre. El hígado poco hecho puede llevar bacterias (campylobacter, salmonela): avisa y, si lo piden, hazlo más.",
+  "related": [
+   "higado-de-ternera-y-cordero",
+   "cebolla-confitada",
+   "polenta-cremosa",
+   "casqueria",
+   "cebolla-y-ajo"
+  ]
+ },
+ {
+  "id": "sarde-in-saor",
+  "name": "Sarde in saor",
+  "name_en": "Venetian sweet-and-sour sardines",
+  "aka": [
+   "sardinas en saor",
+   "sardinas agridulces a la veneciana",
+   "sarde in saor veneziane",
+   "saor"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Sardinas fritas y cubiertas con cebolla pochada en vinagre, pasas y piñones, que reposan 24-48 horas antes de comer.",
+  "what": "Escabeche agridulce veneciano: el pescado se fríe enharinado y se cubre con una cebolla cocida lentamente en aceite y vinagre, con pasas y piñones. Se come frío o a temperatura ambiente después de 1-2 días, cuando todo se ha integrado. Es un escabeche de pescado frito, parecido al [[escabeche]] español, con más cebolla y un punto dulce de las pasas. El pescado, en [[sardina]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Sardinas frescas, limpias y sin cabeza (24 piezas pequeñas o 12 grandes abiertas)",
+     "800 g"
+    ],
+    [
+     "Harina para enharinar",
+     "60 g"
+    ],
+    [
+     "Aceite de fritura",
+     "500 ml"
+    ],
+    [
+     "Cebolla blanca en juliana fina",
+     "600 g"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ],
+    [
+     "Vinagre blanco",
+     "150 ml"
+    ],
+    [
+     "Vino blanco",
+     "50 ml"
+    ],
+    [
+     "Pasas",
+     "40 g"
+    ],
+    [
+     "Piñones",
+     "40 g"
+    ],
+    [
+     "Laurel y sal",
+     "1 hoja y 8 g"
+    ]
+   ],
+   "steps": [
+    "Hidrata las pasas en agua tibia 15 minutos. Tuesta los piñones 3 minutos a 160 °C.",
+    "Pocha la cebolla en el aceite con una pizca de sal y el laurel, a fuego bajo y tapada, 20-25 minutos sin dorar, hasta que esté blanda y transparente.",
+    "Añade el vinagre y el vino, reduce 5 minutos a fuego medio y suma pasas y piñones. Debe quedar jugosa, no seca.",
+    "Seca las sardinas, sálalas, pásalas por harina sacudida y fríelas en aceite a 175 °C, 2-3 minutos por tanda, hasta dorar y que queden hechas por dentro (más de 60 °C). Escurre sobre rejilla.",
+    "En una fuente, alterna capas: cebolla, sardinas, cebolla, sardinas, acabando con cebolla y su jugo.",
+    "Cubre con film y reposa 24 horas en nevera; mejor 48. Saca 30 minutos antes de servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cebolla y pescado",
+    "ratio": "3 partes de cebolla por 4 de pescado",
+    "note": "600 g por 800 g"
+   },
+   {
+    "use": "Vinagre",
+    "ratio": "250 ml por kg de cebolla",
+    "note": "150 ml por 600 g"
+   },
+   {
+    "use": "Pasas y piñones",
+    "ratio": "50 g de cada por kg de pescado",
+    "note": "aprox. 40 g en esta tanda"
+   },
+   {
+    "use": "Reposo",
+    "ratio": "24-48 horas",
+    "note": "no menos de 12"
+   }
+  ],
+  "variants": [
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Misma lógica con otros ingredientes."
+   },
+   {
+    "id": "sardina",
+    "name": "Sardina",
+    "note": "Producto y limpieza."
+   },
+   {
+    "id": "uva-y-pasas",
+    "name": "Uva y pasas",
+    "note": "Elegir y hidratar pasas."
+   },
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Aceite y temperatura."
+   }
+  ],
+  "keys": [
+   "Cebolla pochada sin dorar: el color debe quedar blanco, no pardo.",
+   "Vinagre bien reducido y no crudo; si no, ataca al pescado.",
+   "Sardinas muy secas antes de la harina.",
+   "Capas bien cubiertas con la cebolla y su líquido.",
+   "El reposo hace el plato; no se sirve el mismo día.",
+   "Pescado bien hecho en la fritura: el vinagre del saor no elimina el anisakis."
+  ],
+  "errors": [
+   {
+    "p": "Pescado deshecho",
+    "fix": "Fritura con aceite frío; 175 °C y por tandas."
+   },
+   {
+    "p": "Muy ácido",
+    "fix": "Poco reducido el vinagre o poca cebolla; reduce y suma pasas."
+   },
+   {
+    "p": "Aceitoso",
+    "fix": "Aceite sin escurrir; deja sobre rejilla y papel."
+   },
+   {
+    "p": "Cebolla dura",
+    "fix": "Poca cocción; 25 minutos tapada."
+   }
+  ],
+  "history": "Es un plato tradicional de Venecia, ligado a la conservación del pescado con vinagre y cebolla. La versión con pasas y piñones es la más conocida; se hace también con otros pescados.",
+  "uses": [
+   "Entrante frío",
+   "Cicchetti sobre pan tostado",
+   "Plato de buffet"
+  ],
+  "keep": "En nevera a menos de 4 °C, tapado y cubierto de cebolla, 3-4 días. No admite congelación ni es una conserva: no se envasa al vacío ni se guarda fuera de frío.",
+  "pro": "Hazlo con 24 horas de adelanto en gastronorm. En servicio, 3 sardinas por ración con su cebolla, fría, sacada de la nevera 30 minutos antes como máximo. Con sardinas de Ibiza, mejor las de pequeño tamaño. Alérgenos: pescado, gluten, frutos secos (piñón) y sulfitos.",
+  "related": [
+   "escabeche",
+   "sardina",
+   "uva-y-pasas",
+   "fritura",
+   "pinon-mediterraneo-y-chino",
+   "cebolla-y-ajo"
+  ]
+ },
+ {
+  "id": "spaghetti-alla-bottarga",
+  "name": "Espaguetis alla bottarga",
+  "name_en": "Spaghetti with bottarga",
+  "aka": [
+   "spaghetti alla bottarga",
+   "espaguetis con bottarga",
+   "pasta con bottarga di muggine",
+   "espaguetis con huevas de mújol"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Espaguetis con aceite, ajo y guindilla, mantecados fuera del fuego con bottarga de mújol rallada y limón.",
+  "what": "Pasta de aceite y ajo con un solo acento: bottarga de mújol curada, rallada fina. Es plato de Cerdeña y de costas del Mediterráneo. La bottarga, muy salada, se añade fuera del fuego para que no se cocine y se vuelva arenosa; el agua de cocción debe ir corta de sal. Para hacer la bottarga en casa, [[bottarga-casera]]; el pescado de origen, en [[mujol-y-lisa]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Espaguetis",
+     "360 g"
+    ],
+    [
+     "Bottarga de mújol",
+     "60 g (40 g rallada y 20 g en lascas)"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "80 ml"
+    ],
+    [
+     "Guindilla",
+     "1 pequeña"
+    ],
+    [
+     "Ralladura de limón",
+     "de 1 limón"
+    ],
+    [
+     "Perejil picado",
+     "1 cucharada"
+    ],
+    [
+     "Agua de cocción",
+     "120 ml"
+    ],
+    [
+     "Sal del agua",
+     "5 g por litro"
+    ]
+   ],
+   "steps": [
+    "Pon a hervir 4 l de agua con 20 g de sal (5 g por litro). Cuece los espaguetis 1 minuto menos que lo indicado.",
+    "Mientras, pon 60 ml de aceite, el ajo laminado y la guindilla en sartén fría. Calienta a fuego bajo hasta que el ajo palidezca (2-3 minutos), sin dorarlo.",
+    "Añade 120 ml de agua de cocción y reduce 1 minuto.",
+    "Pasa los espaguetis a la sartén y mantea 1 minuto a fuego vivo. Retira del fuego y deja que baje de 70 °C.",
+    "Añade 40 g de bottarga rallada, el resto del aceite, el perejil y la ralladura de limón; mezcla 20 segundos hasta una crema ligera.",
+    "Sirve en plato templado, con lascas de bottarga y otra pizca de ralladura. No añadas queso."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Bottarga por ración",
+    "ratio": "15 g (10 g rallada y 5 g en lascas)",
+    "note": "es muy salada"
+   },
+   {
+    "use": "Sal del agua",
+    "ratio": "5 g por litro",
+    "note": "reducida frente a los 10 g por litro habituales: la bottarga ya sala"
+   },
+   {
+    "use": "Agua de cocción",
+    "ratio": "30 ml por ración",
+    "note": "para emulsionar"
+   },
+   {
+    "use": "Aceite",
+    "ratio": "20 ml por ración",
+    "note": "más un hilo final"
+   }
+  ],
+  "variants": [
+   {
+    "id": "bottarga-casera",
+    "name": "Bottarga casera",
+    "note": "Cómo curarla."
+   },
+   {
+    "id": "mujol-y-lisa",
+    "name": "Mújol y lisa",
+    "note": "El pescado de la huevas."
+   },
+   {
+    "id": "salazones-y-huevas",
+    "name": "Salazones y huevas",
+    "note": "Otras huevas curadas."
+   },
+   {
+    "id": "emulsiones-al-momento",
+    "name": "Mantecar",
+    "note": "Ligar con agua."
+   }
+  ],
+  "keys": [
+   "Bottarga fuera del fuego: calentada, se endurece y arenea.",
+   "Poca sal en el agua; la bottarga lo compensa.",
+   "Ajo apenas pálido; si dora, amarga.",
+   "Lascas y ralladura frescas al servir, no antes.",
+   "Plato templado, no hirviendo.",
+   "Es un curado sin cocer: avisa a embarazadas e inmunodeprimidos."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado salado",
+    "fix": "Baja la sal del agua y la bottarga a 12 g por ración."
+   },
+   {
+    "p": "Pasta seca",
+    "fix": "Faltó agua de cocción; añade 30 ml y mantea."
+   },
+   {
+    "p": "Arenoso",
+    "fix": "Bottarga calentada; añádela con el fuego apagado."
+   },
+   {
+    "p": "Gusto a pescado fuerte",
+    "fix": "Bottarga vieja o rancia; compra en pieza y raspa el exterior."
+   }
+  ],
+  "history": "La bottarga de mújol es un producto tradicional de las costas mediterráneas, en especial de Cerdeña. La pasta con bottarga es una receta sencilla, de uso común en la isla.",
+  "uses": [
+   "Primero de pescado",
+   "Con almejas o gamba",
+   "Sobre huevo o ensalada",
+   "Con pasta de sémola"
+  ],
+  "keep": "La pasta no se guarda. La bottarga entera, envuelta en film, 3 meses en nevera; rallada, 2-3 días.",
+  "pro": "Ralla en el último momento con microplane sobre cada plato. Los 4 l de agua de cocción no deben reutilizarse en la tanda siguiente porque cargan sal. Ajo y guindilla se pueden infusionar en aceite con anticipación solo en frío y tapados: ese aceite se guarda en nevera y se gasta en 24 horas, nunca a temperatura ambiente (botulismo). Alérgenos: pescado (huevas) y gluten.",
+  "related": [
+   "bottarga-casera",
+   "mujol-y-lisa",
+   "salazones-y-huevas",
+   "emulsiones-al-momento",
+   "pasta-seca",
+   "coccion-de-pasta-y-noquis"
+  ]
+ },
+ {
+  "id": "gnocchi-alla-sorrentina",
+  "name": "Gnocchi alla sorrentina",
+  "name_en": "Gnocchi Sorrento style",
+  "aka": [
+   "ñoquis a la sorrentina",
+   "gnocchi sorrentina",
+   "ñoquis con tomate y mozzarella",
+   "gnocchi al forno"
+  ],
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "summary": "Ñoquis de patata cocidos 2 minutos y gratinados en cazuela con salsa de tomate, mozzarella y albahaca.",
+  "what": "Plato de la costa de Campania: ñoquis de patata, salsa de tomate con albahaca y mozzarella fundida, terminados en horno de cazuela. Se cuecen los ñoquis un momento, se mezclan con la salsa y se cubren con queso. Para el ñoqui, mira [[coccion-de-pasta-y-noquis]]; para el gratinado, [[gratinado]]. Es un plato de cazuela de barro individual.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Patata harinosa (agria o monalisa) con piel",
+     "1 kg"
+    ],
+    [
+     "Harina 00",
+     "200 g"
+    ],
+    [
+     "Yema",
+     "1"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Salsa de tomate con albahaca",
+     "500 ml"
+    ],
+    [
+     "Mozzarella fior di latte escurrida y seca",
+     "250 g"
+    ],
+    [
+     "Parmigiano reggiano",
+     "40 g"
+    ],
+    [
+     "Albahaca",
+     "8 hojas"
+    ],
+    [
+     "Aceite de oliva",
+     "20 ml"
+    ]
+   ],
+   "steps": [
+    "Hornea las patatas con piel a 190 °C 50-60 minutos o cuécelas al vapor 40 minutos. Pela calientes y pásalas por el pasapurés (800 g de patata pelada).",
+    "Sobre mesa, mezcla con la harina, la yema y la sal sin amasar de más, hasta que no se pegue. Forma rollos de 2 cm y corta trozos de 2 cm; marca con tenedor.",
+    "Seca la mozzarella 2 horas en rejilla o con papel y córtala en dados de 1 cm.",
+    "Cuece los ñoquis en agua con 10 g de sal por litro hasta que suban a flote y 30 segundos más (unos 2 minutos). Escurre.",
+    "Mezcla con 400 ml de salsa de tomate y 6 hojas de albahaca. Reparte en 4 cazuelas, cubre con el resto de la salsa, la mozzarella y el parmigiano.",
+    "Hornea a 230 °C 8-10 minutos, hasta que la mozzarella burbujee y dore. Sirve con albahaca fresca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "25% de harina sobre patata pelada",
+    "note": "200 g por 800 g"
+   },
+   {
+    "use": "Ración",
+    "ratio": "250 g de ñoquis, 125 ml de salsa y 60 g de mozzarella",
+    "note": "cazuela individual"
+   },
+   {
+    "use": "Cocción",
+    "ratio": "2 minutos hasta flotar + 30 segundos",
+    "note": "agua con 10 g de sal por litro"
+   },
+   {
+    "use": "Horno",
+    "ratio": "230 °C, 8-10 minutos",
+    "note": "gratinar sin resecar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "coccion-de-pasta-y-noquis",
+    "name": "Cocción de pasta y ñoquis",
+    "note": "Técnica de ñoquis."
+   },
+   {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "note": "Base de la salsa."
+   },
+   {
+    "id": "quesos-frescos-y-de-pasta-hilada",
+    "name": "Quesos frescos y de pasta hilada",
+    "note": "Elegir mozzarella."
+   },
+   {
+    "id": "gnocchi-de-calabaza",
+    "name": "Ñoquis de calabaza",
+    "note": "Otra masa de ñoqui."
+   }
+  ],
+  "keys": [
+   "Patata harinosa y al horno o vapor, sin hervir en agua: menos humedad y menos harina.",
+   "Harina justa, 25%; con más, quedan duros.",
+   "Mozzarella seca, o suelta suero y aguada la salsa.",
+   "Cocer solo hasta que floten; terminan en el horno.",
+   "Horno muy caliente para gratinar rápido."
+  ],
+  "errors": [
+   {
+    "p": "Ñoquis duros",
+    "fix": "Demasiada harina o amasado largo; trabaja poco."
+   },
+   {
+    "p": "Se deshacen",
+    "fix": "Poca harina o patata húmeda; prueba un ñoqui en el agua antes de hacerlos todos."
+   },
+   {
+    "p": "Plato aguado",
+    "fix": "Mozzarella sin escurrir; seca y corta en dados."
+   },
+   {
+    "p": "Queso quemado y ñoquis fríos",
+    "fix": "Salsa fría; calienta los ñoquis con la salsa antes de poner el queso."
+   }
+  ],
+  "history": "Es un plato de la cocina campana, de la zona de Sorrento, muy popular en las trattorias. Es una forma sencilla de gratinar los ñoquis con los productos de la región: tomate, mozzarella y albahaca.",
+  "uses": [
+   "Primero al horno",
+   "Plato único sin carne",
+   "Cazuela individual"
+  ],
+  "keep": "Ñoquis crudos congelados en bandeja, 2 meses. Montados, 24 horas en frío; hornea 12-15 minutos.",
+  "pro": "Ñoquis congelados en bandeja y montaje en cazuela a pedido; al horno o a la boca del josper 8 minutos. Sirve en la propia cazuela, que mantiene el calor. Alérgenos: gluten, huevo y lácteos. Sin carne, pero el parmigiano lleva cuajo animal.",
+  "related": [
+   "coccion-de-pasta-y-noquis",
+   "gratinado",
+   "salsa-de-tomate",
+   "quesos-frescos-y-de-pasta-hilada",
+   "gnocchi-de-calabaza",
+   "patata-y-boniato"
+  ]
  }
 ]
