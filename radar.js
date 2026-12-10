@@ -3,6 +3,10 @@
 // Cada aviso: day (AAAA-MM-DD), kind (tecnica, producto, plato, escena, dulce, bebida o idea), heat (emergente, alza o consolidada),
 // title, summary, why, adapt, places [..], sources [{name, url, date}], ideas [{name, line, components [{role, name, techniques [..], items [..]}]}],
 // tags [..] y fit (0-100). role: principal, salsa, guarnicion, cremoso, fresco, crujiente o toque.
+// Noticias del diario (la tarea diaria añade cada mañana de 4 a 8): son avisos como los demás, y sources[0] es el artículo
+// que se lee ({name, url, date}: medio, enlace real y fecha); summary es el resumen escrito por Claude. ideas puede ir vacía.
+// window.ID_RADAR_DIAS (opcional, al final del archivo): el resumen de cada día, {'AAAA-MM-DD': 'Resumen de 2 a 4 frases'}.
+// Si falta un día, ese día se ve sin resumen. Añade los días nuevos sin quitar los anteriores.
 window.ID_RADAR = [
  {day: '2026-11-19', kind: 'producto', heat: 'alza', fit: 88,
   title: 'El amargo bien hecho: escarola, endivia y radicchio al frente',
@@ -155,3 +159,5 @@ window.ID_RADAR = [
   ideas: [{name: 'Puerro a la brasa, romesco y avellana', line: 'Dulce, humo y fruto seco', components: [{role: 'principal', name: 'Puerro a la brasa', techniques: ['brasa'], items: ['Puerro']}, {role: 'salsa', name: 'Romesco', techniques: [], items: ['Romesco']}, {role: 'crujiente', name: 'Avellana tostada', techniques: ['tostado'], items: ['Avellana']}, {role: 'toque', name: 'Final', techniques: [], items: ['Vinagre de Jerez', 'Sal en escamas']}]}],
   tags: ['verdura', 'brasa']}
 ];
+// Resumen de cada día (ver arriba). La tarea diaria añade una línea por día: '2026-12-11': 'Resumen…',
+window.ID_RADAR_DIAS = {};
