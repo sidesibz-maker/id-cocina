@@ -8096,5 +8096,1814 @@
    "plato-firma",
    "contar-un-plato"
   ]
+ },
+ {
+  "id": "matriz-de-ideas",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Matriz de ideas",
+  "name_en": "Idea matrix",
+  "aka": [
+   "tabla de combinaciones",
+   "matriz creativa",
+   "tabla morfologica",
+   "cruce de ingredientes"
+  ],
+  "summary": "Una tabla que cruza producto, técnica y sabor para generar muchas combinaciones en poco tiempo y quedarte con las mejores.",
+  "what": "Cuando miras un producto en blanco, la cabeza va a lo conocido. La matriz te obliga a salir de ahí: escribes en columnas lo que puede variar (producto, técnica, sabor de apoyo, textura, temperatura) y combinas una casilla de cada columna sin pensar si es buena. Después filtras. Sirve para generar volumen; el criterio llega en la segunda vuelta, con el [[construir-un-plato|método de construcción]].",
+  "method": [
+   "Elige un tema que acote: un producto de temporada, un equipo o un menú. Una matriz sin tema da combinaciones sin sentido.",
+   "Dibuja de 3 a 5 columnas: producto, técnica, sabor ácido o picante de apoyo, textura y temperatura. Rellena cada una con 6 a 10 opciones, mezclando lo que usas a diario con lo que no.",
+   "Combina una casilla de cada columna al azar (dados, o cerrando los ojos y señalando). Haz 20 combinaciones en 15 minutos sin descartar nada.",
+   "Marca las 5 que te dan curiosidad aunque no sepas por qué. Descarta lo que ya está en tu carta o es una copia obvia.",
+   "Para cada una escribe una frase de qué sentiría quien lo come y qué problema técnico tiene.",
+   "Prueba las 2 o 3 mejores en pequeño, en una sola tanda de 30 minutos, y apunta el resultado en la libreta."
+  ],
+  "ratios": [
+   {
+    "use": "Tamaño de la matriz",
+    "ratio": "4 columnas x 8 opciones",
+    "note": "Da 4.096 combinaciones posibles; con 20 al azar tienes material de sobra."
+   },
+   {
+    "use": "Combinaciones por sesión",
+    "ratio": "20 a 30",
+    "note": "Más de eso cansa y baja el criterio."
+   },
+   {
+    "use": "Pasan a prueba",
+    "ratio": "2 a 3 de cada 20",
+    "note": "Si pasan más, el filtro es flojo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "variaciones-sobre-un-tema",
+    "name": "Variaciones sobre un tema",
+    "note": "Cuando ya tienes la idea y quieres explorarla."
+   },
+   {
+    "id": "preguntas-que-abren-platos",
+    "name": "Preguntas que abren platos",
+    "note": "Otra forma de empezar sin tabla."
+   }
+  ],
+  "keys": [
+   "Un tema que acote antes de rellenar.",
+   "Mezcla opciones seguras con alguna extraña por columna.",
+   "Combina primero, juzga después.",
+   "Una columna de acidez o amargor evita platos planos.",
+   "Anota también las combinaciones descartadas: dentro de un año pueden servir."
+  ],
+  "errors": [
+   {
+    "p": "Todo sale genérico",
+    "fix": "Las columnas tienen solo lo habitual. Añade 2 opciones raras por columna (una técnica que no usas, un producto de otra cocina)."
+   },
+   {
+    "p": "Salen platos imposibles de ejecutar",
+    "fix": "Añade una columna de equipo disponible: josper, roner, plancha, sifón."
+   },
+   {
+    "p": "Te quedas con la primera que gusta",
+    "fix": "Escoge cinco y duerme una noche; la que sigue interesando al día siguiente es la buena."
+   }
+  ],
+  "history": "Las tablas de combinaciones para generar ideas se usan en muchos campos creativos, no solo en cocina. En la cocina de autor se han usado de forma informal con listas de ingredientes y técnicas en la libreta.",
+  "uses": [
+   "Buscar un plato nuevo para un producto de temporada",
+   "Preparar un menú de degustación",
+   "Sesiones de ideas con el equipo",
+   "Salir de un bloqueo"
+  ],
+  "keep": "Guarda la matriz en la libreta con la fecha y el tema. Las columnas rellenas sirven de despensa de ideas para la siguiente sesión.",
+  "pro": "Hazla en la mesa de pase antes del servicio con el equipo: cada uno rellena una columna y se combina entre todos. Prepara una columna fija con los equipos de la casa (josper, roner, sifón, abatidor) para que lo que salga se pueda cocinar.",
+  "related": [
+   "variaciones-sobre-un-tema",
+   "sesiones-de-ideas-en-equipo",
+   "salir-de-un-bloqueo-creativo",
+   "construir-un-plato",
+   "producto-o-tecnica"
+  ]
+ },
+ {
+  "id": "analogia-y-metafora",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Analogía y metáfora en cocina",
+  "name_en": "Analogy and metaphor in cooking",
+  "aka": [
+   "inspiracion por analogia",
+   "pensar por metafora",
+   "trasladar una idea",
+   "metafora gastronomica"
+  ],
+  "summary": "Coger una idea de otro campo (un paisaje, un oficio, un objeto) y traducirla a producto, textura y técnica concretos.",
+  "what": "Una analogía dice: este plato funciona como esto otro. Una metáfora va más lejos: el plato es esto otro. Lo útil para el cocinero no es la poesía, sino la traducción: qué parte de la idea pasa al plato y cómo. Un muro de piedra seca pasa a capas finas, secas y crujientes; una tormenta, a un contraste brusco de temperatura. La idea sin traducción técnica se queda en el nombre de carta.",
+  "method": [
+   "Elige la idea de origen: un objeto, un oficio, un paisaje o una escena. Que sea algo que conozcas bien, no algo que has visto en una foto.",
+   "Escribe 5 rasgos concretos: color, material, ritmo, olor, sensación al tocarlo. Evita adjetivos vagos como «rústico» o «elegante».",
+   "Pasa cada rasgo a una decisión de cocina: color a producto, material a textura, ritmo a número de elementos, olor a aroma, tacto a temperatura.",
+   "Descarta los rasgos que no se pueden cocinar. Con 3 que sobrevivan hay plato.",
+   "Cocina una primera versión sin nombre ni historia; si el plato no se entiende sin explicarlo, la traducción es floja.",
+   "Solo al final decide si la metáfora va en la carta o se queda como secreto de la cocina."
+  ],
+  "ratios": [
+   {
+    "use": "Rasgos que se traducen",
+    "ratio": "3 de 5",
+    "note": "Si no pasan tres, la analogía es decorativa."
+   },
+   {
+    "use": "Elementos del plato",
+    "ratio": "3 a 5",
+    "note": "La metáfora se lee mejor con pocos elementos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "inspiracion-fuera-de-la-cocina",
+    "name": "Inspiración fuera de la cocina",
+    "note": "Encontrar el origen de las ideas."
+   },
+   {
+    "id": "crear-desde-una-imagen",
+    "name": "Crear desde una imagen",
+    "note": "Cuando el origen es visual."
+   },
+   {
+    "id": "contar-un-plato",
+    "name": "Contar un plato",
+    "note": "Cómo explicar la metáfora al comensal."
+   }
+  ],
+  "keys": [
+   "Traduce rasgos, no títulos.",
+   "Que el plato se disfrute sin leer la explicación.",
+   "Un solo origen por plato; dos metáforas se pisan.",
+   "Cocina primero, nombra después.",
+   "Si el comensal tiene que adivinar, la carta debe ayudar con una frase."
+  ],
+  "errors": [
+   {
+    "p": "El plato solo funciona con explicación",
+    "fix": "La traducción técnica falló. Vuelve a los rasgos y pasa los que se sienten al comer, no los que se ven."
+   },
+   {
+    "p": "Metáfora forzada",
+    "fix": "Si hay que retorcer el producto para encajar, cambia de origen en lugar de cambiar el producto."
+   },
+   {
+    "p": "Plato bonito pero soso",
+    "fix": "Se tradujo la forma y no el sabor. Revisa acidez, grasa y sal."
+   }
+  ],
+  "history": "Comparar cocina con otras artes y oficios es muy antiguo en la escritura gastronómica. En la cocina creativa actual es habitual partir de ideas externas, aunque cada cocinero lo hace a su manera.",
+  "uses": [
+   "Platos de menú degustación",
+   "Platos de temporada con historia",
+   "Concursos",
+   "Nombres de carta"
+  ],
+  "keep": "Guarda en la libreta la idea de origen, los cinco rasgos y la traducción. Con el tiempo esa lista de traducciones se convierte en tu vocabulario propio.",
+  "pro": "En producción conviene que la metáfora no complique el servicio: si la idea exige un montaje de 6 gestos, redúcelo a 3 aunque pierdas literalidad. El equipo debe entender la idea en una frase para explicarla en sala.",
+  "related": [
+   "inspiracion-fuera-de-la-cocina",
+   "crear-desde-una-imagen",
+   "contar-un-plato",
+   "memoria-del-sabor",
+   "estilo-propio"
+  ]
+ },
+ {
+  "id": "invertir-un-plato",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Invertir un plato",
+  "name_en": "Inverting a dish",
+  "aka": [
+   "dar la vuelta a un plato",
+   "salado a dulce",
+   "de caliente a frio",
+   "plato al reves"
+  ],
+  "summary": "Coger un plato conocido y darle la vuelta a un eje (salado/dulce, caliente/frío, blando/crujiente) manteniendo lo que lo hace reconocible.",
+  "what": "Invertir es cambiar una cualidad por su contraria sin perder la identidad del plato. Un gazpacho en sorbete, una tarta de queso en versión salada, una crema caliente servida fría con un crujiente caliente. Funciona porque el comensal reconoce el original y su cabeza completa lo que falta. Es distinto de [[reinterpretar-un-clasico]]: aquí se elige un solo eje y se mueve a fondo.",
+  "method": [
+   "Descompón el plato original: qué lo hace reconocible (sabor, aroma, forma, ingrediente).",
+   "Elige un solo eje a invertir: dulce o salado, caliente o frío, líquido o sólido, crudo o cocido.",
+   "Decide qué debe quedar intacto para que se reconozca. Normalmente son 2 rasgos.",
+   "Rehaz el equilibrio: si pasas de salado a dulce, baja la sal, sube la acidez y revisa la grasa; si pasas de caliente a frío, sube la sal y la acidez un 10-20 %, porque el frío las apaga.",
+   "Prueba la inversión en pequeño y compárala con el original en el mismo bocado.",
+   "Ajusta hasta que alguien que no sepa nada del original diga «esto me suena»."
+  ],
+  "ratios": [
+   {
+    "use": "Ajuste de sal en frío",
+    "ratio": "+10 a 20 % de sal y acidez",
+    "note": "El frío apaga el sabor; lo caliente lo realza."
+   },
+   {
+    "use": "Ejes invertidos a la vez",
+    "ratio": "1",
+    "note": "Con dos ejes ya no se reconoce el original."
+   }
+  ],
+  "variants": [
+   {
+    "id": "reinterpretar-un-clasico",
+    "name": "Reinterpretar un clásico",
+    "note": "Cambio más amplio y libre."
+   },
+   {
+    "id": "contraste-de-temperaturas",
+    "name": "Contraste de temperaturas",
+    "note": "Cuando el eje es el calor."
+   },
+   {
+    "id": "construir-un-postre",
+    "name": "Construir un postre",
+    "note": "Si la inversión va a lo dulce."
+   }
+  ],
+  "keys": [
+   "Un solo eje cada vez.",
+   "Deja dos rasgos que identifiquen el original.",
+   "Reajusta sal, acidez y grasa al invertir.",
+   "Prueba siempre con el original al lado.",
+   "Si la inversión es solo un chiste, no pasa a la carta."
+  ],
+  "errors": [
+   {
+    "p": "El plato no se reconoce",
+    "fix": "Se cambió demasiado. Devuelve un rasgo clave (aroma, forma o ingrediente)."
+   },
+   {
+    "p": "Dulce y salado se pelean",
+    "fix": "Falta un puente: acidez, un amargor suave o una hierba que sirva a los dos lados."
+   },
+   {
+    "p": "Frío soso",
+    "fix": "Corrige sal y acidez; saca el plato de frío 5 minutos antes de servir."
+   }
+  ],
+  "history": "Jugar con la inversión de platos clásicos es un recurso habitual de la cocina creativa desde hace décadas. No se atribuye a una sola persona o escuela.",
+  "uses": [
+   "Aperitivos",
+   "Pre-postres",
+   "Menús degustación",
+   "Platos de la carta de verano"
+  ],
+  "keep": "Apunta ambas versiones en la libreta con la misma ficha de sabor para comparar. Los elementos fríos o dulces suelen aguantar mejor la preparación previa.",
+  "pro": "En servicio, una inversión fría o dulce se pasa con tiempo y libera la brasa. Una inversión caliente pide un último paso al pase. Define la temperatura de servicio exacta y apúntala en la ficha.",
+  "related": [
+   "reinterpretar-un-clasico",
+   "contraste-de-temperaturas",
+   "construir-un-plato",
+   "contraste-y-equilibrio",
+   "acidez-en-cocina"
+  ]
+ },
+ {
+  "id": "fusion-de-dos-cocinas",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Fusión de dos cocinas",
+  "name_en": "Fusion of two cuisines",
+  "aka": [
+   "cocina fusion",
+   "mestizaje culinario",
+   "cruce de cocinas",
+   "cocina de fusion"
+  ],
+  "summary": "Combinar dos tradiciones culinarias con criterio: entender qué hace cada una antes de mezclarlas.",
+  "what": "La fusión funciona cuando el cocinero entiende de verdad las dos cocinas y busca un punto de encuentro real, no una suma de productos exóticos. Cada cocina tiene una lógica: qué sabor manda, qué grasa usa, cómo cocina el fuego. Fusionar es encontrar dónde esas lógicas coinciden. Una brasa mediterránea y un adobo asiático comparten el gusto por lo ahumado y lo fermentado; ahí hay terreno común.",
+  "method": [
+   "Escribe en una hoja la lógica de cada cocina: sabores base, grasas, técnicas, productos y platos que la definen.",
+   "Busca los puntos de contacto: un producto compartido, una técnica parecida, un sabor que se repite (acidez, umami, picante).",
+   "Elige un solo puente y construye alrededor. Si el puente es la brasa, el resto del plato se escoge para apoyarlo.",
+   "Pregunta a alguien de esa cocina o come en un sitio que la haga bien. Cocinar solo con libros se nota.",
+   "Cocina el plato y revisa: ¿cada elemento viene de una de las dos cocinas con motivo, o está de adorno?",
+   "Ponle nombre sin exotismo vacío y decide si pertenece a la carta o a un menú especial."
+  ],
+  "ratios": [
+   {
+    "use": "Peso de cada cocina en el plato",
+    "ratio": "60/40",
+    "note": "Una cocina lleva la estructura y la otra aporta el acento."
+   },
+   {
+    "use": "Ingredientes importados por plato",
+    "ratio": "1 a 2",
+    "note": "Con más, el plato pierde su eje."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aprender-una-cocina-extranjera",
+    "name": "Aprender una cocina extranjera",
+    "note": "Primero entender, luego fusionar."
+   },
+   {
+    "id": "de-un-viaje-a-un-plato",
+    "name": "De un viaje a un plato",
+    "note": "Cuando la fusión nace de un viaje."
+   },
+   {
+    "id": "menu-a-cuatro-manos",
+    "name": "Menú a cuatro manos",
+    "note": "Fusión entre dos cocineros."
+   }
+  ],
+  "keys": [
+   "Entiende cada cocina antes de mezclarla.",
+   "Un solo punto de encuentro, bien elegido.",
+   "Una cocina manda y la otra acentúa.",
+   "Respeta el producto y la técnica de origen.",
+   "Si no puedes explicar por qué está cada elemento, quítalo."
+  ],
+  "errors": [
+   {
+    "p": "Suma de ingredientes sin lógica",
+    "fix": "Falta un puente. Vuelve a los puntos de contacto y quita lo que no los apoya."
+   },
+   {
+    "p": "Caricatura de una cocina",
+    "fix": "Falta conocimiento. Aprende la receta original y su porqué antes de tocarla."
+   },
+   {
+    "p": "Todo pica o todo sabe a soja",
+    "fix": "Un acento domina. Baja la dosis del sabor importado y devuelve peso a la cocina que lleva la estructura."
+   }
+  ],
+  "history": "Las cocinas se han mezclado siempre que han circulado productos y personas; muchos platos tradicionales son resultado de esos cruces. La etiqueta «fusión» como estilo es más reciente y ha tenido buenos y malos resultados.",
+  "uses": [
+   "Menús especiales",
+   "Cocina de eventos",
+   "Platos de autor",
+   "Colaboraciones"
+  ],
+  "keep": "Los fondos y salsas de base de cada cocina se pueden preparar con antelación y conservar según su tradición (fermentados, aceites, adobos).",
+  "pro": "Cuida que el equipo conozca las dos cocinas: un plato de fusión se ejecuta mal si nadie sabe cómo debe quedar el original. Haz una cata comparada del original y la versión fusionada antes de pasarlo a carta.",
+  "related": [
+   "aprender-una-cocina-extranjera",
+   "de-un-viaje-a-un-plato",
+   "menu-a-cuatro-manos",
+   "cocina-ibicenca",
+   "reinterpretar-un-clasico"
+  ]
+ },
+ {
+  "id": "sustituir-un-ingrediente-clave",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Sustituir un ingrediente clave",
+  "name_en": "Replacing a key ingredient",
+  "aka": [
+   "cambiar el ingrediente principal",
+   "sustitucion de ingrediente",
+   "cambiar el eje de un plato",
+   "version con otro producto"
+  ],
+  "summary": "Cambiar el ingrediente que sostiene un plato clásico por otro y rehacer todo el equilibrio alrededor.",
+  "what": "Todo plato clásico tiene un eje: el ingrediente que manda en sabor, textura o grasa. Si cambias el pollo del arroz por conejo, o la patata de una tortilla por calabaza asada, no basta con intercambiar: el nuevo producto pide otro punto de cocción, otra sal y otros acompañantes. Sustituir bien es rehacer el equilibrio entero.",
+  "method": [
+   "Identifica el eje del plato: qué aporta sabor, grasa, textura o acidez. A veces es el producto principal y a veces la salsa.",
+   "Elige el sustituto por lo que aporta, no por su aspecto. Si el original da grasa y sabor largo, el sustituto debe aportarlos o hay que compensar.",
+   "Compara las dos piezas en agua, grasa, sal y tiempo de cocción. Una verdura cede agua; una carne magra pide grasa añadida.",
+   "Ajusta la técnica al nuevo producto: otro punto, otra temperatura, a veces otro corte.",
+   "Rehaz el sazonado y la acidez; el sustituto cambia lo que el plato necesita.",
+   "Prueba el plato original y el nuevo uno al lado del otro y mira qué cualidad se ha perdido; recupérala con otro elemento."
+  ],
+  "ratios": [
+   {
+    "use": "Ajuste de sal",
+    "ratio": "±10 a 20 %",
+    "note": "Según la sal propia del nuevo producto (embutidos, conservas, algas)."
+   },
+   {
+    "use": "Tiempo de cocción",
+    "ratio": "Medir por producto",
+    "note": "No copies el tiempo del original."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocinar-con-restricciones",
+    "name": "Cocinar con restricciones",
+    "note": "Cuando la sustitución viene obligada."
+   },
+   {
+    "id": "un-solo-producto",
+    "name": "Un solo producto",
+    "note": "Explorar un producto a fondo."
+   },
+   {
+    "id": "reinterpretar-un-clasico",
+    "name": "Reinterpretar un clásico",
+    "note": "Cuando se cambia más de una cosa."
+   }
+  ],
+  "keys": [
+   "Cambia por función, no por parecido.",
+   "Reajusta sal, grasa y acidez al cambiar.",
+   "Cambia un solo eje por prueba.",
+   "Compara siempre con el original.",
+   "Si la sustitución es por razones de alergia o dieta, apúntalo en la ficha."
+  ],
+  "errors": [
+   {
+    "p": "El plato queda seco o sin grasa",
+    "fix": "El sustituto es más magro. Añade grasa en cocción o en el fondo."
+   },
+   {
+    "p": "Pierde el sabor largo",
+    "fix": "Falta umami. Usa un fondo, un tostado o un fermentado."
+   },
+   {
+    "p": "La textura cambia demasiado",
+    "fix": "Ajusta el corte o la técnica; si no se arregla, cambia de sustituto."
+   }
+  ],
+  "history": "Los platos tradicionales han cambiado de ingrediente según la época y la despensa local; sustituir es una práctica antigua y se hace por necesidad o por gusto.",
+  "uses": [
+   "Versiones de temporada",
+   "Platos sin gluten o vegetarianos",
+   "Platos con producto local",
+   "Pruebas de I+D"
+  ],
+  "keep": "Guarda la ficha original y la sustituida juntas con las diferencias de equilibrio para volver a usarlas.",
+  "pro": "Cuando el sustituto sea producto de temporada o de la isla, prepara la versión base con antelación y deja el último paso (brasa, salsa) para el pase. Revisa alérgenos si cambia el ingrediente.",
+  "related": [
+   "reinterpretar-un-clasico",
+   "cocinar-con-restricciones",
+   "un-solo-producto",
+   "corregir-un-plato",
+   "producto-de-la-isla"
+  ]
+ },
+ {
+  "id": "capas-de-sabor",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Capas de sabor",
+  "name_en": "Layering flavour",
+  "aka": [
+   "construir sabor en capas",
+   "sabor por capas",
+   "capas de intensidad",
+   "sabor progresivo"
+  ],
+  "summary": "Construir un plato con sabores que entran en momentos distintos: lo que se nota primero, lo que llena en medio y lo que queda al final.",
+  "what": "Un plato plano se acaba en el primer bocado. Un plato con capas cambia mientras lo comes: primero aroma y sal, después el cuerpo (grasa, dulzor, umami) y al final un resto largo (amargor, picante, humo). Las capas se construyen a la vez en dos sentidos: en el tiempo de cocción (sofritos, tostados, reducciones) y en el tiempo en boca (lo que llega antes y lo que se queda).",
+  "method": [
+   "Define las tres posiciones del bocado: entrada (aroma, acidez, sal), medio (cuerpo, grasa, dulzor, umami) y final (amargor, picante, humo, persistencia).",
+   "Para cada posición elige un elemento responsable. Uno puede cubrir dos, pero no las tres.",
+   "Construye la base en cocción: sofrito lento, tostado del hueso, reducción. Esa capa es la del medio y no se corrige luego.",
+   "Añade la entrada al final: cítrico rallado, hierba fresca o sal en escamas encima. Lo volátil no aguanta fuego.",
+   "Añade el final con un toque pequeño: pimienta, piel tostada, un aceite picante.",
+   "Cata un bocado completo y pregúntate qué se nota en cada momento; si dos capas llegan a la vez, sepáralas."
+  ],
+  "ratios": [
+   {
+    "use": "Peso del medio",
+    "ratio": "50 a 60 % del sabor",
+    "note": "Es la capa que da cuerpo; las otras acentúan."
+   },
+   {
+    "use": "Capa de entrada",
+    "ratio": "Añadir al final",
+    "note": "Los volátiles se pierden si se cocinan."
+   },
+   {
+    "use": "Capa de final",
+    "ratio": "Dosis pequeña",
+    "note": "Pasarte tapa todo lo demás."
+   }
+  ],
+  "variants": [
+   {
+    "id": "el-aroma-en-el-plato",
+    "name": "El aroma en el plato",
+    "note": "Cómo se gestiona la primera capa."
+   },
+   {
+    "id": "umami-y-fondo",
+    "name": "Umami y fondo",
+    "note": "La capa central."
+   },
+   {
+    "id": "contraste-y-equilibrio",
+    "name": "Contraste y equilibrio",
+    "note": "El reparto entre capas."
+   }
+  ],
+  "keys": [
+   "Tres posiciones: entrada, medio y final.",
+   "Lo volátil se añade al final del trabajo.",
+   "El fondo del plato se construye en cocción, no se arregla en el pase.",
+   "Cata un bocado completo y despacio.",
+   "Un plato con una sola capa es plano."
+  ],
+  "errors": [
+   {
+    "p": "Todo llega a la vez",
+    "fix": "Separa: acidez y hierba arriba, umami y grasa en el fondo, picante como remate."
+   },
+   {
+    "p": "El final amargo domina",
+    "fix": "Reduce el toque de final o equilíbralo con grasa y un punto de dulzor."
+   },
+   {
+    "p": "Falta cuerpo",
+    "fix": "Refuerza el medio con una reducción o un tostado más oscuro."
+   }
+  ],
+  "history": "El orden en que se perciben los sabores es un tema de estudio de la sensorialidad en alimentos; en la cocina profesional se trabaja de forma intuitiva con sofritos, reducciones y remates desde hace mucho.",
+  "uses": [
+   "Guisos y arroces",
+   "Salsas",
+   "Platos de brasa",
+   "Menús degustación"
+  ],
+  "keep": "Las capas largas (sofrito, fondo, reducción) se hacen con antelación y se conservan; las capas de entrada se preparan en el momento.",
+  "pro": "En el servicio, ordena la mise en place por capas: base lista en cocción, remate de frescor y toque final al pase. Marca en la ficha qué capa es la que se toca cuando el plato se corrige en el momento.",
+  "related": [
+   "el-aroma-en-el-plato",
+   "umami-y-fondo",
+   "contraste-y-equilibrio",
+   "acidez-en-cocina",
+   "construir-un-plato"
+  ]
+ },
+ {
+  "id": "mood-board-de-un-plato",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Mood board de un plato",
+  "name_en": "Dish mood board",
+  "aka": [
+   "tablero de referencias",
+   "panel de inspiracion",
+   "moodboard",
+   "referencias de un plato"
+  ],
+  "summary": "Reunir antes de cocinar referencias de color, forma, textura y sabor para que el plato tenga una dirección clara.",
+  "what": "Un mood board es una hoja o una pared donde pegas lo que quieres que tenga el plato: fotos, muestras de color, texturas, olores anotados, un par de platos de otros que te sirven de referencia. No se trata de copiar, sino de acotar. Con el tablero delante, cada decisión se contrasta: ¿esto encaja o es otra cosa? Ahorra pruebas inútiles.",
+  "method": [
+   "Escribe arriba la frase de la idea (qué quieres que sienta quien lo coma).",
+   "Reúne 6 a 10 referencias: dos de color, dos de forma, dos de textura, una o dos de sabor (platos o productos), una de ambiente.",
+   "Pega o dibuja todo en una hoja grande o en la libreta. Anota debajo de cada referencia qué tomas de ella.",
+   "Mira el conjunto y sácalo en limpio: paleta de 3 colores, 2 texturas dominantes, 1 aroma que lo une.",
+   "Traduce el tablero a ingredientes y técnicas con una columna de «qué producto da esto».",
+   "Cocina la primera versión con el tablero a la vista y compara al final: ¿el plato se parece al tablero?"
+  ],
+  "ratios": [
+   {
+    "use": "Referencias",
+    "ratio": "6 a 10",
+    "note": "Con menos no acota; con más, se dispersa."
+   },
+   {
+    "use": "Paleta de colores",
+    "ratio": "3",
+    "note": "Más colores en el plato suelen restar."
+   },
+   {
+    "use": "Tiempo de preparación",
+    "ratio": "30 a 45 minutos",
+    "note": "Es una herramienta de apoyo, no un trabajo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dibujar-platos",
+    "name": "Dibujar platos",
+    "note": "Cuando la referencia la haces tú."
+   },
+   {
+    "id": "crear-desde-una-imagen",
+    "name": "Crear desde una imagen",
+    "note": "Cuando el tablero parte de una sola imagen."
+   },
+   {
+    "id": "cocinar-con-un-solo-color",
+    "name": "Cocinar con un solo color",
+    "note": "Una paleta muy cerrada."
+   }
+  ],
+  "keys": [
+   "Acota antes de cocinar.",
+   "Cada referencia lleva una nota de qué tomas.",
+   "Traduce a ingredientes y técnicas, no te quedes en lo visual.",
+   "Compara el plato final con el tablero.",
+   "Guárdalo con la ficha del plato."
+  ],
+  "errors": [
+   {
+    "p": "Tablero precioso pero sin sabor",
+    "fix": "Añade una columna de sabor y aroma; lo visual no basta."
+   },
+   {
+    "p": "Demasiadas referencias",
+    "fix": "Quédate con 6; elimina las que no puedas traducir a producto."
+   },
+   {
+    "p": "Copiar el plato de otro",
+    "fix": "Las referencias son de rasgos, no de platos completos."
+   }
+  ],
+  "history": "Los tableros de referencias vienen del diseño gráfico y de moda y se han adoptado en cocina de autor. En muchas cocinas se hace en la libreta o en una pared de I+D.",
+  "uses": [
+   "Platos nuevos",
+   "Menús de temporada",
+   "Concursos",
+   "Eventos"
+  ],
+  "keep": "Fotografía el tablero y guárdalo junto al plato en la libreta de ideas.",
+  "pro": "Úsalo en las reuniones de menú: con el tablero pegado en la pared el equipo entiende la dirección sin explicaciones largas. Decide la paleta antes de comprar producto.",
+  "related": [
+   "dibujar-platos",
+   "crear-desde-una-imagen",
+   "documentar-tu-obra",
+   "cuaderno-de-cocina",
+   "construir-un-plato"
+  ]
+ },
+ {
+  "id": "crear-con-limite-de-tiempo",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Crear con límite de tiempo",
+  "name_en": "Creating against the clock",
+  "aka": [
+   "reto de 30 minutos",
+   "reto de 60 minutos",
+   "crear contrarreloj",
+   "cocinar con cronometro"
+  ],
+  "summary": "Un reto de 30 o 60 minutos para forzar decisiones rápidas y salir de la parálisis de tener demasiadas opciones.",
+  "what": "Con tiempo ilimitado se duda; con 30 minutos se decide. El reto de tiempo obliga a elegir un protagonista, una técnica y un punto de acidez sin darle más vueltas. No busca un plato perfecto sino un borrador comestible que enseñe qué funciona. Se hace solo o en equipo, con la despensa del día.",
+  "method": [
+   "Fija el tiempo (30 o 60 minutos) y el tema (un producto, un equipo o una restricción). Pon cronómetro visible.",
+   "En los 5 primeros minutos decide: protagonista, técnica y dos apoyos. Escríbelo en tres líneas.",
+   "Cocina sin cambiar de idea. Si algo sale mal, corrígelo, no empieces otra cosa.",
+   "A falta de 5 minutos, prueba y ajusta solo sal y acidez.",
+   "Emplata como puedas y cata con otra persona.",
+   "Anota qué funcionó, qué no, y si el plato merece una segunda versión sin límite de tiempo."
+  ],
+  "ratios": [
+   {
+    "use": "Tiempo de decisión",
+    "ratio": "Primeros 5 a 10 minutos",
+    "note": "Decidir tarde es la causa de casi todos los fracasos del reto."
+   },
+   {
+    "use": "Elementos",
+    "ratio": "3 a 4",
+    "note": "Más no caben en el tiempo."
+   },
+   {
+    "use": "Frecuencia",
+    "ratio": "1 vez a la semana o cada dos",
+    "note": "Sirve de entrenamiento."
+   }
+  ],
+  "variants": [
+   {
+    "id": "crear-un-plato-en-una-semana",
+    "name": "Crear un plato en una semana",
+    "note": "El mismo reto con más plazo."
+   },
+   {
+    "id": "crear-con-cinco-ingredientes",
+    "name": "Crear con cinco ingredientes",
+    "note": "Otro límite que fuerza decisiones."
+   },
+   {
+    "id": "salir-de-un-bloqueo-creativo",
+    "name": "Salir de un bloqueo creativo",
+    "note": "Cuando no sale nada."
+   }
+  ],
+  "keys": [
+   "Decide en los primeros cinco minutos.",
+   "No cambies de idea a mitad.",
+   "Corrige, no reinventes.",
+   "Cata con otra persona.",
+   "El borrador sirve para aprender, no para vender."
+  ],
+  "errors": [
+   {
+    "p": "Se acaba el tiempo sin plato",
+    "fix": "Se decidió tarde. La próxima, limita la elección a tres opciones."
+   },
+   {
+    "p": "Plato sin acidez ni sal",
+    "fix": "Reserva los 5 últimos minutos para ajustar sabor."
+   },
+   {
+    "p": "Se abandona a la mitad",
+    "fix": "Estaba mal planteado. Apunta el motivo y retoma otro día."
+   }
+  ],
+  "history": "Los retos con límite de tiempo son habituales en concursos y en escuelas de cocina. En la práctica diaria son una forma sencilla de entrenar.",
+  "uses": [
+   "Entrenamiento del equipo",
+   "Preparar concursos",
+   "Salir de bloqueos",
+   "Platos del día"
+  ],
+  "keep": "Fotografía el resultado y anota la receta en caliente; después se olvidan los detalles.",
+  "pro": "En un turno tranquilo, 30 minutos con el equipo. Que cada uno cocine con la misma restricción y se cate entre todos. Lo que gusta va a prueba formal.",
+  "related": [
+   "crear-un-plato-en-una-semana",
+   "crear-con-cinco-ingredientes",
+   "salir-de-un-bloqueo-creativo",
+   "sesiones-de-ideas-en-equipo",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "crear-con-un-solo-utensilio",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Crear con un solo utensilio",
+  "name_en": "Creating with a single tool",
+  "aka": [
+   "limitar la herramienta",
+   "un solo utensilio",
+   "cocinar con una herramienta",
+   "reto de utensilio"
+  ],
+  "summary": "Limitar la herramienta (solo cuchillo, solo mortero, solo cazo) para encontrar soluciones que no usarías normalmente.",
+  "what": "Cuando tienes todo el equipo a mano, escoges lo de siempre. Si te limitas a una herramienta, la usas de formas nuevas: un mortero deja de ser solo para majar y se convierte en la forma de dar textura; un cuchillo, en la forma de cortar, machacar, raspar. La restricción obliga a pensar el plato desde el gesto.",
+  "method": [
+   "Elige el utensilio: cuchillo, mortero, rallador, pinzas, cazo, espátula o tabla.",
+   "Elige un producto que lo permita y define qué gestos puedes hacer con él (cortar, machacar, raspar, mezclar, verter).",
+   "Haz una lista de 10 usos del utensilio. Los últimos 5 suelen ser los interesantes.",
+   "Cocina el plato usando solo ese utensilio y el fuego que necesites.",
+   "Cata y apunta qué textura o resultado salió que no sale con el método de siempre.",
+   "Decide si el hallazgo se incorpora a otro plato o se queda como ejercicio."
+  ],
+  "ratios": [
+   {
+    "use": "Lista de usos",
+    "ratio": "10",
+    "note": "Los 5 primeros son obvios."
+   },
+   {
+    "use": "Duración del ejercicio",
+    "ratio": "30 a 45 minutos",
+    "note": "Es un entrenamiento."
+   }
+  ],
+  "variants": [
+   {
+    "id": "crear-con-limite-de-tiempo",
+    "name": "Crear con límite de tiempo",
+    "note": "Otro límite que fuerza decisiones."
+   },
+   {
+    "id": "crear-desde-un-equipo",
+    "name": "Crear desde un equipo",
+    "note": "Partir de una máquina, no de un utensilio."
+   },
+   {
+    "id": "cocinar-con-restricciones",
+    "name": "Cocinar con restricciones",
+    "note": "Marco general de límites."
+   }
+  ],
+  "keys": [
+   "Elige un utensilio que permita varios gestos.",
+   "Haz la lista de usos antes de cocinar.",
+   "Mira cómo cambia la textura.",
+   "No uses atajos con otra herramienta.",
+   "Apunta el hallazgo, aunque el plato no valga."
+  ],
+  "errors": [
+   {
+    "p": "Resultado tosco",
+    "fix": "Normal. Anota qué textura sale y piensa si encaja en otro plato."
+   },
+   {
+    "p": "Se acaba haciendo trampa con otra herramienta",
+    "fix": "Aparta las demás de la mesa antes de empezar."
+   },
+   {
+    "p": "Utensilio demasiado limitado",
+    "fix": "Elige uno con más gestos (cuchillo en lugar de pinzas)."
+   }
+  ],
+  "history": "Cocinar con pocos medios es la norma en muchas tradiciones populares; el mortero o el cuchillo han sido el centro de cocinas enteras. Como ejercicio creativo, es útil para romper hábitos.",
+  "uses": [
+   "Entrenamiento del equipo",
+   "Cocina de demostración",
+   "Salir de bloqueos"
+  ],
+  "keep": "Las preparaciones hechas a mano (majados, picadas) se guardan igual que las industriales: en frío y tapadas.",
+  "pro": "Ideal para un día de poco servicio: da 45 minutos a cada cocinero con un utensilio distinto y compara resultados. Los hallazgos de textura se incorporan a platos existentes.",
+  "related": [
+   "crear-con-limite-de-tiempo",
+   "crear-desde-un-equipo",
+   "cocinar-con-restricciones",
+   "texturas-en-el-plato",
+   "salir-de-un-bloqueo-creativo"
+  ]
+ },
+ {
+  "id": "crear-desde-un-equipo",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Crear desde un equipo",
+  "name_en": "Creating from the equipment",
+  "aka": [
+   "partir del josper",
+   "partir del roner",
+   "partir del sifon",
+   "cocinar desde la maquina"
+  ],
+  "summary": "Partir de un equipo (josper, roner, sifón, abatidor) y preguntarte qué hace que nadie más haga, antes de elegir el producto.",
+  "what": "Lo normal es partir del producto y buscar la técnica. Este método invierte el orden: coges un equipo y exploras sus límites. El josper da humo y costra; el roner, precisión y jugosidad; el sifón, aire y ligereza; el abatidor, textura y seguridad. Si el plato nace del equipo, aprovecha lo que ese equipo hace mejor y se vuelve más difícil de copiar.",
+  "method": [
+   "Elige el equipo y escribe qué hace mejor que ningún otro: ¿temperatura, humo, presión, frío?",
+   "Haz una lista de 5 cosas que no has probado con él: productos, tiempos, temperaturas distintas, usos fuera de manual.",
+   "Elige 3 productos que contrasten (un pescado, una verdura, un lácteo) y pruébalos con una misma variable cambiada.",
+   "Registra tiempos, temperaturas y resultado de cada prueba.",
+   "Elige la prueba más sorprendente y construye alrededor un plato con 3 a 4 elementos.",
+   "Documenta el hallazgo para repetirlo con otra persona del equipo."
+  ],
+  "ratios": [
+   {
+    "use": "Pruebas por sesión",
+    "ratio": "6 a 9",
+    "note": "3 productos x 2 o 3 variantes."
+   },
+   {
+    "use": "Variable cambiada",
+    "ratio": "1",
+    "note": "Si cambias dos a la vez, no sabes qué funcionó."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fuego-como-lenguaje",
+    "name": "Fuego como lenguaje",
+    "note": "El fuego como punto de partida."
+   },
+   {
+    "id": "producto-o-tecnica",
+    "name": "Producto o técnica",
+    "note": "El debate de por dónde empezar."
+   },
+   {
+    "id": "de-la-tecnica-al-plato",
+    "name": "De la técnica al plato",
+    "note": "Convertir la técnica en un plato."
+   }
+  ],
+  "keys": [
+   "Cambia una sola variable por prueba.",
+   "Apunta tiempos y temperaturas reales.",
+   "Prueba productos que no encajan.",
+   "Acaba en un plato, no en un experimento.",
+   "Comparte el hallazgo con el equipo."
+  ],
+  "errors": [
+   {
+    "p": "Sale un experimento sin plato",
+    "fix": "Cuando algo funcione, construye el plato con su equilibrio habitual."
+   },
+   {
+    "p": "No se repite",
+    "fix": "Faltó registro. Anota todo en la libreta, con fotos."
+   },
+   {
+    "p": "Dependencia del equipo",
+    "fix": "Comprueba que puedes hacerlo en servicio sin ocupar el equipo toda la noche."
+   }
+  ],
+  "history": "Muchas técnicas actuales nacieron de explorar un aparato nuevo en la cocina. Partir de la herramienta es una vía habitual de innovación.",
+  "uses": [
+   "Platos firma",
+   "Menús degustación",
+   "Pruebas de I+D"
+  ],
+  "keep": "Guarda las pruebas y parámetros en la libreta, con el aparato y los ajustes.",
+  "pro": "Reserva una franja de equipo libre fuera de servicio. Un plato que dependa de un equipo debe poder sacarse a la hora punta sin bloquear nada más.",
+  "related": [
+   "fuego-como-lenguaje",
+   "producto-o-tecnica",
+   "de-la-tecnica-al-plato",
+   "fuego-y-brasa",
+   "espumas-con-sifon",
+   "baja-temperatura"
+  ]
+ },
+ {
+  "id": "crear-desde-una-imagen",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Crear desde una imagen",
+  "name_en": "Creating from an image",
+  "aka": [
+   "de una foto a un plato",
+   "de un cuadro a un plato",
+   "traducir una imagen",
+   "inspiracion visual"
+  ],
+  "summary": "Traducir una foto, un cuadro o una escena a sabores y texturas concretos, sin quedarse en copiar los colores.",
+  "what": "Una imagen da composición, paleta, ritmo y atmósfera. Lo difícil es pasar de lo visual a lo que se come. El método consiste en leer la imagen por partes y traducir cada parte a una decisión: color a producto, textura visual a textura en boca, luz a temperatura o brillo, vacío a aire en el plato. Si solo copias los colores sale un plato bonito y mudo.",
+  "method": [
+   "Elige una imagen que te diga algo y mírala durante unos minutos sin pensar en comida.",
+   "Anota 5 cosas: colores dominantes, textura visible, sensación de luz (cálida, fría, dura), ritmo (denso o espaciado) y qué te hace sentir.",
+   "Pasa cada nota a cocina: color a producto o salsa, textura a técnica, luz a temperatura y brillo, ritmo a número y reparto de elementos, sensación a sabor (ácido, amargo, dulce).",
+   "Escoge el producto central y comprueba que lleva el color y la textura más fuertes.",
+   "Cocina una primera versión y compárala con la imagen; ajusta el reparto, no solo el color.",
+   "Cata: el plato debe saber a lo que la imagen sugiere, no solo parecerse."
+  ],
+  "ratios": [
+   {
+    "use": "Notas por imagen",
+    "ratio": "5",
+    "note": "Más se vuelve vago."
+   },
+   {
+    "use": "Elementos del plato",
+    "ratio": "3 a 5",
+    "note": "La imagen debe leerse en el plato sin saturarlo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mood-board-de-un-plato",
+    "name": "Mood board de un plato",
+    "note": "Varias imágenes en lugar de una."
+   },
+   {
+    "id": "crear-desde-una-musica",
+    "name": "Crear desde una música",
+    "note": "Otro sentido como punto de partida."
+   },
+   {
+    "id": "analogia-y-metafora",
+    "name": "Analogía y metáfora en cocina",
+    "note": "La idea general detrás del método."
+   }
+  ],
+  "keys": [
+   "Lee la imagen por partes.",
+   "Traduce sabor, no solo color.",
+   "Un producto central con el color de la imagen.",
+   "Compara plato e imagen al final.",
+   "No copies obras ajenas; toma el rasgo."
+  ],
+  "errors": [
+   {
+    "p": "Plato bonito pero sin sabor",
+    "fix": "Se tradujo el color y no la sensación. Añade acidez o amargor según lo que la imagen transmite."
+   },
+   {
+    "p": "Colores artificiales",
+    "fix": "Los colores deben venir del producto; evita colorantes."
+   },
+   {
+    "p": "Demasiado literal",
+    "fix": "Aleja la traducción: coge el ritmo y la luz, no la escena."
+   }
+  ],
+  "history": "Pintores y cocineros han compartido siempre referencias de color y composición. En cocina de autor es un recurso habitual de inspiración.",
+  "uses": [
+   "Platos de menú degustación",
+   "Postres",
+   "Eventos",
+   "Concursos"
+  ],
+  "keep": "Guarda la imagen junto a la ficha del plato.",
+  "pro": "Ten la imagen impresa en el pase mientras se prueba el plato. Si lo ejecutan varias personas, la imagen sirve para unificar el montaje.",
+  "related": [
+   "mood-board-de-un-plato",
+   "crear-desde-una-musica",
+   "analogia-y-metafora",
+   "inspiracion-fuera-de-la-cocina",
+   "emplatado"
+  ]
+ },
+ {
+  "id": "crear-desde-una-musica",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Crear desde una música",
+  "name_en": "Creating from music",
+  "aka": [
+   "de una cancion a un plato",
+   "traducir musica en sabor",
+   "inspiracion musical",
+   "plato musical"
+  ],
+  "summary": "Traducir ritmo, tono y estructura de una pieza musical a un plato: tempo a cantidad de elementos, graves y agudos a sabores.",
+  "what": "La música no se come, pero se puede traducir. Un ritmo lento y grave pide platos densos, de cocción larga y sabores hondos; una pieza rápida y brillante, acidez, frescor y crujientes. Una pieza con crescendo se traduce a un plato con capas que suben. El método es el mismo que con una imagen: no copiar, traducir.",
+  "method": [
+   "Elige una pieza que conozcas bien y escúchala entera con atención.",
+   "Anota: tempo (lento o rápido), registro (grave o agudo), textura (limpia o densa), estructura (cómo empieza, sube y acaba) y emoción.",
+   "Traduce: tempo a ritmo de bocados, graves a umami y grasa, agudos a acidez y frescor, densidad a número de elementos, estructura a orden de sabores.",
+   "Construye un plato con un protagonista y tres apoyos que cumplan esa traducción.",
+   "Prueba el plato mientras suena la pieza, solo como ejercicio, y ajusta.",
+   "Quita la música y cata; el plato debe sostenerse sin ella."
+  ],
+  "ratios": [
+   {
+    "use": "Rasgos traducidos",
+    "ratio": "3 a 4",
+    "note": "Con más, el plato se complica."
+   },
+   {
+    "use": "Elementos",
+    "ratio": "3 a 5",
+    "note": "Misma regla que otros métodos de creación."
+   }
+  ],
+  "variants": [
+   {
+    "id": "crear-desde-una-imagen",
+    "name": "Crear desde una imagen",
+    "note": "Otro sentido como punto de partida."
+   },
+   {
+    "id": "ritmo-de-un-menu",
+    "name": "Ritmo de un menú",
+    "note": "Música como guía del ritmo del menú."
+   },
+   {
+    "id": "analogia-y-metafora",
+    "name": "Analogía y metáfora en cocina",
+    "note": "Marco general."
+   }
+  ],
+  "keys": [
+   "Escucha la pieza entera.",
+   "Traduce rasgos, no títulos.",
+   "Graves a umami, agudos a acidez.",
+   "El plato debe sostenerse sin la música.",
+   "Úsalo como ejercicio o para menús con ambiente."
+  ],
+  "errors": [
+   {
+    "p": "Traducción arbitraria",
+    "fix": "Escribe antes la regla (qué pasa a qué) y mantén esa regla."
+   },
+   {
+    "p": "Plato demasiado denso",
+    "fix": "No todo grave es pesado. Aligera con acidez y hierba."
+   },
+   {
+    "p": "Solo funciona con explicación",
+    "fix": "Cambia la traducción hacia lo que se siente al comer."
+   }
+  ],
+  "history": "La relación entre música y sabor ha interesado a artistas y cocineros; no hay una escuela única y cada cocinero traduce a su manera.",
+  "uses": [
+   "Menús especiales",
+   "Eventos con música",
+   "Postres",
+   "Ejercicios de equipo"
+  ],
+  "keep": "Apunta la pieza, la regla de traducción y el resultado en la libreta.",
+  "pro": "Útil en menús con ambiente definido: el ritmo del menú sigue la estructura de la pieza (suave, subida, clímax, cierre). Úsalo con moderación.",
+  "related": [
+   "crear-desde-una-imagen",
+   "ritmo-de-un-menu",
+   "analogia-y-metafora",
+   "del-plato-al-menu",
+   "construir-un-plato"
+  ]
+ },
+ {
+  "id": "crear-desde-una-fecha",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Crear desde una fecha o fiesta",
+  "name_en": "Creating from a date or celebration",
+  "aka": [
+   "plato de fiesta",
+   "cocina de celebracion",
+   "menu de una fecha",
+   "cocina festiva"
+  ],
+  "summary": "Partir de una celebración o estación para construir un plato con sentido: qué se come, qué se recuerda y qué se puede renovar.",
+  "what": "Las fechas traen platos, olores y memoria. Una Navidad, una matanza, una fiesta de pueblo o el primer calor del año tienen asociados productos, técnicas y emociones. Partir de ahí da platos con significado inmediato. El trabajo es decidir qué se mantiene y qué se renueva, sin disfrazar un clásico ni vaciarlo.",
+  "method": [
+   "Elige la fecha o la estación y escribe qué se come en ella, qué se huele y qué se recuerda.",
+   "Marca lo que no se debe tocar (el producto, el sabor reconocible) y lo que se puede renovar (técnica, forma, temperatura).",
+   "Busca el producto de temporada que acompañe ese momento (consulta [[temporada-mes-a-mes]]).",
+   "Cocina una versión que respete lo intocable y renueve una sola cosa.",
+   "Cata con alguien que conozca la tradición; su reacción te dirá si se reconoce.",
+   "Ajusta el tamaño y el formato: un plato de fiesta suele ser para compartir."
+  ],
+  "ratios": [
+   {
+    "use": "Parte intocable",
+    "ratio": "2 rasgos",
+    "note": "Lo que hace reconocible la fecha."
+   },
+   {
+    "use": "Parte renovada",
+    "ratio": "1 rasgo",
+    "note": "Más cambios y se pierde la memoria."
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-de-temporada",
+    "name": "Menú de temporada",
+    "note": "Cuando la fecha es la estación."
+   },
+   {
+    "id": "reinterpretar-un-clasico",
+    "name": "Reinterpretar un clásico",
+    "note": "El método general para tradición."
+   },
+   {
+    "id": "cocinar-para-compartir",
+    "name": "Cocinar para compartir",
+    "note": "Formato típico de la fiesta."
+   }
+  ],
+  "keys": [
+   "Respeta lo reconocible.",
+   "Renueva una sola cosa.",
+   "Que el producto sea de temporada real.",
+   "Cata con alguien que conozca la tradición.",
+   "Piensa en el formato: compartir o individual."
+  ],
+  "errors": [
+   {
+    "p": "Disfraz sin fondo",
+    "fix": "La fecha solo está en el nombre. Vuelve a los sabores de la celebración."
+   },
+   {
+    "p": "Tradición irreconocible",
+    "fix": "Se cambió demasiado. Devuelve un rasgo clave."
+   },
+   {
+    "p": "Producto fuera de temporada",
+    "fix": "Ajusta la fecha o el producto; la temporada es parte del sentido."
+   }
+  ],
+  "history": "Muchas fiestas tienen platos propios que han evolucionado con las despensas y las épocas. Sobre el origen exacto de cada plato conviene consultar fuentes locales antes de afirmar nada.",
+  "uses": [
+   "Menús de Navidad",
+   "Menús de verano",
+   "Eventos",
+   "Platos del día"
+  ],
+  "keep": "Los dulces y preparaciones de fiesta suelen admitir preparación previa; revisa conservación de cada uno.",
+  "pro": "Planifica con semanas de antelación los productos de fecha, que suben de demanda. Haz una versión corta para la carta y otra de menú especial.",
+  "related": [
+   "menu-de-temporada",
+   "reinterpretar-un-clasico",
+   "cocinar-para-compartir",
+   "temporada-mes-a-mes",
+   "cocina-de-verano-e-invierno"
+  ]
+ },
+ {
+  "id": "preguntas-que-abren-platos",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Preguntas que abren platos",
+  "name_en": "Questions that open dishes",
+  "aka": [
+   "preguntas creativas",
+   "y si",
+   "preguntas de partida",
+   "que pasaria si"
+  ],
+  "summary": "Una lista de preguntas de partida que sirven para empezar un plato cuando no sabes por dónde.",
+  "what": "Una buena pregunta abre más puertas que una buena idea. En lugar de esperar la inspiración, lanzas preguntas sobre un producto o plato: ¿y si lo sirvo frío? ¿Y si quito lo más obvio? ¿Qué le falta? Cada pregunta propone una prueba. Es un método sencillo que cabe en una tarjeta y funciona en solitario o en equipo.",
+  "method": [
+   "Elige un producto o un plato de la carta.",
+   "Toma 5 preguntas de la lista y respóndelas por escrito: ¿Y si cambio la temperatura? ¿Y si quito el elemento más obvio? ¿Qué parte nunca uso? ¿Qué le falta? ¿Cómo lo comería alguien de otra cocina?",
+   "Añade preguntas de equipo: ¿qué fuego no he usado con esto? ¿Qué textura nunca le pongo? ¿Qué hay de temporada que no lo acompaña aún?",
+   "Elige las dos respuestas que más te inquietan y conviértelas en pruebas.",
+   "Cocina las pruebas el mismo día para compararlas.",
+   "Guarda las preguntas que dieron fruto como lista propia."
+  ],
+  "ratios": [
+   {
+    "use": "Preguntas por sesión",
+    "ratio": "5 a 8",
+    "note": "Más cansa."
+   },
+   {
+    "use": "Pruebas",
+    "ratio": "2",
+    "note": "Elige las que más interesen."
+   }
+  ],
+  "variants": [
+   {
+    "id": "matriz-de-ideas",
+    "name": "Matriz de ideas",
+    "note": "Otra herramienta de generación."
+   },
+   {
+    "id": "salir-de-un-bloqueo-creativo",
+    "name": "Salir de un bloqueo creativo",
+    "note": "Cuando necesitas arrancar."
+   },
+   {
+    "id": "sesiones-de-ideas-en-equipo",
+    "name": "Sesiones de ideas en equipo",
+    "note": "Dónde mejor funcionan."
+   }
+  ],
+  "keys": [
+   "Pregunta antes de cocinar.",
+   "Escribe las respuestas.",
+   "Convierte respuestas en pruebas.",
+   "Guarda tus mejores preguntas.",
+   "Haz preguntas incómodas."
+  ],
+  "errors": [
+   {
+    "p": "Preguntas vagas",
+    "fix": "Hazlas concretas: temperatura, textura, producto, fuego."
+   },
+   {
+    "p": "Quedarse en la lista",
+    "fix": "Cada sesión acaba en dos pruebas reales."
+   },
+   {
+    "p": "Respuestas obvias",
+    "fix": "Prueba a responder lo contrario."
+   }
+  ],
+  "history": "Preguntar «y si» es una forma de pensar común a muchos oficios creativos. No es un invento de ninguna cocina.",
+  "uses": [
+   "Platos nuevos",
+   "Revisión de carta",
+   "Salir de un bloqueo",
+   "Sesiones de equipo"
+  ],
+  "keep": "Guarda la lista de preguntas y las respuestas en la libreta.",
+  "pro": "Cuelga cinco preguntas en el pase para la reunión semanal. En el equipo, cada uno responde una pregunta distinta sobre el mismo producto.",
+  "related": [
+   "matriz-de-ideas",
+   "salir-de-un-bloqueo-creativo",
+   "sesiones-de-ideas-en-equipo",
+   "variaciones-sobre-un-tema",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "tres-escalas-de-un-plato",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Tres escalas de un plato",
+  "name_en": "Three scales of one dish",
+  "aka": [
+   "bocado plato y centro de mesa",
+   "misma idea en tres tamanos",
+   "tres formatos",
+   "escalar una idea"
+  ],
+  "summary": "Pensar la misma idea en tres tamaños: bocado de aperitivo, plato individual y pieza para compartir en el centro de la mesa.",
+  "what": "Una idea buena debería funcionar en más de un formato. El bocado (1 o 2 mordiscos) da el concepto condensado; el plato individual lo desarrolla con equilibrio completo; el centro de mesa lo convierte en gesto para compartir. Cada escala pide decisiones distintas, y probarlas obliga a entender qué es esencial de la idea.",
+  "method": [
+   "Escribe la idea en una frase y el producto central.",
+   "Escala bocado: 15 a 30 g, un solo mordisco, sabor concentrado, sin cubierto.",
+   "Escala plato: 150 a 250 g en total, 3 a 5 elementos y equilibrio completo.",
+   "Escala centro de mesa: 600 g a 1,5 kg para 4 a 6 personas, con técnica de pieza entera y corte en mesa.",
+   "Prueba las tres y compara qué se pierde y qué se gana en cada una.",
+   "Quédate con la escala donde la idea brilla; las otras pueden ser versiones."
+  ],
+  "ratios": [
+   {
+    "use": "Bocado",
+    "ratio": "15 a 30 g",
+    "note": "Una sola textura dominante y sabor concentrado."
+   },
+   {
+    "use": "Plato individual",
+    "ratio": "150 a 250 g",
+    "note": "Equilibrio completo."
+   },
+   {
+    "use": "Centro de mesa",
+    "ratio": "600 g a 1,5 kg",
+    "note": "Para 4 a 6 personas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "jugar-con-la-escala",
+    "name": "Jugar con la escala",
+    "note": "Escalas extremas, no de formato."
+   },
+   {
+    "id": "disenar-el-bocado",
+    "name": "Diseñar el bocado",
+    "note": "Detalle de la escala pequeña."
+   },
+   {
+    "id": "cocinar-para-compartir",
+    "name": "Cocinar para compartir",
+    "note": "La escala grande."
+   }
+  ],
+  "keys": [
+   "La idea debe sobrevivir al cambio de tamaño.",
+   "El bocado concentra, el plato equilibra, el centro presenta.",
+   "No es una regla de tres: reescribe cada escala.",
+   "Prueba las tres el mismo día.",
+   "Quédate con la que mejor lo cuenta."
+  ],
+  "errors": [
+   {
+    "p": "El bocado se queda soso",
+    "fix": "Concentra sal, acidez y grasa; es un bocado, no una porción diminuta."
+   },
+   {
+    "p": "El centro de mesa se enfría",
+    "fix": "Elige una técnica que aguante: brasa y reposo, no emplatado fino."
+   },
+   {
+    "p": "El plato pierde la idea",
+    "fix": "Revisa el protagonista; quizá la idea era un bocado."
+   }
+  ],
+  "history": "Servir lo mismo en distintos formatos (tapa, ración, para compartir) es habitual en la cocina mediterránea. La idea de pensarlo como método es una forma de ordenarlo.",
+  "uses": [
+   "Aperitivos",
+   "Platos principales",
+   "Cocina para compartir",
+   "Eventos"
+  ],
+  "keep": "Cada escala tiene su logística: los bocados se preparan en tanda y se conservan fríos, las piezas grandes se asan y reposan.",
+  "pro": "Un buen plato de brasa puede salir en tres formatos con una sola preparación base. Planifica el producto para que las tres escalas compartan elaboraciones.",
+  "related": [
+   "jugar-con-la-escala",
+   "disenar-el-bocado",
+   "cocinar-para-compartir",
+   "aperitivos-y-snacks",
+   "emplatado"
+  ]
+ },
+ {
+  "id": "jugar-con-la-escala",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Jugar con la escala",
+  "name_en": "Playing with scale",
+  "aka": [
+   "gigante y miniatura",
+   "plato enorme",
+   "plato diminuto",
+   "repeticion"
+  ],
+  "summary": "Exagerar el tamaño de un elemento (muy grande o muy pequeño) o repetirlo muchas veces para cambiar cómo se percibe un plato.",
+  "what": "El tamaño cambia la experiencia. Una gamba enorme en el centro es un gesto; cien perlas de lo mismo son una textura. Jugar con la escala consiste en llevar un elemento a un extremo, ya sea gigante, miniatura o repetido, y observar qué pasa con el sabor, la textura y la expectativa. Es distinto de [[tres-escalas-de-un-plato]]: aquí se busca el extremo, no el formato.",
+  "method": [
+   "Elige un elemento del plato que sea reconocible.",
+   "Piensa tres extremos: versión gigante (una sola pieza enorme), miniatura (decenas de piezas pequeñas) y repetición (la misma pieza muchas veces).",
+   "Estima el efecto de cada una: la miniatura aumenta la superficie y por tanto el sabor de costra o de aliño; la gigante da jugosidad y un corte al servir.",
+   "Cocina la versión más prometedora. Ajusta tiempos: lo grande cuece más lento y por fuera se quema antes.",
+   "Cata la proporción real entre lo exagerado y el resto del plato.",
+   "Decide si el efecto aporta sabor o solo es un gesto; si es solo gesto, valora si compensa."
+  ],
+  "ratios": [
+   {
+    "use": "Miniatura",
+    "ratio": "1 a 5 mm",
+    "note": "Más superficie, más sal y aliño por bocado."
+   },
+   {
+    "use": "Gigante",
+    "ratio": "Una sola pieza",
+    "note": "Corte en mesa, más jugosa."
+   },
+   {
+    "use": "Repetición",
+    "ratio": "10 a 30 unidades",
+    "note": "Se lee como textura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tres-escalas-de-un-plato",
+    "name": "Tres escalas de un plato",
+    "note": "Formatos distintos de una idea."
+   },
+   {
+    "id": "jugar-con-la-forma",
+    "name": "Jugar con la forma",
+    "note": "Otro eje visual."
+   },
+   {
+    "id": "trampantojo",
+    "name": "Trampantojo",
+    "note": "Juego de percepción."
+   }
+  ],
+  "keys": [
+   "Lleva un solo elemento al extremo.",
+   "Ajusta tiempos y sazón al nuevo tamaño.",
+   "Lo pequeño se sala y aliña más.",
+   "Que el extremo aporte algo al sabor.",
+   "Cuida que se pueda comer con comodidad."
+  ],
+  "errors": [
+   {
+    "p": "Lo grande queda crudo por dentro",
+    "fix": "Cocina más baja y larga, o termina con reposo."
+   },
+   {
+    "p": "Lo pequeño se seca o se enfría",
+    "fix": "Prepara en el último momento y sirve con aceite o salsa."
+   },
+   {
+    "p": "Gesto vacío",
+    "fix": "Si el efecto no cambia el sabor, simplifica."
+   }
+  ],
+  "history": "El juego con el tamaño aparece en la cocina de cualquier época, desde banquetes de piezas enormes hasta bocados diminutos; en la cocina creativa actual es un recurso frecuente.",
+  "uses": [
+   "Aperitivos",
+   "Platos de impacto",
+   "Menús degustación",
+   "Eventos"
+  ],
+  "keep": "Las piezas pequeñas se oxidan o se secan antes; conserva tapadas y tapa con aceite o salsa.",
+  "pro": "En servicio, la pieza grande se prepara al pase delante del comensal; las miniaturas se montan con pinzas y plantilla para no perder tiempo.",
+  "related": [
+   "tres-escalas-de-un-plato",
+   "jugar-con-la-forma",
+   "trampantojo",
+   "disenar-el-bocado",
+   "texturas-en-el-plato"
+  ]
+ },
+ {
+  "id": "trampantojo",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Trampantojo",
+  "name_en": "Trompe-l'oeil dish",
+  "aka": [
+   "plato que parece otra cosa",
+   "engano visual",
+   "falso plato",
+   "trompe l'oeil"
+  ],
+  "summary": "Un plato que a la vista parece una cosa y en boca es otra, para jugar con la expectativa del comensal.",
+  "what": "El trampantojo engaña a los ojos para sorprender a la boca. Un huevo frito que es postre, una aceituna que es esferificada, una fruta que es mousse. Funciona si el engaño está bien hecho y si el sabor real tiene calidad por sí mismo. Si solo hay truco, la gracia dura un bocado. Si además es bueno, la gente lo recuerda.",
+  "method": [
+   "Elige el objeto que quieres imitar y el sabor que quieres que tenga en realidad.",
+   "Estudia el original: forma, color, brillo, textura, tacto y cómo se corta. Anota lo que debe parecer igual.",
+   "Elige la técnica que da esa forma: molde, esferificación, mousse congelada, cobertura, relleno.",
+   "Haz una primera versión y compara con el original al lado.",
+   "Cuida el contraste interior: la sorpresa está en el primer bocado. Ajusta el sabor, no solo la apariencia.",
+   "Define cómo se sirve (cubierto, mano) para que el gesto del comensal refuerce el engaño."
+  ],
+  "ratios": [
+   {
+    "use": "Parecido visual",
+    "ratio": "80 a 90 %",
+    "note": "El engaño total no hace falta; basta un punto de duda."
+   },
+   {
+    "use": "Peso del truco frente al sabor",
+    "ratio": "Sabor primero",
+    "note": "El truco sin sabor se olvida."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sorpresa-y-expectativa",
+    "name": "Sorpresa y expectativa",
+    "note": "La lógica detrás del engaño."
+   },
+   {
+    "id": "humor-en-cocina",
+    "name": "Humor en cocina",
+    "note": "El trampantojo como juego."
+   },
+   {
+    "id": "jugar-con-la-forma",
+    "name": "Jugar con la forma",
+    "note": "Dar forma a un producto."
+   }
+  ],
+  "keys": [
+   "El sabor tiene que ser bueno sin el truco.",
+   "Cuida forma, color y brillo.",
+   "La sorpresa va en el primer bocado.",
+   "Úsalo con moderación en el menú.",
+   "El comensal debe poder reírse y disfrutarlo."
+  ],
+  "errors": [
+   {
+    "p": "Se nota el truco antes de tiempo",
+    "fix": "Revisa brillo y textura externa; el color solo no engaña."
+   },
+   {
+    "p": "Sabor flojo",
+    "fix": "Concentra sabor en el interior; el truco no sustituye al producto."
+   },
+   {
+    "p": "Demasiados trampantojos",
+    "fix": "Uno por menú; más cansa."
+   }
+  ],
+  "history": "El trampantojo es un recurso antiguo en arte y en cocina de banquete, donde se imitaban frutas, animales o piezas con otros ingredientes. En la cocina actual se usa de forma puntual.",
+  "uses": [
+   "Aperitivos",
+   "Postres",
+   "Menús degustación",
+   "Eventos"
+  ],
+  "keep": "Los trampantojos de frío y gelatina se conservan en frío y aguantan poco montados; prepara el montaje final cerca del servicio.",
+  "pro": "Revisa la logística: moldes, abatidor y tiempos de congelación. Haz una prueba de montaje completa antes de pasarlo a carta.",
+  "related": [
+   "sorpresa-y-expectativa",
+   "humor-en-cocina",
+   "jugar-con-la-forma",
+   "jugar-con-la-escala",
+   "esferificacion"
+  ]
+ },
+ {
+  "id": "humor-en-cocina",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Humor en cocina",
+  "name_en": "Humour in cooking",
+  "aka": [
+   "juego en cocina",
+   "guino",
+   "plato divertido",
+   "cocina con humor"
+  ],
+  "summary": "Usar el juego y el guiño en un plato sin que el plato deje de estar bueno ni resulte una burla.",
+  "what": "El humor funciona en un plato cuando es un guiño y no un chiste: una sorpresa, un doble sentido visual o un nombre con gracia. Siempre debe tener el sabor por delante. Un plato divertido pero mediocre defrauda, y uno bueno con un punto de humor se recuerda. El límite está en el respeto al producto, al comensal y a la tradición.",
+  "method": [
+   "Decide qué quieres que sienta el comensal: sonrisa, sorpresa o complicidad.",
+   "Elige el recurso: nombre, forma, contraste inesperado o gesto al servirlo.",
+   "Define el límite: el humor no debe ridiculizar un producto, una cultura ni al comensal.",
+   "Cocina el plato con la misma seriedad que cualquier otro; el juego va en la presentación, no en el sabor.",
+   "Prueba con gente fuera de la cocina; el humor no se valora igual entre colegas que en sala.",
+   "Valora si el plato se mantiene tras la primera vez; si solo gusta una vez, es para un evento."
+  ],
+  "ratios": [
+   {
+    "use": "Recursos de humor por plato",
+    "ratio": "1",
+    "note": "Con más se vuelve ruido."
+   },
+   {
+    "use": "Platos con humor en un menú",
+    "ratio": "1 a 2",
+    "note": "El resto, serio."
+   }
+  ],
+  "variants": [
+   {
+    "id": "trampantojo",
+    "name": "Trampantojo",
+    "note": "Juego de percepción."
+   },
+   {
+    "id": "sorpresa-y-expectativa",
+    "name": "Sorpresa y expectativa",
+    "note": "Qué espera el comensal."
+   },
+   {
+    "id": "nombrar-un-plato",
+    "name": "Nombrar un plato",
+    "note": "El humor del nombre."
+   }
+  ],
+  "keys": [
+   "El sabor va primero.",
+   "Un solo guiño por plato.",
+   "Respeta producto, tradición y comensal.",
+   "Pruébalo con gente ajena a la cocina.",
+   "Un buen chiste dura; uno malo, no."
+  ],
+  "errors": [
+   {
+    "p": "Plato mediocre con gracia",
+    "fix": "Sube la calidad del producto y del sabor; sin eso, el guiño no vale."
+   },
+   {
+    "p": "El comensal no lo entiende",
+    "fix": "Aclara con una frase en carta o con la explicación en sala."
+   },
+   {
+    "p": "Se pasa de gracioso",
+    "fix": "Recorta el recurso y deja el plato más sereno."
+   }
+  ],
+  "history": "El humor en la mesa es antiguo en las celebraciones y banquetes. En la cocina de autor se usa con más o menos fortuna; no hay una escuela concreta.",
+  "uses": [
+   "Aperitivos",
+   "Postres",
+   "Eventos",
+   "Menús con ambiente"
+  ],
+  "keep": "Depende del plato; lo que lleva engaño visual conviene montarlo cerca del servicio.",
+  "pro": "Cuenta con la sala: que sepan explicar el juego en una frase para que el comensal no se sienta fuera de la broma.",
+  "related": [
+   "trampantojo",
+   "sorpresa-y-expectativa",
+   "nombrar-un-plato",
+   "contar-un-plato",
+   "aperitivos-y-snacks"
+  ]
+ },
+ {
+  "id": "sorpresa-y-expectativa",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Sorpresa y expectativa",
+  "name_en": "Surprise and expectation",
+  "aka": [
+   "romper expectativas",
+   "sorprender al comensal",
+   "expectativa del plato",
+   "efecto sorpresa"
+  ],
+  "summary": "Entender qué espera el comensal de un plato y romperlo con sentido: la sorpresa funciona si el plato mejora lo esperado.",
+  "what": "El comensal llega con una expectativa que le dan el nombre, la carta, el aspecto y su memoria. La sorpresa aparece cuando el plato no es exactamente lo que esperaba, pero mejor. Si la sorpresa es solo diferente, el comensal queda desconcertado. Por eso el método es: identifica la expectativa, elige un solo punto donde romperla, y comprueba que la ruptura aporta sabor.",
+  "method": [
+   "Escribe qué espera quien lea el nombre del plato: sabor, textura, temperatura, aspecto.",
+   "Elige un solo punto donde vas a romper la expectativa: temperatura, textura, color, forma o sabor.",
+   "Decide qué se mantiene reconocible para que el comensal no se pierda.",
+   "Cocina el plato y prueba con alguien que no conozca la idea; anota su reacción en el primer bocado.",
+   "Ajusta: si hay confusión, devuelve un rasgo conocido; si no hay reacción, empuja el contraste.",
+   "Cuida que el segundo bocado siga siendo bueno; la sorpresa pasa, el sabor queda."
+  ],
+  "ratios": [
+   {
+    "use": "Rupturas por plato",
+    "ratio": "1",
+    "note": "Una sorpresa limpia es mejor que tres."
+   },
+   {
+    "use": "Rasgos reconocibles",
+    "ratio": "2",
+    "note": "Lo que ancla al comensal."
+   }
+  ],
+  "variants": [
+   {
+    "id": "trampantojo",
+    "name": "Trampantojo",
+    "note": "La sorpresa visual."
+   },
+   {
+    "id": "humor-en-cocina",
+    "name": "Humor en cocina",
+    "note": "La sorpresa con gracia."
+   },
+   {
+    "id": "aprender-del-comensal",
+    "name": "Aprender del comensal",
+    "note": "Qué espera de verdad."
+   }
+  ],
+  "keys": [
+   "Conoce la expectativa antes de romperla.",
+   "Una sola ruptura.",
+   "El segundo bocado importa más que el primero.",
+   "Mantén dos rasgos reconocibles.",
+   "Prueba con alguien que no lo sepa."
+  ],
+  "errors": [
+   {
+    "p": "Desconcierto",
+    "fix": "Rompiste demasiado. Devuelve algo conocido."
+   },
+   {
+    "p": "Ninguna reacción",
+    "fix": "La ruptura es tímida. Empuja el contraste de temperatura, textura o sabor."
+   },
+   {
+    "p": "Sorpresa sin sabor",
+    "fix": "El truco manda sobre el producto. Vuelve al equilibrio."
+   }
+  ],
+  "history": "La idea de jugar con la expectativa es común a muchas artes. En cocina se trabaja desde hace mucho, a menudo de forma intuitiva.",
+  "uses": [
+   "Platos de menú degustación",
+   "Aperitivos",
+   "Postres",
+   "Platos firma"
+  ],
+  "keep": "La conservación depende del plato; lo que se basa en contraste de temperatura o textura se monta en el momento.",
+  "pro": "Observa las caras al primer bocado desde el pase o pide a sala que cuente qué dicen. Esa reacción es tu mejor dato.",
+  "related": [
+   "trampantojo",
+   "humor-en-cocina",
+   "aprender-del-comensal",
+   "contraste-y-equilibrio",
+   "plato-firma"
+  ]
+ },
+ {
+  "id": "ingrediente-ancla-y-satelites",
+  "cat": "creatividad",
+  "group": "Método",
+  "name": "Ingrediente ancla y satélites",
+  "name_en": "Anchor ingredient and satellites",
+  "aka": [
+   "protagonista y acompanantes",
+   "ingrediente principal y apoyos",
+   "producto ancla",
+   "estructura de un plato"
+  ],
+  "summary": "Un protagonista claro (el ancla) y varios elementos de apoyo (satélites) que lo realzan sin competir.",
+  "what": "Un plato se organiza mejor con un solo protagonista y satélites que cumplen funciones distintas: uno aporta acidez, otro grasa, otro textura, otro aroma. El ancla es el producto que decide el plato; los satélites lo apoyan y se justifican por lo que le dan. Es la base de [[construir-un-plato]], aplicada en detalle.",
+  "method": [
+   "Elige el ancla: el producto que quieres que protagonice y su mejor punto de cocción.",
+   "Haz una lista de lo que el ancla necesita: acidez, grasa, crujiente, frescor, amargor, picante.",
+   "Elige un satélite por necesidad, sin duplicar funciones. Entre 2 y 4 satélites.",
+   "Define cuánto pesa cada uno: el ancla ocupa la mitad del bocado.",
+   "Cocina y prueba cada satélite con el ancla por separado y luego todos juntos.",
+   "Quita un satélite cada vez para ver si se echa en falta; si no, sobraba."
+  ],
+  "ratios": [
+   {
+    "use": "Ancla en el bocado",
+    "ratio": "50 %",
+    "note": "Si todo pesa igual, nada destaca."
+   },
+   {
+    "use": "Satélites",
+    "ratio": "2 a 4",
+    "note": "Cada uno con una función distinta."
+   },
+   {
+    "use": "Función repetida",
+    "ratio": "0",
+    "note": "Dos satélites con la misma función compiten."
+   }
+  ],
+  "variants": [
+   {
+    "id": "construir-un-plato",
+    "name": "Construir un plato",
+    "note": "El método general."
+   },
+   {
+    "id": "un-solo-producto",
+    "name": "Un solo producto",
+    "note": "Cuando todo gira en torno a un producto."
+   },
+   {
+    "id": "contraste-y-equilibrio",
+    "name": "Contraste y equilibrio",
+    "note": "Cómo se reparten los satélites."
+   }
+  ],
+  "keys": [
+   "Un ancla, varios satélites con función distinta.",
+   "El ancla va en su mejor punto.",
+   "Quita satélites hasta que se echen de menos.",
+   "El ancla ocupa la mitad del bocado.",
+   "Cada satélite se justifica por lo que da."
+  ],
+  "errors": [
+   {
+    "p": "Satélites que compiten con el ancla",
+    "fix": "Reduce el tamaño o la intensidad; el ancla debe leerse primero."
+   },
+   {
+    "p": "Plato aburrido",
+    "fix": "Faltan satélites con contraste: acidez o crujiente."
+   },
+   {
+    "p": "Dos anclas",
+    "fix": "Decide cuál manda; la otra pasa a satélite."
+   }
+  ],
+  "history": "Que un plato tenga un protagonista y acompañamientos es una norma básica de la cocina clásica y de la actual; en la cocina de brasa es muy visible.",
+  "uses": [
+   "Platos de brasa",
+   "Pescados y carnes",
+   "Verduras como protagonista",
+   "Platos firma"
+  ],
+  "keep": "El ancla se cocina al pedido y los satélites se preparan con antelación, cada uno con su conservación.",
+  "pro": "Organiza la estación por ancla y satélites: los satélites listos en gastros y el ancla al fuego. Cualquier cambio de plato se hace en el satélite, no en el ancla.",
+  "related": [
+   "construir-un-plato",
+   "un-solo-producto",
+   "contraste-y-equilibrio",
+   "emplatado",
+   "fuego-y-brasa"
+  ]
  }
 ]

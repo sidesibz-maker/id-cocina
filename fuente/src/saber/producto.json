@@ -16667,5 +16667,1777 @@
    "caza-de-pelo",
    "postres-de-fruta-por-temporada"
   ]
+ },
+ {
+  "id": "alacha-y-sardinela",
+  "name": "Alacha y sardinela",
+  "name_en": "Round sardinella",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "alacha",
+   "sardinela",
+   "sardinella",
+   "machuelo",
+   "lacha",
+   "sardina de verano",
+   "sardinella aurita"
+  ],
+  "summary": "Pescado azul de verano, parecido a la sardina pero de carne más blanda y delicada: para brasa, escabeche y curados cortos si llega perfecto.",
+  "what": "La alacha (también llamada sardinela) se parece a la sardina, con el cuerpo algo más alto y una banda dorada en el costado. Es un pez azul de aguas cálidas que en verano sube por el Mediterráneo y el Atlántico sur. Tiene la carne más blanda y delicada que la sardina, así que se estropea antes: se compra del día y se trabaja pronto. Es barata, y bien tratada rinde mucho.",
+  "method": [
+   "Compra pieza brillante, con el ojo claro, la agalla roja y el vientre entero. Si el vientre está abierto o blando, descártala para cruda y úsala solo para fritura.",
+   "Mantén el pescado sobre hielo, sin que se moje en agua dulce. Escama con la punta del cuchillo bajo un hilo de agua fría y seca bien.",
+   "Para brasa, no la destripes si es pequeña: sala 10 minutos antes (10 g de sal por kilo) y asa a fuego fuerte sobre parrilla bien limpia y aceitada, 2-3 minutos por lado.",
+   "Para curado, saca filetes y deja 20-30 minutos en sal y azúcar (relación 3:1, a 4% del peso), lava, seca y marina con vinagre suave 20 minutos.",
+   "Para escabeche, fríe o asa vista y baña en escabeche caliente; reposa al menos 24 horas."
+  ],
+  "ratios": [
+   {
+    "use": "Salazón previa para brasa",
+    "ratio": "10 g de sal por kilo, 10 minutos",
+    "note": "Más tiempo le quita jugosidad."
+   },
+   {
+    "use": "Curado rápido en filete",
+    "ratio": "4% del peso en sal y azúcar 3:1, 20-30 minutos",
+    "note": "Siempre con pescado perfecto y congelado antes si va crudo."
+   },
+   {
+    "use": "Escabeche",
+    "ratio": "1 parte de vinagre por 2 de aceite",
+    "note": "Reposo de 24 horas mínimo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-azul",
+    "name": "Pescado azul",
+    "note": "Ficha general de grasa y conservación."
+   },
+   {
+    "id": "espetos-de-sardinas",
+    "name": "Espetos de sardinas",
+    "note": "La misma lógica de brasa con sardina."
+   },
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Base para conservarla."
+   }
+  ],
+  "keys": [
+   "Es más frágil que la sardina: compra del día y no la guardes más de 24 horas.",
+   "Su grasa se oxida rápido; hielo, oscuridad y aire fuera.",
+   "A la brasa pide fuego vivo y poca manipulación: dale la vuelta una sola vez.",
+   "Para curado o crudo, congela antes a -20 °C durante 24 horas como mínimo por el anisakis.",
+   "El escabeche la mejora porque la textura blanda se firma con la acidez."
+  ],
+  "errors": [
+   {
+    "p": "Se rompe al girar en la brasa",
+    "fix": "La parrilla estaba fría o sucia. Caliéntala fuerte, límpiala, aceita y no la muevas hasta que se suelte sola."
+   },
+   {
+    "p": "Sabe a pescado viejo",
+    "fix": "Grasa oxidada por mala cadena de frío. Descarta o pásala a escabeche fuerte; compra del día."
+   },
+   {
+    "p": "Sale seca",
+    "fix": "Demasiada sal previa o demasiado tiempo en el fuego. Respeta 10 minutos de sal y 2-3 minutos por lado."
+   }
+  ],
+  "history": "Es un pescado de pesca modesta y de consumo local en los puertos del sur y del Mediterráneo, que se come sobre todo en verano. Sus capturas varían mucho de un año a otro con la temperatura del agua.",
+  "uses": [
+   "Brasa entera con sal",
+   "Escabeche",
+   "Filetes curados con cítricos",
+   "Fritura rápida",
+   "Tosta con tomate"
+  ],
+  "keep": "En cámara a 0-2 °C sobre hielo, 24 horas como máximo para crudo. Curada o en escabeche, hasta 5 días en frío.",
+  "pro": "En una brasa de verano es un pase barato y llamativo: tenla limpia y salada en bandeja y pásala al fuego por tandas. Las que lleguen justas, a escabeche del día siguiente.",
+  "related": [
+   "pescado-azul",
+   "espetos-de-sardinas",
+   "escabeche",
+   "curado-de-pescado",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "salpa",
+  "name": "Salpa",
+  "name_en": "Salema porgy",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "salema",
+   "salema porgy",
+   "sarpa salpa",
+   "salpa",
+   "sàlpia"
+  ],
+  "summary": "Pez de roca de sabor intenso y a veces amargo: se limpia a fondo, se compra en su mejor época y se cocina con marinadas o brasa fuerte.",
+  "what": "La salpa es un pez de costa que pace algas y se reconoce por las líneas doradas longitudinales. Su carne es firme pero con un sabor marcado, a veces a hierba o algo amargo, y por eso no es de las más valoradas. Con una buena limpieza y la cocción adecuada resulta muy aprovechable, sobre todo en cocina de pescado barato. Aviso importante: en ciertas épocas y zonas se han descrito intoxicaciones con alucinaciones, sobre todo por cabeza e hígado y también, en algún caso, por la carne. Se evita la cabeza y las vísceras, se compra a proveedor de confianza y, si hay duda sobre la partida, no se sirve.",
+  "method": [
+   "Compra pieza muy fresca, con ojo brillante y agallas rojas. El olor a algas fuerte es normal; el olor a amoniaco no.",
+   "Eviscera en el momento y retira por completo vísceras y cabeza; no las uses para caldos ni para fondos.",
+   "Escama, filetea y quita la piel si el sabor a alga es intenso. Si la dejas, que quede bien seca y tostada.",
+   "Marina 30 minutos en aceite, limón, ajo y hierbas (tomillo, hinojo). La acidez limpia el sabor a hierba.",
+   "Asa a la brasa con la piel hacia abajo a fuego fuerte 3-4 minutos y termina por el otro lado 1-2 minutos, o hornea a 200 °C entera 12-15 minutos."
+  ],
+  "ratios": [
+   {
+    "use": "Marinada rápida",
+    "ratio": "3 partes de aceite, 1 de limón, ajo y hierbas",
+    "note": "30 minutos, no más: la acidez cuece."
+   },
+   {
+    "use": "Horneado de pieza entera de 400 g",
+    "ratio": "200 °C, 12-15 minutos",
+    "note": "Sobre cama de verdura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-de-roca",
+    "name": "Pescado de roca",
+    "note": "Lo que sí va a caldos."
+   },
+   {
+    "id": "pescado-entero",
+    "name": "Pescado entero",
+    "note": "Técnica general de cocción y emplatado."
+   }
+  ],
+  "keys": [
+   "Retira cabeza y vísceras siempre, sin excepción.",
+   "El sabor a alga se corrige con ácido, hierbas y fuego vivo.",
+   "Pieza del día, de proveedor de confianza y sin dudas sobre la partida.",
+   "Piel crujiente o fuera: la piel blanda y gris afea el plato.",
+   "Brasa fuerte y aliño al final dan mejor resultado que cocciones suaves."
+  ],
+  "errors": [
+   {
+    "p": "Sabe amarga o a pasto",
+    "fix": "Limpieza floja o pieza poco fresca. Quita piel y sangre, marina con limón y cocina fuerte."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Cocción larga. Con brasa o horno, 12-15 minutos por pieza entera de 400 g y reposo breve."
+   },
+   {
+    "p": "Usar la cabeza para caldo",
+    "fix": "No. Haz el caldo con cabezas de otros pescados de roca; las de salpa se desechan."
+   }
+  ],
+  "history": "Es un pescado de consumo tradicional modesto en las costas del Mediterráneo y del Atlántico cercano. Su fama de efectos extraños viene de casos puntuales de intoxicación con alucinaciones, descritos sobre todo con cabeza y vísceras.",
+  "uses": [
+   "Brasa entera",
+   "Horno con verdura",
+   "Escabeche",
+   "Arroz de pescado barato (solo carne)"
+  ],
+  "keep": "En frío a 0-2 °C, consumir en 24-48 horas. Cocida, 2 días en cámara.",
+  "pro": "Un pescado barato que con buen aliño sustituye otras especies más caras en menú de mediodía. Anota en la mise en place que cabeza y vísceras no entran en ningún fondo.",
+  "related": [
+   "pescado-de-roca",
+   "pescado-entero",
+   "marinada",
+   "fuego-y-brasa",
+   "punto-del-pescado"
+  ]
+ },
+ {
+  "id": "pez-aguja",
+  "name": "Pez aguja",
+  "name_en": "Garfish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "agujón",
+   "aguja",
+   "garfish",
+   "belone",
+   "agulla",
+   "agujeta"
+  ],
+  "summary": "Pescado alargado de espinas verdes y carne blanca: se corta en rodajas, se asa en brasa o se pasa a escabeche, y no hay que asustarse por el color.",
+  "what": "El pez aguja (también agujón o aguja, no confundir con los grandes marlines) es un pez fino y largo, con pico afilado y espinas de color verde. Ese color es natural e inofensivo, y se mantiene al cocinar. La carne es blanca, firme y de sabor suave. Se vende entero y limpiarlo lleva su trabajo, pero rinde bien en brasa y en conserva.",
+  "method": [
+   "Lava, retira la cabeza y las vísceras. La sangre y la membrana negra del vientre se quitan raspando con una cuchara.",
+   "Corta en trozos de 3-4 cm (como rodajas gruesas) con el hueso central; el verde de la espina se ve pero no afecta.",
+   "Para brasa, sala 10 minutos y asa a fuego fuerte 3 minutos por lado sobre parrilla caliente.",
+   "Para escabeche, fríe o asa los trozos y cúbrelos con escabeche caliente (aceite, vinagre, laurel, pimienta, ajo).",
+   "Para filetes, abre el pescado en dos con cuchillo fino y retira la espina central y las espinas pequeñas con pinzas."
+  ],
+  "ratios": [
+   {
+    "use": "Sal previa a la brasa",
+    "ratio": "10 g por kilo, 10 minutos",
+    "note": "Evita sal gruesa pegada en piel."
+   },
+   {
+    "use": "Escabeche",
+    "ratio": "1 parte de vinagre por 2 de aceite",
+    "note": "24 horas de reposo, mejor 48."
+   }
+  ],
+  "variants": [
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Base para conservar los trozos."
+   },
+   {
+    "id": "pescado-azul",
+    "name": "Pescado azul",
+    "note": "Ficha general del grupo."
+   }
+  ],
+  "keys": [
+   "La espina verde es normal e inofensiva, y no desaparece al cocinar.",
+   "Corta en trozos con hueso: se mantiene jugoso y se lleva bien al fuego.",
+   "Mejor en primavera y verano, pieza muy fresca.",
+   "La brasa le da la cara al sabor suave; no la pases de punto.",
+   "Sirve el escabeche a temperatura ambiente."
+  ],
+  "errors": [
+   {
+    "p": "Rechazo del cliente por el color verde",
+    "fix": "Explícalo en el pase o en carta: el verde es solo el hueso y la carne queda blanca. Si prefieres evitarlo, sirve filetes sin espina."
+   },
+   {
+    "p": "Trozos que se desmigan",
+    "fix": "Cocción larga o manipulación excesiva. Brasa corta y gira una sola vez."
+   },
+   {
+    "p": "Sabe a fango o a sangre",
+    "fix": "Limpieza floja del vientre. Raspa la sangre y la membrana negra."
+   }
+  ],
+  "history": "Es un pescado de captura local y aprecio puntual en costas del Mediterráneo y Atlántico; se vende poco y casi siempre en pescaderías de puerto.",
+  "uses": [
+   "Brasa en rodajas",
+   "Escabeche",
+   "Frito en trozos",
+   "Tosta con alioli"
+  ],
+  "keep": "Fresco en frío 24-48 horas. En escabeche, 5-7 días en cámara.",
+  "pro": "Pídelo ya eviscerado a tu proveedor si lo trabajas en cantidad. Corta en trozos iguales para que todos lleguen a punto a la vez.",
+  "related": [
+   "pescado-azul",
+   "escabeche",
+   "fuego-y-brasa",
+   "fileteado-de-pescado",
+   "fritura"
+  ]
+ },
+ {
+  "id": "ikura-y-huevas-de-salmon",
+  "name": "Ikura y huevas de salmón",
+  "name_en": "Ikura and salmon roe",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "ikura",
+   "huevas de salmón",
+   "caviar de salmón",
+   "salmon roe",
+   "sujiko",
+   "ketovaya ikra"
+  ],
+  "summary": "Huevas de salmón separadas y curadas en salmuera o soja: perlas jugosas para coronar, aliñar o acompañar crudos.",
+  "what": "Ikura son las huevas de salmón ya separadas y curadas, de color naranja intenso y perlas grandes que revientan en boca. La hueva fresca viene en sacos (ovarios enteros; sujiko si ya vienen salados) unida por una membrana fina. Para sacarlas, se separan en agua tibia, se escurren y se curan en salmuera o salsa de soja con sake. Aportan sal, umami y jugo, y funcionan sobre pescados, arroces y salsas cremosas.",
+  "method": [
+   "Prepara agua a 40-45 °C con un 2-3% de sal. Sumerge el saco y frota con las manos o con una rejilla para romper la membrana.",
+   "Retira trozos de membrana y vasos sanguíneos con los dedos. Cambia el agua las veces que haga falta.",
+   "Escurre bien en un colador fino 5 minutos.",
+   "Cura en salmuera fría al 4-5% de sal 10 minutos, o en mezcla de soja, sake y mirin (3:1:1) 2-3 horas en frío.",
+   "Escurre de nuevo, pasa a un bote hermético y refrigera. Deja reposar 24 horas para que se asiente el sabor."
+  ],
+  "ratios": [
+   {
+    "use": "Salmuera rápida",
+    "ratio": "40-50 g de sal por litro de agua",
+    "note": "10 minutos, después escurrir bien."
+   },
+   {
+    "use": "Curado en soja",
+    "ratio": "3 de soja, 1 de sake, 1 de mirin",
+    "note": "2-3 horas y aguanta 3-4 días."
+   }
+  ],
+  "variants": [
+   {
+    "id": "salazones-y-huevas",
+    "name": "Salazones y huevas",
+    "note": "Otras huevas curadas y su uso."
+   },
+   {
+    "id": "salmon",
+    "name": "Salmón",
+    "note": "Producto de origen y compra."
+   }
+  ],
+  "keys": [
+   "Agua tibia, nunca caliente: sobre 50 °C las perlas se cuecen y quedan blancas.",
+   "Que el curado sea corto; demasiada sal deja huevas duras.",
+   "Escurre bien antes de servir para no manchar el plato.",
+   "Sírvelas frías y colócalas al último momento.",
+   "Usa cantidad pequeña: aportan mucho en sal y en impacto."
+  ],
+  "errors": [
+   {
+    "p": "Perlas rotas o blanquecinas",
+    "fix": "Agua demasiado caliente o frote brusco. Mantén 40-45 °C y suave."
+   },
+   {
+    "p": "Demasiado saladas",
+    "fix": "Curado largo o salmuera fuerte. Baja a 3-4% de sal, acorta el tiempo o enjuaga con agua fría."
+   },
+   {
+    "p": "Sabor a pescado fuerte",
+    "fix": "Materia prima vieja o sangre sin limpiar. Compra fresca y quita todo resto de sangre."
+   }
+  ],
+  "history": "Las huevas de salmón se curan desde antiguo en distintas cocinas del norte de Asia y de Europa. La palabra ikura viene del japonés y se ha extendido por la cocina internacional.",
+  "uses": [
+   "Sobre sushi y arroz",
+   "Crudos de pescado",
+   "Huevos cremosos",
+   "Crema agria con patata",
+   "Canapés"
+  ],
+  "keep": "En frío a 0-2 °C, 3-5 días en bote cerrado (3-4 el curado en soja). Congelar altera la textura.",
+  "pro": "Compra el saco entero si trabajas volumen: sale mucho más barato que el bote. Haz una tanda semanal y rotula la fecha.",
+  "related": [
+   "salazones-y-huevas",
+   "salmon",
+   "salmuera",
+   "curado-de-pescado",
+   "ceviche-y-crudos"
+  ]
+ },
+ {
+  "id": "arenque-y-espadin",
+  "name": "Arenque y espadín",
+  "name_en": "Herring and sprat",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "arenque",
+   "espadín",
+   "herring",
+   "sprat",
+   "brisling",
+   "arenque ahumado",
+   "rollmops"
+  ],
+  "summary": "Pescados azules pequeños del norte de Europa: salmuera, ahumado y encurtido para conservar y servir en frío.",
+  "what": "El arenque y el espadín (o sprat) son pescados azules pequeños y grasos, base de la cocina del norte de Europa. En fresco se asan o fríen, pero lo más típico es conservarlos: en salmuera, ahumados en frío o en caliente, o encurtidos en vinagre y especias. Su grasa admite bien la acidez y el ahumado. El espadín es más pequeño y fino que el arenque.",
+  "method": [
+   "Para salmuera, prepara 80-100 g de sal por litro de agua con un poco de azúcar y deja los filetes 2-4 horas en frío.",
+   "Para encurtido, lava la salmuera, seca y cubre con vinagre suave, azúcar, pimienta, laurel y cebolla en aros; reposo mínimo de 24 horas.",
+   "Para ahumado en frío, seca el pescado salado una hora al aire y ahúma a menos de 25 °C varias horas.",
+   "Para ahumado en caliente, cuece a 70-80 °C hasta que la carne cuaje, unos 30-40 minutos.",
+   "Para freír o asar fresco, sala 10 minutos y pasa por brasa o sartén fuerte 2 minutos por lado."
+  ],
+  "ratios": [
+   {
+    "use": "Salmuera de arenque",
+    "ratio": "80-100 g de sal por litro",
+    "note": "2-4 horas en frío para filetes."
+   },
+   {
+    "use": "Encurtido",
+    "ratio": "1 de vinagre por 1 de agua, 50 g de azúcar por litro",
+    "note": "Reposo de 24-48 horas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Parecido, caliente y con aceite."
+   },
+   {
+    "id": "ahumado",
+    "name": "Ahumado",
+    "note": "Técnicas de humo."
+   },
+   {
+    "id": "conservas-de-pescado-y-marisco",
+    "name": "Conservas de pescado",
+    "note": "Cómo se guardan y sirven."
+   }
+  ],
+  "keys": [
+   "Congela a -20 °C durante 24 horas antes de cualquier curado o ahumado en frío, por el anisakis.",
+   "La salmuera corta firma la carne sin pasarla de sal.",
+   "El ácido y el dulce equilibran la grasa: pon cebolla fina y algo de eneldo.",
+   "En frío aguanta; en caliente, pierde jugo.",
+   "Sírvelo con patata cocida, mantequilla o pan negro."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado salado",
+    "fix": "Salmuera larga. Remoja el filete en agua fría 30 minutos antes de encurtir."
+   },
+   {
+    "p": "Carne blanda",
+    "fix": "Pescado poco fresco o sin curar. Asegura el frío y la sal."
+   },
+   {
+    "p": "Ahumado amargo",
+    "fix": "Demasiado humo o madera inadecuada. Humo suave y fresco."
+   }
+  ],
+  "history": "Han sido durante siglos comida de conservación barata en el norte de Europa, ligada a la salazón y al ahumado. Su peso en la gastronomía de la región es muy fuerte.",
+  "uses": [
+   "Rollmops y encurtidos",
+   "Ahumados fríos",
+   "Tostas",
+   "Ensaladas de patata",
+   "Aperitivos"
+  ],
+  "keep": "En salmuera o encurtido, 1-2 semanas en frío. Ahumado, 5-7 días.",
+  "pro": "Aprovecha el producto en bote ya preparado para el aperitivo. Si lo curas tú, congela antes y anota el lote.",
+  "related": [
+   "pescado-azul",
+   "ahumado",
+   "escabeche",
+   "curado-de-pescado",
+   "conservas-de-pescado-y-marisco"
+  ]
+ },
+ {
+  "id": "senales-de-frescura-del-pescado",
+  "name": "Señales de frescura del pescado",
+  "name_en": "Fish freshness signs",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "frescura del pescado",
+   "cómo elegir pescado",
+   "pescado fresco",
+   "fish freshness",
+   "elegir pescado en lonja"
+  ],
+  "summary": "Cómo juzgar un pescado en lonja o al recibirlo: ojo, agalla, olor, piel, carne y rigor, y qué hacer si dudas.",
+  "what": "El pescado se juzga con los cinco sentidos en pocos segundos. Ningún signo vale solo: se cruzan ojo, agalla, olor, piel, carne y estado del rigor. Un pescado muy fresco no huele a pescado sino a mar. Esta ficha es para elegir y comprar; para el punto de cocción mira [[punto-del-pescado]].",
+  "method": [
+   "Ojo: brillante, abombado y negro, con la córnea transparente. Hundido, turbio o rojizo es pescado con días.",
+   "Agalla: roja viva y húmeda, sin mucosidad. Rosa pálida, marrón o con baba espesa indica edad.",
+   "Olor: a mar, a alga, a pepino en algunos. Amoniaco, azufre o agrio es descarte inmediato.",
+   "Piel y escamas: brillo metálico, escamas pegadas y baba transparente. Piel opaca, escamas sueltas o marcas de presión, mala señal.",
+   "Carne: al presionar con el dedo debe recuperar al instante. Si queda la marca, no está fresco. El vientre debe estar entero y firme.",
+   "Rigor: pieza rígida, que no se dobla al cogerla por la cola, es muy reciente. Pasado el rigor, se afloja y empieza a perder calidad."
+  ],
+  "ratios": [
+   {
+    "use": "Temperatura de recepción",
+    "ratio": "0-2 °C sobre hielo",
+    "note": "Superior a 4 °C, rechazar o usar enseguida."
+   },
+   {
+    "use": "Margen de uso",
+    "ratio": "24-48 horas en cámara con hielo",
+    "note": "Cambia el hielo cada día."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rigor-mortis",
+    "name": "Rigor mortis",
+    "note": "El proceso que condiciona textura y cocción."
+   },
+   {
+    "id": "pescado-entero",
+    "name": "Pescado entero",
+    "note": "Qué hacer con la pieza ya comprada."
+   },
+   {
+    "id": "maduracion-de-pescado",
+    "name": "Maduración de pescado",
+    "note": "Cuando la frescura se convierte en técnica."
+   }
+  ],
+  "keys": [
+   "Cruza varios signos; uno solo engaña.",
+   "El olor manda: a mar es bueno, a amoniaco es fin.",
+   "La pieza entera se conserva mejor que el filete.",
+   "Hielo picado debajo y encima, nunca agua dulce.",
+   "Si no lo vas a usar hoy, pregunta cuándo se pescó, no cuándo llegó."
+  ],
+  "errors": [
+   {
+    "p": "Elegir por precio y no por frescura",
+    "fix": "Un pescado barato y fresco gana a uno caro y viejo. Mira primero el ojo y la agalla."
+   },
+   {
+    "p": "Fiarse del ojo solo",
+    "fix": "Hay pescaderos que avivan la agalla. Comprueba olor y firmeza."
+   },
+   {
+    "p": "Guardar mal en la cámara",
+    "fix": "Sobre hielo, con drenaje, tapado. No en bolsa sellada con su propio jugo."
+   }
+  ],
+  "history": "La frescura se juzga en lonjas y mercados por una tradición de ojo y olfato que se transmite en el oficio. Hoy se complementa con la cadena de frío y el registro de captura.",
+  "uses": [
+   "Recepción de pescado",
+   "Compra en lonja",
+   "Decisión de crudo o cocido",
+   "Selección del plato del día"
+  ],
+  "keep": "Entero y eviscerado sobre hielo, 24-48 horas. Filete, 24 horas.",
+  "pro": "Aprende a decidir en la recepción: lo más fresco, para crudo o brasa; lo justo, a escabeche, fritura o caldo. Anota en el parte qué se hizo con qué pieza.",
+  "related": [
+   "rigor-mortis",
+   "punto-del-pescado",
+   "pescado-entero",
+   "cadena-de-frio",
+   "maduracion-de-pescado"
+  ]
+ },
+ {
+  "id": "pescado-salvaje-y-de-acuicultura",
+  "name": "Pescado salvaje y de acuicultura",
+  "name_en": "Wild vs farmed fish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "pescado salvaje",
+   "pescado de piscifactoría",
+   "pescado de cultivo",
+   "acuicultura",
+   "pescado de estero",
+   "wild fish",
+   "farmed fish"
+  ],
+  "summary": "Diferencias de grasa, textura y sabor entre pescado de mar abierto y de cultivo, y cómo cocinar cada uno.",
+  "what": "El pescado salvaje come lo que encuentra en el mar y tiene la carne más magra, firme y con sabor más marcado, pero variable según la época. El de acuicultura vive en jaulas o esteros con alimentación controlada: tiene más grasa, carne más blanda y calidad constante, y su sabor depende del pienso y de las condiciones de cría. No es mejor ni peor por defecto: son productos distintos, y el cocinero decide según el plato.",
+  "method": [
+   "Mira la pieza: el salvaje suele tener la forma más estilizada, la piel con color intenso y menos grasa en el vientre. El de cultivo es más redondeado, con más grasa visceral.",
+   "Cocina el salvaje con menos tiempo y más cuidado: tiene poca grasa y se seca rápido. Brasa fuerte, corta, con reposo breve.",
+   "Cocina el de cultivo con piel crujiente y calor firme: la grasa lo protege, pero admite sazón y un contraste ácido.",
+   "Para crudo, valora el de cultivo por su regularidad y la grasa; para caldos, el salvaje por sabor.",
+   "Fíjate en la etiqueta y pide procedencia. Un pescado de estero o de cultivo extensivo suele ser de muy buena calidad."
+  ],
+  "ratios": [
+   {
+    "use": "Grasa orientativa",
+    "ratio": "salvaje magro 1-4%, cultivo 6-15%",
+    "note": "Varía mucho por especie."
+   },
+   {
+    "use": "Cocción a la plancha de filete de 150 g",
+    "ratio": "salvaje 3-4 min, cultivo 4-5 min",
+    "note": "Con piel hacia abajo primero."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dorada-y-lubina",
+    "name": "Dorada y lubina",
+    "note": "Ejemplo clásico de cultivo con buena calidad."
+   },
+   {
+    "id": "salmon",
+    "name": "Salmón",
+    "note": "Mayoritariamente de cultivo."
+   },
+   {
+    "id": "pescado-de-roca",
+    "name": "Pescado de roca",
+    "note": "Ejemplo de salvaje de sabor intenso."
+   }
+  ],
+  "keys": [
+   "No son una jerarquía: son dos perfiles que se cocinan distinto.",
+   "Salvaje: menos grasa, menos margen, más sabor.",
+   "Cultivo: más grasa, regularidad, más fácil de cocinar y de porcionar.",
+   "Pregunta siempre origen, método de cría y fecha.",
+   "Para crudo, que cumpla las normas de congelación o de parásitos."
+  ],
+  "errors": [
+   {
+    "p": "Cocer el salvaje como si fuera de cultivo",
+    "fix": "Reduce el tiempo y sirve en el punto justo; se pasa enseguida."
+   },
+   {
+    "p": "Desprestigiar el de cultivo",
+    "fix": "Hay cultivos extensivos de excelente calidad. Juzga el producto, no la etiqueta."
+   },
+   {
+    "p": "Servir cultivo sin acidez",
+    "fix": "La grasa pide contraste: limón, vinagre, encurtido o hierbas."
+   }
+  ],
+  "history": "La acuicultura marina en el Mediterráneo se desarrolló sobre todo en las últimas décadas del siglo XX y hoy abastece buena parte de dorada, lubina y otras especies. Convive con la pesca tradicional.",
+  "uses": [
+   "Crudos y tartares",
+   "Brasa de pieza entera",
+   "Filetes a la plancha",
+   "Caldos y arroces"
+  ],
+  "keep": "Igual que cualquier pescado fresco: 0-2 °C sobre hielo, 24-48 horas.",
+  "pro": "Mezcla en carta: un salvaje de temporada como especial y uno de cultivo como fondo fijo, que no falla en cantidad ni en calibre.",
+  "related": [
+   "dorada-y-lubina",
+   "salmon",
+   "pescado-de-roca",
+   "pescado-entero",
+   "punto-del-pescado"
+  ]
+ },
+ {
+  "id": "pescado-congelado-a-bordo",
+  "name": "Pescado congelado a bordo",
+  "name_en": "Frozen-at-sea fish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "congelado en origen",
+   "congelado en barco",
+   "ultracongelado",
+   "pescado ultracongelado",
+   "frozen at sea",
+   "FAS"
+  ],
+  "summary": "Pescado congelado en el barco a las pocas horas de capturado: cuándo iguala al fresco y cómo descongelarlo y usarlo.",
+  "what": "El pescado congelado a bordo se procesa y congela en el propio barco, normalmente a -30 °C o menos, a las pocas horas de la captura. Si la cadena de frío no se ha roto, conserva muy bien textura y sabor, y puede ser más fresco que un pescado fresco de varios días. Es la base del bacalao, del merluzón y de muchas especies de aguas frías, y de crudos seguros por tratamiento de parásitos.",
+  "method": [
+   "Pide la hoja de procedencia y la fecha de congelación. Rechaza cajas con escarcha excesiva o bloques deformados.",
+   "Descongela en cámara a 2-4 °C, dentro de un recipiente con rejilla, sin agua: 8-12 horas un filete y 12-24 horas una pieza grande. Si viene envasado al vacío, sácalo de la bolsa antes de descongelar (riesgo de botulismo tipo E en pescado).",
+   "Evita el agua tibia o el microondas; deshacen la proteína y sueltan jugo.",
+   "Seca bien con papel antes de cocinar para que la piel dore y el pescado no hierva en su líquido.",
+   "No vuelvas a congelar un pescado descongelado salvo que lo cocines antes."
+  ],
+  "ratios": [
+   {
+    "use": "Descongelado de filete de 200 g",
+    "ratio": "8-12 horas a 2-4 °C",
+    "note": "En cámara, sobre rejilla."
+   },
+   {
+    "use": "Congelado para crudo y parásitos",
+    "ratio": "-20 °C durante 24 horas o -35 °C durante 15 horas",
+    "note": "Recomendación habitual para el anisakis."
+   }
+  ],
+  "variants": [
+   {
+    "id": "congelacion-y-cristales-de-hielo",
+    "name": "Congelación y cristales de hielo",
+    "note": "Por qué la rapidez importa."
+   },
+   {
+    "id": "descongelar-y-atemperar",
+    "name": "Descongelar y atemperar",
+    "note": "Técnica de descongelación."
+   },
+   {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "note": "Ejemplo clásico de congelado en origen."
+   }
+  ],
+  "keys": [
+   "La clave es la rapidez de congelación y no romper la cadena de frío.",
+   "Descongela despacio, en cámara y sobre rejilla.",
+   "Seca antes de cocinar.",
+   "El congelado es la opción segura para crudos y curados.",
+   "Compara por calidad y fecha, no por la palabra «fresco»."
+  ],
+  "errors": [
+   {
+    "p": "Pescado acuoso y blando",
+    "fix": "Descongelado rápido o recongelado. Descongela en cámara y no recongeles."
+   },
+   {
+    "p": "Quemadura de congelador",
+    "fix": "Mal envasado o mucho tiempo. Compra con glaseado correcto y usa antes."
+   },
+   {
+    "p": "Descartar por prejuicio",
+    "fix": "Un congelado a bordo bien tratado supera a un fresco de varios días."
+   }
+  ],
+  "history": "La congelación a bordo se generalizó con los grandes barcos de altura en el siglo XX, y permitió llevar pescado de aguas lejanas a todo el mundo con buena calidad.",
+  "uses": [
+   "Crudos y curados",
+   "Pescados de aguas frías",
+   "Bacalao y merluza",
+   "Plan de producción"
+  ],
+  "keep": "A -18 °C o menos, 6-12 meses según especie; descongelado, 24 horas en frío.",
+  "pro": "Planifica el descongelado la víspera y rotula lote y fecha. Sirve para mantener fondo de carta seguro.",
+  "related": [
+   "congelacion-y-cristales-de-hielo",
+   "descongelar-y-atemperar",
+   "bacalao",
+   "cadena-de-frio",
+   "senales-de-frescura-del-pescado"
+  ]
+ },
+ {
+  "id": "escolar-y-pez-mantequilla",
+  "name": "Escolar y pez mantequilla",
+  "name_en": "Escolar and oilfish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "escolar",
+   "pez mantequilla",
+   "escolar negro",
+   "oilfish",
+   "butterfish",
+   "escolar blanco",
+   "walu"
+  ],
+  "summary": "Pescado muy graso de carne cremosa que puede dar problemas digestivos: porciones pequeñas, cocción para soltar grasa y aviso al cliente.",
+  "what": "El escolar (y el pez mantequilla, nombre de varias especies parecidas) es un pez de aguas profundas con carne blanca, muy grasa y de textura cremosa. Su grasa contiene ésteres de cera que el cuerpo no digiere y pueden causar diarrea oleosa si se come en cantidad. Por eso hay restricciones o recomendaciones oficiales en algunos países. Confirma la normativa y las recomendaciones sanitarias aplicables en tu zona antes de ponerlo en carta.",
+  "method": [
+   "Verifica la especie y el origen en la factura; no compres pieza sin identificar.",
+   "Porciona pequeño: 80-100 g por persona como máximo.",
+   "Cocina a la plancha, a la brasa o al horno en rejilla para que suelte grasa: 3-4 minutos por lado en filete de 2 cm.",
+   "Retira la grasa que suelte antes de emplatar y no la uses en salsas ni en aceites.",
+   "Sirve con acidez fuerte (limón, vinagre, encurtidos) y acompañamiento ligero."
+  ],
+  "ratios": [
+   {
+    "use": "Porción",
+    "ratio": "80-100 g por persona",
+    "note": "Más cantidad aumenta el riesgo."
+   },
+   {
+    "use": "Cocción en rejilla de filete de 2 cm",
+    "ratio": "200 °C, 8-10 minutos",
+    "note": "Con la grasa cayendo a bandeja."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-azul",
+    "name": "Pescado azul",
+    "note": "Otra grasa muy distinta, sin este problema."
+   },
+   {
+    "id": "pez-espada-y-emperador",
+    "name": "Pez espada y emperador",
+    "note": "Pescado de carne firme y grasa moderada."
+   }
+  ],
+  "keys": [
+   "La grasa es el riesgo: porción pequeña y que escurra al cocinar.",
+   "Informa de la especie y avisa de que puede sentar mal.",
+   "Cocción en rejilla o parrilla, no en su grasa.",
+   "Acidez y guarnición ligera.",
+   "Consulta la normativa local antes de comprarlo."
+  ],
+  "errors": [
+   {
+    "p": "Servir porciones grandes",
+    "fix": "Recorta a 80-100 g por persona."
+   },
+   {
+    "p": "Reutilizar la grasa de cocción",
+    "fix": "Tírala; no entra en caldos ni salsas."
+   },
+   {
+    "p": "No avisar al cliente",
+    "fix": "Menciónalo en carta o en sala, sobre todo a clientes sensibles."
+   }
+  ],
+  "history": "Es un pez de aguas profundas que se pesca como captura secundaria y se ha vendido a veces con nombres comerciales diversos. Su consumo está restringido o desaconsejado por las autoridades sanitarias de varios países.",
+  "uses": [
+   "Plancha corta",
+   "Brasa en rejilla",
+   "Horno en bandeja con rejilla"
+  ],
+  "keep": "Fresco 0-2 °C, 24-48 horas; la grasa se oxida, así que no lo alargues.",
+  "pro": "Valora si compensa ponerlo en carta: rinde poco y exige avisar. Confirma siempre la especie con el proveedor.",
+  "related": [
+   "pescado-azul",
+   "pez-espada-y-emperador",
+   "plancha-y-sarten",
+   "fuego-y-brasa",
+   "senales-de-frescura-del-pescado"
+  ]
+ },
+ {
+  "id": "tordos-de-mar-y-doncellas",
+  "name": "Tordos de mar y doncellas",
+  "name_en": "Wrasses and rainbow wrasse",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "tordo",
+   "tordos",
+   "doncella",
+   "julia",
+   "bodión",
+   "donzella",
+   "wrasse"
+  ],
+  "summary": "Pescados de roca pequeños y coloridos: poca carne y mucho sabor, ideales para caldo, sopa y fritura crujiente.",
+  "what": "Los tordos y las doncellas son lábridos de roca, de colores vivos y tamaño pequeño. Tienen poca carne y mucha espina, pero un sabor intenso a mar, muy valorado para caldos. Se compran baratos y en pequeñas cantidades, y se usan enteros. No son de filetear: se aprovechan para sopa, fritura y escabeche.",
+  "method": [
+   "Eviscera, quita agallas y escama. Lava la cavidad con agua fría y seca.",
+   "Para caldo, sofríe cebolla, ajo y tomate, añade los pescados enteros, cubre con agua fría y cuece suave 30-40 minutos. Pasa por chino aplastando.",
+   "Para fritura, enharina ligeramente, sala y fríe a 180 °C durante 2-3 minutos hasta dorar; se comen enteros crujientes.",
+   "Para sopa, usa el caldo con fideos finos o arroz y reserva la carne desmenuzada.",
+   "Para escabeche, fríe y cubre con escabeche caliente."
+  ],
+  "ratios": [
+   {
+    "use": "Caldo de pescado de roca",
+    "ratio": "500 g de pescado por litro de agua",
+    "note": "30-40 minutos de cocción suave."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "180 °C, 2-3 minutos",
+    "note": "Enharinado muy fino."
+   }
+  ],
+  "variants": [
+   {
+    "id": "caldo-de-roca",
+    "name": "Caldo de roca",
+    "note": "Base para sopas y arroces."
+   },
+   {
+    "id": "pescado-de-roca",
+    "name": "Pescado de roca",
+    "note": "Ficha general del grupo."
+   },
+   {
+    "id": "pescaito-frito",
+    "name": "Pescaíto frito",
+    "note": "Cultura de la fritura."
+   }
+  ],
+  "keys": [
+   "Mucho sabor y poca carne: para fondo y fritura.",
+   "Cocción suave del caldo, nunca a hervor fuerte.",
+   "Aplasta al colar para sacar jugo.",
+   "Fríe pequeños y secos para que queden crujientes.",
+   "Son pescados baratos y rinden en menú del día."
+  ],
+  "errors": [
+   {
+    "p": "Caldo turbio",
+    "fix": "Hervor fuerte o sin espumar. Cuece suave y espuma."
+   },
+   {
+    "p": "Fritura blanda",
+    "fix": "Aceite frío o pescado húmedo. Seca y fríe a 180 °C en tandas pequeñas."
+   },
+   {
+    "p": "Amargor en el caldo",
+    "fix": "Agallas o vísceras sin retirar. Limpia siempre bien."
+   }
+  ],
+  "history": "Son peces de roca y costa de consumo local en el Mediterráneo, muy apreciados en la sopa de pescado de roca de muchas zonas. Su aspecto colorido los hace reconocibles en lonja.",
+  "uses": [
+   "Caldos de pescado",
+   "Sopas",
+   "Fritura",
+   "Escabeche",
+   "Base de arroces"
+  ],
+  "keep": "Fresco en frío 24 horas. Caldo, 3 días refrigerado o congelado.",
+  "pro": "Congélalos enteros en bolsas para la tanda de caldo. Si te llega una caja, caldo y fritura el mismo día.",
+  "related": [
+   "pescado-de-roca",
+   "caldo-de-roca",
+   "fritura",
+   "pescaito-frito",
+   "bullit-de-peix"
+  ]
+ },
+ {
+  "id": "pez-gato-y-siluro",
+  "name": "Siluro y pez gato",
+  "name_en": "Wels catfish and catfish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "siluro",
+   "pez gato",
+   "bagre",
+   "wels",
+   "catfish",
+   "siluro de río"
+  ],
+  "summary": "Pescado de río invasor de carne blanca y espinas gruesas: se filetea, se limpia del sabor a fango y se cocina con fuego fuerte y salsas con carácter.",
+  "what": "El siluro es un pez de río grande, sin escamas, introducido en varios ríos europeos y hoy abundante. «Pez gato» agrupa especies parecidas, y en cocina se usa para el mismo tipo de producto. Su carne es blanca, firme y algo grasa, con pocas espinas pequeñas. El problema es el sabor a fango, que se corrige con limpieza, remojo y buena cocción.",
+  "method": [
+   "Pide pieza eviscerada. Retira piel (gruesa y resbaladiza) y la línea oscura de grasa a lo largo del filete, donde se acumula el sabor a fango.",
+   "Remoja los filetes 30-60 minutos en agua fría con 20 g de sal y un chorro de vinagre o leche por litro.",
+   "Seca y sala. Para plancha, marca 3-4 minutos por lado a fuego fuerte; para horno, 180 °C 12-15 minutos.",
+   "Para frito, enharina y fríe a 180 °C en tiras de 2 cm hasta dorar.",
+   "Acompaña con salsas con carácter: ajada, salsa de tomate especiada, escabeche o salsa verde."
+  ],
+  "ratios": [
+   {
+    "use": "Remojo",
+    "ratio": "20 g de sal por litro, 30-60 minutos",
+    "note": "Con vinagre o leche opcional."
+   },
+   {
+    "use": "Filete de 180 g a la plancha",
+    "ratio": "3-4 minutos por lado",
+    "note": "Fuego fuerte y plancha limpia."
+   }
+  ],
+  "variants": [
+   {
+    "id": "trucha-y-pescados-de-rio",
+    "name": "Trucha y pescados de río",
+    "note": "Otros peces de agua dulce."
+   },
+   {
+    "id": "salsa-verde",
+    "name": "Salsa verde",
+    "note": "Acompañamiento clásico para pescado blanco."
+   }
+  ],
+  "keys": [
+   "Quita piel y línea oscura: ahí está el sabor a fango.",
+   "Remojo con sal y ácido antes de cocinar.",
+   "Cocina con fuego fuerte y salsas con carácter.",
+   "Procedencia: aguas limpias, sin duda sobre contaminación.",
+   "Trabájalo en tiras o en medallones para un reparto uniforme."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a fango",
+    "fix": "Falta de limpieza o remojo. Quita la grasa oscura y remoja con sal y vinagre."
+   },
+   {
+    "p": "Textura chiclosa",
+    "fix": "Cocción larga. Corta en piezas finas y cocina rápido."
+   },
+   {
+    "p": "Piel gomosa",
+    "fix": "Retírala siempre en este pescado."
+   }
+  ],
+  "history": "Es una especie introducida en varios ríos del sur de Europa en tiempos recientes. Su pesca se fomenta en algunos lugares por ser invasora.",
+  "uses": [
+   "Fritura en tiras",
+   "Plancha con ajada",
+   "Horno con verduras",
+   "Guisos con salsa especiada"
+  ],
+  "keep": "Fresco en frío, 24-48 horas. Cocinado, 2 días.",
+  "pro": "Es producto de aprovechamiento: asegúrate de trazabilidad y de aguas limpias. Mejor tratarlo como pescado de guiso o fritura que como filete para plancha de lujo.",
+  "related": [
+   "trucha-y-pescados-de-rio",
+   "salsa-verde",
+   "fritura",
+   "plancha-y-sarten",
+   "anguila-y-angula"
+  ]
+ },
+ {
+  "id": "sama-y-palometa",
+  "name": "Sama y palometa",
+  "name_en": "Pandora bream and pompano",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "sama",
+   "sama de pluma",
+   "palometa",
+   "palometa blanca",
+   "palometa roja",
+   "palomet",
+   "pompano"
+  ],
+  "summary": "Pescados de carne firme y sabor limpio, de nombre variable según la zona: cortes, brasa, horno y curado.",
+  "what": "Sama y palometa son nombres populares que cambian de una costa a otra. La sama suele ser un espárido de carne firme y blanca; la palometa puede ser un carángido (la palometa blanca) o un pez de otra familia, como la japuta, de carne más oscura y más grasa. Antes de comprar, pregunta el nombre científico o el nombre local. Lo común es que son pescados de carne prieta, que aguantan brasa, horno y curado.",
+  "method": [
+   "Identifica la especie con el proveedor y anota el nombre local.",
+   "Escama y eviscera. Para pieza de 800 g a 1 kg, brasa o horno entero a 200 °C, 18-22 minutos.",
+   "Para filetes, quita la espina central y las espinas pequeñas, deja la piel y marca por ese lado 3-4 minutos a fuego fuerte; da la vuelta y termina fuera del fuego.",
+   "Para curado, filetes sin piel con sal y azúcar 3:1 durante 20-25 minutos, lava y marina con cítricos.",
+   "Para horno, sobre cama de patata y cebolla con aceite y vino blanco, 200 °C."
+  ],
+  "ratios": [
+   {
+    "use": "Pieza entera de 800 g",
+    "ratio": "200 °C, 18-22 minutos",
+    "note": "Sal en la cavidad."
+   },
+   {
+    "use": "Curado de filete",
+    "ratio": "4% del peso en sal y azúcar 3:1, 20-25 minutos",
+    "note": "Congelar antes si va crudo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dorada-y-lubina",
+    "name": "Dorada y lubina",
+    "note": "Referencia para cocción de pescado blanco entero."
+   },
+   {
+    "id": "besugo-y-pargo",
+    "name": "Besugo y pargo",
+    "note": "Pescado parecido en carne y cocción."
+   }
+  ],
+  "keys": [
+   "Pregunta la especie: el nombre cambia por zona.",
+   "Carne firme: aguanta brasa, horno y curado.",
+   "Piel marcada y crujiente en filete.",
+   "Sal en cavidad y sobre piel para una cocción más jugosa.",
+   "Si va crudo, congela antes."
+  ],
+  "errors": [
+   {
+    "p": "Confusión de especies",
+    "fix": "Anota el nombre científico en la factura."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Se pasó de horno. Respeta 18-22 minutos por pieza de 800 g."
+   },
+   {
+    "p": "Piel que se pega",
+    "fix": "Plancha fría o piel húmeda. Seca y marca en caliente."
+   }
+  ],
+  "history": "Son pescados de captura local con nombres que varían por región y de los que hay poca documentación común. Se sirven en la cocina marinera de costa.",
+  "uses": [
+   "Brasa entera",
+   "Horno con patata",
+   "Plancha en filete",
+   "Curado"
+  ],
+  "keep": "Fresco en frío, 24-48 horas; cocido, 2 días.",
+  "pro": "Trátalos como un besugo o una dorada: pieza entera para el pase. Confirma el nombre en la ficha de producto de tu carta.",
+  "related": [
+   "dorada-y-lubina",
+   "besugo-y-pargo",
+   "pescado-entero",
+   "curado-de-pescado",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "morralla-y-pescado-de-fritura",
+  "name": "Morralla y pescado de fritura",
+  "name_en": "Small mixed fish and frying fish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "morralla",
+   "morralla de pescado",
+   "pescado de fritura",
+   "pescaíto",
+   "mix de pescado pequeño",
+   "small mixed fish",
+   "pescado de roca pequeño"
+  ],
+  "summary": "Mezcla de pescado pequeño de lonja: se clasifica y se usa para fritura, escabeche y caldos según el tamaño y la especie.",
+  "what": "La morralla es el pescado pequeño y variado que sale en cada lance: salmonetes, bogas, jureles, bacaladillas, pequeñas rayas, cangrejos. Se vende barata y mezclada. Un buen cocinero la clasifica y la divide: lo más firme y limpio, a fritura; lo graso, a escabeche; lo huesudo y fuerte, a caldo. Es una forma de comprar bien y aprovechar todo.",
+  "method": [
+   "Vuelca la caja sobre una mesa y clasifica por tamaño y por tipo: pescado de fritura, pescado de caldo, pescado de escabeche.",
+   "Lava rápido con agua fría y seca.",
+   "Para fritura, pasa por harina de trigo fina mezclada con un poco de sémola o maíz, sacude y fríe a 180 °C durante 2-3 minutos.",
+   "Para escabeche, fríe o asa vista y baña con escabeche caliente; 24 horas de reposo.",
+   "Para caldo, sofríe y cuece los más huesudos 30-40 minutos y cuela aplastando."
+  ],
+  "ratios": [
+   {
+    "use": "Fritura",
+    "ratio": "180 °C, 2-3 minutos por tanda",
+    "note": "Poca cantidad por tanda para no bajar la temperatura."
+   },
+   {
+    "use": "Caldo",
+    "ratio": "500 g por litro de agua",
+    "note": "Sin hervor fuerte."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescaito-frito",
+    "name": "Pescaíto frito",
+    "note": "El plato de fritura andaluza y similar."
+   },
+   {
+    "id": "caldo-de-roca",
+    "name": "Caldo de roca",
+    "note": "El destino más rentable de lo que no se fríe."
+   },
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Conserva y mejora lo graso."
+   }
+  ],
+  "keys": [
+   "Clasifica antes de cocinar.",
+   "Frito: harina fina, aceite a 180 °C y tandas pequeñas.",
+   "Lo huesudo va a caldo.",
+   "Sal justo al sacar de la fritura.",
+   "Rinde mucho si se usa por completo."
+  ],
+  "errors": [
+   {
+    "p": "Fritura grasienta",
+    "fix": "Aceite frío o tanda enorme. 180 °C y poca cantidad."
+   },
+   {
+    "p": "Caldo amargo",
+    "fix": "Vísceras sin limpiar. Eviscera y retira agallas."
+   },
+   {
+    "p": "Mezclar todo en una cocción",
+    "fix": "Cada pieza tiene su tiempo; separa por tamaño."
+   }
+  ],
+  "history": "El aprovechamiento del pescado pequeño de lonja es tradicional en las cocinas marineras, donde nada se tira. De ahí vienen platos como el pescaíto frito y las sopas de pescado.",
+  "uses": [
+   "Fritura variada",
+   "Escabeche",
+   "Caldo y sopa",
+   "Arroces marineros"
+  ],
+  "keep": "Fresca, 24 horas en frío. Frita, consumir al momento.",
+  "pro": "Es buena materia prima para menú del día. Compra con criterio y avisa a pescadería de lo que no te vale.",
+  "related": [
+   "pescaito-frito",
+   "caldo-de-roca",
+   "escabeche",
+   "fritura",
+   "pescado-de-roca"
+  ]
+ },
+ {
+  "id": "bacaladilla",
+  "name": "Bacaladilla",
+  "name_en": "Blue whiting",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "bacaladilla",
+   "blue whiting",
+   "bacaladito",
+   "bacaladilla fresca",
+   "bacaladilla empanada"
+  ],
+  "summary": "Pescado blanco pequeño y barato, de carne blanda: ideal para fritura, rebozado y empanados bien secos.",
+  "what": "La bacaladilla es un pescado blanco pequeño de la familia del bacalao, de carne tierna y poco sabor. Se vende fresca o congelada, en filetes o entera. Es blanda y se deshace si se maltrata, pero con una buena fritura o un empanado crujiente rinde muy bien. Su bajo precio la hace útil en menú y en tapas. Se reconoce por el cuerpo plateado, el ojo grande y la boca grande en proporción; el vientre es de color más oscuro por dentro. Se vende por calibres, y para fritura conviene que las piezas sean de tamaño homogéneo para que cuezan a la vez.",
+  "method": [
+   "Si es entera, eviscera y quita la cabeza. Si es en filete, retira espinas con pinzas.",
+   "Seca muy bien con papel.",
+   "Para fritura, sala, pasa por harina fina y fríe a 180 °C 2-3 minutos.",
+   "Para empanado, pasa por harina, huevo batido y pan rallado o panko; fríe a 175 °C 2-3 minutos.",
+   "Para plancha, marca en sartén fuerte 2 minutos por lado y no la muevas."
+  ],
+  "ratios": [
+   {
+    "use": "Fritura",
+    "ratio": "180 °C, 2-3 minutos",
+    "note": "Tandas pequeñas."
+   },
+   {
+    "use": "Empanado",
+    "ratio": "175 °C, 2-3 minutos",
+    "note": "Escurrir sobre rejilla."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Técnica de cobertura crujiente."
+   },
+   {
+    "id": "merluza-y-pescadilla",
+    "name": "Merluza y pescadilla",
+    "note": "Pescados blancos de gama más alta."
+   }
+  ],
+  "keys": [
+   "Seca bien para que la cobertura agarre.",
+   "Poca manipulación: es frágil.",
+   "Aceite a temperatura alta y estable.",
+   "Sirve enseguida, que se ablanda.",
+   "Acompaña con salsa ácida: alioli, limón, tártara.",
+   "Calibra por tamaño para que todas las piezas lleguen a punto a la vez."
+  ],
+  "errors": [
+   {
+    "p": "Cobertura que se despega",
+    "fix": "Pescado húmedo. Seca y deja reposar 5 minutos tras empanar."
+   },
+   {
+    "p": "Carne pastosa",
+    "fix": "Pescado poco fresco o descongelado mal. Descongela en cámara y seca."
+   },
+   {
+    "p": "Fritura aceitosa",
+    "fix": "Aceite frío. Mantén 175-180 °C."
+   }
+  ],
+  "history": "Es una captura abundante del Atlántico norte y también del Mediterráneo, de consumo popular en España y Portugal como pescado económico, sobre todo rebozado, en bocadillo o en tapa.",
+  "uses": [
+   "Fritura",
+   "Empanado",
+   "Bocadillo de pescado",
+   "Croquetas de pescado"
+  ],
+  "keep": "Fresca, 24 horas en frío. Congelada, 3-4 meses.",
+  "pro": "Prepara el empanado antes del servicio y reserva en bandeja en el frío. Fríe a pedido. Si usas filetes congelados, descongela en cámara sobre rejilla, seca bien y no los reboces hasta justo antes de freír, porque la humedad ablanda el empanado. Los recortes y espinas pequeñas van a un caldo ligero.",
+  "related": [
+   "merluza-y-pescadilla",
+   "rebozados-y-empanados",
+   "fritura",
+   "pescaito-frito",
+   "croquetas"
+  ]
+ },
+ {
+  "id": "cazon-y-marrajo",
+  "name": "Cazón y marrajo",
+  "name_en": "Tope shark and mako",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "cazón",
+   "marrajo",
+   "tiburón",
+   "dogfish",
+   "tope shark",
+   "mako",
+   "cazón en adobo",
+   "bienmesabe"
+  ],
+  "summary": "Tiburones pequeños de carne magra: se desangran y se limpian bien, y funcionan en adobo, fritura y brasa.",
+  "what": "El cazón es un tiburón pequeño que se vende en rodajas sin piel, con el cartílago central. El marrajo es un tiburón mayor, de carne firme y más oscura. Ambos acumulan urea en la sangre y la carne, que huele a amoniaco si no se trata o se deja pasar el tiempo. La compra debe ser de pieza desangrada y recién limpia. Los tiburones grandes acumulan mercurio: las autoridades sanitarias recomiendan evitarlos en embarazo, lactancia y niños pequeños, así que conviene avisar. Consulta la sostenibilidad de la especie con tu proveedor, porque algunos tiburones están protegidos.",
+  "method": [
+   "Compra pieza con corte limpio, sin olor a amoniaco y sin manchas de sangre.",
+   "Remoja las rodajas 1-2 horas en agua fría con sal y un chorro de vinagre o leche, para eliminar sangre y urea.",
+   "Escurre y seca. Para adobo, marina en adobo (vinagre, pimentón, ajo, orégano, comino, sal) 12 horas en frío.",
+   "Fríe en tiras o dados a 180 °C 3 minutos para el cazón en adobo, enharinados.",
+   "Para brasa, marina 30 minutos con aceite, limón y hierbas y asa 3-4 minutos por lado en rodaja de 2 cm."
+  ],
+  "ratios": [
+   {
+    "use": "Remojo",
+    "ratio": "20 g de sal por litro, 1-2 horas",
+    "note": "Con vinagre o leche."
+   },
+   {
+    "use": "Adobo",
+    "ratio": "1 parte de vinagre por 2 de agua, 12 horas",
+    "note": "Con pimentón, ajo y orégano."
+   }
+  ],
+  "variants": [
+   {
+    "id": "adobo",
+    "name": "Adobo",
+    "note": "Marinada clásica para este pescado."
+   },
+   {
+    "id": "pez-espada-y-emperador",
+    "name": "Pez espada y emperador",
+    "note": "Pescados de carne firme parecidos."
+   }
+  ],
+  "keys": [
+   "El amoniaco es la señal de que está pasado: descarta.",
+   "Remojo largo para quitar sangre y urea.",
+   "Adobo y fritura son su mejor lugar.",
+   "Rodaja gruesa y brasa fuerte, sin pasarse.",
+   "Confirma especie y origen por sostenibilidad y avisa del mercurio a embarazadas y niños."
+  ],
+  "errors": [
+   {
+    "p": "Olor a amoniaco",
+    "fix": "Pescado mal desangrado o viejo. Remoja; si persiste, descarta."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Cocción larga. En rodaja de 2 cm, 3-4 minutos por lado."
+   },
+   {
+    "p": "Usar especie protegida",
+    "fix": "Verifica con el proveedor el nombre científico y el origen."
+   }
+  ],
+  "history": "El cazón en adobo es un plato tradicional del sur de España con fuerte arraigo en zonas de costa. El consumo de tiburón menor es antiguo en la cocina marinera.",
+  "uses": [
+   "Cazón en adobo",
+   "Plancha",
+   "Brasa",
+   "Fritura en dados"
+  ],
+  "keep": "Fresco en frío 24-48 horas. En adobo, 2-3 días en frío.",
+  "pro": "Pide que lo desangren en origen. Prepara el adobo la víspera y fríe a pedido.",
+  "related": [
+   "adobo",
+   "pez-espada-y-emperador",
+   "fritura",
+   "fuego-y-brasa",
+   "marinada"
+  ]
+ },
+ {
+  "id": "fletan",
+  "name": "Fletán",
+  "name_en": "Halibut",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "fletán",
+   "halibut",
+   "fletán del Atlántico",
+   "fletán negro",
+   "greenland halibut",
+   "hipogloso"
+  ],
+  "summary": "Pescado plano grande del norte, de carne blanca y magra: se porciona en tronco, se cocina suave y se protege de secarse.",
+  "what": "El fletán es un pescado plano gigante de aguas frías del Atlántico norte, de carne blanca, firme y magra. Se vende en filetes gruesos o en rodajas con hueso. Existe el fletán del Atlántico y el fletán negro, más barato y más graso. Es un pescado que se seca con facilidad, así que se cocina con cuidado, con humedad o con grasa.",
+  "method": [
+   "Compra filetes de 2-3 cm de grosor. Si es pieza con piel, deja la piel para proteger durante la cocción.",
+   "Sala 10-15 minutos antes (8 g por kilo) y seca bien.",
+   "A la plancha o sartén, calor fuerte, 3-4 minutos por el lado de presentación y 1-2 por el otro; termina con mantequilla y reposa 2 minutos.",
+   "En horno a 160 °C, filete de 200 g, 10-12 minutos con un chorro de aceite o mantequilla.",
+   "A baja temperatura, en bolsa de vacío con aceite a 52-54 °C durante 20-25 minutos para filete de 2,5 cm; sirve enseguida o abate y refrigera a 0-2 °C, y no lo guardes en la bolsa más de 24 horas."
+  ],
+  "ratios": [
+   {
+    "use": "Plancha, filete de 2,5 cm",
+    "ratio": "4 minutos + 2 minutos + reposo",
+    "note": "Temperatura de corazón de 52-54 °C."
+   },
+   {
+    "use": "Horno suave de filete de 200 g",
+    "ratio": "160 °C, 10-12 minutos",
+    "note": "Con grasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "lenguado-y-pescados-planos",
+    "name": "Lenguado y pescados planos",
+    "note": "Otros planos de textura distinta."
+   },
+   {
+    "id": "gallo-y-rodaballo",
+    "name": "Gallo y rodaballo",
+    "note": "Planos de gama alta."
+   },
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "Técnica que lo protege."
+   }
+  ],
+  "keys": [
+   "Magro y firme: se seca si se pasa.",
+   "Piel con la cocción protege.",
+   "Reposo breve tras fuego fuerte.",
+   "Salsas de mantequilla o cítricos combinan bien.",
+   "Mejor corazón a 52-54 °C."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca",
+    "fix": "Cocción larga o fuego flojo. Marca fuerte y termina con reposo."
+   },
+   {
+    "p": "Filete que se rompe",
+    "fix": "Poca grasa o manipulación. Gira una sola vez con espátula ancha."
+   },
+   {
+    "p": "Insípido",
+    "fix": "Falta sazón y acidez. Sala antes y termina con limón y mantequilla."
+   }
+  ],
+  "history": "Es un pescado de aguas frías del Atlántico norte apreciado en las cocinas de esa zona. Su gran tamaño lo hace más habitual en rodajas o filetes que entero.",
+  "uses": [
+   "Plancha con mantequilla",
+   "Horno suave",
+   "Baja temperatura",
+   "Salsas de vino y cítricos"
+  ],
+  "keep": "Fresco en frío 24-48 horas. Congelado, 3-4 meses.",
+  "pro": "Porciona en cortes iguales y rotula. Cocina por tandas y mantén caliente 2 minutos como máximo.",
+  "related": [
+   "lenguado-y-pescados-planos",
+   "gallo-y-rodaballo",
+   "baja-temperatura",
+   "plancha-y-sarten",
+   "punto-del-pescado"
+  ]
+ },
+ {
+  "id": "pez-sable",
+  "name": "Pez sable",
+  "name_en": "Scabbardfish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "pez sable",
+   "sable negro",
+   "espada negra",
+   "pez espada negro",
+   "scabbardfish",
+   "peixe-espada preto",
+   "lepidopus"
+  ],
+  "summary": "Pescado alargado de aguas profundas, de carne tierna y poca espina: filetes a la plancha, escabeche o fritura en trozos.",
+  "what": "El pez sable es un pescado largo y plateado, estrecho, de aguas profundas. Hay dos más habituales: el pez sable plateado, de piel clara, y el sable negro (o espada negra), de piel oscura y carne más grasa y delicada. Ambos tienen carne tierna que se desmigaja, con pocas espinas. Aprecio muy local según la zona; compra siempre la pieza con la piel brillante. El sable negro, como otros peces de aguas profundas, puede llevar bastante mercurio: no abuses de él en carta fija.",
+  "method": [
+   "Corta en rodajas de 3 cm con hueso o saca filetes largos con la piel.",
+   "Para plancha, sala 10 minutos, seca y marca en sartén fuerte 2-3 minutos por lado; la piel tiende a rizarse, así que presiona con una espátula.",
+   "Para escabeche, fríe o asa los trozos y cubre con escabeche caliente; 24 horas de reposo.",
+   "Para fritura, pasa por harina fina y fríe a 180 °C 2-3 minutos.",
+   "Para horno, rodajas sobre verdura a 180 °C, 10-12 minutos."
+  ],
+  "ratios": [
+   {
+    "use": "Plancha de filete de 2 cm",
+    "ratio": "2-3 minutos por lado",
+    "note": "Presionar la piel."
+   },
+   {
+    "use": "Escabeche",
+    "ratio": "1 parte de vinagre por 2 de aceite",
+    "note": "24-48 horas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pez-espada-y-emperador",
+    "name": "Pez espada y emperador",
+    "note": "Otro pez alargado, más firme y de carne distinta."
+   },
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Cocción y conservación recomendada."
+   }
+  ],
+  "keys": [
+   "Textura tierna que se desmigaja: poca manipulación.",
+   "Presiona la piel al marcar para que no se enrolle.",
+   "Cocciones cortas.",
+   "Mejor con acidez y hierbas.",
+   "Distingue sable plateado y sable negro al comprar."
+  ],
+  "errors": [
+   {
+    "p": "Piel enrollada",
+    "fix": "Presiona con espátula o haz pequeños cortes en la piel."
+   },
+   {
+    "p": "Carne deshecha",
+    "fix": "Se pasó de cocción. Controla 2-3 minutos por lado."
+   },
+   {
+    "p": "Confusión con pez espada",
+    "fix": "No es lo mismo; confirma especie con el proveedor."
+   }
+  ],
+  "history": "Es una captura de aguas profundas, muy tradicional en zonas atlánticas del sur de la península y de islas atlánticas, y de uso más local en el Mediterráneo.",
+  "uses": [
+   "Plancha",
+   "Escabeche",
+   "Fritura",
+   "Horno con verduras"
+  ],
+  "keep": "Fresco en frío, 24-48 horas. Escabechado, 5-7 días.",
+  "pro": "Es buen pescado de menú del día si lo trabajas en rodajas. No conviene en servicio de pase largo porque pierde jugo.",
+  "related": [
+   "pez-espada-y-emperador",
+   "escabeche",
+   "plancha-y-sarten",
+   "fritura",
+   "pescado-entero"
+  ]
+ },
+ {
+  "id": "abadejo-y-carbonero",
+  "name": "Abadejo y carbonero",
+  "name_en": "Pollack and saithe",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "abadejo",
+   "carbonero",
+   "bacalao negro",
+   "pollack",
+   "saithe",
+   "coalfish"
+  ],
+  "summary": "Pescados blancos del norte emparentados con el bacalao: carne algo más oscura y seca que la merluza, útiles en guiso, horno y salazón.",
+  "what": "El abadejo y el carbonero son gádidos del Atlántico norte, de la familia del bacalao. El carbonero tiene la piel oscura y la carne gris-rosada, más fuerte; el abadejo es más claro y de carne blanca. Son más magros y menos finos que la merluza o el bacalao, pero muy aprovechables en guisos, horno, croquetas y salazón. Ojo con el nombre, que cambia por zona: «abadejo» se usa a veces para el bacalao fresco.",
+  "method": [
+   "Confirma la especie con el proveedor, ya que «abadejo» varía de nombre por zona.",
+   "Para horno, filete de 180 g con aceite, ajo y limón a 180 °C, 10-12 minutos.",
+   "Para guiso, corta en tacos de 4 cm y añade a un sofrito con patata durante los últimos 8-10 minutos.",
+   "Para salazón, cubre con sal gorda 24 horas por cada 2 cm de grosor y desala antes de usar.",
+   "Para croquetas o buñuelos, cuece, desmenuza y mezcla con bechamel."
+  ],
+  "ratios": [
+   {
+    "use": "Horno de filete de 180 g",
+    "ratio": "180 °C, 10-12 minutos",
+    "note": "Con aceite y ácido."
+   },
+   {
+    "use": "Salazón",
+    "ratio": "sal gorda en capa gruesa, 24 horas por 2 cm",
+    "note": "Desalar 24 horas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "merluza-y-pescadilla",
+    "name": "Merluza y pescadilla",
+    "note": "Pescado blanco de textura más fina."
+   },
+   {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "note": "El pariente de referencia."
+   },
+   {
+    "id": "desalado-y-remojo",
+    "name": "Desalado y remojo",
+    "note": "Técnica para la versión en salazón."
+   }
+  ],
+  "keys": [
+   "Más seco y menos fino que la merluza: busca salsa y grasa.",
+   "Carbonero más oscuro: va mejor en guisos y tapado.",
+   "Salazón y desalado funcionan muy bien.",
+   "Confirma el nombre local.",
+   "Salsa de tomate o pil-pil lo mejoran."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca",
+    "fix": "Cocción larga. Protege con salsa, grasa o papillote."
+   },
+   {
+    "p": "Color grisáceo poco apetecible",
+    "fix": "Es propio del carbonero. Tapa con salsa o úsalo en guiso."
+   },
+   {
+    "p": "Confundir con bacalao",
+    "fix": "Pide siempre la especie en factura."
+   }
+  ],
+  "history": "Son pescados del Atlántico norte, de consumo diario y muy extendidos en conservas, salazones y congelados. A menudo sustituyen al bacalao en platos económicos.",
+  "uses": [
+   "Guisos",
+   "Horno",
+   "Croquetas",
+   "Salazón",
+   "Pescado con salsa"
+  ],
+  "keep": "Fresco 24-48 horas. Salado, semanas en frío. Congelado, 3-4 meses.",
+  "pro": "Buen pescado económico para menú. Prepara salsa de base y aprovecha la carne en croquetas y buñuelos.",
+  "related": [
+   "bacalao",
+   "merluza-y-pescadilla",
+   "desalado-y-remojo",
+   "papillote-y-vapor",
+   "pil-pil"
+  ]
+ },
+ {
+  "id": "lucio",
+  "name": "Lucio",
+  "name_en": "Pike",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "lucio",
+   "pike",
+   "northern pike",
+   "luccio",
+   "brochet"
+  ],
+  "summary": "Pescado de río depredador, de carne magra y muchas espinas en Y: se filetea con cuidado y se trabaja en quenelles, farsa o guiso.",
+  "what": "El lucio es un depredador de río de carne blanca, magra y firme, con espinas en forma de Y que cuestan de quitar. En cocina clásica se aprovecha para quenelles y farsas, porque su carne liga muy bien. Como cualquier pescado de río, conviene limpiarlo bien del sabor a fango. Es una pieza de lujo local en algunas zonas y casi desconocida en otras.",
+  "method": [
+   "Eviscera y escama. Filetea y retira piel.",
+   "Retira las espinas en Y con pinzas o corta en V a lo largo de la línea de espinas.",
+   "Para quenelles, pica la carne fría, tritura con sal, añade clara de huevo, nata fría y pimienta blanca, y forma a cuchara; escalfa en caldo a 85 °C unos 8-10 minutos.",
+   "Para filete, sala, seca y cocina a la plancha o al horno a 180 °C, 8-10 minutos con grasa.",
+   "Para guiso, corta en tacos y cuece en caldo con vino y verduras 12-15 minutos."
+  ],
+  "ratios": [
+   {
+    "use": "Farsa de quenelle",
+    "ratio": "500 g de carne, 1 clara, 300 ml de nata fría, 8 g de sal",
+    "note": "Todo a 4 °C."
+   },
+   {
+    "use": "Escalfado de quenelle",
+    "ratio": "85 °C, 8-10 minutos",
+    "note": "Sin hervir."
+   }
+  ],
+  "variants": [
+   {
+    "id": "farsas-y-muselinas",
+    "name": "Farsas y muselinas",
+    "note": "Técnica de farsa de pescado."
+   },
+   {
+    "id": "trucha-y-pescados-de-rio",
+    "name": "Trucha y pescados de río",
+    "note": "Otros peces de agua dulce."
+   },
+   {
+    "id": "salsa-americana",
+    "name": "Salsa americana",
+    "note": "Salsa habitual para quenelles."
+   }
+  ],
+  "keys": [
+   "Carne magra y firme, con espinas en Y: limpia con calma.",
+   "Para quenelles, todo muy frío.",
+   "Escalfa a 85 °C, no a hervor.",
+   "Remoja si hay sabor a fango.",
+   "Combina con salsas cremosas o de vino. Cocínalo siempre hecho: el pescado de agua dulce crudo o poco hecho puede llevar parásitos."
+  ],
+  "errors": [
+   {
+    "p": "Quenelle gomosa",
+    "fix": "Demasiada clara o batido en exceso. Ajusta clara y bate lo justo."
+   },
+   {
+    "p": "Quenelle que se deshace",
+    "fix": "Falta ligazón o agua demasiado caliente. Mantén 85 °C."
+   },
+   {
+    "p": "Espinas en boca",
+    "fix": "Retira con pinzas siguiendo la línea o tritura en farsa."
+   }
+  ],
+  "history": "El lucio es un pez de río de gran tradición en las cocinas del centro y norte de Europa, donde se usa en quenelles y rellenos. En España es poco común en carta.",
+  "uses": [
+   "Quenelles",
+   "Farsas",
+   "Guisos de pescado de río",
+   "Pescado al horno"
+  ],
+  "keep": "Fresco en frío, 24 horas. Farsa cruda, 24 horas.",
+  "pro": "Trabájalo por encargo con proveedor de confianza. La farsa se hace en el momento y se escalfa antes del pase.",
+  "related": [
+   "farsas-y-muselinas",
+   "trucha-y-pescados-de-rio",
+   "salsa-americana",
+   "fileteado-de-pescado",
+   "coagulacion-de-proteinas"
+  ]
+ },
+ {
+  "id": "gallineta-nordica",
+  "name": "Gallineta nórdica",
+  "name_en": "Golden redfish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "gallineta",
+   "gallineta nórdica",
+   "gallineta del norte",
+   "redfish",
+   "ocean perch",
+   "sebastes"
+  ],
+  "summary": "Pescado rojo de aguas frías con carne blanca y firme: filetes a la plancha, horno, sopa y caldo; no es el cap roig mediterráneo.",
+  "what": "La gallineta nórdica es un pescado rojo de aguas frías del Atlántico norte, de piel anaranjada y carne blanca, firme y de sabor suave. Se vende en filetes o entera, a menudo congelada. No debe confundirse con el cap roig o rascacio del Mediterráneo, que es otro pez con otro uso. Es un buen pescado de menú, con textura que aguanta bien plancha y horno.",
+  "method": [
+   "Compra filete con piel o pieza entera. Revisa las espinas pequeñas y retíralas con pinzas.",
+   "Para plancha, sala, seca y marca por la piel 3-4 minutos a fuego fuerte; da la vuelta 1-2 minutos.",
+   "Para horno, filetes sobre cama de verduras a 180 °C, 10-12 minutos.",
+   "Para caldo, cabeza y espinas en agua fría con sofrito, 30 minutos suaves, y cuela.",
+   "Para sopa, desmenuza la carne en el caldo con fideos o arroz."
+  ],
+  "ratios": [
+   {
+    "use": "Plancha de filete de 180 g",
+    "ratio": "3-4 minutos por la piel + 1-2 minutos",
+    "note": "Reposo de 1 minuto."
+   },
+   {
+    "use": "Horno de filete",
+    "ratio": "180 °C, 10-12 minutos",
+    "note": "Con cama de verdura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-de-roca",
+    "name": "Pescado de roca",
+    "note": "El pariente mediterráneo, de sabor más intenso."
+   },
+   {
+    "id": "raor-y-pescados-de-la-isla",
+    "name": "Raor y pescados de la isla",
+    "note": "Otros pescados de la zona."
+   },
+   {
+    "id": "caldo-de-roca",
+    "name": "Caldo de roca",
+    "note": "Base de sopa."
+   }
+  ],
+  "keys": [
+   "No es el cap roig ni el rascacio mediterráneo.",
+   "Piel crujiente por plancha o horno.",
+   "Carne firme que aguanta cocciones medias.",
+   "Retira espinas pequeñas.",
+   "Mejor con salsa ligera y cítricos."
+  ],
+  "errors": [
+   {
+    "p": "Confusión con pescado de roca mediterráneo",
+    "fix": "Verifica la especie; no sirve para sustituir cap roig en un arroz."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Se pasó. 10-12 minutos a 180 °C y reposo."
+   },
+   {
+    "p": "Piel blanda",
+    "fix": "Seca y marca en sartén caliente."
+   }
+  ],
+  "history": "Es una captura tradicional de aguas frías del Atlántico norte y se ha consolidado como pescado congelado de gran difusión por su regularidad y precio.",
+  "uses": [
+   "Plancha",
+   "Horno",
+   "Sopa y caldo",
+   "Plato de menú"
+  ],
+  "keep": "Fresca 24-48 horas; congelada 4-6 meses a -18 °C.",
+  "pro": "Pescado regular y calibrado: cómodo para menú del día. Descongela en cámara la víspera.",
+  "related": [
+   "pescado-de-roca",
+   "raor-y-pescados-de-la-isla",
+   "caldo-de-roca",
+   "plancha-y-sarten",
+   "pescado-congelado-a-bordo"
+  ]
  }
 ]

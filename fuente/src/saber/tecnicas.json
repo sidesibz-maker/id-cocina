@@ -30664,5 +30664,1966 @@
    "patata-y-boniato",
    "coles-y-brasicas"
   ]
+ },
+ {
+  "id": "encender-y-gobernar-la-brasa",
+  "name": "Encender y gobernar la brasa",
+  "name_en": "Lighting and managing the embers",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "encender la brasa",
+   "encendido del carbon",
+   "encender el josper",
+   "reponer brasa",
+   "control del fuego",
+   "fire management"
+  ],
+  "summary": "Cómo encender el carbón o la leña, saber cuándo está lista, reponerla durante el servicio y subir o bajar el calor sin apagar nada.",
+  "what": "Gobernar la brasa es decidir con antelación cuánto calor vas a necesitar y tener ya preparado el siguiente relevo. La brasa no se enciende cuando llega el pedido: se enciende para que, a la hora del servicio, haya ceniza blanca, calor estable y carbón de reserva. Sobre lo básico de zonas y rescoldo, mira [[fuego-y-brasa]]; aquí va el ritmo del encendido, la reposición y el ajuste del calor.",
+  "method": [
+   "Prepara el hogar limpio: ceniza fría fuera y entrada de aire libre.",
+   "Monta el carbón en montón, con el encendedor natural (viruta o pastilla de cera vegetal) en el centro. Sin líquidos inflamables: dejan olor.",
+   "Enciende con tapa abierta. En 30 a 45 minutos el carbón estará cubierto de ceniza blanquecina y sin llama.",
+   "Extiende la brasa según las zonas del servicio (mira [[zonas-de-calor-en-la-parrilla]]).",
+   "Enciende aparte, en un cubo metálico, un segundo foco: será tu reposición.",
+   "Repón poco y a menudo, con carbón ya encendido, nunca crudo.",
+   "Sube el calor con aire y acercando la brasa; bájalo cerrando aire o alejando la parrilla.",
+   "Al acabar, cierra aire y retira la ceniza solo cuando esté fría."
+  ],
+  "ratios": [
+   {
+    "use": "Carbón vegetal en hogar abierto",
+    "ratio": "30-45 min hasta ceniza blanca",
+    "note": "Sin llama visible y calor radiante estable."
+   },
+   {
+    "use": "Leña dura (encina, olivo)",
+    "ratio": "60-90 min hasta brasa formada",
+    "note": "Se trabaja con la brasa que cae, no con la llama."
+   },
+   {
+    "use": "Reposición en servicio",
+    "ratio": "Un puñado cada 20-30 min",
+    "note": "Siempre ya encendido."
+   },
+   {
+    "use": "Prueba de calor con la mano",
+    "ratio": "2 s fuerte, 4-5 s medio, 7-8 s suave",
+    "note": "A unos 10 cm de la parrilla."
+   }
+  ],
+  "variants": [
+   {
+    "id": "carbon-y-lenas-para-cocinar",
+    "name": "Carbón y leñas",
+    "note": "Qué quemar y cuánto dura cada combustible."
+   },
+   {
+    "id": "zonas-de-calor-en-la-parrilla",
+    "name": "Zonas de calor",
+    "note": "Cómo repartir la brasa una vez encendida."
+   },
+   {
+    "id": "horno-de-lena",
+    "name": "Horno de leña",
+    "note": "Misma lógica de encendido con mucha más masa térmica."
+   }
+  ],
+  "keys": [
+   "Sin llama visible y con ceniza clara es cuando se empieza a cocinar; antes, el humo ensucia el producto.",
+   "La reposición va siempre encendida y aparte: así el calor no cae a mitad de servicio.",
+   "Mucha ceniza acumulada ahoga la brasa; vacía el fondo antes de encender.",
+   "Se regula con aire y con la altura de la brasa, no con agua.",
+   "Anota cuánto tardó en estar lista: la humedad cambia el tiempo."
+  ],
+  "errors": [
+   {
+    "p": "Humo blanco y sabor a producto de encendido",
+    "fix": "Se cocinó con la brasa aún sin formar o con encendedor líquido. Espera a la ceniza y usa solo encendedores naturales."
+   },
+   {
+    "p": "El calor cae a mitad de servicio",
+    "fix": "No hubo reposición. Prepara el segundo foco con 30 minutos de margen y repón antes de que baje."
+   },
+   {
+    "p": "Brasa pareja pero débil",
+    "fix": "Falta aire o sobra ceniza. Limpia el fondo y abre la entrada de aire."
+   },
+   {
+    "p": "Llamaradas al echar carbón nuevo",
+    "fix": "Estaba crudo. Reponer solo con carbón ya encendido y cubierto de ceniza."
+   }
+  ],
+  "history": "Mantener el fuego es una de las tareas más antiguas de la cocina. Cambian los hornos cerrados, pero el criterio de esperar a la brasa sigue igual.",
+  "uses": [
+   "Preparar el servicio de brasa",
+   "Asados largos",
+   "Marcas fuertes",
+   "Rescoldo para verduras"
+  ],
+  "keep": "El carbón se guarda seco y cerrado, lejos de la humedad: carbón húmedo cuesta más de encender y echa más humo. La ceniza fría se retira a diario.",
+  "pro": "Fija hora de encendido por turno y un responsable de la reposición. Entre turnos, reenciende en vez de arrastrar brasa cansada.",
+  "related": [
+   "fuego-y-brasa",
+   "carbon-y-lenas-para-cocinar",
+   "zonas-de-calor-en-la-parrilla",
+   "horno-de-lena",
+   "limpiar-y-mantener-la-parrilla"
+  ]
+ },
+ {
+  "id": "carbon-y-lenas-para-cocinar",
+  "name": "Carbón y leñas para cocinar",
+  "name_en": "Charcoal and woods for cooking",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "encina",
+   "olivo",
+   "sarmiento",
+   "carbon vegetal",
+   "lena para brasa",
+   "briquetas",
+   "charcoal",
+   "firewood"
+  ],
+  "summary": "Qué aporta cada combustible a la brasa (encina, olivo, sarmiento, carbón) en calor, humo y duración, y cómo elegir según el producto.",
+  "what": "El combustible decide el calor, la duración y el sabor de fondo. El carbón vegetal da brasa estable y poco humo; la leña dura, bien seca, da más aroma y más trabajo; el sarmiento da llama rápida y brasa corta. Siempre madera sin tratar, sin resinas y con meses de secado. Para el encendido y el control, mira [[encender-y-gobernar-la-brasa]].",
+  "method": [
+   "Elige el combustible según el producto: carbón para piezas largas o servicio continuo, leña dura para aroma y rescoldo, sarmiento para piezas finas y rápidas.",
+   "Comprueba que esté seco: la leña con humedad alta silba, echa vapor y humo blanco; la buena suena hueca al golpearla.",
+   "Para carbón, descarta el que tenga polvo excesivo, trozos muy pequeños o olor químico. Prefiere pieza grande y densa, que dura más.",
+   "Mezcla si hace falta: una base de carbón y unos troncos de encina o olivo encima para dar aroma sin depender del humo.",
+   "Quema la leña hasta brasa antes de cocinar; solo la brasa va bajo el producto. Las llamas se quedan fuera de la parrilla.",
+   "Almacena todo cubierto, ventilado y a más de 30 cm del suelo."
+  ],
+  "ratios": [
+   {
+    "use": "Encina o carbón de encina",
+    "ratio": "Brasa fuerte y duradera, aroma suave",
+    "note": "Base para carnes y piezas gruesas."
+   },
+   {
+    "use": "Olivo",
+    "ratio": "Brasa densa y muy caliente",
+    "note": "Aroma limpio; bueno para pescado y cordero."
+   },
+   {
+    "use": "Sarmiento",
+    "ratio": "Llama viva, brasa de 15-20 min",
+    "note": "Chuletillas, pescado fino, piezas rápidas."
+   },
+   {
+    "use": "Frutales (almendro, manzano)",
+    "ratio": "Brasa media, aroma dulce",
+    "note": "Aves, verduras y queso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chuletillas-al-sarmiento",
+    "name": "Chuletillas al sarmiento",
+    "note": "El uso más típico de sarmiento."
+   },
+   {
+    "id": "maderas-y-serrines-para-ahumar",
+    "name": "Maderas para ahumar",
+    "note": "Cuando el humo es el objetivo, no el calor."
+   },
+   {
+    "id": "horno-de-lena",
+    "name": "Horno de leña",
+    "note": "Leña seca dura en hornos con mucha masa."
+   }
+  ],
+  "keys": [
+   "Madera dura y seca (encina, olivo, almendro, frutales); nunca resinosa, pintada ni tratada.",
+   "El carbón de calidad no echa chispas ni huele a producto químico.",
+   "Sarmiento se repone constantemente: no esperes brasa de larga duración.",
+   "Una base de carbón pone la temperatura; unas ramas de leña ponen el aroma.",
+   "Prueba cada partida de leña antes del servicio: cambia la humedad y cambia el sabor."
+  ],
+  "errors": [
+   {
+    "p": "Sabor amargo o a quemado",
+    "fix": "Leña húmeda, resinosa o llama directa sobre el producto. Seca la madera y cocina sobre brasa sin llama."
+   },
+   {
+    "p": "La brasa dura poco",
+    "fix": "Carbón menudo o sarmiento usado como base. Pon carbón denso y deja el sarmiento para piezas rápidas."
+   },
+   {
+    "p": "Humo espeso y blanco",
+    "fix": "Combustible con humedad. Sustitúyelo y no lo apures: el humo húmedo se pega al producto."
+   }
+  ],
+  "history": "En el Mediterráneo se ha cocinado siempre con la madera que había cerca: encina, olivo, sarmiento de las podas. El carbón vegetal se impuso por su regularidad, y hoy conviven en la misma cocina.",
+  "uses": [
+   "Carnes y pescados a la parrilla",
+   "Rescoldo",
+   "Aves",
+   "Verduras"
+  ],
+  "keep": "Seco, tapado y ventilado. La leña se apila al menos unos meses antes de usarla; el carbón, en sacos cerrados lejos de la humedad.",
+  "pro": "Define combustible por partida y producto, y apúntalo. Pide leña con margen de secado, no la compres para la semana siguiente. El sarmiento y la leña fina se consumen rápido, cuenta con ello en la reposición.",
+  "related": [
+   "fuego-y-brasa",
+   "encender-y-gobernar-la-brasa",
+   "maderas-y-serrines-para-ahumar",
+   "chuletillas-al-sarmiento",
+   "horno-de-lena"
+  ]
+ },
+ {
+  "id": "zonas-de-calor-en-la-parrilla",
+  "name": "Zonas de calor en la parrilla",
+  "name_en": "Heat zones on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "zonas de fuego",
+   "zona fuerte media y suave",
+   "parrilla de dos zonas",
+   "direct and indirect heat",
+   "zonas de reposo"
+  ],
+  "summary": "Dividir la parrilla en zona fuerte, media y de reposo y mover cada pieza entre ellas según su grosor y su punto.",
+  "what": "Una parrilla bien llevada no tiene una sola temperatura. Se reparte la brasa para tener sitio donde marcar fuerte, donde cocinar con calma y donde descansar o mantener. Con eso el cocinero decide el punto moviendo el producto, no apagando o avivando el fuego. Es la base práctica de [[fuego-y-brasa]].",
+  "method": [
+   "Reparte la brasa antes del servicio: montón alto a un lado, capa fina en el centro y un tercio de parrilla casi sin brasa.",
+   "Calibra con la mano a 10 cm: 2 segundos, fuerte; 4-5, media; 7-8, suave. Repite la prueba cada servicio.",
+   "Piezas finas (menos de 2 cm): marca en la zona fuerte 1-2 minutos por lado y sirve.",
+   "Piezas de 3-5 cm: sella en la fuerte 1-2 minutos por lado y pásalas a la media hasta casi el punto.",
+   "Piezas grandes o con hueso: sella y termina en la zona sin brasa con tapa o cúpula, a calor indirecto.",
+   "Lleva a la zona de reposo lo que ya esté a punto y espera antes de servir. Mira [[sellado-y-reposo]].",
+   "Rehaz el reparto cada hora: la brasa se consume desigual y la fuerte se cansa antes."
+  ],
+  "ratios": [
+   {
+    "use": "Marcado (zona fuerte)",
+    "ratio": "1-2 min por lado",
+    "note": "Costra y marcas; cuidado con grasa que gotea."
+   },
+   {
+    "use": "Cocción (zona media)",
+    "ratio": "3-8 min por lado según grosor",
+    "note": "Calor suficiente para entrar sin quemar."
+   },
+   {
+    "use": "Reposo o mantenimiento (zona suave)",
+    "ratio": "5-10 min",
+    "note": "Sin brasa debajo; el calor residual mantiene."
+   },
+   {
+    "use": "Piezas con hueso",
+    "ratio": "Marcar y pasar a indirecto",
+    "note": "Mira [[cocina-indirecta-y-tapa-cerrada]]."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocina-indirecta-y-tapa-cerrada",
+    "name": "Cocina indirecta",
+    "note": "Cuando la zona suave se cierra con tapa."
+   },
+   {
+    "id": "grasa-y-llamaradas",
+    "name": "Grasa y llamaradas",
+    "note": "Dónde se encienden las zonas fuertes."
+   }
+  ],
+  "keys": [
+   "Siempre hay un sitio sin brasa para apartar lo que se quema.",
+   "El grosor manda: a más grosor, más tiempo en media y menos en fuerte.",
+   "Se mueve la pieza, no la brasa; si hay que mover brasa, que sea entre servicios.",
+   "Una sola parrilla para todo no vale: separa productos que sueltan mucha grasa.",
+   "Prueba la zona con un trozo de cebolla o un pimiento antes de poner lo caro."
+  ],
+  "errors": [
+   {
+    "p": "Exterior negro e interior crudo",
+    "fix": "Se cocinó todo en zona fuerte. Marca y pasa a media o indirecta."
+   },
+   {
+    "p": "Sin costra",
+    "fix": "La zona fuerte no lo es, o el producto está húmedo. Reaviva la brasa y seca bien."
+   },
+   {
+    "p": "Todo se enfría al sacar piezas",
+    "fix": "No hay zona de reposo. Reserva un hueco sin brasa para mantener."
+   }
+  ],
+  "history": "Dividir la parrilla en zonas es una práctica general de todo asador; los hornos de brasa cerrados la han refinado al poder regular aire y altura.",
+  "uses": [
+   "Carnes",
+   "Pescados",
+   "Verduras",
+   "Mantenimiento de piezas"
+  ],
+  "keep": "No aplica; sí conviene anotar el reparto de zonas por producto en la ficha del pase.",
+  "pro": "Dibuja la parrilla en el pase con la zona de cada producto y rota el equipo por tandas. Con mucha demanda, ten un segundo hogar con brasa fuerte reservada aparte.",
+  "related": [
+   "fuego-y-brasa",
+   "sellado-y-reposo",
+   "punto-de-la-carne",
+   "encender-y-gobernar-la-brasa",
+   "cocina-indirecta-y-tapa-cerrada"
+  ]
+ },
+ {
+  "id": "cocina-indirecta-y-tapa-cerrada",
+  "name": "Cocina indirecta y tapa cerrada",
+  "name_en": "Indirect cooking and closed lid",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "calor indirecto",
+   "asar con tapa",
+   "josper cerrado",
+   "cocina con cupula",
+   "horno de brasa cerrado",
+   "indirect heat"
+  ],
+  "summary": "Cocinar piezas grandes con la brasa a un lado y la tapa cerrada, para asar por convección sin quemar el exterior.",
+  "what": "En indirecto la brasa no está bajo la pieza, sino a un lado o al fondo; con la tapa o puerta cerrada, el aire caliente rodea el producto y lo cocina de forma pareja, como un horno que huele a brasa. Sirve para piezas gruesas, con hueso o con mucha grasa, que en directo se quemarían antes de llegar al centro. En un josper la tapa cerrada también sube la temperatura de golpe.",
+  "method": [
+   "Coloca la brasa en un lado o en dos laterales; deja el centro libre. En horno cerrado, usa la zona más alejada del fuego.",
+   "Cierra y deja que la temperatura se estabilice 10 minutos. Busca 150-200 °C de ambiente para asados largos, 250 °C o más para piezas finas.",
+   "Seca bien la pieza, sala con antelación y, si procede, sella antes un minuto por cada cara en directo.",
+   "Coloca la pieza sobre el hueco libre, nunca sobre la brasa. Pincha con sonda en el centro.",
+   "Gira la pieza a mitad de tiempo para igualar y, si hay lado muy expuesto, protégelo con papel.",
+   "Retira unos 4-6 °C antes del punto final y reposa en rejilla (en carnes rojas; el ave y el cerdo se sacan ya en su temperatura segura). Termina con marca a fuego fuerte si hace falta."
+  ],
+  "ratios": [
+   {
+    "use": "Pieza grande o con hueso",
+    "ratio": "150-180 °C ambiente, 1-3 h",
+    "note": "Pierna, paletilla, costillar."
+   },
+   {
+    "use": "Ave entera",
+    "ratio": "180-220 °C, 60-80 min",
+    "note": "Sonda en muslo a 74-76 °C."
+   },
+   {
+    "use": "Piezas finas en josper cerrado",
+    "ratio": "250-300 °C, 3-10 min",
+    "note": "Marca y cuece en pocos minutos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "zonas-de-calor-en-la-parrilla",
+    "name": "Zonas de calor",
+    "note": "El reparto previo que permite el indirecto."
+   },
+   {
+    "id": "barbacoa-lenta",
+    "name": "Barbacoa lenta",
+    "note": "Indirecto a baja temperatura y largas horas."
+   },
+   {
+    "id": "horno-de-lena",
+    "name": "Horno de leña",
+    "note": "Calor envolvente en estructura cerrada."
+   }
+  ],
+  "keys": [
+   "La temperatura de ambiente sube y baja con cada vez que abres la tapa: ábrela lo mínimo.",
+   "Una sonda con alarma te ahorra abrir y ver.",
+   "La grasa que cae sobre la brasa genera humo sucio: coloca una bandeja bajo la pieza.",
+   "Más calor no es mejor: piezas grandes piden calor suave y tiempo.",
+   "Reposa siempre; el centro sigue subiendo unos grados."
+  ],
+  "errors": [
+   {
+    "p": "Exterior seco, interior sin hacer",
+    "fix": "Ambiente demasiado fuerte. Baja a 150-180 °C o aleja la pieza de la brasa."
+   },
+   {
+    "p": "Sabor a humo sucio",
+    "fix": "Grasa goteando sobre la brasa. Pon bandeja y desengrasa antes."
+   },
+   {
+    "p": "Tiempo distinto cada día",
+    "fix": "No se midió temperatura. Cocina por sonda, no por reloj."
+   }
+  ],
+  "history": "El asado con tapa y calor lateral existe en muchas tradiciones; la cocina profesional lo ha incorporado con hornos de brasa cerrados que controlan aire y temperatura.",
+  "uses": [
+   "Asados grandes",
+   "Costillar",
+   "Aves enteras",
+   "Pescados enteros gruesos"
+  ],
+  "keep": "Lo asado se abate de 65 a menos de 10 °C en menos de 2 horas y se guarda en frío; se regenera en horno suave hasta que el centro pase de 74 °C y se termina a fuego fuerte.",
+  "pro": "Planifica los asados largos fuera del pico: salen antes, reposan y se terminan a la brasa al pedido. Un horno cerrado permite tener 2-3 piezas a la vez, pero cada una necesita su sonda.",
+  "related": [
+   "fuego-y-brasa",
+   "barbacoa-lenta",
+   "horno-de-lena",
+   "punto-de-la-carne",
+   "asado-al-horno"
+  ]
+ },
+ {
+  "id": "marisco-a-la-brasa",
+  "name": "Marisco a la brasa",
+  "name_en": "Shellfish on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "gambas a la brasa",
+   "bogavante a la brasa",
+   "cigalas a la plancha y brasa",
+   "langosta a la parrilla",
+   "crustaceos a la brasa"
+  ],
+  "summary": "Cómo llevar gambas, bogavante y cigalas a la brasa: puntos de cocción, cuándo salar, cuánto fuego y cómo servirlos jugosos.",
+  "what": "El crustáceo a la brasa necesita fuego vivo y poco tiempo. La carne coagula rápido y se vuelve gomosa si te pasas; la cáscara protege y da sabor, y el coral y las grasas de la cabeza son parte del plato. El marisco ya trae la sal del mar, así que se sazona con cuidado. Para limpiar y abrir, mira [[limpiar-y-abrir-marisco]] y [[coccion-de-marisco]].",
+  "method": [
+   "Atempera el marisco 10 minutos fuera de frío y sécalo bien con papel; húmedo, hierve en vez de marcar.",
+   "Gambas y cigalas enteras: abre por la espalda con tijera hasta la cola, quita el hilo intestinal y deja la cáscara. Pincela con aceite.",
+   "Bogavante: compra vivo y sacrifícalo con corte rápido en la cabeza justo antes, o ya preparado. Divide por la mitad a lo largo, quita el estómago y el intestino, y marca primero por la carne, 2 minutos, luego dale la vuelta.",
+   "Brasa fuerte (2 segundos de mano). Gambas: 1,5-2 minutos por el lado de la carne y 30-60 segundos por la cáscara. Cigalas: 3-4 minutos en total.",
+   "Bogavante de 500-600 g: 6-8 minutos en total, empezando por la carne; si hace falta, pasa a zona suave y tapa 2-3 minutos.",
+   "Retira cuando la carne esté opaca y apenas firme, a unos 60 °C en el centro. Reposa 1 minuto.",
+   "Sazona con sal en escamas y unas gotas de limón o un aceite aromatizado al final."
+  ],
+  "ratios": [
+   {
+    "use": "Gamba o langostino mediano",
+    "ratio": "2-3 min en total",
+    "note": "Fuego fuerte; la cabeza se apoya al final para cocer el coral."
+   },
+   {
+    "use": "Cigala",
+    "ratio": "3-4 min en total",
+    "note": "Más delicada; no pasar."
+   },
+   {
+    "use": "Bogavante de 500 g",
+    "ratio": "6-8 min en total",
+    "note": "Primero carne, luego cáscara."
+   },
+   {
+    "use": "Aceite o mantequilla de acabado",
+    "ratio": "10-15 ml por pieza",
+    "note": "Pincelar fuera del fuego."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gamba-roja",
+    "name": "Gamba roja",
+    "note": "Pide aún menos tiempo y menos sal."
+   },
+   {
+    "id": "cigala-y-langosta",
+    "name": "Cigala y langosta",
+    "note": "Piezas más grandes y delicadas."
+   },
+   {
+    "id": "mantequillas-compuestas",
+    "name": "Mantequillas compuestas",
+    "note": "Acabado de ajo, perejil o corales."
+   }
+  ],
+  "keys": [
+   "Seco antes de marcar: sin agua en la superficie.",
+   "Cocina por la carne primero y termina por la cáscara; así no se encoge.",
+   "El tiempo se cuenta en segundos; el marisco sigue cociéndose al salir.",
+   "Sazona al final: el marisco ya aporta sal propia.",
+   "El coral y la cabeza se aprovechan: se chupan, se prensan o se hacen salsa."
+  ],
+  "errors": [
+   {
+    "p": "Carne gomosa o seca",
+    "fix": "Demasiado tiempo o brasa floja. Más fuego, menos tiempo."
+   },
+   {
+    "p": "Cáscara negra y carne cruda",
+    "fix": "Se marcó demasiado rato por la cáscara. Marca por la carne."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Se salpimentó antes o se salmueró. Sala solo al final con escamas."
+   }
+  ],
+  "history": "El marisco a la parrilla es tradicional en la cocina de costa del Mediterráneo y del Atlántico. Los hornos de brasa cerrados lo han llevado a muchas cocinas profesionales con un toque de humo ligero.",
+  "uses": [
+   "Gambas y cigalas de entrada",
+   "Bogavante como plato principal",
+   "Arroces con marisco",
+   "Mariscadas"
+  ],
+  "keep": "Se prepara en crudo y se marca al pedido. No se guarda cocinado: las cáscaras se tuestan y se aprovechan para [[fondo-de-marisco]].",
+  "pro": "Ten las piezas abiertas y pinceladas en bandeja, listas para el pase. Un solo cocinero por brasa de marisco y un cronómetro. Guarda las cáscaras tostadas para fondo.",
+  "related": [
+   "limpiar-y-abrir-marisco",
+   "coccion-de-marisco",
+   "gamba-roja",
+   "cigala-y-langosta",
+   "fondo-de-marisco",
+   "mantequillas-compuestas"
+  ]
+ },
+ {
+  "id": "cefalopodos-a-la-brasa",
+  "name": "Cefalópodos a la brasa",
+  "name_en": "Cephalopods on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "pulpo a la brasa",
+   "calamar a la brasa",
+   "sepia a la brasa",
+   "chipirones a la brasa",
+   "pulpo braseado"
+  ],
+  "summary": "Pulpo, calamar y sepia a la brasa: la pre-cocción del pulpo, las marcas rápidas del calamar y cómo acabar sin que queden gomosos.",
+  "what": "Los cefalópodos piden dos modos opuestos. El pulpo tiene colágeno duro y se ablanda con una cocción previa larga; la brasa solo da costra y aroma. El calamar y la sepia se cocinan en segundos a fuego fuerte, y pasarse unos segundos los endurece. Para el plato completo, mira [[pulpo-a-la-brasa]] y [[cefalopodos]].",
+  "method": [
+   "Pulpo: cuécelo antes en agua sin sal a 90-95 °C, de 45 a 75 minutos según tamaño, hasta que un cuchillo entre sin resistencia en la parte gruesa del tentáculo.",
+   "Enfría en su caldo unos 15 minutos y escurre. Corta los tentáculos en piezas de 80-120 g y sécalos.",
+   "Pincela con aceite y marca en brasa fuerte 2-3 minutos por lado, hasta tener bordes crujientes y las ventosas tostadas.",
+   "Calamar: limpia, abre y marca el interior con un corte cuadriculado. Seca. Brasa muy fuerte, 30-45 segundos por el lado marcado y 15-20 por el otro.",
+   "Sepia: tiras o piezas de 1-2 cm de grosor, 1-2 minutos por lado a fuego vivo. Si es grande, pásala antes por agua hirviendo 30 segundos.",
+   "Chipirones pequeños enteros: 1-2 minutos en total, con una gota de aceite.",
+   "Acaba con sal en escamas, limón y aceite o una picada; no los dejes esperando en bandeja cubierta."
+  ],
+  "ratios": [
+   {
+    "use": "Pulpo (cocción previa)",
+    "ratio": "45-75 min a 90-95 °C",
+    "note": "Según peso: un pulpo de 1,5 kg, unos 60 min."
+   },
+   {
+    "use": "Pulpo en brasa",
+    "ratio": "2-3 min por lado",
+    "note": "Para costra; ya está cocido."
+   },
+   {
+    "use": "Calamar y sepia",
+    "ratio": "30-120 segundos por lado",
+    "note": "Fuego fuerte, sin esperas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pulpo-a-la-brasa",
+    "name": "Pulpo a la brasa",
+    "note": "Plato concreto con pre-cocción y acabado."
+   },
+   {
+    "id": "txipirones-en-su-tinta",
+    "name": "Chipirones en su tinta",
+    "note": "Otra forma de cocinar el calamar pequeño."
+   },
+   {
+    "id": "caldo-de-pulpo-y-cefalopodos",
+    "name": "Caldo de pulpo",
+    "note": "Aprovecha el agua de cocción."
+   }
+  ],
+  "keys": [
+   "Pulpo cocido y enfriado antes: la brasa no ablanda.",
+   "Calamar y sepia necesitan fuego fuerte y tiempo mínimo.",
+   "Seco para marcar; húmedo, hierve y se pone gomoso.",
+   "No salar antes: el cefalópodo suelta agua y pierde textura.",
+   "La tinta se reserva si se va a hacer salsa."
+  ],
+  "errors": [
+   {
+    "p": "Pulpo duro por dentro",
+    "fix": "La cocción previa fue corta. Alarga hasta que el cuchillo entre sin resistencia."
+   },
+   {
+    "p": "Calamar gomoso",
+    "fix": "Demasiado tiempo o brasa floja. Fuego fuerte y menos de un minuto por lado."
+   },
+   {
+    "p": "Sin marcas, pálido",
+    "fix": "Estaba húmedo o la parrilla no estaba caliente. Seca y precalienta."
+   }
+  ],
+  "history": "Los cefalópodos se han cocinado en toda la costa mediterránea durante siglos, hervidos o a la parrilla. La brasa como acabado del pulpo ya cocido es frecuente en muchas cocinas actuales.",
+  "uses": [
+   "Entrantes",
+   "Platos de pescado",
+   "Arroces",
+   "Ensaladas templadas"
+  ],
+  "keep": "El pulpo cocido se guarda en su caldo y en frío 3-4 días, o abatido, y se marca al momento. Calamar y sepia, crudos y limpios, 24 horas.",
+  "pro": "Cuece el pulpo por la mañana, enfría, trocea y marca al pedido. El calamar se limpia por la mañana y se saca de frío 10 minutos antes de marcar.",
+  "related": [
+   "pulpo-a-la-brasa",
+   "cefalopodos",
+   "caldo-de-pulpo-y-cefalopodos",
+   "txipirones-en-su-tinta",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "pescado-en-filete-a-la-brasa",
+  "name": "Pescado en filete a la brasa",
+  "name_en": "Fish fillets on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "filete de pescado a la parrilla",
+   "lomo de pescado a la brasa",
+   "pescado con piel a la brasa",
+   "fish fillet grill"
+  ],
+  "summary": "Filetes y lomos de pescado con piel sobre la parrilla: parrilla limpia, brasa media, tiempos y cómo darles la vuelta sin que se rompan.",
+  "what": "El filete de pescado es frágil y se pega con facilidad. La clave es una parrilla limpia, caliente y engrasada, una piel seca y no tocarlo hasta que se despegue sola. Se cocina sobre todo por el lado de la piel, que protege la carne y queda crujiente. El pescado entero sigue otra lógica; mira [[pescado-entero]].",
+  "method": [
+   "Escoge filetes de al menos 2 cm de grosor; los muy finos se pasan en segundos. Seca la piel con papel.",
+   "Atempera 10 minutos, sala por la piel 10-15 minutos antes y vuelve a secar. Pincela la carne con aceite.",
+   "Parrilla limpia, caliente y engrasada con un paño con aceite. Brasa media-fuerte (3 segundos de mano).",
+   "Pon el filete con la piel hacia abajo, en diagonal respecto a los barrotes. No lo muevas durante 3-4 minutos.",
+   "Cuando la piel se despegue sola y los bordes de la carne estén opacos hasta la mitad, gira con espátula ancha de pescado.",
+   "Termina por el lado de la carne 30-60 segundos o pasa a zona suave. Interior a 45-50 °C para pescado nacarado.",
+   "Reposa 1 minuto y sirve con la piel hacia arriba."
+  ],
+  "ratios": [
+   {
+    "use": "Filete de 2 cm",
+    "ratio": "3-4 min por la piel, 30-45 s por la carne",
+    "note": "Dorada, lubina, corvina."
+   },
+   {
+    "use": "Filete de 3-4 cm",
+    "ratio": "5-6 min por la piel, 1-2 min por la carne",
+    "note": "Mero, pez limón; termina en zona suave."
+   },
+   {
+    "use": "Pescado azul (caballa, bonito)",
+    "ratio": "2-3 min en total",
+    "note": "Más fuego y menos tiempo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-entero",
+    "name": "Pescado entero",
+    "note": "Cocción sobre espina, más lenta."
+   },
+   {
+    "id": "punto-del-pescado",
+    "name": "Punto del pescado",
+    "note": "Temperatura y señales de corte."
+   },
+   {
+    "id": "dorada-y-lubina",
+    "name": "Dorada y lubina",
+    "note": "Filetes con piel muy habituales a la brasa."
+   }
+  ],
+  "keys": [
+   "No lo muevas hasta que se despegue solo: si se pega, aún no está.",
+   "Parrilla limpia, caliente y engrasada; nunca engrases el pescado sobre parrilla fría.",
+   "Casi toda la cocción va por la piel y se acaba por la carne.",
+   "Espátula ancha de pescado o dos espátulas para girar.",
+   "El centro debe quedar nacarado; sigue subiendo en el reposo."
+  ],
+  "errors": [
+   {
+    "p": "Se pega a la parrilla",
+    "fix": "Parrilla sucia, fría o poco engrasada, o lo moviste pronto. Espera a que suelte."
+   },
+   {
+    "p": "Piel blanda",
+    "fix": "Estaba húmeda. Seca antes, sala poco y cocina más tiempo por la piel."
+   },
+   {
+    "p": "Se rompe al girar",
+    "fix": "Espátula pequeña o filete demasiado fino. Usa espátula ancha y filete de 2 cm."
+   }
+  ],
+  "history": "Asar pescado sobre la brasa es muy antiguo en la costa mediterránea. El filete con piel sobre parrilla es más reciente y depende de rejillas limpias y espátulas de pescado.",
+  "uses": [
+   "Platos de pescado",
+   "Ensaladas templadas",
+   "Aperitivos con tostada"
+  ],
+  "keep": "Se saca cocinado y se sirve. Si sobra, se desmenuza y se reserva en frío 24 horas para croquetas o rellenos.",
+  "pro": "Prepara filetes secos y salados en bandeja, sin apilarlos. Una parrilla dedicada a pescado, limpia, evita sabores cruzados. Cuenta con 4-5 piezas por tanda y una espátula por cocinero.",
+  "related": [
+   "pescado-entero",
+   "punto-del-pescado",
+   "dorada-y-lubina",
+   "limpiar-y-mantener-la-parrilla",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "costillar-y-costillas-a-la-brasa",
+  "name": "Costillar y costillas a la brasa",
+  "name_en": "Ribs on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "costillas a la brasa",
+   "costillar a la parrilla",
+   "costillas laqueadas",
+   "ribs",
+   "costillar de cerdo"
+  ],
+  "summary": "Cocinar costillar de cerdo o de vacuno a calor indirecto, larga y suave, y terminarlo con laca y brasa fuerte.",
+  "what": "Las costillas tienen mucho tejido conectivo y piden tiempo, no fuego. Se cocinan largo y suave en indirecto hasta que el colágeno se funde; al final se lacan y se pasan por brasa fuerte para que la superficie caramelice. Mira [[colageno-y-gelatina]] para entender por qué hace falta ese tiempo.",
+  "method": [
+   "Quita la membrana del lado del hueso con la punta de un cuchillo y un trapo; si no, queda correosa.",
+   "Adoba en seco con sal, pimentón, ajo en polvo y pimienta, 2 horas o toda la noche en frío. Mira [[marinados-en-seco]].",
+   "Monta la brasa a un lado y cierra la tapa: 120-140 °C de ambiente. Coloca el costillar con el hueso hacia abajo.",
+   "Cocina 2,5-3,5 horas el cerdo y 3-4 horas el vacuno. Está listo cuando el hueso asoma 1 cm y la carne cede a la presión.",
+   "Pincela 2-3 veces con laca en los últimos 30-40 minutos. Mira [[lacado-de-carnes]].",
+   "Pasa a zona fuerte 1-2 minutos por lado para caramelizar la laca.",
+   "Reposa 10 minutos y corta entre costillas con cuchillo grande."
+  ],
+  "ratios": [
+   {
+    "use": "Costillar de cerdo",
+    "ratio": "130 °C, 2,5-3,5 h",
+    "note": "Blando pero no deshecho; el hueso asoma."
+   },
+   {
+    "use": "Costilla de vacuno",
+    "ratio": "130 °C, 3-4 h",
+    "note": "Más colágeno; llega a 90-93 °C en el centro."
+   },
+   {
+    "use": "Laca",
+    "ratio": "30-60 ml por kg",
+    "note": "En capas finas, no de golpe."
+   }
+  ],
+  "variants": [
+   {
+    "id": "barbacoa-lenta",
+    "name": "Barbacoa lenta",
+    "note": "Mismo principio con más horas."
+   },
+   {
+    "id": "lacado-de-carnes",
+    "name": "Lacado de carnes",
+    "note": "Cómo caramelizar la superficie."
+   },
+   {
+    "id": "cerdo-iberico",
+    "name": "Cerdo ibérico",
+    "note": "Costilla de buen cerdo, más jugosa."
+   }
+  ],
+  "keys": [
+   "Membrana fuera: si no, no se deja masticar.",
+   "Calor suave y constante; subirlo seca el cerdo.",
+   "Hecho cuando la carne cede, no por tiempo fijo.",
+   "Laca al final: el azúcar quema si se pone pronto.",
+   "Reposa tapada unos minutos antes de cortar."
+  ],
+  "errors": [
+   {
+    "p": "Costillas secas",
+    "fix": "Demasiado calor o tiempo. Baja a 120-130 °C y envuélvelas en papel la última hora si se secan."
+   },
+   {
+    "p": "Laca quemada",
+    "fix": "Se aplicó demasiado pronto o el fuego era fuerte. Pincela al final y por capas finas."
+   },
+   {
+    "p": "Carne dura",
+    "fix": "Falta tiempo para fundir el colágeno. Alarga hasta que ceda al pinchar."
+   }
+  ],
+  "history": "Cocer costillas despacio sobre brasa es una técnica de barbacoa de muchas cocinas del mundo. Aquí se adapta con adobos mediterráneos (pimentón, ajo, hierbas) y lacas de miel o vino.",
+  "uses": [
+   "Platos principales para compartir",
+   "Tapas",
+   "Bocadillos"
+  ],
+  "keep": "Cocidas, se enfrían tapadas, se guardan en frío 3-4 días y se regeneran en horno a 160 °C unos 15 minutos, hasta que el centro pase de 74 °C, antes de lacar y marcar.",
+  "pro": "Cocina el día anterior, enfría tapado y termina al pedido con laca y brasa fuerte. Un josper grande admite 6-8 costillares; planifica para que salgan todos a punto a la vez.",
+  "related": [
+   "barbacoa-lenta",
+   "lacado-de-carnes",
+   "marinados-en-seco",
+   "colageno-y-gelatina",
+   "cerdo-iberico",
+   "reposos-y-regeneracion"
+  ]
+ },
+ {
+  "id": "cordero-y-cabrito-a-la-brasa",
+  "name": "Cordero y cabrito a la brasa",
+  "name_en": "Lamb and kid on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "cordero a la brasa",
+   "cabrito a la brasa",
+   "chuletillas de cordero",
+   "pierna de cordero a la brasa",
+   "paletilla a la brasa"
+  ],
+  "summary": "Piezas de cordero y cabrito para brasa: chuletillas, paletilla, pierna y costillar; salmuera, tiempos, reposo y punto.",
+  "what": "El cordero lechal y el cabrito tienen carne tierna y poca grasa; el cordero mayor tiene más sabor y más grasa. En brasa se trabajan por piezas: chuletillas y rack, rápidos y fuertes; paletilla, pierna y costillar, indirectos y largos. Una salmuera suave o una sal previa ayudan a retener jugo. Mira [[cordero]] y [[cabrito]] para el producto y [[despiece-de-cordero]] para el despiece.",
+  "method": [
+   "Elige la pieza: chuletillas y rack para brasa fuerte; paletilla y pierna para indirecto; costillar para indirecto y laca.",
+   "Para piezas grandes, salmuera al 4-5 % durante 4 a 6 horas, o sal en seco 12-24 horas. Mira [[salmuera]].",
+   "Seca y atempera 30-45 minutos. Pincela con aceite, ajo y romero.",
+   "Chuletillas: brasa fuerte, 1,5-2 minutos por lado y 1 minuto más sobre la grasa para dorarla. Rack: sella 2 minutos por lado y pasa a indirecto 8-12 minutos.",
+   "Paletilla (1,5-2 kg): indirecto a 160 °C de ambiente, 2,5-3 horas hasta 88-92 °C en el centro si la quieres melosa, que se deshace con tenedor.",
+   "Pierna deshuesada (1,5 kg): sellada y en indirecto, 60-65 minutos hasta 56-58 °C para rosado.",
+   "Reposa 10-15 minutos en rejilla y corta contra la fibra."
+  ],
+  "ratios": [
+   {
+    "use": "Chuletillas",
+    "ratio": "3-4 min en total",
+    "note": "Sacar a 52-54 °C; sube 3-4 °C en reposo."
+   },
+   {
+    "use": "Rack de cordero",
+    "ratio": "12-15 min en total",
+    "note": "Sello más indirecto."
+   },
+   {
+    "use": "Paletilla melosa",
+    "ratio": "160 °C, 2,5-3 h, 88-92 °C",
+    "note": "Se deshace; envolver si se seca."
+   },
+   {
+    "use": "Cabrito lechal",
+    "ratio": "150-160 °C, 1,5-2 h",
+    "note": "Más tierno; cuidar que no se seque."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chuletillas-al-sarmiento",
+    "name": "Chuletillas al sarmiento",
+    "note": "Receta clásica de piezas pequeñas."
+   },
+   {
+    "id": "ternasco-y-lechazo-asado",
+    "name": "Ternasco y lechazo",
+    "note": "Asado de cordero lechal."
+   },
+   {
+    "id": "despiece-de-cordero",
+    "name": "Despiece de cordero",
+    "note": "Cómo sacar cada pieza."
+   }
+  ],
+  "keys": [
+   "La grasa del cordero es sabor; no la quites de más.",
+   "Salar con antelación mejora el jugo.",
+   "Sonda siempre en piezas grandes.",
+   "Reposo largo: 10 minutos mínimo.",
+   "Cabrito y lechal, más suaves y con menos tiempo."
+  ],
+  "errors": [
+   {
+    "p": "Sabor fuerte o rancio",
+    "fix": "Pieza poco fresca o grasa vieja. Recorta y usa producto fresco; una marinada con cítrico y hierbas ayuda."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Demasiado calor o tiempo. Cocina en indirecto, saca antes y reposa."
+   },
+   {
+    "p": "Chuletillas con llamas",
+    "fix": "Mucha grasa goteando. Aparta a zona suave y vuelve cuando bajen."
+   }
+  ],
+  "history": "El cordero y el cabrito al fuego son platos de fiesta en toda la cuenca mediterránea, asados en horno de leña o sobre brasa. La salmuera previa y los hornos cerrados son añadidos más recientes.",
+  "uses": [
+   "Chuletillas",
+   "Paletilla",
+   "Pierna",
+   "Costillar"
+  ],
+  "keep": "Crudo, en frío 3-4 días según pieza; cocinado, se abate y se regenera en horno suave.",
+  "pro": "Pierna y paletilla se hacen el día antes, se enfrían y se terminan al pase con brasa fuerte. Las chuletillas se cortan por la mañana y la marinada de ajo y romero lleva 2 horas.",
+  "related": [
+   "cordero",
+   "cabrito",
+   "despiece-de-cordero",
+   "salmuera",
+   "chuletillas-al-sarmiento",
+   "ternasco-y-lechazo-asado"
+  ]
+ },
+ {
+  "id": "pato-a-la-brasa",
+  "name": "Pato a la brasa",
+  "name_en": "Duck on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "magret a la brasa",
+   "pechuga de pato a la brasa",
+   "pato asado a la brasa",
+   "muslo de pato",
+   "duck breast"
+  ],
+  "summary": "Pato a la brasa: cómo gestionar la piel y la grasa, la doble cocción de pechuga y muslo, y el reposo para servirlo rosado.",
+  "what": "El pato tiene mucha grasa bajo la piel y dos carnes muy distintas: la pechuga se sirve rosada y el muslo pide cocción larga. A la brasa la grasa que se funde genera llamas, así que se trabaja con calor suave al principio y fuerte al final. Para el producto mira [[pato]].",
+  "method": [
+   "Pechuga: marca la piel con cortes en cuadrícula, sin llegar a la carne. Seca y sala la piel 30 minutos antes.",
+   "Empieza por el lado de la piel en zona media o suave, 8-10 minutos, hasta que la grasa se funda y la piel quede dorada. Retira la grasa que se acumule y guárdala.",
+   "Gira y cocina por la carne 2-3 minutos en zona fuerte. Pincha a 54-56 °C si la quieres rosada y saca.",
+   "Reposa 6-8 minutos en rejilla, con la piel hacia arriba, sin tapar.",
+   "Muslo: sal 12 horas antes y confita o braséalo hasta que ceda (2-3 horas a 140-150 °C, o confitado en grasa). Acaba sobre la brasa con la piel hacia abajo 3-4 minutos.",
+   "Pato entero: indirecto a 180 °C, 90-120 minutos según tamaño, con sonda en el muslo a 74-76 °C. Mira [[cocina-indirecta-y-tapa-cerrada]].",
+   "Corta contra la fibra y termina con sal en escamas."
+  ],
+  "ratios": [
+   {
+    "use": "Pechuga",
+    "ratio": "8-10 min piel, 2-3 min carne",
+    "note": "Sacar a 54-56 °C; reposo 6-8 min."
+   },
+   {
+    "use": "Muslo brasa-confitado",
+    "ratio": "2-3 h a 140-150 °C + brasa final",
+    "note": "Para deshacerse; acabar crujiente."
+   },
+   {
+    "use": "Pato entero",
+    "ratio": "90-120 min a 180 °C",
+    "note": "Piel seca antes y reposo largo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "confitado",
+    "name": "Confitado",
+    "note": "Cocer el muslo en su grasa antes de la brasa."
+   },
+   {
+    "id": "lacado-de-carnes",
+    "name": "Lacado de carnes",
+    "note": "Miel, soja o frutas para la piel."
+   },
+   {
+    "id": "caza-de-pluma",
+    "name": "Caza de pluma",
+    "note": "Aves silvestres con otro punto."
+   }
+  ],
+  "keys": [
+   "La piel bien seca crujiente; húmeda, se queda gomosa.",
+   "Fundir la grasa despacio: si empieza fuerte, la piel se quema y la grasa queda debajo.",
+   "Retira la grasa que suelta: llamas y humo sucio.",
+   "Reposo sin tapar para no ablandar la piel.",
+   "Pechuga y muslo se cocinan por separado."
+  ],
+  "errors": [
+   {
+    "p": "Piel flácida con grasa debajo",
+    "fix": "Arrancó con fuego fuerte. Empieza en zona media y deja que la grasa se funda."
+   },
+   {
+    "p": "Llamaradas constantes",
+    "fix": "Grasa goteando sobre brasa. Ponla en zona sin brasa o sobre bandeja y retira grasa."
+   },
+   {
+    "p": "Carne gris",
+    "fix": "Demasiado tiempo por la carne. Un par de minutos y reposo."
+   }
+  ],
+  "history": "El pato se cocina asado en muchas tradiciones. La pechuga rosada con piel crujiente es un uso más reciente de cocina profesional, y la brasa añade aroma sin humedad.",
+  "uses": [
+   "Pechuga con fruta o miel",
+   "Muslo confitado",
+   "Pato entero para compartir"
+  ],
+  "keep": "La grasa fundida se cuela y se guarda en frío semanas, buena para confitar o freír patatas. Pechuga cocinada, mejor servir al momento.",
+  "pro": "Marca la piel por la mañana, termina al pedido en brasa. Cuenta con 18-20 minutos por pechuga entre piel, giro y reposo; adelanta el reposo en rejilla caliente. Muslos confitados de antemano y terminados en 4 minutos.",
+  "related": [
+   "pato",
+   "confitado",
+   "lacado-de-carnes",
+   "caza-de-pluma",
+   "punto-de-la-carne",
+   "sellado-y-reposo"
+  ]
+ },
+ {
+  "id": "marcas-de-parrilla-y-cuadricula",
+  "name": "Marcas de parrilla y cuadrícula",
+  "name_en": "Grill marks and crosshatch",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "marcas de parrilla",
+   "cuadricula en la carne",
+   "grill marks",
+   "marcar en parrilla",
+   "rombos de parrilla"
+  ],
+  "summary": "Cómo conseguir marcas de parrilla limpias y en cuadrícula, y cuándo merecen la pena frente a una costra pareja.",
+  "what": "Las marcas son zonas donde el barrote tuesta más que el resto. Aportan sabor tostado y se ven bien, pero cubren poca superficie y dejan el resto menos dorado. Para un plato, hay que decidir si quieres marca visible o costra pareja; en ocasiones se hacen ambas cosas, marcando y acabando en plancha. Mira [[reaccion-de-maillard]].",
+  "method": [
+   "Calienta la parrilla al máximo y límpiala. Barrote frío no marca, solo cuece.",
+   "Seca la pieza muy bien y pincélala con poco aceite, nunca la parrilla.",
+   "Coloca la pieza en diagonal sobre los barrotes (a 45 grados) y no la muevas 1-2 minutos.",
+   "Gira 90 grados la pieza sobre el mismo lado sin levantarla del todo, para hacer el rombo. Otros 1-2 minutos.",
+   "Da la vuelta y repite por el otro lado si hace falta, o pasa a zona media para terminar.",
+   "Para marcas más oscuras, aumenta el contacto: barrote limpio y caliente y producto seco.",
+   "Si la pieza es fina, marca solo un lado y termina el otro en zona media."
+  ],
+  "ratios": [
+   {
+    "use": "Marca en cada cuarto",
+    "ratio": "1-2 min por giro",
+    "note": "Parrilla muy caliente."
+   },
+   {
+    "use": "Piezas gruesas",
+    "ratio": "Marcar 3-4 min y terminar en indirecto",
+    "note": "La marca no cocina por dentro."
+   },
+   {
+    "use": "Verduras",
+    "ratio": "2-3 min por lado",
+    "note": "Brasa media-fuerte."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sellado-y-reposo",
+    "name": "Sellado y reposo",
+    "note": "Costra pareja en plancha o sartén."
+   },
+   {
+    "id": "plancha-y-sarten",
+    "name": "Plancha y sartén",
+    "note": "Superficie lisa para costra completa."
+   },
+   {
+    "id": "zonas-de-calor-en-la-parrilla",
+    "name": "Zonas de calor",
+    "note": "Dónde marcar y dónde terminar."
+   }
+  ],
+  "keys": [
+   "Barrote muy caliente y limpio, con el aceite en la pieza y no en la parrilla: sin eso, no hay marca.",
+   "Producto seco: la humedad impide el tostado.",
+   "No muevas la pieza hasta que suelte.",
+   "La marca es estética y de sabor; el punto lo da la cocción posterior.",
+   "Si no se ve, pasa por plancha para costra uniforme."
+  ],
+  "errors": [
+   {
+    "p": "Marcas pálidas y desiguales",
+    "fix": "Barrote frío o producto húmedo. Calienta y seca."
+   },
+   {
+    "p": "Se pega al levantar",
+    "fix": "Muy pronto. Espera a que suelte; fuerza solo rompe la marca."
+   },
+   {
+    "p": "Marcas negras y amargas",
+    "fix": "Demasiado tiempo o grasa quemada. Cepilla y baja tiempo."
+   }
+  ],
+  "history": "Las marcas de parrilla son una seña visual de la cocina a la parrilla; su uso como adorno es más reciente y en muchas cocinas se prefiere una costra completa.",
+  "uses": [
+   "Carnes",
+   "Verduras",
+   "Pescados",
+   "Panes"
+  ],
+  "keep": "No aplica; se marca al momento.",
+  "pro": "Dedica un barrote limpio a las marcas del pase. Limpia entre tandas con espátula, piedra o cepillo, y revisa que no queden cerdas sueltas en la parrilla. Si la salida exige la misma marca siempre, usa una plancha marcadora.",
+  "related": [
+   "reaccion-de-maillard",
+   "sellado-y-reposo",
+   "plancha-y-sarten",
+   "zonas-de-calor-en-la-parrilla",
+   "limpiar-y-mantener-la-parrilla"
+  ]
+ },
+ {
+  "id": "huevos-y-queso-a-la-brasa",
+  "name": "Huevos y queso a la brasa",
+  "name_en": "Eggs and cheese on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "huevos en brasa",
+   "halloumi a la parrilla",
+   "provolone a la brasa",
+   "queso a la plancha",
+   "queso fresco a la brasa",
+   "huevo en rescoldo"
+  ],
+  "summary": "Huevos en el rescoldo y quesos de pasta firme (provolone, halloumi, queso fresco) a la brasa: tiempos, soportes y cómo evitar que se derritan.",
+  "what": "Hay quesos que aguantan el fuego porque no se derriten del todo: halloumi, queso fresco de cabra o de oveja prensado, provolone para fundir. Para ellos hace falta una superficie estable, calor medio-fuerte y buena sartén o rejilla. Los huevos entran en el rescoldo con su cáscara, o fritos en sartén sobre la brasa. Mira [[huevos]] y [[quesos-frescos-y-de-pasta-hilada]].",
+  "method": [
+   "Huevo en rescoldo: entierra el huevo con cáscara en ceniza caliente, no sobre brasa viva, 10-12 minutos para cuajar clara y dejar yema blanda. Prueba primero.",
+   "Huevo frito en sartén de hierro sobre la brasa: 2 minutos con aceite caliente, cuajando los bordes y dejando la yema líquida.",
+   "Provolone: rodajas de 2 cm, en sartén de hierro o en plancha sobre la brasa, 3-4 minutos hasta que se doren y fundan a medias. Sirve de inmediato.",
+   "Halloumi: cortes de 1 cm, secos, sobre parrilla limpia y engrasada. 1,5-2 minutos por lado hasta marcar.",
+   "Queso fresco: cortes gruesos de 2 cm; pasa por rejilla fina o sartén, 1 minuto por lado.",
+   "Acaba con aceite, miel, orégano o tomillo, o con un toque de limón."
+  ],
+  "ratios": [
+   {
+    "use": "Huevo en rescoldo",
+    "ratio": "10-12 min en ceniza caliente",
+    "note": "Yema blanda; probar y ajustar."
+   },
+   {
+    "use": "Halloumi",
+    "ratio": "1,5-2 min por lado",
+    "note": "Grosor 1 cm."
+   },
+   {
+    "use": "Provolone",
+    "ratio": "3-4 min total",
+    "note": "Sartén de hierro; fundir a medias."
+   }
+  ],
+  "variants": [
+   {
+    "id": "puntos-del-huevo",
+    "name": "Puntos del huevo",
+    "note": "Temperatura y tiempo del huevo."
+   },
+   {
+    "id": "coccion-en-hoja-y-ceniza",
+    "name": "Cocción en hoja y ceniza",
+    "note": "Rescoldo para verduras y huevos."
+   },
+   {
+    "id": "quesos-en-cocina",
+    "name": "Quesos en cocina",
+    "note": "Qué queso aguanta el calor."
+   }
+  ],
+  "keys": [
+   "El queso va seco y a temperatura de cocina, no recién sacado del frío.",
+   "Parrilla muy limpia o sartén de hierro para que no se pegue.",
+   "Sirve de inmediato: se endurece al enfriar.",
+   "Huevo en rescoldo: ceniza caliente, no brasa viva.",
+   "No fuerces el volteo: si se pega, espera."
+  ],
+  "errors": [
+   {
+    "p": "El queso se derrite y cae",
+    "fix": "Demasiado calor o queso no apropiado. Usa halloumi o pasta firme y sartén."
+   },
+   {
+    "p": "Huevo reventado en rescoldo",
+    "fix": "Brasa viva o cambio brusco. Usa ceniza caliente y deja atemperar el huevo."
+   },
+   {
+    "p": "Queso gomoso",
+    "fix": "Demasiado tiempo. Retira cuando dore."
+   }
+  ],
+  "history": "El queso a la parrilla y los huevos en rescoldo son muy antiguos y comunes en cocinas de brasa. En el Mediterráneo, queso fresco o de oveja a la brasa es habitual en aperitivos.",
+  "uses": [
+   "Aperitivos",
+   "Ensaladas templadas",
+   "Desayunos",
+   "Guarniciones"
+  ],
+  "keep": "No se guarda cocinado; se marca al momento. El queso sin cocinar, en frío y en su envase.",
+  "pro": "Prepara cortes y platos antes del servicio. Una sartén por partida para queso. El huevo en rescoldo se lleva a mesa en su cáscara o se pela y se aliña.",
+  "related": [
+   "huevos",
+   "quesos-frescos-y-de-pasta-hilada",
+   "quesos-en-cocina",
+   "puntos-del-huevo",
+   "coccion-en-hoja-y-ceniza"
+  ]
+ },
+ {
+  "id": "pan-y-masas-a-la-brasa",
+  "name": "Pan y masas a la brasa",
+  "name_en": "Bread and dough on the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "pan a la brasa",
+   "tostadas a la parrilla",
+   "pan plano a la brasa",
+   "pizza en parrilla",
+   "pan en brasa"
+  ],
+  "summary": "Tostadas, panes planos y pizza sobre la parrilla: calor, tiempos y cómo evitar que se quemen o se peguen.",
+  "what": "El pan en brasa tuesta por contacto y se aromatiza con humo ligero. Una rebanada pide fuego medio y vigilancia; un pan plano fino se hace en minutos sobre brasa fuerte; la pizza necesita calor muy alto y una base que evite que se pegue. Mira [[panes-planos]], [[pan-y-focaccia]] y [[pizza]].",
+  "method": [
+   "Tostadas: corta el pan en rebanadas de 1,5-2 cm. Pincela con aceite por un lado. Parrilla media-fuerte, 1-2 minutos por lado hasta dorar y marcar.",
+   "Pan de ayer: ideal para tostar; pan blando se quema rápido.",
+   "Panes planos: masa fina de 3-4 mm, brasa fuerte. 1-2 minutos por lado, hasta ampollas y marcas. Pincela con aceite o mantequilla al salir.",
+   "Pizza: estira fina, pásala a una piedra o chapa caliente sobre la parrilla, tapa y cuece 3-5 minutos a 300 °C de ambiente. Gira una vez.",
+   "Pan relleno (bocadillo): marca por fuera y termina en zona suave.",
+   "Sirve caliente; si esperas, cubre con paño."
+  ],
+  "ratios": [
+   {
+    "use": "Tostada de pan de hogaza",
+    "ratio": "1-2 min por lado",
+    "note": "Brasa media-fuerte."
+   },
+   {
+    "use": "Pan plano fino",
+    "ratio": "1-2 min por lado",
+    "note": "Ampollas y marcas."
+   },
+   {
+    "use": "Pizza sobre piedra",
+    "ratio": "3-5 min a 300 °C",
+    "note": "Parrilla tapada y piedra precalentada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "panes-planos",
+    "name": "Panes planos",
+    "note": "Masa y cocción de panes finos."
+   },
+   {
+    "id": "pizza",
+    "name": "Pizza",
+    "note": "Masa y montaje."
+   },
+   {
+    "id": "tostadas-y-montaditos",
+    "name": "Tostadas y montaditos",
+    "note": "Bases para servir con la brasa."
+   }
+  ],
+  "keys": [
+   "Pan algo seco tuesta mejor que el blando.",
+   "Aceite en el pan, no en la parrilla.",
+   "Sin tapa para tostadas; con tapa para pizza.",
+   "Vigila siempre: el pan pasa de dorado a quemado en segundos.",
+   "Parrilla limpia: restos de carne dan sabores raros."
+  ],
+  "errors": [
+   {
+    "p": "Pan quemado por fuera, crudo dentro",
+    "fix": "Fuego muy fuerte. Pasa a media y vigila."
+   },
+   {
+    "p": "Pizza que se pega",
+    "fix": "Piedra fría o harina de sémola ausente. Precalienta y espolvorea."
+   },
+   {
+    "p": "Pan duro",
+    "fix": "Demasiado tiempo. Retira antes y envuelve para suavizar."
+   }
+  ],
+  "history": "Cocinar pan sobre piedras calientes o brasas es una de las técnicas más antiguas. La parrilla aporta marcas y humo ligero a panes que antes se hacían planos.",
+  "uses": [
+   "Tostas",
+   "Bocadillos",
+   "Panes de acompañamiento",
+   "Pizza en brasa"
+  ],
+  "keep": "El pan tostado no se guarda; el pan plano se cubre unos minutos con paño.",
+  "pro": "Prepara el pan cortado y aceitado antes; un solo cocinero vigila tostadas. La pizza se estira por tandas pequeñas y se cocina al pedido.",
+  "related": [
+   "panes-planos",
+   "pan-y-focaccia",
+   "pizza",
+   "tostadas-y-montaditos",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "ahumar-en-frio-lacteos-y-grasas",
+  "name": "Ahumar en frío lácteos y grasas",
+  "name_en": "Cold smoking dairy and fats",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "mantequilla ahumada",
+   "queso ahumado en frio",
+   "sal ahumada",
+   "aceite ahumado",
+   "cold smoking dairy"
+  ],
+  "summary": "Ahumar en frío mantequilla, queso, sal y aceite sin cocinarlos: temperatura baja, tiempo corto y cuidado con la seguridad.",
+  "what": "Ahumar en frío es exponer el producto al humo sin calentarlo, por debajo de unos 25-30 °C. Las grasas y los lácteos absorben el humo con facilidad, así que bastan tiempos cortos. Se usan para dar un fondo ahumado a salsas, platos fríos y acabados. Lo importante es mantener el producto frío y limpio. Mira [[ahumado]].",
+  "method": [
+   "Prepara el generador de humo frío o una caja con humo enfriado por un tubo largo. Usa serrín de madera dura y limpia, mira [[maderas-y-serrines-para-ahumar]].",
+   "Comprueba que la temperatura dentro de la caja no pasa de 20-25 °C; usa hielo en la base si hace falta.",
+   "Mantequilla: en bloques de 250 g sobre rejilla, 15-30 minutos. Déjala reposar tapada 12 horas en frío para que el aroma se reparta.",
+   "Queso (pasta semicurada): 30-60 minutos sobre rejilla. Reposa 24 horas envuelto antes de probar.",
+   "Sal: extendida en bandeja en capa fina, 1-2 horas, removiéndola.",
+   "Aceite: en recipiente ancho y poco profundo, 20-40 minutos; filtra después.",
+   "Etiqueta con fecha y conserva en frío."
+  ],
+  "ratios": [
+   {
+    "use": "Mantequilla",
+    "ratio": "15-30 min",
+    "note": "Reposo de 12 h antes de usar."
+   },
+   {
+    "use": "Queso semicurado",
+    "ratio": "30-60 min",
+    "note": "Reposo de 24 h."
+   },
+   {
+    "use": "Sal",
+    "ratio": "1-2 h",
+    "note": "Capa fina y removida."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "20-40 min",
+    "note": "Se filtra; no pasarse."
+   }
+  ],
+  "variants": [
+   {
+    "id": "ahumado-con-hierbas",
+    "name": "Ahumado con hierbas",
+    "note": "Humo suave de hierbas."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Sales aromáticas",
+    "note": "Sal ahumada como acabado."
+   },
+   {
+    "id": "mantequilla-casera",
+    "name": "Mantequilla casera",
+    "note": "Base para ahumar."
+   }
+  ],
+  "keys": [
+   "Mantén el producto frío: lo caliente cuece y cambia la textura.",
+   "Tiempos cortos; la grasa absorbe rápido.",
+   "Reposo posterior reparte el aroma.",
+   "Madera limpia y seca; mucho humo denso amarga.",
+   "Registra tiempos y temperaturas en cada tanda."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a humo amargo",
+    "fix": "Mucho tiempo o humo denso. Acorta y limpia el generador."
+   },
+   {
+    "p": "Producto blando o sudado",
+    "fix": "Temperatura alta. Enfría la cámara y corta el tiempo."
+   },
+   {
+    "p": "Humo sólo en la superficie",
+    "fix": "Falta reposo. Deja que el aroma se reparta."
+   }
+  ],
+  "history": "Ahumar alimentos para conservarlos y aromatizarlos es una técnica muy antigua. El humo frío aplicado a mantequillas y aceites es un recurso de cocina contemporánea.",
+  "uses": [
+   "Mantequillas de servicio",
+   "Salsas",
+   "Quesos para tabla",
+   "Aceites de acabado"
+  ],
+  "keep": "Todo ahumado lácteo, en frío, tapado y con fecha; la mantequilla ahumada aguanta 1-2 semanas y el aceite, 1-2 meses en nevera. Ahuma el aceite solo, sin ajo ni hierbas dentro (riesgo de botulismo), y trabaja con lácteos pasteurizados: el humo frío no higieniza.",
+  "pro": "Prepara por tandas semanales en un día tranquilo. Etiqueta lote y fecha. Es una forma barata de dar sello propio a salsas y acabados.",
+  "related": [
+   "ahumado",
+   "ahumado-con-hierbas",
+   "maderas-y-serrines-para-ahumar",
+   "sales-aromaticas",
+   "mantequilla-casera"
+  ]
+ },
+ {
+  "id": "maderas-y-serrines-para-ahumar",
+  "name": "Maderas y serrines para ahumar",
+  "name_en": "Woods and chips for smoking",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "serrin para ahumar",
+   "astillas de madera",
+   "madera de ahumar",
+   "encina para ahumar",
+   "madera de manzano",
+   "wood chips"
+  ],
+  "summary": "Qué aporta cada madera al humo, cuánto usar, cómo prepararla y cómo evitar el amargor y el humo sucio.",
+  "what": "La madera para ahumar se elige por su aroma y por cómo se quema. Las maderas duras y secas dan humo limpio; las resinosas o tratadas dan sabores químicos y amargos. Lo bueno es un humo fino y azulado, casi invisible; el humo blanco y espeso ensucia. Para el efecto sobre el producto, mira [[ahumado]] y [[ahumado-con-hierbas]].",
+  "method": [
+   "Escoge madera sin tratar, sin resinas y bien seca: encina, olivo, haya, nogal, almendro, manzano o cerezo.",
+   "Usa serrín o virutas finas para ahumados cortos, astillas para ahumados medios y trozos para brasa.",
+   "Con astillas, no hace falta remojarlas: remojar solo retrasa la combustión y da vapor. Mejor usarlas secas en pequeñas cantidades.",
+   "Pon una cucharada o un puñado pequeño sobre brasa media, no sobre llama, y deja el aire entrando.",
+   "Ahuma por tandas cortas de 5-10 minutos en caliente; añade más si hace falta, no todo de golpe.",
+   "En frío, usa generador con serrín seco y aire suave; humo tenue.",
+   "Anota madera, cantidad y tiempo por producto."
+  ],
+  "ratios": [
+   {
+    "use": "Encina y olivo",
+    "ratio": "Aroma suave y limpio",
+    "note": "Carnes, pescados, aceite de oliva."
+   },
+   {
+    "use": "Manzano y cerezo",
+    "ratio": "Aroma dulce y ligero",
+    "note": "Aves, queso, pescado azul."
+   },
+   {
+    "use": "Nogal y haya",
+    "ratio": "Más intensos",
+    "note": "Carnes rojas y piezas grandes; con moderación."
+   },
+   {
+    "use": "Cantidad en hogar",
+    "ratio": "1 puñado por 20-30 min",
+    "note": "Más es amargo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "carbon-y-lenas-para-cocinar",
+    "name": "Carbón y leñas",
+    "note": "Madera para calor, no para humo."
+   },
+   {
+    "id": "ahumar-en-frio-lacteos-y-grasas",
+    "name": "Ahumar en frío",
+    "note": "Humo suave en producto frío."
+   },
+   {
+    "id": "fondos-ahumados-y-de-brasa",
+    "name": "Fondos ahumados",
+    "note": "Caldos con ahumado."
+   }
+  ],
+  "keys": [
+   "Humo fino azulado; el blanco y denso amarga.",
+   "Madera sin tratar y sin resina.",
+   "Menos es más: el humo se acumula y se pega.",
+   "Cada madera pide un producto: prueba y anota.",
+   "Seca y bien almacenada; la madera húmeda echa humo sucio."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a creosota o amargo",
+    "fix": "Humo denso o madera resinosa o húmeda. Cambia la madera y reduce cantidad."
+   },
+   {
+    "p": "Poco aroma",
+    "fix": "Madera sin brasa o aire insuficiente. Pon sobre brasa caliente y abre aire."
+   },
+   {
+    "p": "Sabor a quemado",
+    "fix": "La madera ardió con llama. Mantén brasa sin llama."
+   }
+  ],
+  "history": "Ahumar con madera es una técnica muy antigua; cada región ha usado la madera más a mano. Hoy la elección se hace por el perfil de aroma y la regularidad.",
+  "uses": [
+   "Ahumar carnes",
+   "Ahumar pescados",
+   "Aceites y mantequillas",
+   "Brasa aromática"
+  ],
+  "keep": "Serrín y astillas, secas y cerradas, lejos de humedad y de olores.",
+  "pro": "Ten dos maderas por cocina: una neutra (encina) y una dulce (manzano). Etiqueta cada bolsa y evita mezclarlas.",
+  "related": [
+   "ahumado",
+   "ahumado-con-hierbas",
+   "ahumar-en-frio-lacteos-y-grasas",
+   "carbon-y-lenas-para-cocinar",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "grasa-y-llamaradas",
+  "name": "Grasa y llamaradas",
+  "name_en": "Fat and flare-ups",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "llamaradas",
+   "flamazos en la parrilla",
+   "goteo de grasa",
+   "sabor a quemado",
+   "flare ups"
+  ],
+  "summary": "Por qué salen llamaradas, cómo controlarlas con zonas y bandejas, y cómo evitar que dejen sabor a quemado.",
+  "what": "La grasa que gotea sobre la brasa prende y genera llamas y humo con hollín que se pega al producto. Es útil en pequeñas dosis (aporta aroma) pero se vuelve problema cuando es continua. El control es sobre todo de colocación y de ritmo, no de agua. Mira [[grasas-punto-de-humo-y-oxidacion]].",
+  "method": [
+   "Mira qué producto suelta más grasa: cordero, pato, costillas, panceta, chorizo. Cocínalos en zona indirecta o sobre bandeja.",
+   "Recorta el exceso de grasa antes de poner en parrilla y deja una capa fina.",
+   "Mantén una zona sin brasa donde apartar la pieza cuando las llamas suban.",
+   "No uses agua. Si las llamas son pequeñas, aparta; si son grandes, cierra aire o tapa.",
+   "Limpia grasa acumulada en bandejas y fondo del hogar cada día.",
+   "Si la llama toca el producto, sécalo y raspa lo ennegrecido antes de servir.",
+   "Aplica la laca o el azúcar al final para que no quemen."
+  ],
+  "ratios": [
+   {
+    "use": "Piezas muy grasas",
+    "ratio": "Indirecto + brasa final",
+    "note": "Costillar, pato, panceta."
+   },
+   {
+    "use": "Piezas con poca grasa",
+    "ratio": "Directo, fuego medio",
+    "note": "Pescados, verduras."
+   },
+   {
+    "use": "Llama pequeña",
+    "ratio": "Apartar 10-15 s",
+    "note": "No tapar con agua."
+   }
+  ],
+  "variants": [
+   {
+    "id": "zonas-de-calor-en-la-parrilla",
+    "name": "Zonas de calor",
+    "note": "Dónde apartar la pieza."
+   },
+   {
+    "id": "cocina-indirecta-y-tapa-cerrada",
+    "name": "Cocina indirecta",
+    "note": "Evita el goteo sobre la brasa."
+   },
+   {
+    "id": "limpiar-y-mantener-la-parrilla",
+    "name": "Limpiar la parrilla",
+    "note": "Menos grasa acumulada."
+   }
+  ],
+  "keys": [
+   "Una llama que toca el producto lo ennegrece y amarga.",
+   "Se controla con colocación, no con agua.",
+   "Recorta grasa antes de cocinar.",
+   "Guarda una zona sin brasa en todo momento.",
+   "Limpia grasa quemada: da humo sucio en la siguiente tanda."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a hollín",
+    "fix": "Llamas sobre el producto. Aparta y limpia, y sirve solo lo que no esté tiznado."
+   },
+   {
+    "p": "Fuego fuera de control",
+    "fix": "Grasa acumulada en el hogar. Retira piezas, cierra aire y deja que baje."
+   },
+   {
+    "p": "Quema el azúcar de la laca",
+    "fix": "Se puso pronto o sobre llama. Pincela al final."
+   }
+  ],
+  "history": "Las llamaradas son un problema conocido de cualquier cocina de fuego abierto. Los hornos cerrados lo reducen al recoger la grasa en bandejas bajo la parrilla.",
+  "uses": [
+   "Costillar",
+   "Cordero",
+   "Pato",
+   "Embutidos"
+  ],
+  "keep": "No aplica. La grasa recogida se cuela y se desecha o se reutiliza si es limpia.",
+  "pro": "Coloca bandeja bajo las piezas grasas y vacíala cada 2 horas. Lleva la rutina de limpieza al cierre: la grasa acumulada es el mayor riesgo de fuego.",
+  "related": [
+   "grasas-punto-de-humo-y-oxidacion",
+   "zonas-de-calor-en-la-parrilla",
+   "cocina-indirecta-y-tapa-cerrada",
+   "limpiar-y-mantener-la-parrilla",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "salado-previo-a-la-brasa",
+  "name": "Salado previo a la brasa",
+  "name_en": "Salting before grilling",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "salar antes de la brasa",
+   "salar carne antes de cocinar",
+   "sal en seco",
+   "dry brine",
+   "cuando salar"
+  ],
+  "summary": "Cuándo salar cada producto antes y después de cocinarlo en brasa: tiempos, cantidades y qué pasa con la humedad.",
+  "what": "La sal cambia la superficie del producto. Con tiempo suficiente, entra y el exterior queda más seco y se dora mejor; con poco tiempo, saca agua a la superficie y dificulta el dorado. Por eso se salan con mucha antelación o justo antes de cocinar, y se evita el punto medio. Mira [[sal-y-osmosis]] y [[sal-y-flor-de-sal]].",
+  "method": [
+   "Carnes gruesas (más de 3 cm): sal en seco 12-24 horas antes, 8-10 g por kg, en rejilla y sin tapar en frío.",
+   "Chuletas y piezas finas: sal justo antes de poner a la parrilla, o 40 minutos antes como mínimo.",
+   "Pescado: sal 10-15 minutos antes, ligeramente, y seca de nuevo.",
+   "Marisco y cefalópodos: no salar antes; sazona al final con escamas.",
+   "Verduras: sal después de cocinar, salvo berenjena o calabacín si quieres que suelten agua antes.",
+   "Aves: sal en seco 12-24 horas; la piel queda más crujiente.",
+   "Corrige al final con sal en escamas, solo si hace falta."
+  ],
+  "ratios": [
+   {
+    "use": "Carne gruesa",
+    "ratio": "8-10 g/kg, 12-24 h",
+    "note": "En frío, sin tapar."
+   },
+   {
+    "use": "Carne fina",
+    "ratio": "1 g por 100 g justo antes",
+    "note": "O 40 min antes."
+   },
+   {
+    "use": "Pescado",
+    "ratio": "10-15 min, 6 g/kg",
+    "note": "Seca antes de marcar."
+   },
+   {
+    "use": "Aves",
+    "ratio": "8 g/kg, 12-24 h",
+    "note": "Piel más seca."
+   }
+  ],
+  "variants": [
+   {
+    "id": "marinados-en-seco",
+    "name": "Marinados en seco",
+    "note": "Sal con especias."
+   },
+   {
+    "id": "salmuera",
+    "name": "Salmuera",
+    "note": "Sal en líquido para retener jugo."
+   },
+   {
+    "id": "coccion-a-la-sal",
+    "name": "Cocción a la sal",
+    "note": "Costra de sal alrededor del producto."
+   }
+  ],
+  "keys": [
+   "Sal con tiempo o sal justo antes; el punto medio saca agua.",
+   "Seca bien tras salar con tiempo.",
+   "En pescado y marisco, poca sal y breve.",
+   "La sal en escamas del final es sabor y textura.",
+   "Pesa la sal: a ojo se pasa."
+  ],
+  "errors": [
+   {
+    "p": "Carne sin costra y húmeda",
+    "fix": "Se saló hace 10-15 minutos. Seca o sala con más antelación o justo antes."
+   },
+   {
+    "p": "Demasiada sal",
+    "fix": "Mide por kg. No sales de nuevo al final sin probar."
+   },
+   {
+    "p": "Pescado salado y seco",
+    "fix": "Se dejó mucho tiempo. 10-15 minutos y seca."
+   }
+  ],
+  "history": "Salar antes de cocinar es una práctica muy antigua. La idea de salar con horas de antelación para una mejor costra se ha extendido en la cocina profesional.",
+  "uses": [
+   "Carnes",
+   "Aves",
+   "Pescados",
+   "Verduras"
+  ],
+  "keep": "La carne salada en seco aguanta 24 horas en frío, sin tapar.",
+  "pro": "Sala por la mañana las piezas del servicio de noche. Marca la fecha en la bandeja y pesa la sal para cada pieza.",
+  "related": [
+   "sal-y-osmosis",
+   "marinados-en-seco",
+   "salmuera",
+   "sal-y-flor-de-sal",
+   "punto-de-la-carne"
+  ]
+ },
+ {
+  "id": "costilla-alta-y-tomahawk",
+  "name": "Costilla alta y tomahawk",
+  "name_en": "Prime rib and tomahawk",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "tomahawk",
+   "chuleton de costilla alta",
+   "costilla alta con hueso",
+   "rib eye con hueso",
+   "cote de boeuf"
+  ],
+  "summary": "Cortes grandes con hueso (tomahawk, costilla alta): marcado, cocción indirecta y reposo para servirlos al punto.",
+  "what": "El tomahawk y la costilla alta son lomo alto de vacuno con hueso largo, de 4-6 cm de grosor y 1-1,5 kg. En directo se quedan quemados por fuera y crudos por dentro, así que se cocinan en dos fases: indirecto suave hasta casi el punto y marcado final a fuego fuerte. Mira [[chuleton-a-la-brasa]] y [[cortes-de-vacuno]].",
+  "method": [
+   "Saca la pieza del frío 1 hora antes. Sala en seco 12-24 horas antes o justo antes de cocinar.",
+   "Coloca en zona indirecta con tapa, 120-150 °C de ambiente. Pincha con sonda en el centro, lejos del hueso.",
+   "Cocina hasta 10-12 °C por debajo del punto final: 40-42 °C para un punto de 52-54 °C. Suele ser 35-50 minutos.",
+   "Pasa a zona fuerte y marca 1-2 minutos por lado, y los bordes grasos 30 segundos.",
+   "Retira a 48-50 °C para un punto final de 52-54 °C tras el reposo. Reposa 10-15 minutos sin tapar.",
+   "Corta el hueso, lamina contra la fibra y sirve con sal en escamas.",
+   "Reserva el hueso, que se puede servir o aprovechar para jugo."
+  ],
+  "ratios": [
+   {
+    "use": "Indirecto",
+    "ratio": "120-150 °C, 35-50 min",
+    "note": "Hasta 40-42 °C en el centro."
+   },
+   {
+    "use": "Marcado final",
+    "ratio": "1-2 min por lado",
+    "note": "Brasa fuerte."
+   },
+   {
+    "use": "Reposo",
+    "ratio": "10-15 min",
+    "note": "Sube 3-5 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chuleton-a-la-brasa",
+    "name": "Chuletón a la brasa",
+    "note": "Pieza más corta, más directa."
+   },
+   {
+    "id": "cortes-de-vacuno",
+    "name": "Cortes de vacuno",
+    "note": "Qué cortes van a brasa."
+   },
+   {
+    "id": "brasa-final-tras-baja-temperatura",
+    "name": "Brasa final tras baja temperatura",
+    "note": "Mismo concepto con otra primera fase."
+   }
+  ],
+  "keys": [
+   "Primero indirecto, luego marca: se invierte el orden clásico.",
+   "Sonda en el centro, lejos del hueso.",
+   "Retira unos grados antes; el reposo termina la cocción.",
+   "Reposo largo y sin tapar.",
+   "Sal con tiempo o justo antes, no a medias."
+  ],
+  "errors": [
+   {
+    "p": "Exterior quemado, interior crudo",
+    "fix": "Se marcó primero y con fuego fuerte. Haz indirecto primero."
+   },
+   {
+    "p": "Centro pasado",
+    "fix": "No se retiró a tiempo. Saca unos 4-5 °C antes del punto final y deja que el reposo termine."
+   },
+   {
+    "p": "Jugo en la tabla",
+    "fix": "Corte sin reposo. Espera 10-15 minutos."
+   }
+  ],
+  "history": "Los cortes de costilla alta con hueso son clásicos de asador. El tomahawk, con el hueso largo, es más reciente y de presentación vistosa.",
+  "uses": [
+   "Platos para compartir",
+   "Asador",
+   "Servicio de mesa"
+  ],
+  "keep": "No se guarda cocinado. Lo sobrante se enfría y se usa para bocadillos o platos fríos en 24 horas.",
+  "pro": "Cocina por tandas de 2-3 piezas con sonda por pieza. Programa la entrada a indirecto con 45 minutos de margen; el marcado final lo hace el responsable de la brasa justo antes del pase.",
+  "related": [
+   "chuleton-a-la-brasa",
+   "cortes-de-vacuno",
+   "punto-de-la-carne",
+   "sellado-y-reposo",
+   "cocina-indirecta-y-tapa-cerrada"
+  ]
+ },
+ {
+  "id": "brasa-final-tras-baja-temperatura",
+  "name": "Brasa final tras baja temperatura",
+  "name_en": "Grill finish after low temperature",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "brasa tras vacio",
+   "marcar tras baja temperatura",
+   "sous vide y brasa",
+   "acabado a la brasa",
+   "roner y brasa"
+  ],
+  "summary": "Cocinar con roner o horno suave y terminar a la brasa: control del punto, secado, costra y tiempos en servicio.",
+  "what": "La baja temperatura lleva la pieza al punto exacto y la brasa le da costra y aroma. Es un sistema muy repetible: el interior no se pasa, y el acabado dura segundos. La condición es secar bien la pieza y usar brasa muy fuerte para no recalentar. Mira [[baja-temperatura]] y [[vacio-equipo-y-seguridad]].",
+  "method": [
+   "Cocina en bolsa al vacío con la temperatura del punto deseado: 54-56 °C para vacuno, 58-60 °C para cerdo, 60-62 °C para ave, siempre con tiempo suficiente para pasteurizar según tu tabla de equipo.",
+   "Tiempo según grosor: 1-2 horas para piezas de 3-4 cm de vacuno; cortes duros, 24-48 horas a 60-62 °C.",
+   "Enfría en agua con hielo hasta menos de 4 °C en menos de 90 minutos si no se sirve de inmediato; guarda en frío.",
+   "Antes de marcar, saca de la bolsa, seca con papel y deja 5 minutos al aire.",
+   "Brasa fuerte, 30-60 segundos por lado, con pincelada ligera de grasa o aceite.",
+   "En piezas finas, marca apenas; en gruesas, 1-2 minutos por lado.",
+   "Sirve de inmediato con sal en escamas."
+  ],
+  "ratios": [
+   {
+    "use": "Vacuno 3-4 cm",
+    "ratio": "54-56 °C, 1-2 h",
+    "note": "Marcar 1-2 min por lado."
+   },
+   {
+    "use": "Cerdo ibérico",
+    "ratio": "58-62 °C, 2-3 h",
+    "note": "Brasa final para costra."
+   },
+   {
+    "use": "Cortes duros",
+    "ratio": "60-62 °C, 24-48 h",
+    "note": "Después, brasa breve."
+   }
+  ],
+  "variants": [
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "La primera fase."
+   },
+   {
+    "id": "vacio-equipo-y-seguridad",
+    "name": "Vacío, equipo y seguridad",
+    "note": "Seguridad e higiene."
+   },
+   {
+    "id": "reposos-y-regeneracion",
+    "name": "Reposos y regeneración",
+    "note": "Recalentar sin pasar el punto."
+   }
+  ],
+  "keys": [
+   "Seca antes de marcar: sin eso, no hay costra.",
+   "Brasa fuerte y tiempo corto para no recalentar.",
+   "La temperatura del baño decide el punto.",
+   "Enfría rápido si no se sirve.",
+   "Etiqueta por fecha y temperatura."
+  ],
+  "errors": [
+   {
+    "p": "Sin costra",
+    "fix": "Húmedo o brasa floja. Seca más y sube el fuego."
+   },
+   {
+    "p": "Centro pasado tras marcar",
+    "fix": "Mucho tiempo en brasa. Marca 30-60 segundos."
+   },
+   {
+    "p": "Sabor a bolsa",
+    "fix": "Poco secado. Deja airear 5 minutos."
+   }
+  ],
+  "history": "La cocción a baja temperatura se generalizó en cocina profesional a partir de los equipos de circulación y el vacío. Terminar a la brasa une control y sabor a fuego.",
+  "uses": [
+   "Vacuno",
+   "Cerdo",
+   "Aves",
+   "Pulpo y verduras"
+  ],
+  "keep": "Cocinado y enfriado, 3-5 días a 0-3 °C, tras abatir y etiquetar.",
+  "pro": "Cocina por tandas el día antes, saca la pieza del frío 15 minutos antes de marcar. Un servicio fluido necesita pocos segundos por pieza en brasa.",
+  "related": [
+   "baja-temperatura",
+   "vacio-equipo-y-seguridad",
+   "reposos-y-regeneracion",
+   "punto-de-la-carne",
+   "sellado-y-reposo"
+  ]
+ },
+ {
+  "id": "limpiar-y-mantener-la-parrilla",
+  "name": "Limpiar y mantener la parrilla",
+  "name_en": "Cleaning and maintaining the grill",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "limpiar la parrilla",
+   "cepillar la parrilla",
+   "mantenimiento del josper",
+   "engrasar la parrilla",
+   "season grill"
+  ],
+  "summary": "Limpieza diaria, engrasado, cuidado de rejillas y mantenimiento básico del hogar y del josper para que no se peguen los productos ni amarguen.",
+  "what": "Una parrilla limpia no se pega, marca bien y no amarga. La rutina es sencilla: calentar, raspar, engrasar y retirar la ceniza fría. Cada tanto, desengrasar a fondo y revisar piezas. Lo importante es hacerlo siempre en el mismo orden y sin productos químicos que dejen sabor.",
+  "method": [
+   "Antes del servicio: calienta la parrilla y raspa los restos con espátula o cepillo, y si usas cepillo de cerdas metálicas revisa que no quede ninguna suelta en la parrilla.",
+   "Engrasa con un paño empapado en aceite de oliva o de girasol, sujeto con pinzas, y pásalo por los barrotes calientes.",
+   "Entre tandas: raspa restos de pescado, azúcar o marinadas antes de que se quemen.",
+   "Al cerrar: deja que se enfríe el carbón sin aire; no apagues con agua.",
+   "Al día siguiente, retira ceniza fría, vacía bandejas de grasa y limpia el fondo.",
+   "Semanalmente: desengrasa rejillas con agua caliente y desengrasante alimentario, aclara y seca. Pasa un paño con aceite para evitar óxido.",
+   "Revisa juntas, puertas, entradas de aire y chimenea; limpia el conducto de humos según el plan del local."
+  ],
+  "ratios": [
+   {
+    "use": "Cada servicio",
+    "ratio": "Calentar, raspar, engrasar",
+    "note": "5 minutos."
+   },
+   {
+    "use": "Cada día",
+    "ratio": "Retirar ceniza y grasa",
+    "note": "Con todo frío."
+   },
+   {
+    "use": "Cada semana",
+    "ratio": "Desengrasar rejillas",
+    "note": "Aclarar y aceitar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cazuelas-de-barro-y-hierro",
+    "name": "Cazuelas de barro y hierro",
+    "note": "Mismo mantenimiento de hierro curado."
+   },
+   {
+    "id": "fuego-y-brasa",
+    "name": "Dominar el fuego y la brasa",
+    "note": "Uso general de la parrilla."
+   },
+   {
+    "id": "grasa-y-llamaradas",
+    "name": "Grasa y llamaradas",
+    "note": "Menos grasa acumulada."
+   }
+  ],
+  "keys": [
+   "Calienta antes de raspar: lo carbonizado sale mejor.",
+   "Aceite fino en la parrilla caliente, no en el producto frío.",
+   "Nunca agua fría sobre rejilla caliente.",
+   "Sin desengrasantes agresivos que dejen olor.",
+   "Seca bien y aceita las rejillas para evitar óxido."
+  ],
+  "errors": [
+   {
+    "p": "Producto pegado",
+    "fix": "Parrilla sucia o sin engrasar. Calienta, raspa y pasa paño con aceite."
+   },
+   {
+    "p": "Sabor a rancio o amargo",
+    "fix": "Grasa vieja en rejilla o fondo. Desengrasa a fondo."
+   },
+   {
+    "p": "Óxido",
+    "fix": "Quedó húmeda. Seca y aceita tras limpiar."
+   }
+  ],
+  "history": "Las parrillas siempre han pedido limpieza y aceite. El acero y el hierro de los hornos de brasa modernos agradecen el mismo cuidado.",
+  "uses": [
+   "Brasa diaria",
+   "Mantenimiento semanal",
+   "Cierre"
+  ],
+  "keep": "Rejillas secas y aceitadas; carbón y leña tapados y secos.",
+  "pro": "Apunta quién limpia cada día y la rutina semanal en la ficha de cierre. Sigue siempre las instrucciones del fabricante para el josper.",
+  "related": [
+   "fuego-y-brasa",
+   "grasa-y-llamaradas",
+   "marcas-de-parrilla-y-cuadricula",
+   "encender-y-gobernar-la-brasa",
+   "cazuelas-de-barro-y-hierro"
+  ]
  }
 ]

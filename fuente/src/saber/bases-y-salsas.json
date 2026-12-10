@@ -1,0 +1,2508 @@
+[
+ {
+  "id": "salsa-chasseur",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa chasseur",
+  "name_en": "Chasseur sauce",
+  "aka": [
+   "salsa cazadora",
+   "chasseur",
+   "sauce chasseur",
+   "hunter's sauce"
+  ],
+  "summary": "Salsa de jugo ligado con champiñón salteado, chalota, vino blanco y tomate, pensada para carnes de caza, aves y piezas a la brasa.",
+  "what": "Es una salsa de [[jugo-de-carne]] o [[demi-glace]] a la que se añade una guarnición salteada de champiñón, chalota y tomate, desglasada con vino blanco. Se acaba con mantequilla fría y un golpe de hierba fresca. Funciona porque une el fondo tostado de la carne con la acidez del vino y el tomate; es una salsa de carne con textura, no una crema.",
+  "base": {
+   "for": "1 l de salsa (unas 20 raciones de 50 ml)",
+   "items": [
+    [
+     "Demi-glace o jugo de carne ligado",
+     "800 ml"
+    ],
+    [
+     "Champiñón laminado",
+     "300 g"
+    ],
+    [
+     "Chalota picada fina",
+     "80 g"
+    ],
+    [
+     "Vino blanco seco",
+     "200 ml"
+    ],
+    [
+     "Tomate maduro, pelado y en dados",
+     "150 g"
+    ],
+    [
+     "Mantequilla fría",
+     "60 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ],
+    [
+     "Perejil y estragón picados",
+     "10 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Saltea el champiñón en sartén muy caliente con el aceite, en dos tandas para que no suelte agua; que coja color dorado, unos 4-5 minutos por tanda. Reserva.",
+    "En la misma sartén, baja el fuego y sofríe la chalota 2 minutos con 20 g de mantequilla sin que tome color.",
+    "Desglasa con el vino y reduce a seco, unos 5 minutos, rascando el fondo.",
+    "Añade el demi-glace y el tomate; cuece suave 10 minutos, espumando.",
+    "Devuelve el champiñón y cuece 3 minutos más. Debe napar la cuchara sin ser pesada.",
+    "Fuera del fuego, monta con el resto de la mantequilla fría en trozos, añade las hierbas y rectifica de sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Guarnición sobre jugo",
+    "ratio": "300 g de champiñón y 150 g de tomate por litro de salsa",
+    "note": "si hay más guarnición que salsa, se vuelve un guiso"
+   },
+   {
+    "use": "Servicio de plato",
+    "ratio": "40-60 ml por ración",
+    "note": "debajo o al lado de la pieza, no por encima si hay costra"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-de-setas",
+    "name": "Salsa de setas",
+    "note": "Sin tomate, con setas de temporada y a veces nata."
+   },
+   {
+    "id": "salsa-marinera",
+    "name": "Marinera",
+    "note": "Otra salsa con vino, pero de pescado y marisco; no confundir."
+   },
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "Familia general de reducciones de vino con fondo."
+   }
+  ],
+  "keys": [
+   "El champiñón se sella en seco y caliente: si hierve en su agua, la salsa sale gris y sin sabor.",
+   "Reduce el vino del todo antes de meter el fondo; el alcohol crudo se nota.",
+   "El tomate va en dados sin piel ni pepitas para que no enturbie ni acidifique de más.",
+   "La mantequilla fría al final da brillo; si hierve después, se corta.",
+   "Las hierbas frescas van fuera del fuego, o pierden color y aroma."
+  ],
+  "errors": [
+   {
+    "p": "Salsa aguada y gris",
+    "fix": "El champiñón soltó agua. Saltéalo en tandas y escúrrelo antes de añadirlo."
+   },
+   {
+    "p": "Demasiado ácida",
+    "fix": "El vino o el tomate no se redujeron lo suficiente. Reduce 3-4 minutos más o corrige con una cucharada de demi-glace."
+   },
+   {
+    "p": "Aceitosa en la superficie",
+    "fix": "Se hirvió tras montar la mantequilla. Bátela con unas gotas de agua fría fuera del fuego."
+   }
+  ],
+  "history": "Su nombre significa «cazador» en francés y es una guarnición de la cocina clásica francesa para carnes de caza y aves. Con los años perdió la base de espagnole y hoy se hace casi siempre sobre jugo reducido, más ligera.",
+  "uses": [
+   "Pollo y gallina a la brasa",
+   "Conejo y perdiz",
+   "Entrecot o chuletón en servicio de carta clásica",
+   "Lomo de cerdo"
+  ],
+  "keep": "Sin la mantequilla final aguanta 4 días en frío o 2 meses abatida y congelada. Recalienta suave y monta la mantequilla en el momento; no la guardes ya montada más de 24 horas.",
+  "pro": "En brasa, usa los restos de la parrilla: desglasa la bandeja de las aves con el vino y tendrás el fondo tostado gratis. Prepara el jugo y la guarnición por separado, y en el pase une por cazo, montando con mantequilla en bloques de 10 raciones. Mantenla a 65-70 °C en baño maría.",
+  "related": [
+   "demi-glace",
+   "jugo-de-carne",
+   "salsa-de-setas",
+   "salsas-de-vino",
+   "beurre-monte"
+  ]
+ },
+ {
+  "id": "salsa-paloise",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa paloise",
+  "name_en": "Paloise sauce",
+  "aka": [
+   "paloise",
+   "sauce paloise",
+   "bearnesa de menta",
+   "mint béarnaise"
+  ],
+  "summary": "Bearnesa en la que el estragón se sustituye por menta fresca, una emulsión de yema y mantequilla ideal con cordero a la brasa.",
+  "what": "Es una [[bearnesa]] hecha con menta en lugar de estragón: misma reducción de vinagre y chalota, mismas yemas emulsionadas con mantequilla clarificada, pero con hierba más fresca y dulce. Es una [[emulsiones|emulsión]] caliente y delicada. Se hace al momento o en pequeñas tandas y se mantiene tibia.",
+  "base": {
+   "for": "500 ml de salsa (10-12 raciones)",
+   "items": [
+    [
+     "Chalota picada fina",
+     "40 g"
+    ],
+    [
+     "Vinagre de vino blanco",
+     "80 ml"
+    ],
+    [
+     "Vino blanco seco",
+     "60 ml"
+    ],
+    [
+     "Pimienta en grano machacada",
+     "2 g"
+    ],
+    [
+     "Menta fresca (tallos y hojas)",
+     "20 g"
+    ],
+    [
+     "Yemas",
+     "5 (unos 100 g)"
+    ],
+    [
+     "Mantequilla clarificada, tibia a 55-60 °C",
+     "350 g"
+    ],
+    [
+     "Sal y limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Reduce en un cazo chalota, vinagre, vino, pimienta y los tallos de menta hasta quedar 3 cucharadas de líquido espeso, unos 6-8 minutos. Cuela y deja templar.",
+    "Pon las yemas con la reducción y 1 cucharada de agua al baño maría suave; bate hasta que dupliquen y formen cinta, sin pasar de 65 °C.",
+    "Retira del calor y añade la mantequilla en hilo fino sin dejar de batir; al espesar, alterna con unas gotas de agua tibia.",
+    "Pica fina la menta de las hojas justo antes de servir y añádela con sal y unas gotas de limón.",
+    "Mantén en un recipiente tibio, nunca sobre el fuego directo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Emulsión base",
+    "ratio": "1 yema por 70-80 g de mantequilla clarificada",
+    "note": "más grasa la hace pesada y la corta"
+   },
+   {
+    "use": "Reducción",
+    "ratio": "16 ml de vinagre por yema",
+    "note": "da el punto ácido que equilibra al cordero"
+   }
+  ],
+  "variants": [
+   {
+    "id": "bearnesa",
+    "name": "Bearnesa",
+    "note": "Con estragón y perifollo; la salsa de la que parte."
+   },
+   {
+    "id": "holandesa",
+    "name": "Holandesa",
+    "note": "Sin reducción de chalota ni hierbas, más ligera."
+   },
+   {
+    "id": "salsa-mousseline",
+    "name": "Mousseline",
+    "note": "Holandesa aligerada con nata montada."
+   }
+  ],
+  "keys": [
+   "La menta se pica al final: si entra en la reducción caliente, se oscurece y amarga.",
+   "Yemas por debajo de 65 °C; por encima, la salsa se granula.",
+   "Mantequilla clarificada tibia, no hirviendo: se integra mejor y no cuece la yema.",
+   "El limón final equilibra el dulzor de la menta; sin él queda empalagosa.",
+   "Se hace a pequeñas tandas: no dura en el pase como un jugo."
+  ],
+  "errors": [
+   {
+    "p": "Se corta",
+    "fix": "Bate una yema nueva con una cucharada de agua en otro bol e incorpora la salsa cortada poco a poco."
+   },
+   {
+    "p": "Sabe a vinagre crudo",
+    "fix": "Reducción incompleta. Debe quedar casi seca y aromática."
+   },
+   {
+    "p": "Verde oscuro y amarga",
+    "fix": "Menta picada demasiado pronto o con mucho tallo. Usa solo hojas y pícala al final."
+   }
+  ],
+  "history": "Es una variante de la bearnesa propia de la cocina clásica francesa; su nombre remite a Pau, en el Bearne. La combinación con cordero es la clásica, igual que la menta en la tradición inglesa.",
+  "uses": [
+   "Chuletillas de cordero a la brasa",
+   "Pierna o paletilla de cordero asada",
+   "Solomillo de ternera",
+   "Verduras asadas a la brasa y espárragos"
+  ],
+  "keep": "Tibia a 50-55 °C no más de 1 hora, en recipiente tapado. No se conserva ni se recalienta; lo sobrante, tíralo. La reducción sí se prepara el día anterior.",
+  "pro": "Deja hechas las reducciones colada en bolsas de 80 ml. En servicio, monta tandas de 6-8 raciones en baño maría y mantén en termo de boca ancha pre-calentado. Con cordero a la brasa, sirve en un cuenco aparte para no empapar la costra.",
+  "related": [
+   "bearnesa",
+   "holandesa",
+   "salsa-mousseline",
+   "emulsiones",
+   "cordero"
+  ]
+ },
+ {
+  "id": "salsa-bercy",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Bercy",
+  "name_en": "Bercy sauce",
+  "aka": [
+   "Bercy",
+   "sauce Bercy",
+   "salsa bercy de pescado"
+  ],
+  "summary": "Salsa de pescado a base de chalota sudada, vino blanco, fumet reducido y mantequilla, ácida y ligera, para pescado a la plancha o al horno.",
+  "what": "Se hace sudando chalota en mantequilla, reduciendo con vino blanco, añadiendo [[fumet]] y ligando con mantequilla fría; a veces, con un poco de [[veloute]] de pescado. Resulta una salsa fina, de acidez limpia y ligeramente ligada, que acompaña al pescado sin tapar su sabor.",
+  "base": {
+   "for": "400 ml (8 raciones de 50 ml)",
+   "items": [
+    [
+     "Chalota picada fina",
+     "60 g"
+    ],
+    [
+     "Mantequilla",
+     "20 g + 100 g fría"
+    ],
+    [
+     "Vino blanco seco",
+     "200 ml"
+    ],
+    [
+     "Fumet de pescado",
+     "400 ml"
+    ],
+    [
+     "Nata 35 %",
+     "50 ml"
+    ],
+    [
+     "Perejil picado",
+     "10 g"
+    ],
+    [
+     "Limón, sal y pimienta blanca",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Suda la chalota en los 20 g de mantequilla a fuego bajo 3-4 minutos, sin color.",
+    "Añade el vino y reduce a la mitad, unos 6 minutos.",
+    "Agrega el fumet y reduce a la mitad, hasta unos 250 ml, 10-12 minutos.",
+    "Añade la nata y hierve 2 minutos para dar cuerpo.",
+    "Fuera del fuego, monta con los 100 g de mantequilla fría en dados, a golpe de varilla.",
+    "Termina con el perejil, un chorrito de limón y sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Reducción",
+    "ratio": "unos 250 ml de reducción por 600 ml de vino y fumet",
+    "note": "menos reducción, salsa floja; más, salada"
+   },
+   {
+    "use": "Montaje",
+    "ratio": "100-120 g de mantequilla por 250 ml de reducción",
+    "note": "si lleva nata, 80-100 g"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-vin-blanc",
+    "name": "Salsa vin blanc",
+    "note": "Más espesa, con roux y yema, y montada con mantequilla."
+   },
+   {
+    "id": "beurre-blanc",
+    "name": "Beurre blanc",
+    "note": "Solo vino, chalota y vinagre; sin fumet."
+   },
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "Marco general de las reducciones de vino."
+   }
+  ],
+  "keys": [
+   "Un fumet de buena calidad y limpio manda: si está turbio o salado, la salsa lo hereda.",
+   "Reduce el vino antes del fumet; el alcohol y la acidez cruda se pierden.",
+   "La mantequilla va fría y fuera del fuego para que emulsione.",
+   "No hiervas tras montar; mantén a 55-60 °C.",
+   "Limón al final, no antes: se pierde frescor al cocer."
+  ],
+  "errors": [
+   {
+    "p": "Se corta y suelta grasa",
+    "fix": "Se montó con la reducción demasiado caliente. Añade una cucharada de agua fría y bate con varilla."
+   },
+   {
+    "p": "Demasiado salada",
+    "fix": "El fumet estaba salado y se redujo. Reduce menos y sazona solo al final."
+   },
+   {
+    "p": "Sabe a vino agrio",
+    "fix": "Vino de calidad baja o sin reducir. Usa vino seco y reduce más."
+   }
+  ],
+  "history": "Es una salsa de la cocina clásica francesa de pescado cuyo nombre se asocia a un barrio de París. Hoy se prepara más ligera, con menos harina y más mantequilla.",
+  "uses": [
+   "Lubina y dorada al horno o a la plancha",
+   "Lenguado",
+   "Merluza al vapor",
+   "Mejillones y almejas abiertos"
+  ],
+  "keep": "Mejor al momento. La reducción sin mantequilla aguanta 2 días en frío; monta con mantequilla solo antes de servir. Montada, 40 minutos en baño a 55 °C.",
+  "pro": "Prepara la reducción de vino, chalota y fumet en lote, enfriada en botes de 250 ml. En servicio, caliéntala en cazo pequeño y monta con mantequilla por pedidos. Con pescado de brasa, quedan bien dos cucharadas como base sobre el plato, no encima.",
+  "related": [
+   "fumet",
+   "salsa-vin-blanc",
+   "beurre-blanc",
+   "veloute",
+   "salsas-de-vino",
+   "salsa-duglere"
+  ]
+ },
+ {
+  "id": "salsa-aurora",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa aurora",
+  "name_en": "Aurore sauce",
+  "aka": [
+   "aurora",
+   "sauce aurore",
+   "velouté con tomate"
+  ],
+  "summary": "Velouté de ave o ternera teñido y aromatizado con concentrado de tomate; salsa rosada y suave para huevos, aves y verduras.",
+  "what": "Es un [[veloute]] al que se le añade puré o concentrado de tomate y se acaba con mantequilla. El tomate le da color salmón (de ahí el nombre «aurora»), ligera acidez y un fondo dulce. Es una salsa sencilla, de las llamadas compuestas a partir de una salsa madre.",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Velouté de ave",
+     "900 ml"
+    ],
+    [
+     "Concentrado de tomate",
+     "40 g"
+    ],
+    [
+     "Tomate triturado colado",
+     "100 g"
+    ],
+    [
+     "Mantequilla fría",
+     "40 g"
+    ],
+    [
+     "Nata 35 %",
+     "50 ml"
+    ],
+    [
+     "Sal, pimienta blanca y unas gotas de limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Calienta el velouté a fuego medio, removiendo.",
+    "Rehoga aparte el concentrado de tomate en una cucharada de mantequilla 2 minutos, hasta que pierda el sabor a crudo y huela dulce.",
+    "Mézclalo con el tomate triturado y añádelo al velouté.",
+    "Cuece suave 10-12 minutos, removiendo; ha de napar la cuchara.",
+    "Cuela por chino fino, rectifica de sal y monta con la mantequilla fría y la nata fuera del fuego."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Color y sabor",
+    "ratio": "40-50 g de concentrado por litro de velouté",
+    "note": "más y se vuelve salsa de tomate; menos y no se nota"
+   },
+   {
+    "use": "Ligazón para gratinar",
+    "ratio": "añadir 1 yema por 250 ml",
+    "note": "para huevos o aves cubiertos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "veloute",
+    "name": "Velouté",
+    "note": "La base; el aurora es su derivada con tomate."
+   },
+   {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "note": "Sin ligazón de roux, más intensa."
+   },
+   {
+    "id": "bechamel",
+    "name": "Bechamel",
+    "note": "Con tomate daría una rosa, pero más pesada."
+   }
+  ],
+  "keys": [
+   "Rehogar el concentrado en grasa quita el sabor metálico y lo concentra.",
+   "Cuela el tomate para que no queden pieles ni pepitas.",
+   "Sazona con prudencia: el concentrado ya aporta sal y acidez.",
+   "Una gota de limón o azúcar equilibra, según la acidez del tomate.",
+   "Que el velouté de base sea suave, o el tomate lo tapa todo."
+  ],
+  "errors": [
+   {
+    "p": "Color apagado o marrón",
+    "fix": "El concentrado se quemó al rehogar. Hazlo a fuego bajo."
+   },
+   {
+    "p": "Ácida",
+    "fix": "Tomate sin rehogar o poco maduro. Cuece más y corrige con una pizca de azúcar."
+   },
+   {
+    "p": "Con grumos",
+    "fix": "El velouté estaba mal hecho. Pasa por colador y turmixa."
+   }
+  ],
+  "history": "Es una de las salsas derivadas del velouté de la cocina clásica francesa. En la cocina actual se ve poco en carta, aunque sigue siendo útil para guarniciones y platos de huevo.",
+  "uses": [
+   "Huevos poché o duros",
+   "Pollo hervido o pochado",
+   "Pasta rellena",
+   "Verduras al horno"
+  ],
+  "keep": "Frío, 3 días; abatida y congelada, 2 meses. Recalienta con un chorro de caldo y remueve; no la hiervas fuerte.",
+  "pro": "Si tienes velouté de base en bolsas, la aurora se resuelve en minutos. Calcula 50-60 ml por ración. Para brasa, es buen acompañamiento de pollo asado si no quieres una salsa pesada de jugo.",
+  "related": [
+   "veloute",
+   "salsa-de-tomate",
+   "suprema",
+   "bechamel",
+   "salsa-poulette"
+  ]
+ },
+ {
+  "id": "salsa-colbert",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Colbert",
+  "name_en": "Colbert butter",
+  "aka": [
+   "mantequilla Colbert",
+   "Colbert",
+   "beurre Colbert",
+   "maître d'hôtel con estragón"
+  ],
+  "summary": "Mantequilla compuesta de perejil, limón y estragón, con glace de carne; se sirve fundiéndose sobre pescado frito o carne a la brasa.",
+  "what": "Es una [[mantequillas-compuestas|mantequilla compuesta]] hecha con mantequilla pomada, hierbas picadas, limón y un poco de [[glace]] de carne; se enrolla en film, se enfría en cilindro y se corta en rodajas que se funden sobre el plato caliente. Su particularidad es el toque de estragón y glace, que le da un fondo más profundo que a la clásica «maître d'hôtel».",
+  "base": {
+   "for": "500 g (unas 40 rodajas de 12 g)",
+   "items": [
+    [
+     "Mantequilla pomada (20 °C)",
+     "400 g"
+    ],
+    [
+     "Perejil picado fino",
+     "30 g"
+    ],
+    [
+     "Estragón picado fino",
+     "10 g"
+    ],
+    [
+     "Glace de carne tibia",
+     "20 g"
+    ],
+    [
+     "Zumo de limón",
+     "20 ml"
+    ],
+    [
+     "Chalota picada muy fina",
+     "15 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Pon la mantequilla pomada en un bol; que esté blanda pero no fundida.",
+    "Blanquea las hierbas 5 segundos en agua hirviendo, refresca, seca bien y pica muy fino; quedan verdes y no oxidan.",
+    "Mezcla la mantequilla con hierbas, chalota, glace, zumo de limón, sal y pimienta; bate hasta ligar sin incorporar mucho aire.",
+    "Pasa a film transparente y forma un cilindro de 3-4 cm de diámetro; cierra con firmeza, quitando aire.",
+    "Refrigera mínimo 3 horas; después, corta rodajas de 10-15 g."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Porción",
+    "ratio": "10-15 g por ración",
+    "note": "sobre pescado o carne recién salida del fuego"
+   },
+   {
+    "use": "Hierbas",
+    "ratio": "8-10 % del peso de mantequilla",
+    "note": "menos y se pierde; más y se vuelve verde amarga"
+   }
+  ],
+  "variants": [
+   {
+    "id": "mantequillas-compuestas",
+    "name": "Mantequillas compuestas",
+    "note": "Familia completa: anchoa, ajo, café de París…"
+   },
+   {
+    "id": "beurre-monte",
+    "name": "Beurre monté",
+    "note": "Mantequilla emulsionada en caliente, otra cosa."
+   },
+   {
+    "id": "mantequillas-de-algas-miso-y-verdura",
+    "name": "Mantequillas de algas y miso",
+    "note": "Versión actual para pescado a la brasa."
+   }
+  ],
+  "keys": [
+   "Mantequilla pomada, no fundida: fundida se separa y queda grasienta.",
+   "Escalda y seca las hierbas para que no pierdan color ni suelten agua.",
+   "El limón en poca cantidad: es perfume, no ácido.",
+   "Corta las rodajas con cuchillo caliente, limpio y seco.",
+   "Colócala sobre la pieza caliente, no sobre un plato frío."
+  ],
+  "errors": [
+   {
+    "p": "Se ve granulosa o rota",
+    "fix": "Estaba demasiado fría o demasiado caliente al mezclar. Recupera dejando atemperar a 20 °C y bate."
+   },
+   {
+    "p": "Verde grisácea",
+    "fix": "Hierbas sin blanquear o picadas con cuchillo romo. Usa hierba escaldada."
+   },
+   {
+    "p": "Sale agua",
+    "fix": "La hierba o el limón llevaban humedad. Seca y mezcla bien."
+   }
+  ],
+  "history": "Es una mantequilla compuesta de la cocina clásica francesa, habitual con pescado frito. Su nombre es de tradición; no se conocen con certeza sus orígenes.",
+  "uses": [
+   "Pescado a la plancha o frito",
+   "Chuletón y entrecot a la brasa",
+   "Verduras asadas",
+   "Pan tostado"
+  ],
+  "keep": "En film, 1 semana en frío; congelada, 3 meses. Corta en rodajas congeladas y atempera 5 minutos antes de usar.",
+  "pro": "Haz cilindros de 250 g, abátelos y congela; cuando llega el pedido, rodaja sobre la pieza justo al sacarla de la brasa. Con pescado frito a la plancha, es un acabado muy rápido.",
+  "related": [
+   "mantequillas-compuestas",
+   "glace",
+   "beurre-monte",
+   "mantequilla-casera",
+   "mantequilla-noisette"
+  ]
+ },
+ {
+  "id": "salsa-nantua-y-cardenal",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Nantua y cardenal",
+  "name_en": "Nantua and cardinal sauces",
+  "aka": [
+   "Nantua",
+   "sauce Nantua",
+   "salsa cardenal",
+   "sauce cardinal",
+   "salsa de cangrejo de río",
+   "salsa de crustáceo"
+  ],
+  "summary": "Dos salsas de crustáceo ligadas: Nantua, de velouté o bechamel con mantequilla de crustáceo; cardenal, de bechamel con fumet de pescado y mantequilla de bogavante.",
+  "what": "Son salsas madre enriquecidas con crustáceo. La Nantua se hace con [[bechamel]] o [[veloute]] de pescado, nata y mantequilla de cangrejo de río; la cardenal parte de bechamel con [[fumet]] y se tiñe con mantequilla de bogavante. Hoy se hacen con cabezas y caparazones de gamba, cigala o bogavante, que dan un color anaranjado y un sabor marino muy concentrado.",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Bechamel fina o velouté de pescado",
+     "700 ml"
+    ],
+    [
+     "Fumet de pescado",
+     "150 ml"
+    ],
+    [
+     "Mantequilla de crustáceo (ver pasos)",
+     "80 g"
+    ],
+    [
+     "Nata 35 %",
+     "100 ml"
+    ],
+    [
+     "Coñac o brandy",
+     "30 ml"
+    ],
+    [
+     "Pimentón dulce o pimienta de cayena",
+     "1 g"
+    ],
+    [
+     "Sal y limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Mantequilla de crustáceo: tritura 200 g de cabezas y caparazones tostados con 200 g de mantequilla; cuece suave 15 minutos sin hervir fuerte, cuela por estameña a un bol de agua helada y recoge la mantequilla coloreada de arriba.",
+    "Calienta la bechamel o el velouté con el fumet; remueve con varilla para evitar fondo pegado.",
+    "Flambea el coñac aparte y añádelo; reduce 3 minutos.",
+    "Incorpora la nata y cuece 5 minutos suave hasta napar.",
+    "Cuela, y fuera del fuego monta con la mantequilla de crustáceo fría en dados.",
+    "Sazona con cayena, sal y unas gotas de limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mantequilla de crustáceo",
+    "ratio": "1 parte de caparazón por 1 de mantequilla",
+    "note": "tostar antes para color y sabor"
+   },
+   {
+    "use": "Base",
+    "ratio": "1 l de velouté o bechamel por 80-100 g de mantequilla de crustáceo",
+    "note": "la cardenal, algo más ligera de nata"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-americana",
+    "name": "Salsa americana",
+    "note": "Salsa de crustáceo con tomate y coñac, más intensa."
+   },
+   {
+    "id": "salsas-de-coral-y-erizo",
+    "name": "Salsas de coral y erizo",
+    "note": "Otras salsas de marisco con vísceras."
+   },
+   {
+    "id": "fondo-de-marisco",
+    "name": "Fondo de marisco",
+    "note": "Base para aromatizar sin mantequilla."
+   }
+  ],
+  "keys": [
+   "Tuesta los caparazones hasta oscurecer antes de triturar; ahí está el sabor.",
+   "La mantequilla de crustáceo no debe hervir: pierde color y amarga.",
+   "Cuela muy fino; los trozos de cáscara estropean la textura.",
+   "Al servir con pescado delicado, rebaja la nata para no taparlo.",
+   "Una gota de coñac y la cayena avivan el conjunto."
+  ],
+  "errors": [
+   {
+    "p": "Color apagado",
+    "fix": "Caparazones sin tostar o mantequilla recocida. Tuesta más y funde a fuego suave."
+   },
+   {
+    "p": "Arenosa",
+    "fix": "Mala colada. Repite por estameña o chino fino."
+   },
+   {
+    "p": "Demasiado pesada",
+    "fix": "Mucha nata o roux. Aclara con fumet."
+   }
+  ],
+  "history": "Son salsas de la cocina clásica francesa de restaurante. Nantua remite a una localidad francesa tradicionalmente asociada al cangrejo de río; la cardenal se llama así por el color rojo.",
+  "uses": [
+   "Pescado blanco pochado o al vapor",
+   "Quenelles y rellenos de pescado",
+   "Huevos o crepes rellenos",
+   "Gratinados de marisco"
+  ],
+  "keep": "La mantequilla de crustáceo, 1 semana en frío o 3 meses congelada. La salsa, 2 días; recalienta suave con fumet.",
+  "pro": "Con las cabezas de gamba y cigala de la brasa, haz la mantequilla en bloques de 500 g. Monta la salsa por tandas de 10 raciones; mantén a 60 °C. Sirve con pescado de roca pochado, no sobre uno frito.",
+  "related": [
+   "salsa-americana",
+   "fumet",
+   "veloute",
+   "bechamel",
+   "fondo-de-marisco",
+   "salsas-de-coral-y-erizo"
+  ]
+ },
+ {
+  "id": "salsa-remoulade",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa rémoulade",
+  "name_en": "Rémoulade sauce",
+  "aka": [
+   "remoulade",
+   "sauce rémoulade",
+   "rémoulade",
+   "salsa tártara francesa"
+  ],
+  "summary": "Mayonesa con alcaparras, pepinillos, hierbas y mostaza, firme y ácida, para fritos, pescado frío y verduras.",
+  "what": "Es una [[mayonesa]] reforzada con mostaza, alcaparras, pepinillos y hierbas picadas, a veces con anchoa. Se parece a la salsa tártara, pero lleva mostaza y más hierba, y a veces anchoa; se come fría. Su acidez corta la grasa de los fritos y el sabor de los pescados fríos.",
+  "base": {
+   "for": "500 g (12-15 raciones)",
+   "items": [
+    [
+     "Mayonesa firme",
+     "350 g"
+    ],
+    [
+     "Mostaza de Dijon",
+     "25 g"
+    ],
+    [
+     "Alcaparras picadas",
+     "30 g"
+    ],
+    [
+     "Pepinillos picados",
+     "40 g"
+    ],
+    [
+     "Perejil, cebollino y estragón picados",
+     "20 g"
+    ],
+    [
+     "Chalota picada muy fina",
+     "20 g"
+    ],
+    [
+     "Anchoa picada (opcional)",
+     "1 filete"
+    ],
+    [
+     "Zumo de limón, sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Pica alcaparras y pepinillos finos y escúrrelos a presión sobre un paño; que no suelten agua.",
+    "Pica las hierbas justo antes para que no pierdan color.",
+    "Mezcla la mayonesa con la mostaza.",
+    "Incorpora todo lo picado y la anchoa; remueve con espátula, sin batir.",
+    "Ajusta con limón y pimienta; reposa 30 minutos en frío para que se integre."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Picado y encurtidos",
+    "ratio": "110 g de picado por 350 g de mayonesa",
+    "note": "algo más del 30 %; menos y no se nota"
+   },
+   {
+    "use": "Rémoulade de apio",
+    "ratio": "150 ml de salsa por 400 g de apio rallado",
+    "note": "se ablanda 20 minutos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "mayonesa",
+    "name": "Mayonesa",
+    "note": "La base."
+   },
+   {
+    "id": "salsa-verde",
+    "name": "Salsa verde",
+    "note": "Otra salsa de hierbas y alcaparras, pero con aceite, no mayonesa."
+   },
+   {
+    "id": "alino-alcaparras-limon",
+    "name": "Aliño de alcaparras y limón",
+    "note": "Versión ligera sin huevo."
+   }
+  ],
+  "keys": [
+   "La mayonesa debe ir firme: los encurtidos sueltan líquido y la aflojan.",
+   "Escurre y seca todos los encurtidos.",
+   "Mezcla con espátula, para no romper la emulsión.",
+   "Prueba antes de salar: alcaparras, anchoa y pepinillos ya son salados.",
+   "Reposo de 30 minutos y vuelve a probar."
+  ],
+  "errors": [
+   {
+    "p": "Aguada",
+    "fix": "Encurtidos mal escurridos. Añade una cucharada de mayonesa firme o una yema batida con aceite."
+   },
+   {
+    "p": "Demasiado salada",
+    "fix": "Añade más mayonesa y limón; corrige con hierba."
+   },
+   {
+    "p": "Hierbas oscuras",
+    "fix": "Picadas con antelación o con cuchillo romo. Pícalas al momento."
+   }
+  ],
+  "history": "Es una salsa fría de la cocina clásica francesa; su nombre es de tradición y se ha extendido por Europa en variantes regionales, incluida la que se sirve con apio rallado.",
+  "uses": [
+   "Pescado frito",
+   "Pescado frío o ahumado",
+   "Apio rallado o verduras crudas",
+   "Huevos duros",
+   "Bocadillos de pescado empanado"
+  ],
+  "keep": "En frío, 3 días en recipiente cerrado; no congelar. Si es con mayonesa casera, consúmela en 48 horas.",
+  "pro": "Haz la mayonesa en lote y añade el picado por tandas para que mantenga firmeza. Con fritos de pescado o calamar, sirve en cuenco de 40 g por pedido.",
+  "related": [
+   "mayonesa",
+   "salsa-verde",
+   "rebozados-y-empanados",
+   "emulsiones",
+   "mostazas",
+   "aceitunas-y-alcaparras"
+  ]
+ },
+ {
+  "id": "salsa-thermidor",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Thermidor",
+  "name_en": "Thermidor sauce",
+  "aka": [
+   "Thermidor",
+   "bogavante Thermidor",
+   "sauce Thermidor",
+   "langosta Thermidor"
+  ],
+  "summary": "Salsa de bechamel y vino con mostaza y estragón, con la que se rellena y gratina el bogavante o la langosta.",
+  "what": "Es una salsa de [[bechamel]] o [[veloute]] con reducción de vino, chalota y estragón, mostaza y nata, mezclada con la carne de crustáceo troceada; se vuelve a rellenar en el caparazón y se gratina con queso. Se sirve caliente y dorada. Es un plato de estilo clásico, de restaurante, no una salsa para servir suelta.",
+  "base": {
+   "for": "2 bogavantes de 600-700 g (4 raciones)",
+   "items": [
+    [
+     "Bogavante cocido y troceado",
+     "2 piezas"
+    ],
+    [
+     "Chalota picada",
+     "40 g"
+    ],
+    [
+     "Vino blanco seco",
+     "100 ml"
+    ],
+    [
+     "Estragón y perifollo picados",
+     "10 g"
+    ],
+    [
+     "Velouté o bechamel fina",
+     "300 ml"
+    ],
+    [
+     "Mostaza de Dijon",
+     "15 g"
+    ],
+    [
+     "Nata 35 %",
+     "100 ml"
+    ],
+    [
+     "Mantequilla",
+     "30 g"
+    ],
+    [
+     "Queso rallado curado",
+     "40 g"
+    ],
+    [
+     "Coñac, sal y cayena",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Corta el bogavante cocido en dos a lo largo, extrae la carne en dados de 2 cm y reserva los caparazones limpios.",
+    "Sofríe la chalota en mantequilla 3 minutos, añade el coñac, flambea, y el vino; reduce a seco.",
+    "Añade el velouté, la nata y el estragón; cuece 8 minutos hasta napar.",
+    "Fuera del fuego, añade la mostaza y la carne; ajusta con sal y una pizca de cayena.",
+    "Rellena los caparazones, espolvorea el queso y gratina a 220-250 °C, 3-5 minutos, hasta dorar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "120-150 ml de salsa por 200 g de carne",
+    "note": "que ligue, no que ahogue"
+   },
+   {
+    "use": "Gratinado",
+    "ratio": "10 g de queso por mitad",
+    "note": "se mezcla a veces con pan rallado"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-newburg",
+    "name": "Salsa Newburg",
+    "note": "Con yema, nata y jerez; sin gratinar."
+   },
+   {
+    "id": "gratinado",
+    "name": "Gratinado",
+    "note": "Técnica del acabado."
+   },
+   {
+    "id": "salsa-americana",
+    "name": "Salsa americana",
+    "note": "Salsa de bogavante con tomate."
+   }
+  ],
+  "keys": [
+   "No cuezas del todo el bogavante: se acaba en el gratinado y debe quedar tierno.",
+   "La mostaza va al final, fuera del fuego, o pierde fuerza.",
+   "La salsa ha de ser espesa para sostenerse al gratinar.",
+   "Rellena los caparazones calientes para gratinar menos tiempo.",
+   "Que el queso sea curado y poco: el sabor es del bogavante."
+  ],
+  "errors": [
+   {
+    "p": "Bogavante gomoso",
+    "fix": "Cocido en exceso antes y en el gratinado. Cuece 6-7 minutos y gratina rápido."
+   },
+   {
+    "p": "Salsa que suelta líquido",
+    "fix": "Poco espesa o carne húmeda. Escurre y reduce más."
+   },
+   {
+    "p": "Costra quemada",
+    "fix": "Gratinador demasiado cerca. Baja la rejilla o usa pala caliente."
+   }
+  ],
+  "history": "Es un plato clásico de la cocina francesa de restaurante, ligado al bogavante. No se conoce con certeza su origen exacto.",
+  "uses": [
+   "Bogavante gratinado",
+   "Langosta gratinada",
+   "Vieiras en su concha",
+   "Cigalas gratinadas"
+  ],
+  "keep": "Mejor al momento. Puede dejarse relleno y frío 12 horas en cámara; gratina directamente. La salsa sola, 2 días.",
+  "pro": "En brasa, termina el gratinado en josper o salamandra con una pala de hierro caliente. Haz la salsa por la mañana y rellena a demanda; el gratinado es un minuto de pase.",
+  "related": [
+   "salsa-newburg",
+   "bechamel",
+   "veloute",
+   "gratinado",
+   "cigala-y-langosta",
+   "arroz-caldoso-de-bogavante"
+  ]
+ },
+ {
+  "id": "salsa-bigarade",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa bigarade",
+  "name_en": "Bigarade sauce",
+  "aka": [
+   "bigarade",
+   "sauce bigarade",
+   "salsa de naranja amarga",
+   "salsa de pato a la naranja",
+   "orange sauce"
+  ],
+  "summary": "Salsa de jugo de ave reducido con caramelo y vinagre, perfumada con naranja amarga; la clásica del pato.",
+  "what": "Se hace con un [[salsas-agridulces-y-gastriques|gastrique]] (caramelo desglasado con vinagre), jugo de naranja amarga o de naranja con limón, [[jugo-de-carne]] de ave y juliana de piel de naranja blanqueada. Es una salsa agridulce con cuerpo, de color ámbar y brillo. Su equilibrio entre azúcar, ácido y amargor es lo que la define.",
+  "base": {
+   "for": "500 ml (10 raciones)",
+   "items": [
+    [
+     "Azúcar",
+     "50 g"
+    ],
+    [
+     "Vinagre de vino o sidra",
+     "50 ml"
+    ],
+    [
+     "Zumo de naranja amarga (o naranja con un limón)",
+     "200 ml"
+    ],
+    [
+     "Jugo de pato o ave",
+     "500 ml"
+    ],
+    [
+     "Piel de naranja en juliana fina",
+     "20 g"
+    ],
+    [
+     "Licor de naranja",
+     "20 ml"
+    ],
+    [
+     "Mantequilla fría",
+     "30 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Blanquea la juliana de piel de naranja 3 veces, 1 minuto cada una, cambiando el agua; escurre.",
+    "Haz un caramelo rubio con el azúcar en seco, unos 5 minutos a fuego medio.",
+    "Desglasa con el vinagre, que hervirá al instante, y reduce a la mitad.",
+    "Añade el zumo y reduce a la mitad otra vez, unos 8 minutos.",
+    "Agrega el jugo y reduce a 500 ml, 15 minutos.",
+    "Añade el licor y la juliana, rectifica y monta con la mantequilla fría."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Gastrique",
+    "ratio": "1 parte de azúcar por 1 de vinagre",
+    "note": "el punto ácido que equilibra"
+   },
+   {
+    "use": "Jugo",
+    "ratio": "5 partes de jugo por 2 de zumo",
+    "note": "más zumo la hace dulce y floja"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsas-agridulces-y-gastriques",
+    "name": "Salsas agridulces y gastriques",
+    "note": "La técnica base."
+   },
+   {
+    "id": "salsa-cumberland-y-salsas-inglesas",
+    "name": "Cumberland",
+    "note": "Salsa fría de frutas y oporto."
+   },
+   {
+    "id": "salsas-citricas-para-pescado",
+    "name": "Salsas cítricas para pescado",
+    "note": "Misma idea ácida, para pescado."
+   }
+  ],
+  "keys": [
+   "Si no hay naranja amarga, usa naranja dulce con un poco de limón o pomelo.",
+   "Caramelo claro: si oscurece, amarga y se come la naranja.",
+   "Blanquea la piel de naranja; sin blanquear amarga sin gracia.",
+   "El jugo debe estar desengrasado.",
+   "Mantequilla fría al final, sin hervir."
+  ],
+  "errors": [
+   {
+    "p": "Empalagosa",
+    "fix": "Falta ácido. Añade vinagre o zumo de limón."
+   },
+   {
+    "p": "Amarga en exceso",
+    "fix": "Caramelo quemado o piel sin blanquear. Si es el caramelo, repite."
+   },
+   {
+    "p": "Cristaliza",
+    "fix": "Azúcar mal disuelta. Añade 10 ml de agua y reduce de nuevo."
+   }
+  ],
+  "history": "Es una salsa de la cocina clásica francesa de ave, asociada al pato con naranja; bigarade es el nombre francés de la naranja amarga. En muchas cocinas la naranja amarga se sustituyó por naranja dulce.",
+  "uses": [
+   "Pato asado o magret",
+   "Codorniz",
+   "Pollo de corral a la brasa",
+   "Cerdo ibérico"
+  ],
+  "keep": "Sin mantequilla, 4 días en frío o 2 meses congelada. Recalienta y monta al momento.",
+  "pro": "Con el magret al josper, haz la salsa mientras reposa la pieza. Prepara la juliana en lote y guarda con su líquido. En Ibiza, naranja y limón local funcionan si falta naranja amarga.",
+  "related": [
+   "salsas-agridulces-y-gastriques",
+   "jugo-de-carne",
+   "pato",
+   "citricos",
+   "salsas-de-vino"
+  ]
+ },
+ {
+  "id": "salsa-madeira",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Madeira",
+  "name_en": "Madeira sauce",
+  "aka": [
+   "Madeira",
+   "sauce Madère",
+   "salsa de madeira",
+   "salsa madère"
+  ],
+  "summary": "Demi-glace aromatizado con vino de Madeira reducido; salsa de carne oscura, brillante y ligeramente dulce.",
+  "what": "Es un [[demi-glace]] al que se añade vino de Madeira reducido, aportando notas de frutos secos y caramelo. Es una salsa de corte clásico, parecida a la de oporto, que se hace al final para conservar el aroma del vino. Se termina con mantequilla fría para dar brillo.",
+  "base": {
+   "for": "500 ml (10 raciones)",
+   "items": [
+    [
+     "Demi-glace",
+     "500 ml"
+    ],
+    [
+     "Madeira semiseco",
+     "150 ml"
+    ],
+    [
+     "Chalota picada fina",
+     "30 g"
+    ],
+    [
+     "Mantequilla",
+     "10 g + 20 g fría"
+    ],
+    [
+     "Tomillo",
+     "1 rama"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Sofríe la chalota en la mantequilla 3 minutos a fuego medio.",
+    "Añade 100 ml de Madeira y reduce casi a seco, unos 8 minutos.",
+    "Incorpora el demi-glace y el tomillo; cuece 10 minutos, espumando.",
+    "Cuela, devuelve al fuego y reduce hasta napar.",
+    "Fuera del fuego, añade los 50 ml de Madeira restantes y la mantequilla fría, y rectifica."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Intensidad",
+    "ratio": "20-30 % de Madeira sobre el demi",
+    "note": "menos y se pierde, más y es dulzón"
+   },
+   {
+    "use": "Montaje",
+    "ratio": "40 g de mantequilla por litro",
+    "note": "da brillo, sin pesar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "demi-glace",
+    "name": "Demi-glace",
+    "note": "La base."
+   },
+   {
+    "id": "salsa-perigueux",
+    "name": "Salsa Périgueux",
+    "note": "Con trufa, sobre la misma base."
+   },
+   {
+    "id": "salsa-financiere",
+    "name": "Salsa financière",
+    "note": "Madeira con fondo y guarnición de setas."
+   },
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "Marco general."
+   }
+  ],
+  "keys": [
+   "Reduce el vino antes del demi; el alcohol crudo es áspero.",
+   "El último chorro de Madeira, fuera del fuego, da el aroma fresco.",
+   "Usa Madeira de cocina de buena calidad, no sobrecargado de dulce.",
+   "Sazona con cuidado: el demi reducido concentra la sal.",
+   "Cuela fino para dar brillo."
+  ],
+  "errors": [
+   {
+    "p": "Dulzona",
+    "fix": "Madeira muy dulce. Corrige con unas gotas de vinagre o menos vino."
+   },
+   {
+    "p": "Turbia",
+    "fix": "Se hirvió fuerte tras montar. Evítalo."
+   },
+   {
+    "p": "Floja",
+    "fix": "Reduce más el demi."
+   }
+  ],
+  "history": "Es una salsa clásica de la cocina francesa; el vino de Madeira se usa en cocina por su estabilidad y su acidez firme. Su combinación con carnes rojas es tradicional.",
+  "uses": [
+   "Solomillo y chuletón",
+   "Lengua y carne cocida",
+   "Jamón en salsa",
+   "Foie y caza"
+  ],
+  "keep": "Sin mantequilla, 5 días en frío y 3 meses congelada. Recalienta suave, monta al momento.",
+  "pro": "Parte siempre de demi-glace de lote; con él, la salsa es cosa de 10 minutos. En carta de carne a la brasa, 40 ml debajo de la pieza.",
+  "related": [
+   "demi-glace",
+   "salsa-perigueux",
+   "salsa-financiere",
+   "salsas-de-vino",
+   "jugo-de-carne",
+   "vinos-y-licores"
+  ]
+ },
+ {
+  "id": "salsa-matelote",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa matelote",
+  "name_en": "Matelote sauce",
+  "aka": [
+   "matelote",
+   "sauce matelote",
+   "matelote de pescado",
+   "salsa de pescado al vino tinto"
+  ],
+  "summary": "Salsa de vino (tinto o blanco) con fumet, cebollitas y champiñones para pescado de río o de carne firme.",
+  "what": "Es una salsa de [[fumet]] y vino, aromatizada con cebollitas glaseadas, champiñón y hierbas, ligada con [[ligazones|beurre manié]] o con mantequilla. La tradición francesa la usa con anguila, lucio o carpa. Hoy se adapta a pescados de carne firme como el rape o la raya, y es una salsa bien arraigada en la cocina de guiso.",
+  "base": {
+   "for": "1 l (20 raciones de 50 ml)",
+   "items": [
+    [
+     "Vino tinto joven o blanco seco",
+     "400 ml"
+    ],
+    [
+     "Fumet de pescado oscuro",
+     "600 ml"
+    ],
+    [
+     "Chalota y cebolla picadas",
+     "100 g"
+    ],
+    [
+     "Zanahoria en brunoise",
+     "40 g"
+    ],
+    [
+     "Cebollitas pequeñas",
+     "200 g"
+    ],
+    [
+     "Champiñón entero pequeño",
+     "200 g"
+    ],
+    [
+     "Ramillete de tomillo, laurel y perejil",
+     "1"
+    ],
+    [
+     "Mantequilla",
+     "45 g + 50 g fría"
+    ],
+    [
+     "Harina",
+     "15 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Glasea las cebollitas en 15 g de mantequilla con 100 ml de agua, tapadas, 12 minutos; reserva.",
+    "Saltea los champiñones aparte hasta dorar.",
+    "Suda chalota, cebolla y zanahoria 5 minutos en 15 g de mantequilla; añade el vino y reduce a la mitad.",
+    "Agrega el fumet y el ramillete; cuece 20 minutos suave.",
+    "Liga con un beurre manié hecho con 15 g de harina y 15 g de mantequilla, batiendo; cuece 5 minutos.",
+    "Cuela, añade cebollitas y champiñones, y monta con mantequilla fría."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ligazón",
+    "ratio": "30 g de beurre manié por litro",
+    "note": "hay que cocer para quitar sabor a harina"
+   },
+   {
+    "use": "Vino y fumet",
+    "ratio": "3 partes de fumet por 2 de vino",
+    "note": "más vino lo vuelve ácido y morado"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-meurette",
+    "name": "Salsa meurette",
+    "note": "Parecida, de vino tinto, con tocino y ligazón; para huevos."
+   },
+   {
+    "id": "salsa-marinera",
+    "name": "Marinera",
+    "note": "Salsa de marisco con vino blanco."
+   },
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "Marco general."
+   }
+  ],
+  "keys": [
+   "Cuece la reducción hasta que el vino pierda su sabor crudo.",
+   "Un fumet oscuro, con espinas tostadas, da profundidad.",
+   "Las cebollitas se glasean aparte: así no ensucian la salsa.",
+   "La ligazón con beurre manié se hace a fuego suave, sin grumos.",
+   "Prueba la sal al final: el vino y el fumet ya aportan."
+  ],
+  "errors": [
+   {
+    "p": "Morada y áspera",
+    "fix": "Vino tinto poco reducido. Reduce más."
+   },
+   {
+    "p": "Con sabor a harina",
+    "fix": "Falta cocción. Cuece 5-8 minutos más."
+   },
+   {
+    "p": "Cebollitas deshechas",
+    "fix": "Cocidas con la salsa. Glaséalas aparte."
+   }
+  ],
+  "history": "Es un guiso de pescado de la cocina francesa tradicional, de ríos y regiones del interior. El nombre alude a una preparación marinera clásica; los detalles de origen varían según el lugar.",
+  "uses": [
+   "Anguila y pescado de río",
+   "Rape y raya",
+   "Huevos poché",
+   "Cola de rape a la brasa"
+  ],
+  "keep": "Se conserva mejor sin la guarnición. 3 días en frío o 2 meses congelada; recalienta con un poco de fumet.",
+  "pro": "Con rape o raya a la brasa, haz la salsa en lote y sirve 60 ml alrededor. Se puede ligar con puré de pan tostado en lugar de harina, más mediterráneo.",
+  "related": [
+   "fumet",
+   "salsa-meurette",
+   "salsa-marinera",
+   "salsas-de-vino",
+   "raya-y-pescados-de-fondo",
+   "trucha-y-pescados-de-rio"
+  ]
+ },
+ {
+  "id": "salsa-albufera",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Albufera",
+  "name_en": "Albufera sauce",
+  "aka": [
+   "Albufera",
+   "sauce Albufera",
+   "salsa de Albufera",
+   "suprema con glace y pimiento"
+  ],
+  "summary": "Suprema reforzada con glace de carne y mantequilla de pimiento dulce; salsa de ave de color teja y sabor redondo.",
+  "what": "Es una [[suprema]] (velouté de ave con nata) a la que se añade [[glace]] de carne para darle color y fondo, y un puré o mantequilla de pimiento rojo asado. Resulta una salsa cremosa, de color canela, con dulzor suave. Es de cocina clásica francesa, sin relación directa con la cocina valenciana actual.",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Suprema (velouté de ave y nata)",
+     "800 ml"
+    ],
+    [
+     "Glace de carne",
+     "40 g"
+    ],
+    [
+     "Pimiento rojo asado y pelado",
+     "100 g"
+    ],
+    [
+     "Mantequilla fría",
+     "50 g"
+    ],
+    [
+     "Nata 35 %",
+     "50 ml"
+    ],
+    [
+     "Sal, pimienta blanca y limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Tritura el pimiento asado con 20 ml de agua hasta puré fino y pásalo por tamiz.",
+    "Calienta la suprema y añade la glace diluida en un cazo con un poco de salsa.",
+    "Incorpora el puré de pimiento y cuece suave 8 minutos, sin hervir fuerte.",
+    "Cuela por chino fino.",
+    "Fuera del fuego, monta con la mantequilla fría y la nata; rectifica de sal y limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pimiento",
+    "ratio": "100 g de puré por litro de suprema",
+    "note": "da color y dulzor sin sabor dominante"
+   },
+   {
+    "use": "Glace",
+    "ratio": "30-40 g por litro",
+    "note": "más y se vuelve marrón, pesada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "suprema",
+    "name": "Suprema",
+    "note": "La base."
+   },
+   {
+    "id": "veloute",
+    "name": "Velouté",
+    "note": "La salsa madre."
+   },
+   {
+    "id": "salsa-aurora",
+    "name": "Aurora",
+    "note": "Velouté con tomate, más ácida."
+   },
+   {
+    "id": "pimientos-asados-alinados",
+    "name": "Pimientos asados aliñados",
+    "note": "Origen del pimiento si se hace a la brasa."
+   }
+  ],
+  "keys": [
+   "Ase el pimiento a la brasa, pélalo y quita pepitas: aporta el toque ahumado.",
+   "La glace da color; añade poca, es potente.",
+   "Tamiza el puré de pimiento para evitar trozos de piel.",
+   "No cuezas fuerte tras la nata.",
+   "Limón al final para despertar."
+  ],
+  "errors": [
+   {
+    "p": "Marrón y pesada",
+    "fix": "Mucha glace. Aclara con suprema."
+   },
+   {
+    "p": "Pimiento que domina",
+    "fix": "Demasiado puré. Reduce a la mitad."
+   },
+   {
+    "p": "Con hebras",
+    "fix": "Piel no pelada. Cuela de nuevo."
+   }
+  ],
+  "history": "Es una salsa clásica de la cocina francesa de ave. Debe su nombre al mariscal Suchet, a quien Napoleón dio el título de duque de la Albufera por sus campañas en Valencia; la cocina francesa de la época le dedicó varias preparaciones. No tiene relación culinaria con la cocina valenciana.",
+  "uses": [
+   "Pollo pochado o asado",
+   "Pechuga de capón",
+   "Pichón",
+   "Rellenos y volovanes"
+  ],
+  "keep": "En frío, 3 días; congelada, 2 meses. Recalienta suave y monta al momento.",
+  "pro": "Si asas pimientos para otros platos, guarda un puré en bolsas. Sirve 50 ml con ave de corral a la brasa, sobre todo en carta de temporada.",
+  "related": [
+   "suprema",
+   "veloute",
+   "glace",
+   "salsa-aurora",
+   "pimientos-asados-alinados",
+   "pollo-y-aves"
+  ]
+ },
+ {
+  "id": "salsa-poulette",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa poulette",
+  "name_en": "Poulette sauce",
+  "aka": [
+   "poulette",
+   "sauce poulette",
+   "salsa a la pollera",
+   "allemande ligera"
+  ],
+  "summary": "Velouté ligado con yema, nata y limón, perfumado con champiñón y perejil; para menudillos, setas y cordero guisado.",
+  "what": "Es un [[veloute]] hecho con el caldo de cocción del champiñón y ligado con yema y nata, con limón y perejil picado al final. La salsa final es amarilla pálida, aterciopelada y con un fondo ácido. Se usa con vísceras, manitas de cordero, verduras y setas, porque suaviza los sabores fuertes.",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Velouté de ave o ternera",
+     "800 ml"
+    ],
+    [
+     "Champiñón laminado",
+     "150 g"
+    ],
+    [
+     "Agua y limón para el champiñón",
+     "200 ml y 15 ml"
+    ],
+    [
+     "Yemas",
+     "3"
+    ],
+    [
+     "Nata 35 %",
+     "100 ml"
+    ],
+    [
+     "Perejil picado",
+     "10 g"
+    ],
+    [
+     "Mantequilla fría",
+     "30 g"
+    ],
+    [
+     "Zumo de limón, sal y pimienta blanca",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cuece el champiñón laminado en el agua con limón y una pizca de sal 5 minutos; cuela y reduce el caldo a 80 ml.",
+    "Añade ese caldo al velouté y hierve 5 minutos.",
+    "Mezcla las yemas con la nata en un bol para la ligazón.",
+    "Incorpora un cazo de salsa caliente a las yemas, removiendo; vuelve todo al cazo.",
+    "Calienta a 70-75 °C sin hervir, hasta que espese ligeramente.",
+    "Fuera del fuego, añade la mantequilla fría, el limón, el perejil y, si quieres, el champiñón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ligazón",
+    "ratio": "3 yemas y 100 ml de nata por litro de velouté",
+    "note": "más yema espesa y arriesga corte"
+   },
+   {
+    "use": "Acidez",
+    "ratio": "10-15 ml de limón por litro",
+    "note": "al final, para que no cuaje"
+   }
+  ],
+  "variants": [
+   {
+    "id": "veloute",
+    "name": "Velouté",
+    "note": "La base."
+   },
+   {
+    "id": "salsa-de-setas",
+    "name": "Salsa de setas",
+    "note": "Versión actual, sin yema."
+   },
+   {
+    "id": "salsas-de-queso",
+    "name": "Salsas de queso",
+    "note": "Otras salsas de nata ligadas."
+   }
+  ],
+  "keys": [
+   "No dejes que hierva tras añadir la yema: por encima de 80 °C cuaja y se corta.",
+   "Atempera la yema con un cazo de salsa antes de volcarla.",
+   "El limón siempre al final, fuera del fuego.",
+   "Perejil picado en el momento.",
+   "Cuela antes de servir si hay duda de grumos."
+  ],
+  "errors": [
+   {
+    "p": "Se corta o granula",
+    "fix": "Hirvió con la yema. Pasa por colador y turmixa con una cucharada de nata fría."
+   },
+   {
+    "p": "Sabe a harina",
+    "fix": "Velouté mal cocido. Cuece 15 minutos más antes de ligar."
+   },
+   {
+    "p": "Muy ácida",
+    "fix": "Limón excesivo. Corrige con nata."
+   }
+  ],
+  "history": "Es una salsa de la cocina clásica francesa, derivada del velouté y de la allemande. Su nombre remite a «pollita» en francés y no hay datos seguros sobre su origen.",
+  "uses": [
+   "Mollejas y menudillos",
+   "Cordero guisado",
+   "Setas y espárragos",
+   "Pollo hervido"
+  ],
+  "keep": "Mejor al momento. Sin la ligazón, el velouté se guarda 3 días. Con yema, 24 horas en frío; recalienta a 65 °C sin hervir.",
+  "pro": "Prepara el velouté en lote y liga por pedidos pequeños. Usa un baño maría tibio a 60 °C para mantenerla. No la mantengas más de 1 hora.",
+  "related": [
+   "veloute",
+   "suprema",
+   "salsa-de-setas",
+   "guarniciones-de-setas",
+   "salsa-newburg",
+   "ligazones"
+  ]
+ },
+ {
+  "id": "salsa-newburg",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Newburg",
+  "name_en": "Newburg sauce",
+  "aka": [
+   "Newburg",
+   "langosta Newburg",
+   "bogavante a la Newburg",
+   "lobster Newburg"
+  ],
+  "summary": "Salsa de nata, yema, jerez y coñac con la carne de bogavante salteada; rica, sin harina y sin gratinar.",
+  "what": "Es una salsa de nata reducida, ligada con yema y perfumada con jerez, en la que se saltea la carne de [[cigala-y-langosta|bogavante]] cocida. A diferencia de la [[salsa-thermidor|Thermidor]], no lleva harina ni se gratina, y se sirve cremosa sobre arroz o pan tostado. Es un plato de carta clásica de origen norteamericano.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Carne de bogavante cocida en dados",
+     "400 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Jerez seco o amontillado",
+     "80 ml"
+    ],
+    [
+     "Coñac",
+     "20 ml"
+    ],
+    [
+     "Nata 35 %",
+     "300 ml"
+    ],
+    [
+     "Yemas",
+     "3"
+    ],
+    [
+     "Cayena, nuez moscada, sal",
+     "al gusto"
+    ],
+    [
+     "Limón",
+     "unas gotas"
+    ]
+   ],
+   "steps": [
+    "Saltea la carne de bogavante con la mantequilla 2 minutos a fuego medio; sin tostar.",
+    "Añade el coñac, flambea; luego el jerez y reduce a la mitad.",
+    "Agrega 200 ml de nata y reduce 5 minutos hasta cubrir la cuchara.",
+    "Bate las yemas con los 100 ml de nata restantes.",
+    "Incorpora la mezcla a la salsa fuera del fuego y calienta a 75 °C removiendo con espátula; que espese sin hervir.",
+    "Ajusta con cayena, nuez moscada, sal y limón; sirve al momento."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa",
+    "ratio": "75 ml de nata y 3/4 de yema por ración",
+    "note": "yema que liga, sin hervir"
+   },
+   {
+    "use": "Jerez",
+    "ratio": "20 ml por ración",
+    "note": "reducir hasta casi seco"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-thermidor",
+    "name": "Thermidor",
+    "note": "Gratinada con mostaza y bechamel."
+   },
+   {
+    "id": "salsa-americana",
+    "name": "Americana",
+    "note": "De bogavante y tomate, más intensa."
+   },
+   {
+    "id": "vinos-y-licores",
+    "name": "Vinos y licores",
+    "note": "Jerez y coñac, ficha de producto."
+   }
+  ],
+  "keys": [
+   "El bogavante, cocido a 80 % y terminado en la salsa, queda tierno.",
+   "Reduce el jerez antes de la nata o la mezcla se corta.",
+   "La yema siempre fuera del fuego y a 75 °C como máximo.",
+   "Con espátula, para no incorporar aire.",
+   "Se come en minutos: no admite espera."
+  ],
+  "errors": [
+   {
+    "p": "Salsa cortada",
+    "fix": "La yema hirvió. Bate con una cucharada de nata fría y pasa por colador."
+   },
+   {
+    "p": "Bogavante gomoso",
+    "fix": "Excesiva cocción previa. Cuece 5-6 minutos y termina en la salsa."
+   },
+   {
+    "p": "Fuerte a alcohol",
+    "fix": "Mal reducido el jerez."
+   }
+  ],
+  "history": "Es un clásico de restaurante nacido en Estados Unidos en el siglo XIX, según la tradición. Los detalles del nombre y el autor varían según el relato.",
+  "uses": [
+   "Bogavante o langosta",
+   "Gambas y cigalas",
+   "Vieiras",
+   "Arroz blanco o tostadas"
+  ],
+  "keep": "Mejor al momento. No se conserva ni se recalienta; la base de nata reducida, sin yema, aguanta 24 horas en frío.",
+  "pro": "Prepara la base de jerez y nata por tandas y liga por pedido. Aprovecha cabezas y cola de cigala. Sirve en plato caliente.",
+  "related": [
+   "salsa-thermidor",
+   "salsa-americana",
+   "cigala-y-langosta",
+   "ligazones",
+   "vinos-y-licores",
+   "sabayones-salados"
+  ]
+ },
+ {
+  "id": "salsa-financiere",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa financière",
+  "name_en": "Financière sauce",
+  "aka": [
+   "financière",
+   "sauce financière",
+   "a la financiera",
+   "financiera clásica"
+  ],
+  "summary": "Demi-glace con Madeira y esencia de trufa, acompañada de guarnición de setas, mollejas y crestas; salsa de relleno y volovanes.",
+  "what": "Es una salsa de [[demi-glace]] reducida con [[salsa-madeira|Madeira]] y aromatizada con [[trufa]], que se une a una guarnición de champiñones, mollejas, riñones de gallo y aceitunas. En la cocina actual, la guarnición se simplifica con setas, y la salsa se usa como relleno de volovanes o como salsa de carne. Es una salsa con cuerpo y mucho sabor.",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Demi-glace",
+     "800 ml"
+    ],
+    [
+     "Madeira",
+     "150 ml"
+    ],
+    [
+     "Esencia de trufa (jugo de la lata o reducción)",
+     "30 ml"
+    ],
+    [
+     "Champiñón pequeño",
+     "250 g"
+    ],
+    [
+     "Mollejas de ternera escaldadas y en dados",
+     "200 g"
+    ],
+    [
+     "Aceitunas verdes deshuesadas",
+     "60 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Reduce el Madeira a un tercio, unos 8 minutos.",
+    "Añade el demi-glace y cuece suave 10-15 minutos, hasta que napa la cuchara.",
+    "Saltea champiñón y mollejas en 20 g de mantequilla a fuego fuerte hasta dorar.",
+    "Une guarniciones y salsa, y calienta 3 minutos.",
+    "Fuera del fuego añade la esencia de trufa y 20 g de mantequilla fría.",
+    "Rectifica con sal y pimienta; sirve sin recocer."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Guarnición",
+    "ratio": "unos 500 g por litro de salsa",
+    "note": "que se vea y no ahogue"
+   },
+   {
+    "use": "Trufa",
+    "ratio": "25-30 ml de esencia por litro",
+    "note": "en frío; el calor la apaga"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-madeira",
+    "name": "Salsa Madeira",
+    "note": "Sin trufa ni guarnición."
+   },
+   {
+    "id": "salsa-perigueux",
+    "name": "Périgueux",
+    "note": "Con trufa picada, sin guarnición."
+   },
+   {
+    "id": "guarniciones-de-setas",
+    "name": "Guarniciones de setas",
+    "note": "Versiones actuales."
+   }
+  ],
+  "keys": [
+   "La trufa, siempre al final y fuera del fuego, o el aroma se evapora.",
+   "Escalda las mollejas y prénsalas antes de saltearlas.",
+   "La guarnición se saltea aparte para que se dore.",
+   "Mejor poca salsa y mucha guarnición que al revés.",
+   "Cuida la sal: el demi reducido es salado."
+  ],
+  "errors": [
+   {
+    "p": "Sin aroma de trufa",
+    "fix": "Se añadió demasiado pronto. Añade al final o con unas gotas de aceite."
+   },
+   {
+    "p": "Guarnición blanda",
+    "fix": "Cocida con la salsa. Saltea aparte."
+   },
+   {
+    "p": "Demasiado salada",
+    "fix": "Reducción excesiva. Aclara con jugo sin sal."
+   }
+  ],
+  "history": "Es una salsa y guarnición de la cocina clásica francesa de restaurante, hoy poco usada. Su nombre evoca la riqueza de los ingredientes.",
+  "uses": [
+   "Volovanes y vol-au-vent",
+   "Pollo o capón",
+   "Ternera a la parrilla",
+   "Rellenos de hojaldre"
+  ],
+  "keep": "Salsa sin guarnición, 4 días en frío o congelada 2 meses. La guarnición, 24 horas. Recalienta por separado.",
+  "pro": "Hoy, simplifícala: demi con Madeira y setas de temporada salteadas a la brasa. Añade trufa fresca rallada en servicio en lugar de esencia.",
+  "related": [
+   "salsa-madeira",
+   "demi-glace",
+   "salsa-perigueux",
+   "trufa",
+   "guarniciones-de-setas",
+   "setas"
+  ]
+ },
+ {
+  "id": "salsa-vin-blanc",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa vin blanc",
+  "name_en": "Vin blanc sauce",
+  "aka": [
+   "vin blanc",
+   "sauce vin blanc",
+   "salsa al vino blanco de pescado",
+   "salsa de vino blanco"
+  ],
+  "summary": "Salsa de pescado cocido: fumet reducido con vino blanco y ligada con yema y mantequilla; más rica y untuosa que la Bercy.",
+  "what": "Es un [[veloute]] de pescado hecho con [[fumet]] y vino blanco, ligado con yema y montado con mantequilla fría. Se distingue de la [[salsa-bercy|Bercy]] en que lleva roux y yema, y por ello es más espesa y sedosa. Se usa para pescado pochado, al vapor o cocido, y se napa para dar brillo.",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Fumet de pescado",
+     "700 ml"
+    ],
+    [
+     "Vino blanco seco",
+     "200 ml"
+    ],
+    [
+     "Roux blanco",
+     "60 g (30 g de harina y 30 g de mantequilla)"
+    ],
+    [
+     "Yemas",
+     "2"
+    ],
+    [
+     "Nata 35 %",
+     "100 ml"
+    ],
+    [
+     "Mantequilla fría",
+     "80 g"
+    ],
+    [
+     "Limón, sal y pimienta blanca",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Reduce el vino a la mitad, unos 6 minutos, y resérvalo.",
+    "Prepara un roux blanco y cuece 2 minutos sin color; añade el fumet y el vino calientes, removiendo.",
+    "Cuece suave 15 minutos, espumando, hasta napar.",
+    "Mezcla yemas y nata, atempera con un cazo de salsa y vuelve al cazo.",
+    "Calienta a 70-75 °C sin hervir.",
+    "Cuela, monta con la mantequilla fría y ajusta con limón y sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Espesor",
+    "ratio": "55-65 g de roux por litro",
+    "note": "salsa ligera que napa"
+   },
+   {
+    "use": "Ligazón",
+    "ratio": "2 yemas y 100 ml de nata por litro",
+    "note": "opcional; sin ella es un velouté montado"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-bercy",
+    "name": "Bercy",
+    "note": "Sin roux ni yema, solo reducción."
+   },
+   {
+    "id": "beurre-blanc",
+    "name": "Beurre blanc",
+    "note": "Sin fumet, solo mantequilla."
+   },
+   {
+    "id": "salsa-duglere",
+    "name": "Duglère",
+    "note": "Con tomate y chalota."
+   },
+   {
+    "id": "salsa-poulette",
+    "name": "Poulette",
+    "note": "Parecida de ave, con limón."
+   }
+  ],
+  "keys": [
+   "Fumet limpio y reducido; la salsa lo amplifica todo.",
+   "Vino reducido antes, para evitar el sabor a alcohol.",
+   "Yema a 75 °C como máximo.",
+   "La mantequilla fría da brillo; no hiervas después.",
+   "Limón al final para dar frescura."
+  ],
+  "errors": [
+   {
+    "p": "Pesada y pastosa",
+    "fix": "Demasiado roux. Aclara con fumet."
+   },
+   {
+    "p": "Cortada",
+    "fix": "Hirvió con la yema. Pasa por colador y turmixa con nata fría."
+   },
+   {
+    "p": "Con sabor a pescado fuerte",
+    "fix": "Fumet con espinas sin sangre limpia o largo. Usa fumet de 20 minutos."
+   }
+  ],
+  "history": "Es una de las salsas clásicas de la cocina francesa para pescado, derivada del velouté. Se ha ido aligerando: hoy se usa menos harina y más mantequilla.",
+  "uses": [
+   "Lenguado y pescado plano pochado",
+   "Merluza o rape al vapor",
+   "Huevos poché",
+   "Mariscos pochados"
+  ],
+  "keep": "Sin yema ni mantequilla, 3 días en frío. Monta y liga al momento; no conserves la salsa terminada.",
+  "pro": "El velouté de pescado se prepara en lote; en servicio liga por pedidos de 6-8 raciones. Es una buena base para gratinar pescado pochado.",
+  "related": [
+   "veloute",
+   "fumet",
+   "salsa-bercy",
+   "beurre-blanc",
+   "salsa-duglere",
+   "salsas-de-vino"
+  ]
+ },
+ {
+  "id": "salsa-duglere",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Duglère",
+  "name_en": "Duglère sauce",
+  "aka": [
+   "Duglère",
+   "Dugléré",
+   "sauce Duglère",
+   "salsa de tomate y chalota para pescado"
+  ],
+  "summary": "Salsa de pescado con tomate concassé, chalota, vino blanco y velouté de pescado; ligera, rosada y ácida.",
+  "what": "Es una variante de la [[salsa-vin-blanc|salsa vin blanc]] o del [[veloute]] de pescado con tomate pelado, chalota y perejil. Resulta una salsa de color rosado pálido, con acidez limpia del tomate y vino. Su nombre es el del cocinero que la popularizó (ver Historia).",
+  "base": {
+   "for": "1 l (20 raciones)",
+   "items": [
+    [
+     "Velouté de pescado",
+     "700 ml"
+    ],
+    [
+     "Chalota picada fina",
+     "60 g"
+    ],
+    [
+     "Vino blanco seco",
+     "150 ml"
+    ],
+    [
+     "Tomate maduro, pelado, sin pepitas y en dados",
+     "300 g"
+    ],
+    [
+     "Mantequilla",
+     "20 g + 60 g fría"
+    ],
+    [
+     "Perejil picado",
+     "10 g"
+    ],
+    [
+     "Sal, pimienta blanca y limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Sofríe la chalota en 20 g de mantequilla 3 minutos sin color.",
+    "Añade el tomate y cuece 8 minutos, hasta que pierda el agua.",
+    "Agrega el vino y reduce a la mitad, 5 minutos.",
+    "Incorpora el velouté y cuece 8 minutos, removiendo.",
+    "Fuera del fuego, monta con la mantequilla fría; añade perejil, sal y unas gotas de limón.",
+    "Sirve de inmediato."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Tomate",
+    "ratio": "300 g por litro de velouté",
+    "note": "más lo vuelve salsa de tomate"
+   },
+   {
+    "use": "Montaje",
+    "ratio": "60 g de mantequilla fría por litro",
+    "note": "da brillo; más pesa"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-vin-blanc",
+    "name": "Vin blanc",
+    "note": "Sin tomate."
+   },
+   {
+    "id": "salsa-aurora",
+    "name": "Aurora",
+    "note": "Con concentrado de tomate, de ave."
+   },
+   {
+    "id": "salsa-de-tomate",
+    "name": "Salsa de tomate",
+    "note": "Base distinta, sin velouté."
+   },
+   {
+    "id": "tomate-confitado",
+    "name": "Tomate confitado",
+    "note": "Alternativa para guarnición."
+   }
+  ],
+  "keys": [
+   "Tomate maduro, pelado y sin pepitas: la acidez y el agua arruinan la salsa.",
+   "Cocer el tomate hasta que no suelte agua.",
+   "Chalota sin color, sudada.",
+   "Mantequilla fría al final.",
+   "El perejil, fuera del fuego."
+  ],
+  "errors": [
+   {
+    "p": "Aguada",
+    "fix": "Tomate sin reducir. Cuece más antes de unir."
+   },
+   {
+    "p": "Demasiado ácida",
+    "fix": "Tomate poco maduro. Añade una pizca de azúcar o más mantequilla."
+   },
+   {
+    "p": "Roja intensa",
+    "fix": "Demasiado tomate. Aclara con velouté."
+   }
+  ],
+  "history": "Es una salsa clásica de la cocina francesa de pescado. Lleva el nombre de Adolphe Dugléré, cocinero del Café Anglais de París en el siglo XIX, al que se atribuye el lenguado con tomate que la hizo conocida.",
+  "uses": [
+   "Lenguado y pescado plano",
+   "Merluza",
+   "Rape pochado",
+   "Huevos poché"
+  ],
+  "keep": "Sin mantequilla, 3 días en frío. Monta al momento; no recalientes la salsa montada.",
+  "pro": "Con tomate de temporada de la isla, es fácil. Prepara el tomate concassé en lote. Con pescado a la brasa, queda mejor en pequeña cantidad al lado.",
+  "related": [
+   "salsa-vin-blanc",
+   "veloute",
+   "salsa-de-tomate",
+   "fumet",
+   "tomate",
+   "tomate-confitado"
+  ]
+ },
+ {
+  "id": "salsa-chaud-froid",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa chaud-froid",
+  "name_en": "Chaud-froid sauce",
+  "aka": [
+   "chaud froid",
+   "chaud-froid",
+   "napado gelatinoso",
+   "sauce chaud-froid",
+   "salsa para napar en frío"
+  ],
+  "summary": "Salsa ligada con gelatina que se aplica tibia sobre piezas frías y cuaja en una capa lisa y brillante.",
+  "what": "Es una salsa base (bechamel, velouté, mayonesa o salsa de tomate) a la que se añade gelatina para que cuaje al enfriar. Se napa sobre aves, pescados, mousses o piezas de buffet frío y se decora. Se llama «caliente-frío» porque se prepara caliente y se sirve fría. Su uso es de buffet clásico.",
+  "base": {
+   "for": "1 l (para napar unas 20 piezas)",
+   "items": [
+    [
+     "Velouté o bechamel",
+     "750 ml"
+    ],
+    [
+     "Nata 35 %",
+     "100 ml"
+    ],
+    [
+     "Gelatina en hojas (200 Bloom)",
+     "20 g"
+    ],
+    [
+     "Fondo blanco o caldo, para ajustar",
+     "100 ml"
+    ],
+    [
+     "Sal, pimienta y limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Hidrata la gelatina en agua fría 8 minutos y escúrrela.",
+    "Calienta la salsa a 60 °C y disuelve la gelatina en ella, removiendo.",
+    "Añade la nata y cuela por chino fino.",
+    "Enfría sobre hielo, removiendo, hasta unos 28-30 °C; debe caer lenta y cubrir la cuchara.",
+    "Napa sobre piezas frías y secas, colocadas sobre rejilla.",
+    "Refrigera 20 minutos y repite para la segunda capa si hace falta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Napado",
+    "ratio": "15-20 g de gelatina por litro",
+    "note": "según el frío del buffet"
+   },
+   {
+    "use": "Gelatina para piezas pequeñas",
+    "ratio": "12-15 g por litro",
+    "note": "más blanda"
+   }
+  ],
+  "variants": [
+   {
+    "id": "gelatinas-saladas",
+    "name": "Gelatinas saladas",
+    "note": "Aspic para brillo."
+   },
+   {
+    "id": "salsa-aurora",
+    "name": "Aurora",
+    "note": "Se puede usar rosada para napar."
+   },
+   {
+    "id": "mayonesa",
+    "name": "Mayonesa",
+    "note": "Versión con mayonesa gelatinizada."
+   },
+   {
+    "id": "colageno-y-gelatina",
+    "name": "Colágeno y gelatina",
+    "note": "Base técnica."
+   }
+  ],
+  "keys": [
+   "La pieza ha de estar muy fría, seca y sin grasa.",
+   "Napa a 28-30 °C: más caliente, resbala; más fría, hace grumos.",
+   "Cuela siempre para que quede lisa.",
+   "Dos capas finas valen más que una gruesa.",
+   "Evita corrientes y humedad en la cámara."
+  ],
+  "errors": [
+   {
+    "p": "Se resbala",
+    "fix": "Salsa demasiado caliente. Enfría un poco más sobre hielo."
+   },
+   {
+    "p": "Con burbujas",
+    "fix": "Batiste. Remueve suave y espuma."
+   },
+   {
+    "p": "Demasiado dura",
+    "fix": "Excesiva gelatina. Ajusta con nata y caldo."
+   }
+  ],
+  "history": "Es una técnica de la cocina clásica de buffet y pieza fría. Se ha usado menos por el gusto actual de platos más ligeros.",
+  "uses": [
+   "Aves frías enteras",
+   "Pescado frío entero",
+   "Mousses y galantinas",
+   "Buffets y bodas"
+  ],
+  "keep": "En frío, 2-3 días tapada. La salsa sobrante se vuelve a fundir y se puede usar una vez más.",
+  "pro": "En eventos, usa una rejilla sobre bandeja para recuperar el sobrante. Con pescado a la brasa frío, puedes usar versión de mayonesa y gelatina.",
+  "related": [
+   "gelatinas-saladas",
+   "colageno-y-gelatina",
+   "veloute",
+   "bechamel",
+   "mayonesa",
+   "salsa-aurora"
+  ]
+ },
+ {
+  "id": "salsa-villeroi",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa Villeroi",
+  "name_en": "Villeroi sauce",
+  "aka": [
+   "Villeroi",
+   "sauce Villeroy",
+   "salsa villeroy",
+   "a la villeroi",
+   "napado para rebozar"
+  ],
+  "summary": "Salsa espesa de velouté con yema que se enfría sobre la pieza y la envuelve en una capa para empanar y freír.",
+  "what": "Es un [[veloute]] muy reducido y ligado con yema, que se vierte sobre piezas cocidas (mollejas, lengua, pescado, setas) y se deja enfriar hasta formar una capa firme. Después se pasa por [[rebozados-y-empanados|pan rallado]] y se fríe. Es parecida a la masa de [[croquetas]], pero se napa sobre una pieza entera.",
+  "base": {
+   "for": "500 ml (20 piezas)",
+   "items": [
+    [
+     "Velouté (ave, ternera o pescado)",
+     "500 ml"
+    ],
+    [
+     "Yemas",
+     "3"
+    ],
+    [
+     "Nata 35 %",
+     "50 ml"
+    ],
+    [
+     "Esencia del jugo de la pieza (champiñón, trufa…)",
+     "50 ml"
+    ],
+    [
+     "Sal, pimienta y nuez moscada",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Reduce el velouté con el jugo a fuego medio hasta un 30 % menos de volumen, unos 15 minutos.",
+    "Mezcla las yemas con la nata y atempera con un cazo de salsa.",
+    "Vuelve al cazo y calienta a 80 °C removiendo; ha de formar una pasta espesa que caiga en cinta.",
+    "Sazona y cuela.",
+    "Pasa las piezas cocidas y secas por la salsa tibia, escurre sobre rejilla.",
+    "Enfría 1 hora hasta cuajar, después empana a la inglesa y fríe a 175 °C hasta dorar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Textura",
+    "ratio": "salsa que cubre la cuchara y cae en 3 segundos",
+    "note": "muy espesa a 30 °C"
+   },
+   {
+    "use": "Ligazón",
+    "ratio": "6 yemas por litro",
+    "note": "para firmeza al enfriar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "croquetas",
+    "name": "Croquetas",
+    "note": "Misma lógica, pero masa moldeada."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Acabado."
+   },
+   {
+    "id": "bechamel",
+    "name": "Bechamel",
+    "note": "Se usa a veces como base."
+   }
+  ],
+  "keys": [
+   "La salsa debe estar espesa y tibia: demasiado líquida, resbala.",
+   "Piezas cocidas, secas y frías antes de napar.",
+   "Enfría completamente antes de empanar.",
+   "Empana a la inglesa y fríe a 175 °C para costra crujiente.",
+   "Prueba con una pieza para ajustar espesor."
+  ],
+  "errors": [
+   {
+    "p": "Se abre al freír",
+    "fix": "No cuajó del todo o la pieza estaba húmeda. Enfría 2 horas y seca bien."
+   },
+   {
+    "p": "Costra gruesa y blanda",
+    "fix": "Salsa demasiado gruesa. Ajusta con nata."
+   },
+   {
+    "p": "Aceite que salta",
+    "fix": "Humedad en la pieza o fritura a baja temperatura."
+   }
+  ],
+  "history": "Es una salsa clásica francesa de napado; su nombre tradicionalmente se asocia a un mariscal francés, aunque el origen exacto no se conoce con certeza.",
+  "uses": [
+   "Mollejas y lengua empanadas",
+   "Pescado empanado y frito",
+   "Setas y espárragos fritos",
+   "Aperitivos fritos"
+  ],
+  "keep": "Piezas napadas sin empanar, 24 horas en frío. Empanadas, 12 horas. Fríe al momento.",
+  "pro": "Para aperitivos de carta, prepara piezas napadas y empanadas en bandeja con papel; fríe a demanda. Escurre sobre papel y sirve crujiente.",
+  "related": [
+   "veloute",
+   "croquetas",
+   "rebozados-y-empanados",
+   "bechamel",
+   "salsa-chaud-froid"
+  ]
+ },
+ {
+  "id": "salsa-mousseline",
+  "cat": "salsas",
+  "group": "Salsas clásicas",
+  "name": "Salsa mousseline",
+  "name_en": "Mousseline sauce",
+  "aka": [
+   "mousseline",
+   "sauce mousseline",
+   "holandesa ligera",
+   "salsa chantilly",
+   "sauce Chantilly"
+  ],
+  "summary": "Holandesa aligerada con nata semimontada que se incorpora al final; salsa aireada para gratinar o servir con pescado y espárragos.",
+  "what": "Es una [[holandesa]] a la que se añade nata semimontada en frío o tibia, con lo que queda más ligera, esponjosa y de color más pálido. Se puede gratinar rápidamente con salamandra. Es una [[emulsiones|emulsión]] caliente, delicada, y se prepara en pequeñas cantidades.",
+  "base": {
+   "for": "500 ml (10 raciones)",
+   "items": [
+    [
+     "Yemas",
+     "5"
+    ],
+    [
+     "Mantequilla clarificada, tibia",
+     "300 g"
+    ],
+    [
+     "Agua",
+     "40 ml"
+    ],
+    [
+     "Zumo de limón",
+     "20 ml"
+    ],
+    [
+     "Nata 35 %, semimontada",
+     "100 ml"
+    ],
+    [
+     "Sal y cayena",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Bate las yemas con el agua en un bol al baño maría suave hasta que aumenten y formen cinta, sin pasar de 65 °C.",
+    "Retira y añade la mantequilla tibia en hilo fino, batiendo.",
+    "Sazona con sal, limón y una pizca de cayena.",
+    "Monta la nata hasta pico blando, sin firmeza.",
+    "Incorpora la nata a la salsa con espátula, con movimientos envolventes, justo antes de servir.",
+    "Sirve al momento o mantén tibia 20-30 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aireado",
+    "ratio": "1 parte de nata por 4-5 de holandesa",
+    "note": "más nata afloja y enfría"
+   },
+   {
+    "use": "Gratinado",
+    "ratio": "salsa sobre pescado, 1 minuto en salamandra",
+    "note": "que dore sin cuajar la yema"
+   }
+  ],
+  "variants": [
+   {
+    "id": "holandesa",
+    "name": "Holandesa",
+    "note": "La base."
+   },
+   {
+    "id": "bearnesa",
+    "name": "Bearnesa",
+    "note": "Con reducción de chalota y estragón."
+   },
+   {
+    "id": "salsa-paloise",
+    "name": "Paloise",
+    "note": "Con menta."
+   },
+   {
+    "id": "nata-montada-y-chantilly",
+    "name": "Nata montada y chantilly",
+    "note": "Cómo montar la nata."
+   }
+  ],
+  "keys": [
+   "La nata se monta a pico blando, no firme.",
+   "Incorpórala al final, justo antes de servir.",
+   "Holandesa tibia, no caliente, para no deshacer la nata.",
+   "Salsa lista para gratinar, solo en salamandra.",
+   "Nada de espera larga."
+  ],
+  "errors": [
+   {
+    "p": "Se afloja",
+    "fix": "Holandesa muy caliente. Deja templar y vuelve a incorporar."
+   },
+   {
+    "p": "Se corta",
+    "fix": "Recupera con una yema y agua, como holandesa."
+   },
+   {
+    "p": "Quema al gratinar",
+    "fix": "Bajar la salamandra."
+   }
+  ],
+  "history": "Es una variante de la holandesa de la cocina clásica francesa, pensada para dar ligereza. El nombre alude a su textura aireada.",
+  "uses": [
+   "Espárragos",
+   "Pescado pochado",
+   "Verduras al vapor",
+   "Gratinado de mariscos"
+  ],
+  "keep": "Al momento. La holandesa base, 1 hora a 55 °C. Mousseline no se conserva; no se recalienta.",
+  "pro": "Haz la holandesa en baño maría y añade la nata por tandas de 6 raciones. Con espárragos o pescado a la brasa, sirve en cuenco tibio.",
+  "related": [
+   "holandesa",
+   "bearnesa",
+   "emulsiones",
+   "salsa-paloise",
+   "nata-montada-y-chantilly",
+   "gratinado"
+  ]
+ }
+]
