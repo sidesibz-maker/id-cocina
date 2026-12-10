@@ -32625,5 +32625,5204 @@
    "encender-y-gobernar-la-brasa",
    "cazuelas-de-barro-y-hierro"
   ]
+ },
+ {
+  "id": "deglasear-y-salsa-de-sarten",
+  "name": "Deglasear y salsa de sartén",
+  "name_en": "Deglazing and pan sauce",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "desglasar",
+   "desglasar la sartén",
+   "salsa de sartén",
+   "pan sauce",
+   "déglacer",
+   "deglazing"
+  ],
+  "summary": "Disolver con un líquido el fondo pegado en la sartén tras sellar y convertirlo, en minutos, en una salsa para el mismo producto.",
+  "what": "Al sellar carne o pescado quedan en la sartén restos caramelizados, el fondo o «suc». Contienen mucho sabor tostado de la [[reaccion-de-maillard]]. Deglasear es echar un líquido caliente o frío sobre ese fondo, rascar y disolverlo; después se reduce, se liga y se monta. Es la salsa más rápida del oficio y la que mejor encaja con la plancha y la sartén de servicio.",
+  "method": [
+   "Sella el producto en sartén de base gruesa, con poca grasa, hasta que el fondo esté dorado oscuro pero no negro. Saca la pieza y deja reposar.",
+   "Retira el exceso de grasa, dejando una cucharada. Si hay tizne negro o amargo, cambia de sartén y no deglasees.",
+   "Rehoga 20-30 segundos chalota picada fina (30 g por ración) y, si quieres, ajo o tomillo. Sin que tome color.",
+   "Aparta del fuego, añade el líquido de deglasar (50-80 ml por ración): vino, brandy, vinagre suave, caldo. Si lleva alcohol, flamea o deja evaporar con cuidado.",
+   "Vuelve al fuego y rasca con espátula de madera hasta soltar todo el fondo. Reduce a la mitad.",
+   "Añade 100-150 ml de fondo o [[jugo-de-carne]] y reduce hasta que vele la cuchara. Rectifica de sal y acidez.",
+   "Fuera del fuego monta con 15-20 g de mantequilla fría en dados por ración, moviendo la sartén. Echa el jugo que soltó la pieza en reposo."
+  ],
+  "ratios": [
+   {
+    "use": "Salsa de sartén para una ración",
+    "ratio": "60 ml de vino + 120 ml de fondo + 15 g de mantequilla",
+    "note": "queda en unos 40-50 ml de salsa"
+   },
+   {
+    "use": "Deglasear solo con caldo",
+    "ratio": "1 parte de fondo reducida a un tercio",
+    "note": "salsa más limpia, sin acidez"
+   },
+   {
+    "use": "Toque ácido",
+    "ratio": "1 cucharadita de vinagre o limón al final",
+    "note": "corta la grasa y despierta el conjunto"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "Misma lógica con más reducción y fondo; para tandas."
+   },
+   {
+    "id": "reducciones",
+    "name": "Reducciones",
+    "note": "El paso de reducir, aplicado a otros líquidos."
+   },
+   {
+    "id": "mantequilla-noisette",
+    "name": "Mantequilla noisette",
+    "note": "Alternativa para pescados y verduras: la grasa tostada hace de salsa."
+   },
+   {
+    "id": null,
+    "name": "Con cítricos y hierbas",
+    "note": "Zumo de naranja o limón y alcaparras para pescados; muy mediterráneo."
+   }
+  ],
+  "keys": [
+   "El fondo tiene que ser dorado, no quemado: el amargo no se corrige.",
+   "Si el fondo está muy caliente, aparta la sartén del fuego al echar el líquido.",
+   "Reduce antes de ligar; la mantequilla solo da brillo y cuerpo, no sustituye la reducción.",
+   "Sala al final: al reducir, la sal se concentra.",
+   "Que la sartén no sea antiadherente: no deja fondo."
+  ],
+  "errors": [
+   {
+    "p": "Salsa amarga",
+    "fix": "El fondo estaba quemado. Empieza de nuevo con otra sartén y menos fuego al sellar."
+   },
+   {
+    "p": "Salsa líquida y sin cuerpo",
+    "fix": "Faltó reducir. Vuelve al fuego y reduce antes de montar con mantequilla."
+   },
+   {
+    "p": "Salsa cortada y aceitosa",
+    "fix": "Se hirvió tras montar la mantequilla. Añade una cucharada de agua fría y bate fuera del fuego."
+   },
+   {
+    "p": "Sabor a alcohol crudo",
+    "fix": "El vino no se redujo lo bastante. Reduce a la mitad antes de añadir el fondo."
+   }
+  ],
+  "history": "Es una técnica clásica de cocina francesa, y en toda cocina de sartén se hacía de forma intuitiva: nadie tiraba el fondo pegado. En restaurante se consolidó como salsa de servicio por su rapidez.",
+  "uses": [
+   "Entrecot, solomillo y lomo",
+   "Pollo y aves salteadas",
+   "Pescados de carne firme",
+   "Hígado y riñones",
+   "Setas salteadas"
+  ],
+  "keep": "Se hace al momento. Si hay que adelantar, deja la base (fondo reducido con chalota y vino) en frío 3 días y monta con mantequilla cuando salga el plato.",
+  "pro": "En línea se tiene la base lista en un cazo pequeño y se termina en la propia sartén de la pieza, que ya trae el fondo. En brasa, el fondo se hace en una plancha o sartén aparte con los recortes de la pieza y su grasa.",
+  "related": [
+   "reaccion-de-maillard",
+   "salsas-de-vino",
+   "reducciones",
+   "jugo-de-carne",
+   "plancha-y-sarten",
+   "sellado-y-reposo"
+  ]
+ },
+ {
+  "id": "sofreir-ajos-sin-quemar",
+  "name": "Sofreír ajos sin quemarlos",
+  "name_en": "Garlic frying without burning",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "dorar ajos",
+   "ajos fritos",
+   "aceite de ajo",
+   "ajo laminado",
+   "ajo amargo"
+  ],
+  "summary": "Dar sabor a ajo al aceite sin llegar al amargor: cómo cortarlo, a qué temperatura y en qué momento echarlo.",
+  "what": "El ajo tiene mucho azúcar y poca agua en el exterior de cada lámina, y pasa de dorado a quemado en segundos. Cuanto más pequeño el corte, más rápido se quema y más fuerte sabe. Controlar el ajo es controlar tres cosas: corte, temperatura y el momento de añadirlo. Sirve para aliños, pastas, salteados y para el aceite de base de [[al-ajillo]] o de arroces.",
+  "method": [
+   "Elige el corte según el tiempo de cocción: entero y aplastado para fondos largos, laminado para salteados, picado solo si va a mojarse rápido.",
+   "Pela y retira el germen en ajos viejos, ese brote verde que da amargor.",
+   "Para ajo laminado o entero, echa el ajo con el aceite frío y sube a fuego medio hasta que burbujee suave (110-130 °C). Dora hasta tono paja.",
+   "Para ajo picado, añádelo cuando ya haya otro ingrediente en la sartén (cebolla, verdura) o con la grasa a 100-120 °C. Cuenta 20-30 segundos.",
+   "Retira del fuego cuando esté color paja claro: sigue dorándose con el calor residual.",
+   "Si hay que parar la cocción, echa el líquido (caldo, vino, agua) o el siguiente ingrediente."
+  ],
+  "ratios": [
+   {
+    "use": "Aceite aromático de ajo",
+    "ratio": "10 g de ajo laminado por 100 ml de aceite",
+    "note": "a 110-120 °C durante 2-4 minutos"
+   },
+   {
+    "use": "Ajo laminado en salteado",
+    "ratio": "4-6 g por ración",
+    "note": "se añade a media cocción"
+   },
+   {
+    "use": "Pasta al ajo y aceite",
+    "ratio": "8-10 g por ración",
+    "note": "ajo entero que se retira o láminas finas"
+   }
+  ],
+  "variants": [
+   {
+    "id": "al-ajillo",
+    "name": "Al ajillo",
+    "note": "El ajo es el protagonista y se dora despacio con guindilla."
+   },
+   {
+    "id": "ajada-gallega",
+    "name": "Ajada",
+    "note": "Ajo en aceite con pimentón fuera del fuego."
+   },
+   {
+    "id": "crema-ajo-asado",
+    "name": "Ajo asado",
+    "note": "Sin sartén, dulce y sin riesgo de amargor."
+   }
+  ],
+  "keys": [
+   "Aceite frío o tibio al empezar: da margen para controlar el color.",
+   "Color paja es el punto; si ya está dorado en la sartén, estará marrón en el plato.",
+   "Fuera del fuego antes de que parezca listo.",
+   "Mejor entero y aplastado si el plato va a cocer después.",
+   "Cuanto más fino el corte, menos tiempo y menos calor."
+  ],
+  "errors": [
+   {
+    "p": "Ajo amargo",
+    "fix": "Se pasó de color. No se arregla: tíralo y empieza otra vez; el amargo contamina el aceite."
+   },
+   {
+    "p": "Ajo crudo y picante",
+    "fix": "Poco tiempo o poca temperatura. Dale 30 segundos más o añádelo antes."
+   },
+   {
+    "p": "Se quema al echarlo en sartén caliente",
+    "fix": "Baja la temperatura antes o añade el ajo con el aceite frío."
+   },
+   {
+    "p": "Aceite con ajo guardado a temperatura ambiente",
+    "fix": "Riesgo de botulismo. Siempre en frío y pocos días."
+   }
+  ],
+  "history": "El ajo en aceite es la base de buena parte de la cocina mediterránea. Los cocineros han aprendido por oficio que el ajo mejora cuando se trata con calor suave.",
+  "uses": [
+   "Gambas y setas al ajillo",
+   "Pastas y verduras salteadas",
+   "Aceite de base para arroces y guisos",
+   "Pan con tomate y ajo",
+   "Picadas"
+  ],
+  "keep": "El aceite aromatizado con ajo se guarda en frío (0-4 °C), tapado, y se usa en 3-4 días como máximo. Los ajos fritos crujientes se conservan secos en recipiente cerrado un día.",
+  "pro": "En mise en place, el ajo laminado va en cubeta aparte, tapado con film y sin sal. El ajo picado se prepara por turnos, nunca el día antes: oxida y se vuelve amargo. Nunca lo guardes sumergido en aceite a temperatura ambiente. En brasa, los ajos con piel entran enteros en la parrilla tibia.",
+  "related": [
+   "al-ajillo",
+   "ajada-gallega",
+   "crema-ajo-asado",
+   "aceites-aromatizados",
+   "grasas-punto-de-humo-y-oxidacion",
+   "persillade"
+  ]
+ },
+ {
+  "id": "sudado-de-verduras-y-carnes",
+  "name": "Sudado de verduras y carnes",
+  "name_en": "Sweating",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "sudar",
+   "sudar verduras",
+   "pochar tapado",
+   "suer",
+   "sweating",
+   "sudado"
+  ],
+  "summary": "Cocer tapado y a fuego suave en la propia agua del producto y poca grasa, para ablandar y dulcificar sin dorar.",
+  "what": "Sudar es cocinar con tapa, poca grasa y sal, a fuego bajo, de modo que el producto suelta su agua y se cuece en ese vapor. No hay color: se busca ablandar, quitar crudeza y concentrar dulzor. Es la base de sofritos blancos, cremas y rellenos. No es lo mismo que el [[sofrito]], que sí busca color, ni que [[cocinar-en-su-jugo]], que alarga la cocción sin añadir líquido.",
+  "method": [
+   "Corta el producto uniforme, más pequeño cuanto menos tiempo tengas.",
+   "Pon en un cazo de base gruesa 2-3 % de grasa sobre el peso del producto (20-30 g de aceite o mantequilla por kilo).",
+   "Añade el producto y sal (6-8 g por kilo de cebolla o puerro). La sal saca el agua.",
+   "Mueve 1 minuto a fuego medio hasta que brille y empiece a soltar líquido.",
+   "Tapa, baja a fuego mínimo y deja cocer, removiendo cada 5 minutos, 10-25 minutos según la pieza.",
+   "Destapa al final si hay demasiado líquido y evapora; si hay que dorar, sube el fuego entonces.",
+   "Para carnes: ponla en frío con poca grasa, sala, tapa y cuece con el líquido a 85-90 °C, sin hervir, hasta que esté tierna; aves y cerdo, a 75 °C al corazón como mínimo."
+  ],
+  "ratios": [
+   {
+    "use": "Cebolla en juliana fina",
+    "ratio": "15-20 min tapada a fuego mínimo",
+    "note": "queda translúcida y sin color"
+   },
+   {
+    "use": "Puerro o chalota",
+    "ratio": "8-12 minutos",
+    "note": "cuece antes que la cebolla"
+   },
+   {
+    "use": "Zanahoria y apio en dados",
+    "ratio": "10-15 minutos",
+    "note": "se les quita la dureza antes del fondo"
+   },
+   {
+    "use": "Espinacas, acelgas",
+    "ratio": "3-5 minutos",
+    "note": "basta su agua"
+   }
+  ],
+  "variants": [
+   {
+    "id": "cebolla-confitada",
+    "name": "Cebolla confitada",
+    "note": "Más grasa, más tiempo y fuego bajo; acaba melosa."
+   },
+   {
+    "id": "mirepoix",
+    "name": "Mirepoix",
+    "note": "Verduras sudadas para fondos y salsas."
+   },
+   {
+    "id": "papillote-y-vapor",
+    "name": "Papillote y vapor",
+    "note": "Otra cocción cerrada, aquí con envoltura."
+   }
+  ],
+  "keys": [
+   "Tapa y fuego mínimo: si chisporrotea, dora y no suda.",
+   "La sal al principio: sin ella el agua tarda en salir.",
+   "Base ancha y gruesa para que el vapor circule.",
+   "Sudar es tratar de ablandar, no de dorar; el color se decide al final.",
+   "Abre la tapa lo justo; cada vez pierdes vapor."
+  ],
+  "errors": [
+   {
+    "p": "Se dora y se pega",
+    "fix": "Fuego demasiado alto o falta de tapa. Baja y añade 1-2 cucharadas de agua."
+   },
+   {
+    "p": "Verdura aguada",
+    "fix": "Mucha cantidad en poco cazo o sal pasada. Destapa y evapora al final."
+   },
+   {
+    "p": "Verdura cruda por dentro",
+    "fix": "Poco tiempo o corte grueso. Alarga o corta menor."
+   },
+   {
+    "p": "Sabor a hervido",
+    "fix": "Se añadió agua. Sudar es con el líquido del producto, no más."
+   }
+  ],
+  "history": "Es una técnica de cocina clásica europea, y en las cocinas caseras se hacía siempre al empezar guisos. Su nombre en francés ya la identifica con la idea de «hacer sudar».",
+  "uses": [
+   "Base de cremas y purés",
+   "Relleno de empanadas y canelones",
+   "Sofritos blancos para arroces y pastas",
+   "Verduras de hoja",
+   "Pescados y carnes blancas tapadas"
+  ],
+  "keep": "Las verduras sudadas se enfrían rápido en cubeta baja y se guardan 3 días en frío, o abatidas, congeladas hasta 2 meses.",
+  "pro": "En tandas grandes se suda en marmita o cazo ancho con tapa, 5-10 kg por vez, y se abate para tener base lista. Al reutilizarla ya está libre de crudeza y entra en el guiso sin esperar.",
+  "related": [
+   "sofrito",
+   "cocinar-en-su-jugo",
+   "mirepoix",
+   "cebolla-confitada",
+   "papillote-y-vapor",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "tostado-de-especias-y-semillas",
+  "name": "Tostado de especias y semillas",
+  "name_en": "Toasting spices and seeds",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "tostar especias",
+   "tostar comino",
+   "tostar semillas",
+   "tostar sésamo",
+   "dry toasting",
+   "especias tostadas"
+  ],
+  "summary": "Tostar en seco especias y semillas enteras para liberar sus aceites y subir el aroma antes de molerlas o usarlas.",
+  "what": "Las especias enteras guardan sus aromas dentro; el calor seco los libera, los transforma y quita el verde crudo. Tostar y moler en el momento da una especia mucho más viva que la comprada molida. El margen es muy corto: de oler bien a oler a quemado hay 20-30 segundos. Funciona con [[especias]], [[sesamo]] y semillas de pan o ensalada.",
+  "method": [
+   "Usa una sartén seca de base gruesa. No hace falta grasa.",
+   "Pon fuego medio-bajo y calienta la sartén un minuto antes de echar nada.",
+   "Tuesta cada especia por separado, en capa fina, moviendo sin parar la sartén.",
+   "Retira en cuanto huela intensa y cambie un tono (más oscura, a veces salta una semilla). Es cuestión de 30 segundos a 2 minutos.",
+   "Pasa a un plato frío para que no siga cociendo con el calor de la sartén.",
+   "Deja templar 5 minutos y muele en mortero o molinillo; si se muele caliente, apelmaza por el aceite."
+  ],
+  "ratios": [
+   {
+    "use": "Comino y cilantro en grano",
+    "ratio": "1-2 minutos a fuego medio",
+    "note": "aroma intenso y color algo más oscuro"
+   },
+   {
+    "use": "Sésamo",
+    "ratio": "2-4 minutos",
+    "note": "hasta dorado claro; salta y se mueve"
+   },
+   {
+    "use": "Pimienta de Sichuan y mostaza",
+    "ratio": "30-60 segundos",
+    "note": "las semillas de mostaza saltan"
+   },
+   {
+    "use": "Mezcla casera",
+    "ratio": "3 partes de comino, 2 de cilantro, 1 de hinojo",
+    "note": "molida en el momento"
+   }
+  ],
+  "variants": [
+   {
+    "id": "rubs-y-mezclas-secas",
+    "name": "Rubs y mezclas secas",
+    "note": "Mezclas de especias, mejor si se tuestan antes."
+   },
+   {
+    "id": "pastas-de-especias",
+    "name": "Pastas de especias",
+    "note": "Se tuestan y se muelen con aceite y ajo."
+   },
+   {
+    "id": "tostado-de-frutos-secos",
+    "name": "Tostado de frutos secos",
+    "note": "Mismo principio con más grasa y horno."
+   }
+  ],
+  "keys": [
+   "Cada especia a su ritmo: no mezcles las que tardan distinto.",
+   "Usa el olfato: cuando huele, está.",
+   "Saca de la sartén de golpe, no la dejes ahí.",
+   "Muele solo lo que gastes en una semana.",
+   "Sin grasa: en grasa se fríen, es otra técnica."
+  ],
+  "errors": [
+   {
+    "p": "Amargor y olor a quemado",
+    "fix": "Demasiado fuego o tiempo. No se aprovecha; empieza de nuevo."
+   },
+   {
+    "p": "Aroma plano",
+    "fix": "Poco tiempo o especia vieja. Cambia por especia entera fresca."
+   },
+   {
+    "p": "Mezcla apelmazada",
+    "fix": "Se molió caliente. Deja enfriar del todo."
+   },
+   {
+    "p": "Tuesta desigual",
+    "fix": "Capa gruesa o semillas de tamaños distintos. Haz tandas pequeñas."
+   }
+  ],
+  "history": "Tostar especias es antiguo y común en cocinas de India, Oriente Medio y el Mediterráneo, tanto en sartén de barro o metal como sobre brasas. Es la base de muchas mezclas regionales.",
+  "uses": [
+   "Rubs para brasa",
+   "Mezclas para curry y marinadas",
+   "Costras de pescado y carne",
+   "Aliños y vinagretas",
+   "Pan, galletas saladas y ensaladas"
+  ],
+  "keep": "Las especias tostadas enteras duran 2-3 semanas en tarro opaco y cerrado, lejos del calor. Molidas, 1-2 semanas con aroma pleno.",
+  "pro": "Se prepara lo que se gasta en la semana. Un molinillo exclusivo de especias evita olores cruzados. En brasa sirve tostar sobre una chapa a lado de la brasa, sin humo directo.",
+  "related": [
+   "especias",
+   "sesamo",
+   "rubs-y-mezclas-secas",
+   "pastas-de-especias",
+   "tostado-de-frutos-secos",
+   "curry-y-guisos-especiados"
+  ]
+ },
+ {
+  "id": "tostado-de-frutos-secos",
+  "name": "Tostado de frutos secos",
+  "name_en": "Toasting nuts",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "tostar almendras",
+   "tostar avellanas",
+   "tostar piñones",
+   "frutos secos tostados",
+   "toasted nuts"
+  ],
+  "summary": "Tostar almendras, avellanas, piñones y nueces para dar crujiente, sabor a tostado y mejor molienda.",
+  "what": "Los frutos secos tienen mucha grasa; el calor la fluidifica, seca el fruto y desarrolla sabor tostado. El color indica el punto, pero el calor residual los pasa de largo, por eso hay que sacarlos antes de que lo parezca. El horno da uniformidad; la sartén es más rápida y controlable en pequeñas cantidades. Más información en [[frutos-secos]] y [[almendra]].",
+  "method": [
+   "Extiende los frutos en una sola capa sobre bandeja, sin amontonar.",
+   "Horno a 160-170 °C con ventilador moderado, removiendo a mitad. En sartén: fuego medio-bajo, sin grasa, moviendo constante.",
+   "Almendra entera 10-14 min, avellana 10-12, nuez 6-8, piñón 3-5 min en horno o 2-3 en sartén, pistacho 6-8 a 150 °C.",
+   "Corta uno por la mitad: el interior debe ser dorado claro, no blanco.",
+   "Pasa a una bandeja fría o papel. Si quieres piel fuera (avellana), frota con un paño mientras están tibios.",
+   "Deja enfriar del todo antes de guardar o triturar."
+  ],
+  "ratios": [
+   {
+    "use": "Almendra laminada",
+    "ratio": "150 °C, 5-8 minutos",
+    "note": "fina, se pasa rápido"
+   },
+   {
+    "use": "Avellana",
+    "ratio": "160 °C, 10-12 min",
+    "note": "la piel se suelta frotando"
+   },
+   {
+    "use": "Nuez",
+    "ratio": "160 °C, 6-8 min",
+    "note": "amarga si se pasa"
+   },
+   {
+    "use": "Piñón",
+    "ratio": "sartén, 2-3 min",
+    "note": "se quema en segundos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "mazapanes-y-pastas-de-almendra",
+    "name": "Pastas de almendra",
+    "note": "Con tostado más claro."
+   },
+   {
+    "id": "cremas-untables-de-frutos-secos",
+    "name": "Cremas de frutos secos",
+    "note": "Tostar bien da sabor y deja la pasta más fluida."
+   },
+   {
+    "id": "romesco",
+    "name": "Romesco",
+    "note": "Salsa que pide almendra y avellana tostadas."
+   }
+  ],
+  "keys": [
+   "Capa fina y removido: la clave de un color uniforme.",
+   "Se sacan un punto antes de lo que parece.",
+   "Tostar siempre en seco o con muy poca grasa.",
+   "Enfriar sobre superficie fría y dejar libre el calor.",
+   "Piñón y pistacho se vigilan siempre; no te vayas."
+  ],
+  "errors": [
+   {
+    "p": "Amargor",
+    "fix": "Pasados de tueste. Tirar; el amargo no se corrige."
+   },
+   {
+    "p": "Color solo por fuera",
+    "fix": "Horno muy fuerte. Baja 20 °C y alarga."
+   },
+   {
+    "p": "Se ablandan al guardarlos",
+    "fix": "Guardados tibios. Esperar a que enfríen y cerrar bien."
+   },
+   {
+    "p": "Rancios",
+    "fix": "Grasa oxidada por almacenar mucho. Compra poca cantidad."
+   }
+  ],
+  "history": "Tostar frutos secos para realzar su sabor es práctica antigua en todas las cocinas del Mediterráneo, y alimenta salsas tradicionales como las de almendra y avellana en el este de España.",
+  "uses": [
+   "Salsas de frutos secos",
+   "Ensaladas y verduras",
+   "Crujientes de pescado y carne",
+   "Pesto y picadas",
+   "Postres y turrones"
+  ],
+  "keep": "Tostados y fríos, en tarro cerrado, 1-2 semanas. En el frigorífico duran más; en congelador, hasta 3 meses.",
+  "pro": "Se tuestan en lotes de un día. Las bandejas se sacan al pase en cuanto cambian de olor. Se apartan los que van a molerse para que no se humedezcan.",
+  "related": [
+   "frutos-secos",
+   "almendra",
+   "romesco",
+   "picada",
+   "tostado-de-especias-y-semillas",
+   "aceites-de-semillas-y-frutos-secos"
+  ]
+ },
+ {
+  "id": "coccion-de-legumbres",
+  "name": "Cocción de legumbres",
+  "name_en": "Cooking pulses",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "cocer legumbres",
+   "remojo de legumbres",
+   "cocer garbanzos",
+   "cocer alubias",
+   "cocer lentejas",
+   "cooking beans"
+  ],
+  "summary": "Remojo, cocción, sal y espuma de garbanzos, alubias y lentejas, con el punto de cada una.",
+  "what": "Las legumbres secas necesitan agua y calor suave para ablandar el almidón y la pared celular. Una buena cocción deja la piel entera y el interior cremoso. Entran en juego la edad de la legumbre, la [[dureza-del-agua]] y el momento de la sal. Sirve de base para guisos, ensaladas y [[untables-de-legumbre]]; las variedades están en [[lenteja-y-garbanzo-por-variedades]].",
+  "method": [
+   "Selecciona y quita piedras y rotas. Enjuaga.",
+   "Remoja los garbanzos y alubias 8-12 horas en agua fría, 3 veces su volumen; si hace calor, en la cámara, para que no fermenten. Lentejas y arvejas no hace falta.",
+   "Escurre, cubre con agua fría limpia (el doble de volumen) y lleva a hervor suave.",
+   "Espuma al inicio con espumadera. Baja a fuego mínimo: que burbujee apenas. Las alubias, sobre todo las rojas y las pintas, deben hervir con fuerza los primeros 10 minutos para destruir sus lectinas; no las cuezas solo a baja temperatura (menos de 80 °C) ni en olla lenta sin ese hervor previo.",
+   "Añade verduras, laurel y aceite si quieres sabor. La sal en el remojo, a 10-15 g/l, ayuda a una piel más fina; en la olla, salar hacia el final.",
+   "Si hace falta añadir agua durante la cocción, que sea caliente para no cortar el hervor; en alubias de guiso hay quien «asusta» con agua fría, pero en garbanzo y lenteja suele endurecer.",
+   "Prueba al tiempo indicado; salar hacia el final, 15 minutos antes."
+  ],
+  "ratios": [
+   {
+    "use": "Garbanzo remojado",
+    "ratio": "60-90 min a fuego suave",
+    "note": "olla a presión 20-25 min"
+   },
+   {
+    "use": "Alubia remojada",
+    "ratio": "60-75 min",
+    "note": "según variedad y año"
+   },
+   {
+    "use": "Lenteja sin remojo",
+    "ratio": "20-35 min",
+    "note": "pardina y verdina más; roja 10-15"
+   },
+   {
+    "use": "Remojo con salmuera",
+    "ratio": "10-15 g de sal por litro",
+    "note": "piel más fina y cocción más pareja"
+   }
+  ],
+  "variants": [
+   {
+    "id": "caldo-de-legumbre-y-aquafaba",
+    "name": "Aquafaba",
+    "note": "El caldo de cocción se usa para ligar y montar."
+   },
+   {
+    "id": "lentejas-estofadas",
+    "name": "Lentejas estofadas",
+    "note": "Guiso con sofrito."
+   },
+   {
+    "id": "fabada-y-potajes",
+    "name": "Fabada y potajes",
+    "note": "Cocción larga con carnes."
+   },
+   {
+    "id": "fondos-a-presion",
+    "name": "Fondos a presión",
+    "note": "Para acortar tiempos en tanda."
+   }
+  ],
+  "keys": [
+   "Agua suave: con mucha cal, la legumbre queda dura.",
+   "No hervir fuerte tras los primeros minutos: se rompe la piel.",
+   "Legumbres de más de un año cuecen mucho más.",
+   "No cambies el agua de cocción a media cocción: quedan más cremosas.",
+   "Prueba siempre una; el tiempo es orientativo."
+  ],
+  "errors": [
+   {
+    "p": "Quedan duras tras horas",
+    "fix": "Agua dura o legumbre vieja. Añade una pizca de bicarbonato (0,5 g/l) y sigue; o usa presión."
+   },
+   {
+    "p": "Piel suelta",
+    "fix": "Hervor fuerte o cambio brusco. Mantén fuego suave y agua caliente si añades."
+   },
+   {
+    "p": "Caldo aguado",
+    "fix": "Demasiado líquido. Reduce o chafa algo de legumbre para ligar."
+   },
+   {
+    "p": "Producen gases",
+    "fix": "Remoja con cambio de agua y espuma bien al inicio."
+   }
+  ],
+  "history": "Garbanzos, lentejas y alubias son base de la alimentación mediterránea desde antiguo. Las técnicas de remojo y cocción lenta se transmiten por oficio y son comunes en guisos de olla regionales.",
+  "uses": [
+   "Cocidos y potajes",
+   "Ensaladas de legumbre",
+   "Cremas y hummus",
+   "Guarnición salteada",
+   "Guisos con arroz"
+  ],
+  "keep": "Cocidas, se enfrían en su caldo y duran 4 días en frío. Congelan bien hasta 3 meses con su líquido.",
+  "pro": "Se remoja la víspera por lotes y se cuece en marmita o presión. Se enfría en su caldo para que no se arruguen. Para el pase se regenera con caldo y se termina con sofrito.",
+  "related": [
+   "legumbres",
+   "lenteja-y-garbanzo-por-variedades",
+   "dureza-del-agua",
+   "untables-de-legumbre",
+   "caldo-de-legumbre-y-aquafaba",
+   "alcalis-y-bicarbonato"
+  ]
+ },
+ {
+  "id": "pilaf-y-arroces-sueltos",
+  "name": "Pilaf y arroces sueltos",
+  "name_en": "Pilaf and fluffy rice",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "pilaf",
+   "pilau",
+   "arroz pilaf",
+   "arroz blanco",
+   "arroz suelto",
+   "nacarar el arroz"
+  ],
+  "summary": "Nacarar el arroz en grasa y cocerlo con caldo medido, tapado y reposado, para que quede suelto y no pegado.",
+  "what": "El pilaf es un arroz cocido con caldo medido, sin remover, tapado, tras nacarar el grano en grasa con sofrito. Nacarar sella el exterior del grano y evita que suelte el almidón de golpe. El resultado es arroz grano a grano. Es la base de acompañamientos y de arroces al horno. No se parece al cremoso de [[risotto-y-arroces-cremosos]] ni al de [[arroz-japones-y-al-vapor]].",
+  "method": [
+   "Sofríe a fuego suave cebolla o chalota picada fina en grasa (aceite o mantequilla) sin color, 3-4 minutos.",
+   "Añade el arroz (sin lavar, o lavado y bien escurrido) y nacara 2-3 minutos removiendo hasta que se vea translúcido en los bordes y huela a nuez.",
+   "Vierte el caldo hirviendo de golpe, con sal. Mide con precisión.",
+   "Lleva a hervor, baja al mínimo, tapa y cuece 14-16 minutos sin destapar.",
+   "Apaga y deja reposar tapado 8-10 minutos con un paño bajo la tapa.",
+   "Airea con un tenedor, nunca con cuchara, y sirve."
+  ],
+  "ratios": [
+   {
+    "use": "Arroz largo (basmati o similar)",
+    "ratio": "1 de arroz por 1,5 de caldo en volumen",
+    "note": "lavado antes"
+   },
+   {
+    "use": "Arroz bomba o redondo",
+    "ratio": "1 de arroz por 2 de caldo",
+    "note": "absorbe más; cuece 16-18 min"
+   },
+   {
+    "use": "En horno a 180 °C",
+    "ratio": "1 de arroz por 1,75 de caldo",
+    "note": "tapado con papel o tapa, 18-20 min"
+   },
+   {
+    "use": "Grasa y base",
+    "ratio": "40 g de grasa y 80 g de cebolla por kilo de arroz",
+    "note": "el nacarado necesita grasa suficiente"
+   }
+  ],
+  "variants": [
+   {
+    "id": "arroz-persa-tahdig",
+    "name": "Arroz persa",
+    "note": "Otra tradición de arroz suelto con costra."
+   },
+   {
+    "id": "bases-para-arroces",
+    "name": "Bases para arroces",
+    "note": "Fondos y sofritos."
+   },
+   {
+    "id": "arroz-por-variedades",
+    "name": "Arroz por variedades",
+    "note": "Cada grano pide sus proporciones."
+   }
+  ],
+  "keys": [
+   "Medida exacta: el agua es la receta.",
+   "No remover tras el hervor: se rompe el grano y suelta almidón.",
+   "Caldo bien caliente y bien salado desde el inicio.",
+   "El reposo tapado reparte el vapor.",
+   "Lavar el arroz largo quita el almidón superficial."
+  ],
+  "errors": [
+   {
+    "p": "Arroz pastoso",
+    "fix": "Exceso de caldo o removido. Ajusta la proporción y no muevas."
+   },
+   {
+    "p": "Duro por dentro y seco",
+    "fix": "Poco caldo o fuego fuerte. Añade 50 ml de caldo, tapa y deja unos minutos."
+   },
+   {
+    "p": "Fondo quemado",
+    "fix": "Fuego alto o base fina. Usa una base gruesa y fuego mínimo."
+   },
+   {
+    "p": "Sabe soso",
+    "fix": "El caldo debe ir salado; el arroz absorbe y no se corrige después."
+   }
+  ],
+  "history": "El pilaf es una familia de arroces en muchas cocinas de Asia Central, Oriente Medio, Turquía y el Mediterráneo, con variaciones en grasa, especias y caldo. Su idea común es el grano suelto.",
+  "uses": [
+   "Acompañamiento de pescados y carnes",
+   "Arroz con verduras o frutos secos",
+   "Rellenos de verduras",
+   "Base de arroz al horno",
+   "Cuscús de arroz con especias"
+  ],
+  "keep": "Enfriar rápido en bandeja plana (menos de 2 horas), hasta 2 días a 0-4 °C; regenerar a 75 °C al centro con un chorro de agua y vapor o al horno tapado. Arroz cocido a temperatura ambiente es un riesgo (Bacillus cereus).",
+  "pro": "En línea se tiene el arroz cocido y abatido, y se regenera por ración en sartén con grasa y un chorro de caldo. En volumen se hace al horno en bandejas GN cubiertas.",
+  "related": [
+   "arroces",
+   "arroz-por-variedades",
+   "risotto-y-arroces-cremosos",
+   "arroz-japones-y-al-vapor",
+   "bases-para-arroces",
+   "arroz-persa-tahdig"
+  ]
+ },
+ {
+  "id": "mantequilla-clarificada-y-grasas-de-sarten",
+  "name": "Grasas para sartén",
+  "name_en": "Cooking fats for the pan",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "grasa para sellar",
+   "aceite o mantequilla",
+   "mantequilla clarificada",
+   "ghee",
+   "manteca en sartén",
+   "punto de humo"
+  ],
+  "summary": "Qué grasa usar en la sartén según el punto de humo y el sabor: aceite, mantequilla, mantequilla clarificada y manteca.",
+  "what": "Cada grasa soporta una temperatura distinta antes de humear y aporta un sabor propio. La mantequilla se quema pronto porque contiene agua y proteínas de la leche; al clarificarla, se separa la grasa pura y aguanta más. El aceite de oliva refinado resiste más que el virgen extra, aunque este se usa a diario sin problema en salteados normales. Ver también [[grasas-punto-de-humo-y-oxidacion]] y [[mantecas-y-grasas-animales]].",
+  "method": [
+   "Elige según la temperatura: sellado fuerte (200 °C o más) pide grasa estable; salteado medio, casi cualquiera.",
+   "Calienta la sartén seca y añade la grasa; que se extienda con brillo y sin humo.",
+   "Para mantequilla clarificada: derrite 500 g a fuego mínimo, retira la espuma, deja asentar y vierte la grasa dorada sin el fondo lechoso (rinde 380-400 g).",
+   "Para mezclas: aceite más un poco de mantequilla al final (10-15 %), que da sabor sin quemarse del todo.",
+   "Si hay humo, saca la sartén del fuego y límpiala; no sigas con grasa quemada.",
+   "Tras el sellado, tira la grasa oscurecida antes de hacer salsa."
+  ],
+  "ratios": [
+   {
+    "use": "Mantequilla normal",
+    "ratio": "unos 150 °C antes de quemar",
+    "note": "para fuego medio y salsas"
+   },
+   {
+    "use": "Mantequilla clarificada y ghee",
+    "ratio": "hasta unos 190-220 °C",
+    "note": "sabe a mantequilla sin quemarse"
+   },
+   {
+    "use": "Aceite de oliva virgen extra",
+    "ratio": "hasta unos 190-200 °C en uso práctico",
+    "note": "no hace falta cambiar por uno refinado"
+   },
+   {
+    "use": "Manteca de cerdo",
+    "ratio": "alrededor de 190 °C",
+    "note": "sabor y crujiente en patatas y carnes"
+   }
+  ],
+  "variants": [
+   {
+    "id": "mantequilla-noisette",
+    "name": "Mantequilla noisette",
+    "note": "Mantequilla tostada a propósito."
+   },
+   {
+    "id": "aceite-de-oliva",
+    "name": "Aceite de oliva",
+    "note": "La grasa base del Mediterráneo."
+   },
+   {
+    "id": "mantecas-y-grasas-animales",
+    "name": "Mantecas y grasas animales",
+    "note": "Pato, cerdo, tuétano."
+   }
+  ],
+  "keys": [
+   "Grasa neutra para sellar, grasa con sabor para terminar.",
+   "Sin agua en la grasa: seca el producto antes.",
+   "Clarificar da más margen, no más sabor.",
+   "Si humea, está pasada: cámbiala.",
+   "Mantequilla al final del cocinado, no al principio."
+  ],
+  "errors": [
+   {
+    "p": "Mantequilla quemada y amarga",
+    "fix": "Se puso desde el inicio. Usa aceite y añádela al bajar el fuego."
+   },
+   {
+    "p": "Aceite con humo y sabor acre",
+    "fix": "Sartén muy caliente. Baja y cambia de grasa."
+   },
+   {
+    "p": "Salpica mucho",
+    "fix": "El producto está húmedo. Sécalo con papel."
+   },
+   {
+    "p": "Grasa rancia",
+    "fix": "Mal guardada. Evita la luz y el calor."
+   }
+  ],
+  "history": "La mantequilla clarificada y la manteca son formas tradicionales de cocinar con grasa animal en muchas regiones; el aceite de oliva domina la cocina de la costa mediterránea desde hace siglos.",
+  "uses": [
+   "Sellar carnes y pescados",
+   "Patatas salteadas",
+   "Huevos y tortillas",
+   "Arroces nacarados",
+   "Setas y verduras salteadas"
+  ],
+  "keep": "Mantequilla clarificada, tapada en frío, 1 mes; ghee a temperatura ambiente fresca 2-3 meses. Aceites, a oscuras y sin calor.",
+  "pro": "En línea se usa aceite en la plancha y la mantequilla se añade para terminar al pase. Se clarifica en lotes de 1-2 kg una vez por semana. En brasa, la grasa de la propia pieza es la grasa de cocción.",
+  "related": [
+   "grasas-punto-de-humo-y-oxidacion",
+   "mantequilla-noisette",
+   "aceite-de-oliva",
+   "mantecas-y-grasas-animales",
+   "plancha-y-sarten",
+   "leche-nata-y-mantequilla"
+  ]
+ },
+ {
+  "id": "cocinar-bajo-papel-cartucho",
+  "name": "Cocinar bajo papel (cartouche)",
+  "name_en": "Cartouche cooking",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "cartouche",
+   "papel de cocina cartuchos",
+   "tapa de papel",
+   "papel sulfurizado sobre guiso",
+   "cartucho de papel"
+  ],
+  "summary": "Cubrir la superficie del cazo con un disco de papel para sudar, glasear o frenar la evaporación sin tapa.",
+  "what": "El cartouche es un disco de papel sulfurizado cortado a la medida del cazo y apoyado sobre el contenido. Retiene el vapor en el producto, deja escapar algo por el agujero central y evita que se seque o forme costra. Es una tapa blanda y ajustable. Útil para [[sudado-de-verduras-y-carnes]], pochados y cocciones suaves en las que la tapa metálica retendría demasiada humedad.",
+  "method": [
+   "Corta un cuadrado de papel sulfurizado algo mayor que el diámetro del cazo.",
+   "Dóblalo en cuatro y otra vez en triángulo, como un abanico.",
+   "Mide desde el centro al borde del cazo y corta la punta que sobra con tijeras, redondeando.",
+   "Abre el disco y recorta un agujero del tamaño de una moneda en el centro.",
+   "Unta con aceite o mantequilla la cara que toca el producto.",
+   "Apoya directamente sobre el contenido, ajustado a las paredes, con el producto a fuego suave.",
+   "Retira para probar, y al acabar dejas reducir sin papel."
+  ],
+  "ratios": [
+   {
+    "use": "Cebolla sudada sin color",
+    "ratio": "fuego mínimo, 20-30 minutos",
+    "note": "con papel y sin tapa, brilla sin dorar"
+   },
+   {
+    "use": "Pochado en grasa o caldo",
+    "ratio": "85-90 °C",
+    "note": "el papel evita la costra"
+   },
+   {
+    "use": "Glaseado de zanahorias",
+    "ratio": "cubrir con agua hasta media altura, papel y fuego medio, 10-15 min",
+    "note": "al final se quita y se evapora"
+   }
+  ],
+  "variants": [
+   {
+    "id": "papillote-y-vapor",
+    "name": "Papillote",
+    "note": "Envoltorio cerrado de la pieza."
+   },
+   {
+    "id": "glaseado-de-verduras",
+    "name": "Glaseado de verduras",
+    "note": "Verdura con grasa, agua y papel para brillar."
+   },
+   {
+    "id": "escalfado",
+    "name": "Escalfado",
+    "note": "Líquido a 70-85 °C con papel encima."
+   }
+  ],
+  "keys": [
+   "El disco toca el producto; así la humedad queda dentro.",
+   "Agujero central: deja salir vapor y controla la reducción.",
+   "Papel sulfurizado o de horno; no usar papel de aluminio sobre ácidos.",
+   "Siempre engrasado.",
+   "Para evaporar, quita el papel y sube el fuego."
+  ],
+  "errors": [
+   {
+    "p": "El papel se pega",
+    "fix": "Falta de grasa. Engrásalo antes."
+   },
+   {
+    "p": "Se seca el producto",
+    "fix": "El papel está flojo o el fuego es alto. Ajusta al borde y baja."
+   },
+   {
+    "p": "Papel que arde en el borde",
+    "fix": "Sobresale del cazo y toca la llama. Recorta al diámetro."
+   },
+   {
+    "p": "Mucho líquido al final",
+    "fix": "Retira el papel y reduce a fuego fuerte."
+   }
+  ],
+  "history": "Es una técnica de cocina clásica europea, de las que el oficio aprende en la brigada y que sustituye a una tapa que ajusta mal. No hace falta un origen exacto para entenderla.",
+  "uses": [
+   "Cebolla y chalota sudadas",
+   "Verduras glaseadas",
+   "Pochado de huevos y pescados en grasa",
+   "Cocinados lentos en cazuela",
+   "Reducir salsas a fuego suave"
+  ],
+  "keep": "El disco se descarta o se reutiliza durante el mismo servicio. Cada uso, uno nuevo.",
+  "pro": "Se cortan 20 discos de varios diámetros de una vez y se guardan. En marmita grande se usa una hoja de papel con perforaciones. Evita la costra.",
+  "related": [
+   "sudado-de-verduras-y-carnes",
+   "papillote-y-vapor",
+   "glaseado-de-verduras",
+   "escalfado",
+   "cocinar-en-su-jugo",
+   "mirepoix"
+  ]
+ },
+ {
+  "id": "cocinar-en-su-jugo",
+  "name": "Cocinar en su jugo",
+  "name_en": "Cooking in its own juices",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "cocer en su propio jugo",
+   "al jugo",
+   "a su jugo",
+   "sin agua",
+   "verduras sin agua",
+   "stewing dry"
+  ],
+  "summary": "Cocer carnes o verduras con tapa y sin añadir líquido, solo con el agua que sueltan, para concentrar sabor.",
+  "what": "Se trata de cocinar con tapa ajustada, fuego bajo y sal, sin echar agua ni caldo. El producto suelta jugo, se cuece en él y acaba más intenso. Se diferencia de [[sudado-de-verduras-y-carnes]] en que aquí la cocción es larga, hasta tierno y jugoso, y no es una base previa. Funciona con tomate, calabacín, setas, pollo troceado, cordero o cerdo en cazuela.",
+  "method": [
+   "Elige una cazuela de base gruesa y tapa pesada, justo del tamaño del producto.",
+   "Pon el producto con 1-2 % de grasa, sal (8-10 g por kilo en verdura, 10-12 en carne) y aromáticos.",
+   "Calienta a fuego medio hasta oír que empieza a soltar líquido, 3-5 minutos.",
+   "Tapa y baja al mínimo. Mueve cada 10 minutos sin dejar escapar el vapor.",
+   "Verdura: 25-40 minutos; carne troceada: 60-120 minutos según pieza.",
+   "Destapa al final y reduce el jugo hasta que cubra la mitad del producto.",
+   "Prueba y rectifica de sal y acidez."
+  ],
+  "ratios": [
+   {
+    "use": "Tomate maduro troceado",
+    "ratio": "30-40 min, 8 g de sal por kilo",
+    "note": "queda un sofrito natural"
+   },
+   {
+    "use": "Calabacín, berenjena y pimiento",
+    "ratio": "20-30 min tapado",
+    "note": "se añade el tomate al final"
+   },
+   {
+    "use": "Pollo troceado",
+    "ratio": "50-60 min a fuego mínimo",
+    "note": "el jugo se liga con su colágeno"
+   },
+   {
+    "use": "Cordero en cazuela",
+    "ratio": "90-120 min",
+    "note": "mejor con un fondo de cebolla"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pisto-y-sanfaina",
+    "name": "Pisto y sanfaina",
+    "note": "Hortalizas cocidas casi sin líquido."
+   },
+   {
+    "id": "tumbet",
+    "name": "Tumbet",
+    "note": "Verduras en capas con salsa de tomate, plato mallorquín."
+   },
+   {
+    "id": "cazuelas-de-barro-y-hierro",
+    "name": "Cazuelas de barro y hierro",
+    "note": "El recipiente ideal por su inercia."
+   },
+   {
+    "id": "braseado",
+    "name": "Braseado",
+    "note": "Con un poco de líquido añadido."
+   }
+  ],
+  "keys": [
+   "Tapa pesada y bien cerrada: el vapor vuelve y baña.",
+   "Fuego mínimo desde que suelta jugo.",
+   "Sal desde el principio para sacar el agua.",
+   "Fruta y verdura muy maduras sueltan más jugo.",
+   "Si falta líquido, 2 cucharadas de agua; no más."
+  ],
+  "errors": [
+   {
+    "p": "Se pega y se quema",
+    "fix": "Fuego alto o base fina. Baja y añade un chorro de agua."
+   },
+   {
+    "p": "Resultado aguado",
+    "fix": "Producto poco maduro o poca reducción final. Destapa y reduce."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Se destapó mucho o la cocción fue demasiado fuerte. Mantén cerrado."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Falta de sal inicial o de ácido final. Rectifica con vinagre o limón."
+   }
+  ],
+  "history": "Es una forma de cocinar muy antigua y universal, en olla de barro junto al fuego. En el Mediterráneo sobrevive en guisos de verduras y en platos de pastor.",
+  "uses": [
+   "Guisos de verduras de verano",
+   "Pollo o conejo en cazuela",
+   "Cordero de pastor",
+   "Base de salsas de tomate",
+   "Setas"
+  ],
+  "keep": "Se enfría en cubeta y se guarda 3-4 días en frío. Mejora al día siguiente; recalentar suave con tapa.",
+  "pro": "Se hace en cazuela o bandeja GN cubierta con papel y tapa al horno a 140-150 °C, sin tener que vigilar. Un buen sistema para dejar en marcha en horas de poca carga.",
+  "related": [
+   "sudado-de-verduras-y-carnes",
+   "pisto-y-sanfaina",
+   "tumbet",
+   "cazuelas-de-barro-y-hierro",
+   "braseado",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "horno-con-vapor-y-humedad",
+  "name": "Horno con vapor y humedad",
+  "name_en": "Steam in the oven",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "vapor en el horno",
+   "horno con humedad",
+   "inyectar vapor",
+   "pan con vapor",
+   "baño de vapor en horno",
+   "steam oven"
+  ],
+  "summary": "Aportar humedad al horno, con vapor del propio equipo o con trucos, para panes, asados y regeneraciones.",
+  "what": "Un horno seco y caliente evapora el agua de la superficie: crea costra pronto y seca. Añadir vapor retrasa la costra, permite que el pan crezca antes de fijarse y da carnes y pescados más jugosos. También ayuda a regenerar platos. Se logra con función de vapor o con trucos manuales en hornos normales. Complementa [[asado-al-horno]] y [[horno-de-lena]].",
+  "method": [
+   "Precalienta el horno al menos 30 minutos, con una bandeja metálica robusta en el suelo.",
+   "En horno de vapor o mixto, activa la función de humedad al porcentaje que pida el producto.",
+   "En horno normal, al cargar, vierte 150-250 ml de agua hirviendo sobre la bandeja caliente y cierra de inmediato.",
+   "Alternativa: lanza hielo picado o pulveriza las paredes con agua, sin tocar el cristal ni la resistencia.",
+   "Mantén el vapor los primeros 10-15 minutos en panes; después abre la salida o la puerta unos segundos para que escape.",
+   "Termina en seco para la costra."
+  ],
+  "ratios": [
+   {
+    "use": "Pan de masa hidratada",
+    "ratio": "240-250 °C, vapor 10-15 min, total 30-40 min",
+    "note": "luego seco con tiro abierto"
+   },
+   {
+    "use": "Asado de ave o pescado entero",
+    "ratio": "150-170 °C con 30-40 % de humedad",
+    "note": "menos merma y piel dorada al final"
+   },
+   {
+    "use": "Regeneración de guisos en bandeja",
+    "ratio": "120 °C con vapor, 15-20 min",
+    "note": "cubrir con film apto o papel; el centro debe llegar a 75 °C"
+   },
+   {
+    "use": "Verduras al vapor en horno mixto",
+    "ratio": "100 °C al 100 % de humedad",
+    "note": "sin agua añadida"
+   }
+  ],
+  "variants": [
+   {
+    "id": "panes-de-alta-hidratacion",
+    "name": "Panes de alta hidratación",
+    "note": "Los que más necesitan vapor al inicio."
+   },
+   {
+    "id": "papillote-y-vapor",
+    "name": "Papillote y vapor",
+    "note": "Humedad en envoltorio, sin equipo."
+   },
+   {
+    "id": "reposos-y-regeneracion",
+    "name": "Regeneración",
+    "note": "Recuperar platos con humedad."
+   }
+  ],
+  "keys": [
+   "El vapor se da al principio; el seco, al final.",
+   "Bandeja o cuenco pesado precalentado: sin calor no hay vapor.",
+   "No tocar el cristal frío con agua: puede romperse.",
+   "Abrir la puerta lo mínimo, el vapor se pierde.",
+   "Más humedad, menos dorado: ajusta según el fin."
+  ],
+  "errors": [
+   {
+    "p": "Pan sin costra crujiente",
+    "fix": "Se dejó el vapor todo el tiempo. Termina en seco con salida abierta."
+   },
+   {
+    "p": "Costra gruesa que no deja crecer",
+    "fix": "Falta de vapor al inicio. Sube la cantidad o precalienta más."
+   },
+   {
+    "p": "Quemaduras",
+    "fix": "El vapor sale al abrir. Guantes y a un lado, abriendo despacio."
+   },
+   {
+    "p": "Producto flojo y pálido",
+    "fix": "Demasiada humedad. Reduce el porcentaje o acorta."
+   }
+  ],
+  "history": "El horno de pan tradicional ya aportaba vapor por la humedad de la masa y la inercia del ladrillo; la inyección de vapor es un desarrollo técnico posterior. La regeneración con vapor se generalizó con los hornos mixtos.",
+  "uses": [
+   "Panes y focaccias",
+   "Asados de ave",
+   "Pescados enteros",
+   "Regeneración de guisos",
+   "Verduras al vapor"
+  ],
+  "keep": "No aplica. El pan horneado con vapor se come el día; se recupera en horno seco a 180 °C 5 minutos.",
+  "pro": "En servicio, el horno mixto es el aliado: programas de vapor para regenerar y de convección para dorar. En horno sin vapor, un cazo con agua hirviendo y un trapo mojado en la bandeja hacen un apaño decente.",
+  "related": [
+   "asado-al-horno",
+   "horno-de-lena",
+   "panes-de-alta-hidratacion",
+   "pan-y-focaccia",
+   "reposos-y-regeneracion",
+   "calibrar-y-gobernar-el-horno"
+  ]
+ },
+ {
+  "id": "calibrar-y-gobernar-el-horno",
+  "name": "Calibrar y gobernar el horno",
+  "name_en": "Knowing and calibrating your oven",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "calibrar el horno",
+   "puntos calientes del horno",
+   "termómetro de horno",
+   "conocer el horno",
+   "oven calibration",
+   "horno descalibrado"
+  ],
+  "summary": "Averiguar cuánto miente el horno, dónde están sus puntos calientes y ajustar tiempos y posiciones.",
+  "what": "La temperatura que marca el dial rara vez coincide con la real. Hay hornos que van 10-25 °C por arriba o por abajo, y todos tienen zonas más calientes. Conocerlo evita rehacer tandas y permite repetir resultados. Un horno gobernado es la base de [[asado-al-horno]], de la pastelería y de cualquier [[reposos-y-regeneracion]].",
+  "method": [
+   "Compra un termómetro de horno propio, de esfera o sonda, y déjalo en el centro de la rejilla central.",
+   "Precalienta a 180 °C al menos 30 minutos con el termómetro dentro y anota la lectura estable.",
+   "Repite a 160 °C y a 220 °C. Apunta la diferencia (por ejemplo, marca 200 y real 188).",
+   "Para ver puntos calientes, cubre una bandeja con rebanadas de pan de molde y hornea a 180 °C 6-8 minutos: las zonas más oscuras son las más calientes.",
+   "Haz el mapa del horno: dónde dora más rápido (fondo, laterales, junto al ventilador).",
+   "Ajusta tus recetas: sube o baja el dial lo que marque la diferencia y rota bandejas a mitad de cocción.",
+   "Repite la comprobación cada 6 meses o tras una reparación."
+  ],
+  "ratios": [
+   {
+    "use": "Diferencia aceptable",
+    "ratio": "hasta 10 °C",
+    "note": "más, pide ajuste o servicio técnico"
+   },
+   {
+    "use": "Rotar bandejas",
+    "ratio": "a mitad de cocción",
+    "note": "de delante a atrás y de arriba a abajo"
+   },
+   {
+    "use": "Precalentado",
+    "ratio": "30 min para hornos de convección, 45-60 si es de piedra",
+    "note": "la lectura del dial llega antes que las paredes"
+   }
+  ],
+  "variants": [
+   {
+    "id": "horno-de-lena",
+    "name": "Horno de leña",
+    "note": "Calor irregular que se gobierna con fuego y posición."
+   },
+   {
+    "id": "horno-con-vapor-y-humedad",
+    "name": "Horno con vapor",
+    "note": "La humedad cambia el calor real."
+   },
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "Con pocos grados, el error pesa más."
+   }
+  ],
+  "keys": [
+   "Un termómetro propio vale más que mil tiempos de receta.",
+   "Anota cuánto miente y corrige siempre igual.",
+   "Rota bandejas: nunca se hornea parejo en todos los puntos.",
+   "Una puerta abierta pierde 20-30 °C que tarda minutos en recuperar.",
+   "No cargues el horno por completo: el aire debe circular."
+  ],
+  "errors": [
+   {
+    "p": "Bizcochos hundidos o quemados por fuera",
+    "fix": "Horno más caliente de lo marcado. Mide y baja el dial."
+   },
+   {
+    "p": "Carne que no llega a punto en el tiempo",
+    "fix": "Horno frío o lleno. Mide con sonda interna, no por reloj."
+   },
+   {
+    "p": "Dorado desigual",
+    "fix": "Punto caliente o bandeja mal puesta. Rota y cambia nivel."
+   },
+   {
+    "p": "Se abre la puerta a cada rato",
+    "fix": "Cada apertura baja la temperatura. Usa luz y cristal."
+   }
+  ],
+  "history": "Los hornos de leña se gobernaban por experiencia: el panadero sabía cuándo el horno estaba listo por el color de la bóveda o el tiempo de una hogaza de prueba. Hoy el termómetro hace objetivo lo que antes era oficio.",
+  "uses": [
+   "Panes y repostería",
+   "Asados y pescados",
+   "Regeneraciones",
+   "Cocciones a baja temperatura",
+   "Gratinados"
+  ],
+  "keep": "Apunta las diferencias en un papel pegado dentro del armario de la cocina y revísalo cuando cambie el horno.",
+  "pro": "Cada horno de la cocina tiene su ficha: diferencia en grados, punto caliente, bandeja más fiable. Todo el equipo la conoce. Con sonda de núcleo en las piezas importantes, el tiempo pasa a ser orientativo.",
+  "related": [
+   "asado-al-horno",
+   "horno-de-lena",
+   "horno-con-vapor-y-humedad",
+   "baja-temperatura",
+   "reposos-y-regeneracion",
+   "transferencia-de-calor"
+  ]
+ },
+ {
+  "id": "aceite-de-fritura",
+  "name": "Aceite de fritura",
+  "name_en": "Frying oil",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "aceite de freír",
+   "aceite de la freidora",
+   "filtrar el aceite",
+   "cambiar el aceite",
+   "frying oil",
+   "aceite usado"
+  ],
+  "summary": "Elegir, filtrar y renovar el aceite de la freidora y trabajar a la temperatura correcta según el producto.",
+  "what": "El aceite de fritura se degrada con el calor, el agua, el aire y los restos de comida. Un aceite viejo humea, amarguea y deja mal sabor y color oscuro. Cuidarlo es controlar la temperatura, filtrar a diario y renovar a tiempo. La técnica de fondo está en [[fritura]]; aquí, el aceite como ingrediente de trabajo. Ver también [[grasas-punto-de-humo-y-oxidacion]].",
+  "method": [
+   "Elige un aceite estable con punto de humo alto (oliva refinado o suave, girasol alto oleico) según el sabor que quieras.",
+   "Llena la freidora entre la marca mínima y la máxima, sin pasarte por arriba ni dejarla corta: reponer aceite nuevo mantiene el conjunto más fresco.",
+   "Calienta a la temperatura del producto y comprueba con termómetro propio, no solo con el dial, y no mantengas el aceite por encima de 190 °C.",
+   "Fríe en tandas que no bajen más de 10-15 °C el aceite.",
+   "Al terminar el servicio, deja bajar a 60-70 °C, filtra por tela o filtro fino, y limpia el depósito.",
+   "Sala siempre fuera de la freidora y escurre bien la fritura.",
+   "Repón con aceite nuevo hasta la marca y cambia entero cuando toque."
+  ],
+  "ratios": [
+   {
+    "use": "Pescaíto, calamares, harinas",
+    "ratio": "180-190 °C",
+    "note": "1-3 min según tamaño"
+   },
+   {
+    "use": "Patatas fritas en dos tiempos",
+    "ratio": "140-150 °C y 180-190 °C",
+    "note": "primero cocción, luego dorado"
+   },
+   {
+    "use": "Croquetas y rebozados",
+    "ratio": "170-180 °C",
+    "note": "según relleno"
+   },
+   {
+    "use": "Vida del aceite",
+    "ratio": "filtrar a diario; cambiar al oscurecer, oler a viejo o formar espuma persistente",
+    "note": "de 3 a 7 días según uso"
+   }
+  ],
+  "variants": [
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "La técnica general."
+   },
+   {
+    "id": "pescaito-frito",
+    "name": "Pescaíto frito",
+    "note": "Aceite limpio y caliente."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Ensucian más el aceite."
+   },
+   {
+    "id": "semifritura-y-fritura-en-sarten",
+    "name": "Fritura en sartén",
+    "note": "Poco aceite, pocos usos."
+   }
+  ],
+  "keys": [
+   "Temperatura estable: aceite frío engrasa, caliente quema.",
+   "No mezclar fritos de pescado con dulces o patatas en el mismo aceite.",
+   "Filtrar a diario evita carbonizados.",
+   "Evita agua en el aceite: salpica y lo degrada.",
+   "Cambiar a tiempo es más barato que perder platos."
+  ],
+  "errors": [
+   {
+    "p": "Fritura grasienta",
+    "fix": "Aceite frío o freidora muy llena. Sube temperatura y fríe en menos cantidad."
+   },
+   {
+    "p": "Sabor a pescado en todo",
+    "fix": "Mezcla de productos. Separa aceites por producto."
+   },
+   {
+    "p": "Espuma y humo",
+    "fix": "Aceite agotado. Cambia."
+   },
+   {
+    "p": "Fritura oscura por fuera y cruda por dentro",
+    "fix": "Aceite muy caliente. Baja y fríe en dos tiempos."
+   }
+  ],
+  "history": "La fritura en aceite de oliva es muy tradicional en la cocina mediterránea. El filtrado y los termostatos modernos permiten usarlo con más seguridad y constancia.",
+  "uses": [
+   "Pescaíto y calamares",
+   "Patatas y croquetas",
+   "Tempura",
+   "Verduras fritas",
+   "Rebozados"
+  ],
+  "keep": "El aceite filtrado se guarda en la propia freidora tapada, o en recipiente cerrado, lejos de la luz. Retira el aceite usado con un gestor autorizado; nunca por el desagüe.",
+  "pro": "Una persona responsable por turno de filtrar y anotar. En la freidora de pescado y en la de patatas usa aceites distintos. Un tester de polares ayuda a decidir el cambio: el límite legal en España es del 25 % de compuestos polares, así que cambia antes de llegar.",
+  "related": [
+   "fritura",
+   "grasas-punto-de-humo-y-oxidacion",
+   "pescaito-frito",
+   "rebozados-y-empanados",
+   "semifritura-y-fritura-en-sarten",
+   "aceite-de-oliva"
+  ]
+ },
+ {
+  "id": "tostar-pan-y-picatostes-en-sarten",
+  "name": "Tostar pan en sartén",
+  "name_en": "Pan-frying bread and croutons",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "picatostes",
+   "croûtons",
+   "crutones",
+   "pan frito",
+   "pan tostado en sartén",
+   "cuscurros",
+   "costrones"
+  ],
+  "summary": "Freír pan en grasa en la sartén hasta dorarlo, para sopas, ensaladas y guarniciones crujientes.",
+  "what": "Pan del día anterior, cortado en cubos o rebanadas y dorado en grasa, da crujiente y sabor. La grasa transmite el calor por igual y empapa el pan sin dejarlo seco. Se hace en sartén porque se controla el color en el momento. Usa el [[pan-del-dia-y-pan-viejo]] que sobra y se relaciona con [[sopas-de-ajo]], [[migas-de-pastor]] y [[tostadas-y-montaditos]].",
+  "method": [
+   "Corta el pan en cubos de 1-1,5 cm o en rebanadas de 1 cm; mejor con pan de un día.",
+   "Pon la sartén a fuego medio con 30-40 ml de aceite por 100 g de pan; en rebanadas, una capa fina.",
+   "Cuando el aceite brille, echa el pan en una sola capa y mueve cada 30 segundos.",
+   "Dora 3-5 minutos hasta color caramelo uniforme.",
+   "Añade ajo con piel o hierbas en los últimos 30 segundos.",
+   "Pasa a papel absorbente y sala en caliente.",
+   "Deja enfriar abiertos para que queden crujientes."
+  ],
+  "ratios": [
+   {
+    "use": "Picatostes pequeños",
+    "ratio": "100 g de pan, 30 ml de aceite",
+    "note": "cubos de 1 cm"
+   },
+   {
+    "use": "Rebanadas fritas para sopa",
+    "ratio": "1 cm de grosor, 2 min por lado",
+    "note": "aceite a 160-170 °C"
+   },
+   {
+    "use": "Con mantequilla",
+    "ratio": "15 g por 100 g de pan más aceite",
+    "note": "da sabor; añadir en la segunda mitad"
+   }
+  ],
+  "variants": [
+   {
+    "id": "sopas-de-ajo",
+    "name": "Sopas de ajo",
+    "note": "Pan frito con ajo y pimentón."
+   },
+   {
+    "id": "migas-de-pastor",
+    "name": "Migas",
+    "note": "Pan desmigado y frito lento."
+   },
+   {
+    "id": "picos-y-reganas",
+    "name": "Picos y regañás",
+    "note": "Crujientes de masa."
+   }
+  ],
+  "keys": [
+   "Pan seco de un día: el fresco se empapa.",
+   "Una capa y sin amontonar.",
+   "Fuego medio, para dorar por dentro y por fuera.",
+   "Sal al sacarlo, aún caliente.",
+   "Aromáticos al final, para que no amarguen."
+  ],
+  "errors": [
+   {
+    "p": "Quedan aceitosos",
+    "fix": "Aceite frío o sartén llena. Calienta y haz por tandas."
+   },
+   {
+    "p": "Duros como piedras",
+    "fix": "Pan muy seco o tiempo largo. Usa pan semitierno."
+   },
+   {
+    "p": "Se queman por fuera",
+    "fix": "Fuego alto. Baja y mueve más."
+   },
+   {
+    "p": "Se ablandan en la sopa",
+    "fix": "Se echaron antes. Añade al servir."
+   }
+  ],
+  "history": "Aprovechar el pan duro friéndolo es costumbre de toda la cocina de aprovechamiento europea y mediterránea. Los crutones de ensalada son su versión más reciente.",
+  "uses": [
+   "Ensalada César y otras",
+   "Sopas y cremas",
+   "Gazpachos y salmorejo",
+   "Huevos y ragús",
+   "Cobertura crujiente de verduras"
+  ],
+  "keep": "Fríos y secos, en recipiente cerrado, 2-3 días. Si se ablandan, 5 minutos en horno a 160 °C.",
+  "pro": "Se hace la tanda del día con restos de pan y se guarda en cubetas con tapa. Tostados en horno a 170 °C en bandeja con aceite dan uniformidad para grandes cantidades.",
+  "related": [
+   "pan-del-dia-y-pan-viejo",
+   "sopas-de-ajo",
+   "migas-de-pastor",
+   "tostadas-y-montaditos",
+   "gazpacho-y-salmorejo",
+   "cocina-de-aprovechamiento"
+  ]
+ },
+ {
+  "id": "crepes-saladas-y-galettes",
+  "name": "Crepes saladas y galettes",
+  "name_en": "Savoury crepes and buckwheat galettes",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "galette de trigo sarraceno",
+   "crepe salada",
+   "galette",
+   "crêpe salée",
+   "crepes de alforfón",
+   "buckwheat crepe"
+  ],
+  "summary": "Masa líquida de trigo o de alforfón, cocida fina sobre plancha o sartén y rellena con productos salados.",
+  "what": "La crepe se hace con una masa líquida de harina, huevo y leche, cocida en una capa fina. La galette se hace con harina de alforfón (trigo sarraceno), más rústica, sin gluten de forma natural (para celíacos, comprueba que harina y plancha estén libres de contaminación con trigo), de sabor a nuez. Ambas se rellenan y doblan. Funcionan para platos de entrada, aperitivos y como base de [[canelones-de-asado]] o cestitas. Ver [[crepes-y-gofres]] para versión dulce.",
+  "base": {
+   "for": "12-14 crepes de 22 cm",
+   "items": [
+    [
+     "Harina de trigo",
+     "250 g"
+    ],
+    [
+     "Huevos",
+     "3 unidades"
+    ],
+    [
+     "Leche",
+     "500 ml"
+    ],
+    [
+     "Mantequilla derretida",
+     "30 g"
+    ],
+    [
+     "Sal",
+     "4 g"
+    ]
+   ],
+   "steps": [
+    "Bate huevos, leche y sal. Añade la harina tamizada poco a poco para evitar grumos.",
+    "Incorpora la mantequilla derretida templada.",
+    "Deja reposar la masa 1 hora en frío: se hidrata el almidón y se afloja el gluten.",
+    "Calienta una crepera o sartén antiadherente a fuego medio-alto y engrasa con un paño.",
+    "Vierte un cazo de 60-70 ml, inclina para extender en capa muy fina.",
+    "Cuece 60-90 segundos hasta que los bordes se levanten y dore ligeramente; da la vuelta y 30 segundos más.",
+    "Para galette: 250 g de harina de alforfón, 600 ml de agua fría con sal y 1 huevo; el reposo es de 4 horas y la plancha, más caliente y con muy poca grasa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa de crepe de trigo",
+    "ratio": "1 parte de harina por 2 de leche; 1 huevo por cada 80-90 g de harina",
+    "note": "fluida, tipo nata líquida"
+   },
+   {
+    "use": "Galette de alforfón",
+    "ratio": "100 g de alforfón por 240 ml de agua",
+    "note": "mejor con algo de harina de trigo (20 %) para sostener"
+   },
+   {
+    "use": "Reposo",
+    "ratio": "1-2 horas la de trigo, 4 la de alforfón",
+    "note": "sin reposo, se rompe"
+   }
+  ],
+  "variants": [
+   {
+    "id": "crepes-y-gofres",
+    "name": "Crepes dulces",
+    "note": "Con azúcar y sin sal."
+   },
+   {
+    "id": "canelones-de-asado",
+    "name": "Canelones",
+    "note": "Crepe como pasta rellena."
+   },
+   {
+    "id": "tortilla-y-huevos-de-brunch",
+    "name": "Huevo en galette",
+    "note": "Con huevo, jamón y queso: la receta clásica."
+   }
+  ],
+  "keys": [
+   "La masa debe reposar; sin eso, se rompe.",
+   "La sartén bien caliente y poco engrasada.",
+   "La primera crepe es de prueba.",
+   "Masa más ligera si queda espesa: añade leche.",
+   "Rellenar en caliente, sobre la cara dorada."
+  ],
+  "errors": [
+   {
+    "p": "Crepes gruesas y gomosas",
+    "fix": "Masa espesa. Diluye con leche."
+   },
+   {
+    "p": "Se rompen al dar la vuelta",
+    "fix": "Poca temperatura o masa sin reposo. Reposa y calienta más."
+   },
+   {
+    "p": "Grumos",
+    "fix": "Harina echada de golpe. Pasa por colador."
+   },
+   {
+    "p": "Se pegan",
+    "fix": "Sartén mal engrasada o antiadherente gastada. Engrasa de nuevo."
+   }
+  ],
+  "history": "Las crepes y galettes son tradicionales de la cocina de Bretaña, en el oeste de Francia, y el alforfón es un cultivo asociado a esa zona. Son una cocina de plancha sencilla y de fiesta.",
+  "uses": [
+   "Galette con huevo, jamón y queso",
+   "Crepe de setas y bechamel",
+   "Canelones o rollitos",
+   "Cestas con verduras",
+   "Aperitivos en rollo"
+  ],
+  "keep": "La masa, en frío 2 días. Las crepes hechas, separadas con papel, 3 días en frío, o congeladas hasta 1 mes. Se regeneran en sartén un minuto.",
+  "pro": "Se hace una tanda por la mañana y se regenera a la orden. Una crepera de 30 cm permite hacer 2 por minuto. Rellenos preparados en cubetas y calientes.",
+  "related": [
+   "crepes-y-gofres",
+   "canelones-de-asado",
+   "bechamel",
+   "tortilla-y-huevos-de-brunch",
+   "harinas-y-almidones",
+   "cereales-y-pseudocereales"
+  ]
+ },
+ {
+  "id": "semifritura-y-fritura-en-sarten",
+  "name": "Semifritura y fritura en sartén",
+  "name_en": "Shallow frying",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "semifrito",
+   "fritura plana",
+   "freír en sartén",
+   "pan frying",
+   "shallow fry",
+   "poco aceite"
+  ],
+  "summary": "Freír con poco aceite en una sartén, de modo que el producto se cubre a medias, con menos volumen que la fritura profunda.",
+  "what": "Se cocina el producto con aceite que llega a un tercio o a la mitad de su altura, dándole la vuelta. Gasta menos aceite que la fritura y se adapta a piezas planas. Da costra por contacto con la sartén y por el aceite que sube por los lados. A diferencia de la [[fritura]] profunda, la temperatura baja más al meter el producto y hay que compensar.",
+  "method": [
+   "Elige una sartén de base gruesa y bordes medios, con tamaño que no obligue a amontonar.",
+   "Pon el aceite a 1-1,5 cm de altura o hasta la mitad del producto.",
+   "Calienta a 170-180 °C: una miga de pan debe burbujear en seguida.",
+   "Seca el producto y pasa por harina o rebozado, retira el exceso.",
+   "Mete la pieza alejando de ti, de a una, sin llenar la sartén.",
+   "Dora un lado 2-3 minutos, gira una vez y termina el otro lado.",
+   "Pasa a rejilla o papel, sala al momento y sirve sin tapar."
+  ],
+  "ratios": [
+   {
+    "use": "Escalopes y filetes empanados",
+    "ratio": "aceite hasta la mitad; 170-175 °C",
+    "note": "2-3 min por lado"
+   },
+   {
+    "use": "Pescado enharinado",
+    "ratio": "180 °C, 2 min por lado",
+    "note": "según grosor"
+   },
+   {
+    "use": "Croquetas",
+    "ratio": "profundidad suficiente para cubrirlas; 175 °C",
+    "note": "mejor en freidora"
+   },
+   {
+    "use": "Huevos fritos",
+    "ratio": "2-3 cucharadas de aceite a 160-180 °C",
+    "note": "bordes crujientes y yema melosa"
+   }
+  ],
+  "variants": [
+   {
+    "id": "aceite-de-fritura",
+    "name": "Aceite de fritura",
+    "note": "Calidad y renovación."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Capas que protegen al producto."
+   },
+   {
+    "id": "flamenquin",
+    "name": "Flamenquín",
+    "note": "Pieza enrollada y frita."
+   }
+  ],
+  "keys": [
+   "Aceite caliente antes de meter nada.",
+   "De a pocas piezas para que la temperatura no caiga.",
+   "Una sola vuelta.",
+   "El aceite se filtra y se usa pocas veces.",
+   "Escurre sobre rejilla, no sobre plato: el vapor ablanda."
+  ],
+  "errors": [
+   {
+    "p": "Costra empapada",
+    "fix": "Aceite frío. Calienta más y fríe de a poco."
+   },
+   {
+    "p": "El empanado se despega",
+    "fix": "Producto húmedo o girado varias veces. Seca y gira una vez."
+   },
+   {
+    "p": "Aceite oscuro tras una tanda",
+    "fix": "Migas quemadas. Cambia o filtra entre tandas."
+   },
+   {
+    "p": "Salpicaduras",
+    "fix": "Agua en la superficie. Seca bien."
+   }
+  ],
+  "history": "Freír en sartén con poco aceite es el modo casero más común de freír en todo el Mediterráneo. La fritura profunda llegó con la freidora de restaurante.",
+  "uses": [
+   "Escalopes y milanesas",
+   "Pescado enharinado",
+   "Huevos fritos",
+   "Verduras empanadas",
+   "Albóndigas"
+  ],
+  "keep": "Se come al momento. Si hay que recalentar, horno a 180 °C sobre rejilla, 5-8 minutos.",
+  "pro": "Se usa para series pequeñas y platos que piden costra y jugo en la misma sartén. Para tandas grandes, mejor freidora. En el pase, la rejilla en el horno mantiene el crujiente.",
+  "related": [
+   "fritura",
+   "aceite-de-fritura",
+   "rebozados-y-empanados",
+   "plancha-y-sarten",
+   "pescaito-frito",
+   "flamenquin"
+  ]
+ },
+ {
+  "id": "agua-de-mar-en-cocina",
+  "name": "Agua de mar en cocina",
+  "name_en": "Seawater in cooking",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "agua de mar",
+   "cocer con agua de mar",
+   "agua marina",
+   "seawater",
+   "agua de mar filtrada",
+   "salinidad del agua de mar"
+  ],
+  "summary": "Usar agua de mar filtrada para cocer, salar y salmuerar con una salinidad natural, y cómo manejarla con seguridad.",
+  "what": "El agua de mar tiene de media unos 35 g de sales por litro (3,5 %; en el Mediterráneo suele ser algo más, 37-38 g), con sodio, magnesio y minerales que le dan un sabor más complejo que el de la sal sola. En cocina sirve para cocer marisco y verduras, hacer salmueras y diluir fondos. Su valor es de sabor y de identidad costera. Hay que obtenerla de zonas limpias y controladas y tratarla antes de usarla; filtrar o hervir no quita los contaminantes químicos ni las biotoxinas de las algas. Ver [[sal-y-osmosis]] y [[coccion-de-marisco]].",
+  "method": [
+   "Capta el agua lejos de puertos, desagües y playas concurridas; mar adentro y en zona limpia, con recipiente alimentario limpio. No la tomes tras lluvias fuertes, con la zona de marisco cerrada por biotoxinas ni si el agua está turbia o con manchas.",
+   "Comprueba que la zona está permitida y que se puede usar en cocina; consulta con la autoridad sanitaria local lo que corresponda.",
+   "Deja decantar 12-24 horas en frío para asentar arena y plancton.",
+   "Filtra por tela fina o filtro de café y vuelve a filtrar.",
+   "Para cocciones, hierve al menos 5 minutos antes de usarla. Para crudos (salmuera de pescado crudo, aliños, purga), usa solo agua de mar de origen autorizado y certificado, no la que captes tú.",
+   "Mide la salinidad con un refractómetro o densímetro y diluye con agua dulce hasta el punto que pida el uso.",
+   "Guarda en frío y rotula con fecha."
+  ],
+  "ratios": [
+   {
+    "use": "Cocer marisco",
+    "ratio": "agua de mar sola (unos 35 g/l)",
+    "note": "cigalas, gambas, bogavante; la sal ya está"
+   },
+   {
+    "use": "Salmuera para pescado",
+    "ratio": "2-3 % de sal: 4 partes de mar y 3 de dulce dan un 2 %; 6 y 1, un 3 %",
+    "note": "unos 20-30 min en piezas finas"
+   },
+   {
+    "use": "Cocer verduras y patatas",
+    "ratio": "1 de agua de mar por 2-3 de agua dulce",
+    "note": "mide la sal total en 1 %"
+   },
+   {
+    "use": "Remojo de moluscos",
+    "ratio": "agua de mar limpia a 12-16 °C",
+    "note": "para purgar almejas y berberechos; el mejillón de batea no suele necesitarlo"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salmuera",
+    "name": "Salmuera",
+    "note": "Otra manera de salar con agua."
+   },
+   {
+    "id": "coccion-de-marisco",
+    "name": "Cocción de marisco",
+    "note": "El uso más natural del agua de mar."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Sales aromáticas",
+    "note": "El agua de mar evaporada da sal."
+   }
+  ],
+  "keys": [
+   "Zona limpia y filtrado: la seguridad va antes que el sabor.",
+   "Mide la sal, no la ajustes a ojo.",
+   "Diluir con agua dulce da control.",
+   "Se usa en cocido o en crudo solo si es de origen fiable.",
+   "Al reducir se concentra la sal: cuidado con salsas y fondos."
+  ],
+  "errors": [
+   {
+    "p": "Plato salado en exceso",
+    "fix": "No se midió. Diluye la próxima vez y no añadas más sal."
+   },
+   {
+    "p": "Sabor a algas o a puerto",
+    "fix": "Origen sucio. Cambia la zona de captación."
+   },
+   {
+    "p": "Turbia con arenilla",
+    "fix": "Falta decantar y filtrar. Repetir."
+   },
+   {
+    "p": "Mal estado tras días",
+    "fix": "Se guardó caliente. Siempre en frío y poco tiempo."
+   }
+  ],
+  "history": "Cocer marisco y pescado con agua de mar es tradición de la costa, de pescadores y mariscadores que cocían lo que traían con lo que tenían a mano. En la cocina actual se retomó como ingrediente.",
+  "uses": [
+   "Cocer cigalas y gambas",
+   "Salmuera de pescado",
+   "Cocción de almejas y mejillones",
+   "Arroces marineros",
+   "Fondos de pescado"
+  ],
+  "keep": "Filtrada y fría, 2-3 días en recipiente cerrado. Hervida y envasada en caliente, hasta una semana en frío.",
+  "pro": "Pide a tu proveedor de pescado agua de mar de uso alimentario si no tienes acceso limpio. En servicio de isla, tiene sentido como ingrediente de producto. Ten las normas locales a mano.",
+  "related": [
+   "sal-y-osmosis",
+   "coccion-de-marisco",
+   "salmuera",
+   "sales-aromaticas",
+   "ostras-y-percebes",
+   "producto-de-la-isla"
+  ]
+ },
+ {
+  "id": "bano-maria-y-cocer-al-bano",
+  "name": "Baño maría",
+  "name_en": "Bain-marie",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "baño maría",
+   "bain-marie",
+   "al baño maría",
+   "baño de agua",
+   "cocer al baño maría",
+   "water bath"
+  ],
+  "summary": "Calentar o cocer con un recipiente metido en agua caliente, para temperatura suave y pareja en cremas, chocolate, salsas y flanes.",
+  "what": "El recipiente con el producto se coloca dentro de otro con agua caliente. El agua limita la temperatura a un máximo de 100 °C y reparte el calor por igual, por eso el producto no se quema ni se corta. Se usa de dos formas: en el fuego, para fundir o montar, y en el horno, para cocer cremas lentas. Es la base de [[crema-inglesa]], [[holandesa]] y flanes de [[crema-catalana-y-flan]].",
+  "method": [
+   "Escoge un recipiente que entre en otro mayor sin tocar el fondo; el agua debe llegar a la mitad de la altura.",
+   "Para fuego: agua a 70-85 °C, bien por debajo de hervor; el fondo del bol no toca el agua.",
+   "Remueve sin parar el producto si es salsa o chocolate, y retira cuando llegue a temperatura.",
+   "Para horno: pon moldes en una bandeja honda, rellena con agua caliente hasta media altura de los moldes.",
+   "Hornea a 150-160 °C, tapando con papel si el exterior toma color.",
+   "Retira cuando el centro tiemble al mover, unos 80 °C en el interior, y deja templar en el agua.",
+   "Seca el fondo del bol antes de volcar para evitar goteos."
+  ],
+  "ratios": [
+   {
+    "use": "Fundir chocolate",
+    "ratio": "agua a 50-60 °C, chocolate a 45-50 °C",
+    "note": "sin vapor sobre el chocolate"
+   },
+   {
+    "use": "Sabayón y holandesa",
+    "ratio": "agua a 75-80 °C, producto a 65-70 °C",
+    "note": "la yema empieza a cuajar hacia 65-70 °C; con yema cruda, llega a 70 °C unos minutos o usa huevo pasteurizado"
+   },
+   {
+    "use": "Flan y natillas al horno",
+    "ratio": "150 °C, 35-50 min según molde",
+    "note": "agua a media altura"
+   },
+   {
+    "use": "Mantener caliente salsas",
+    "ratio": "65-70 °C",
+    "note": "en baño de pase o cubeta"
+   }
+  ],
+  "variants": [
+   {
+    "id": "chocolate-y-templado",
+    "name": "Chocolate y templado",
+    "note": "Baño suave para fundir."
+   },
+   {
+    "id": "sabayones-salados",
+    "name": "Sabayones salados",
+    "note": "Se montan al baño."
+   },
+   {
+    "id": "prensados-y-terrinas",
+    "name": "Terrinas",
+    "note": "Cocidas al baño en horno."
+   },
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "Baño de agua con termostato."
+   }
+  ],
+  "keys": [
+   "El agua no debe hervir fuerte: si hierve, el producto se corta.",
+   "Que el fondo del bol no toque el agua.",
+   "Remover sin parar si es salsa.",
+   "En horno, agua caliente, no fría.",
+   "Seca la base de los moldes."
+  ],
+  "errors": [
+   {
+    "p": "Yemas cuajadas",
+    "fix": "Agua demasiado caliente. Retira del fuego, añade un chorro de agua fría y bate."
+   },
+   {
+    "p": "Chocolate granuloso",
+    "fix": "Le entró agua o vapor. Usa bol seco."
+   },
+   {
+    "p": "Flan con agujeros",
+    "fix": "Horno fuerte. Baja a 150 °C y tapa."
+   },
+   {
+    "p": "Se enfría la salsa",
+    "fix": "Poco calor del agua. Sube a 70 °C."
+   }
+  ],
+  "history": "El baño maría es una técnica clásica para calentar con suavidad, usada desde hace siglos en cocina y en laboratorios. Su nombre, de origen antiguo, se mantiene en varios idiomas.",
+  "uses": [
+   "Salsas de huevo y mantequilla",
+   "Chocolate fundido",
+   "Flanes y natillas",
+   "Terrinas y patés",
+   "Mantener caliente en el pase"
+  ],
+  "keep": "Las preparaciones cocidas al baño se enfrían en frío en pocas horas; flanes y cremas, 3 días.",
+  "pro": "En servicio, el baño de pase (cubetas en agua a 70 °C) mantiene salsas y guarniciones. Para postres de horno, bandejas GN con agua caliente cargadas por turnos.",
+  "related": [
+   "crema-inglesa",
+   "holandesa",
+   "crema-catalana-y-flan",
+   "chocolate-y-templado",
+   "sabayones-salados",
+   "baja-temperatura"
+  ]
+ },
+ {
+  "id": "ahumado-de-agua-y-liquidos",
+  "name": "Ahumado de líquidos",
+  "name_en": "Smoking liquids",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "ahumar caldos",
+   "ahumar leche",
+   "ahumar aceite",
+   "ahumar agua",
+   "salmuera ahumada",
+   "liquid smoke casero"
+  ],
+  "summary": "Ahumar caldos, aceites, leche, nata y salmueras con humo frío para dar sabor sin cocinar ni espesar.",
+  "what": "Los líquidos absorben el humo por su superficie. Con humo frío (por debajo de 30 °C) se aromatizan sin cambiar su textura; también se pueden ahumar poniendo madera o hierbas en el cazo caliente. Sirve para dar un sello de brasa a fondos, aceites, cremas y bebidas. Complementa [[ahumado]], [[fondos-ahumados-y-de-brasa]] y [[emulsiones-ahumadas]].",
+  "method": [
+   "Usa madera sin tratar y sin resinas (encina, olivo, manzano, haya) o hierbas secas, y trabaja con buena ventilación.",
+   "Prepara el líquido muy frío en un recipiente ancho y poco profundo para aumentar superficie.",
+   "Genera el humo en una pistola o ahumador, fuera del recipiente; el humo frío entra por una manguera.",
+   "Cubre el recipiente con film o una campana y deja entrar humo 5-10 minutos.",
+   "Agita, deja reposar 5 minutos más y prueba. Repite hasta el sabor deseado.",
+   "Para ahumado en caliente: mete un recipiente pequeño con brasa o madera encendida dentro del cazo, junto al líquido sin que lo toque, tapa 3-5 minutos y cuela.",
+   "Filtra el líquido por tela fina para quitar hollín."
+  ],
+  "ratios": [
+   {
+    "use": "Aceite de oliva",
+    "ratio": "10-15 minutos de humo frío por litro",
+    "note": "en frío y cubierto"
+   },
+   {
+    "use": "Leche o nata",
+    "ratio": "5-8 minutos",
+    "note": "muy fría, 4 °C; la grasa absorbe bien"
+   },
+   {
+    "use": "Caldo claro",
+    "ratio": "3-5 minutos",
+    "note": "el humo se nota rápido"
+   },
+   {
+    "use": "Salmuera ahumada",
+    "ratio": "10 minutos de humo y 2 horas de reposo",
+    "note": "para pescados y verduras"
+   }
+  ],
+  "variants": [
+   {
+    "id": "ahumado",
+    "name": "Ahumado",
+    "note": "Técnica general."
+   },
+   {
+    "id": "ahumado-con-hierbas",
+    "name": "Ahumado con hierbas",
+    "note": "Hierbas como combustible."
+   },
+   {
+    "id": "aceites-aromatizados",
+    "name": "Aceites aromatizados",
+    "note": "Aceite con aromas."
+   }
+  ],
+  "keys": [
+   "Humo frío y líquido frío: lo caliente se amarga.",
+   "Superficie amplia, capa fina.",
+   "Madera limpia, sin resina ni barniz.",
+   "Poco y a menudo: es fácil pasarse.",
+   "Filtrar el hollín."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a humo amargo o a ceniza",
+    "fix": "Demasiado tiempo o madera sucia. Diluye con líquido sin ahumar."
+   },
+   {
+    "p": "Aroma que desaparece",
+    "fix": "Poco tiempo o líquido tibio. Repite con el líquido muy frío."
+   },
+   {
+    "p": "Oxidación del aceite",
+    "fix": "El calor residual. Conserva en frío y poco tiempo."
+   },
+   {
+    "p": "Leche cortada",
+    "fix": "El humo caliente. Usa humo frío."
+   }
+  ],
+  "history": "Ahumar alimentos es una forma antigua de conservar; ahumar líquidos es mucho más reciente y propia de cocina de autor. Se apoya en equipos pequeños de humo frío.",
+  "uses": [
+   "Aceite para pescados y verduras",
+   "Nata y leche ahumadas",
+   "Caldos para arroces y guisos",
+   "Salmueras para curar",
+   "Coctelería y mantequillas"
+  ],
+  "keep": "Aceites ahumados, en frío y 1 semana. Leche y nata, 2-3 días. Caldos, como un caldo normal.",
+  "pro": "Un ahumador portátil con cúpula de metacrilato permite trabajar 1-2 litros por vez. En brasa, se aprovecha la propia madera del josper, apartando el líquido del fuego.",
+  "related": [
+   "ahumado",
+   "ahumado-con-hierbas",
+   "fondos-ahumados-y-de-brasa",
+   "emulsiones-ahumadas",
+   "aceites-aromatizados",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "caramelizar-carnes-y-asados",
+  "name": "Caramelizar carnes y asados",
+  "name_en": "Caramelising meats and roasts",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "aka": [
+   "glasear carnes",
+   "glaseado de asados",
+   "carne caramelizada",
+   "costra de azúcar",
+   "glaze roasting",
+   "lacar un asado"
+  ],
+  "summary": "Dar a carnes y asados una superficie brillante y caramelizada con azúcares, glaseados y calor de horno o brasa.",
+  "what": "Un glaseado añade azúcar o miel a la superficie para que se oscurezca y brille. A partir de los 150-170 °C el azúcar se carameliza; con proteínas también entra en juego la [[reaccion-de-maillard]]. Se aplica en capas y al final de la cocción, con calor fuerte. Es complemento de [[lacado-de-carnes]], [[caramelizacion-de-azucares]] y [[asado-al-horno]].",
+  "method": [
+   "Cocina la pieza casi hasta su punto, porque el glaseado se hace al final; aves a 74 °C al corazón y cerdo a 65 °C como mínimo al acabar.",
+   "Prepara el glaseado: azúcar, miel o melaza con ácido (vinagre, cítricos) y salsa de soja o mostaza; reduce hasta consistencia de almíbar.",
+   "Sube el horno a 220-240 °C o prepara una brasa fuerte.",
+   "Pincela una capa fina sobre la pieza seca y vuelve al calor 3-4 minutos.",
+   "Repite 2-3 capas, hasta color caoba y brillo.",
+   "Vigila: el azúcar pasa de punto en segundos.",
+   "Reposa la pieza 10-15 minutos antes de cortar."
+  ],
+  "ratios": [
+   {
+    "use": "Glaseado de miel",
+    "ratio": "100 g de miel, 50 ml de vinagre, 30 ml de soja",
+    "note": "reducido a la mitad"
+   },
+   {
+    "use": "Costilla o panceta",
+    "ratio": "3 capas en los últimos 15 min a 200-220 °C",
+    "note": "se evita el glaseado al inicio"
+   },
+   {
+    "use": "Pato y cerdo",
+    "ratio": "capa fina cada 4-5 min",
+    "note": "con la piel seca"
+   },
+   {
+    "use": "Azúcar en el glaseado",
+    "ratio": "40-55 % del peso antes de reducir",
+    "note": "como en el glaseado de miel de arriba; equilibra con ácido y aplica en capas finas, que se quema pronto"
+   }
+  ],
+  "variants": [
+   {
+    "id": "lacado-de-carnes",
+    "name": "Lacado de carnes",
+    "note": "Más intenso y brillante."
+   },
+   {
+    "id": "teriyaki-y-glaseados-de-soja",
+    "name": "Teriyaki",
+    "note": "Glaseado de soja y azúcar."
+   },
+   {
+    "id": "salsas-agridulces-y-gastriques",
+    "name": "Agridulces",
+    "note": "Almíbar con vinagre."
+   }
+  ],
+  "keys": [
+   "Glasea al final; el azúcar tarda poco en quemarse.",
+   "Capas finas, no una gruesa.",
+   "Superficie seca para que agarre.",
+   "Vigila el horno o la brasa.",
+   "Reposa tras glasear."
+  ],
+  "errors": [
+   {
+    "p": "Superficie quemada y amarga",
+    "fix": "Glaseado muy pronto o calor alto. Más capas, más tarde."
+   },
+   {
+    "p": "No brilla",
+    "fix": "Poco azúcar o poca reducción. Reduce más."
+   },
+   {
+    "p": "Se escurre",
+    "fix": "Glaseado muy líquido o pieza húmeda. Reduce y seca."
+   },
+   {
+    "p": "Sabor dulce plano",
+    "fix": "Falta de ácido o sal. Añade vinagre o soja."
+   }
+  ],
+  "history": "Glasear con miel y fruta es antiguo en muchas cocinas; la técnica pasó de las salsas de asador a la cocina moderna con control de temperatura. Hoy se usa con soja y miso por influencia asiática.",
+  "uses": [
+   "Costillas y panceta",
+   "Pato y pollo",
+   "Jamón y cerdo asado",
+   "Cordero",
+   "Verduras de brasa"
+  ],
+  "keep": "El glaseado reducido se guarda en frío 2 semanas. La pieza glaseada, el mismo día; si se enfría, se regenera al horno con una capa nueva.",
+  "pro": "En brasa se glasea en la zona de calor medio, lejos de la llama, y con la pieza ya casi lista. Se tienen botes de glaseados en el pase y pinceles de silicona.",
+  "related": [
+   "lacado-de-carnes",
+   "caramelizacion-de-azucares",
+   "reaccion-de-maillard",
+   "asado-al-horno",
+   "teriyaki-y-glaseados-de-soja",
+   "salsas-agridulces-y-gastriques"
+  ]
+ },
+ {
+  "id": "tortilla-de-patatas",
+  "name": "Tortilla de patatas",
+  "name_en": "Spanish potato omelette",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "salteado",
+  "aka": [
+   "tortilla española",
+   "tortilla de patata",
+   "tortilla de patatas con cebolla",
+   "tortilla jugosa",
+   "Spanish omelette",
+   "tortilla espagnole"
+  ],
+  "summary": "Patata pochada en aceite y ligada con huevo batido, cuajada en sartén y vuelta, con el centro jugoso o cuajado según la casa.",
+  "what": "Es una tortilla gruesa de huevo y patata, con cebolla o sin ella. Todo el truco está en dos cosas: pochar la [[patata-y-boniato|patata]] en [[aceite-de-oliva|aceite]] sin dorarla, para que quede blanda y suelte almidón, y controlar el calor del cuajado para que el huevo ligue sin secarse. Se sirve templada o a temperatura ambiente, y es base de pinchos, bocadillos y platos de compartir.",
+  "base": {
+   "for": "1 tortilla de 24 cm (4-6 raciones)",
+   "items": [
+    [
+     "Patata para freír, pelada y en láminas de 3 mm",
+     "600 g"
+    ],
+    [
+     "Cebolla en juliana fina (opcional)",
+     "120 g"
+    ],
+    [
+     "Huevos grandes",
+     "6"
+    ],
+    [
+     "Aceite de oliva suave para pochar",
+     "250 ml"
+    ],
+    [
+     "Sal",
+     "8 g en total"
+    ]
+   ],
+   "steps": [
+    "Pela las patatas, córtalas en láminas de 3 mm y sécalas con un paño; no las laves, el almidón ayuda a ligar.",
+    "Calienta el aceite a 130-140 °C en una sartén de 24 cm. Echa patata y cebolla con una pizca de sal y poche 15-18 minutos, removiendo, hasta que la patata se parta con la cuchara sin dorar.",
+    "Escurre en colador, reserva el aceite y deja templar 5 minutos: con la patata muy caliente, el huevo cuaja a trozos.",
+    "Bate los huevos con el resto de la sal, mezcla con la patata y deja reposar 5 minutos.",
+    "En sartén antiadherente con 1 cucharada del aceite reservado a fuego medio-alto, vierte la mezcla, mueve 20 segundos y baja a fuego medio.",
+    "Cuaja 3-4 minutos hasta que los bordes se despeguen; pon un plato plano encima y dale la vuelta.",
+    "Cuece 2-3 minutos más para jugosa, 5 para cuajada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Patata y huevo",
+    "ratio": "100 g de patata por huevo",
+    "note": "600 g con 6 huevos; con más patata queda seca."
+   },
+   {
+    "use": "Cebolla",
+    "ratio": "20 % del peso de la patata",
+    "note": "120 g sobre 600 g."
+   },
+   {
+    "use": "Aceite de pochado",
+    "ratio": "Que cubra casi la patata",
+    "note": "250 ml en sartén de 24 cm; se recupera casi todo."
+   },
+   {
+    "use": "Tiempo de cuajado",
+    "ratio": "2-3 min por la segunda cara",
+    "note": "Jugosa; 5 minutos para cuajada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "huevos",
+    "name": "Huevo",
+    "note": "Calidad y frescura del huevo."
+   },
+   {
+    "id": "cebolla-y-ajo",
+    "name": "Con cebolla",
+    "note": "Cebolla pochada con la patata."
+   },
+   {
+    "id": "tortilla-y-huevos-de-brunch",
+    "name": "Tortillas de brunch",
+    "note": "Otras tortillas rápidas."
+   },
+   {
+    "id": null,
+    "name": "Tortilla al pincho",
+    "note": "Más fina, cuajada del todo y cortada en cuñas."
+   }
+  ],
+  "keys": [
+   "Patata pochada, no frita: aceite a 130-140 °C y sin dorar.",
+   "Mezcla templada, nunca hirviendo, para que el huevo no se cuaje a grumos.",
+   "Reposo de 5 minutos antes de cuajar.",
+   "Sartén de 24 cm para 6 huevos: grosor de 3-4 cm.",
+   "Vuelta rápida, con plato plano más grande que la sartén."
+  ],
+  "errors": [
+   {
+    "p": "Tortilla seca y gomosa",
+    "fix": "Demasiado tiempo o fuego fuerte. Segunda cara 2-3 minutos y fuego medio."
+   },
+   {
+    "p": "Patata dura o cruda",
+    "fix": "Láminas gruesas o aceite demasiado caliente. Poche más tiempo a 130-140 °C."
+   },
+   {
+    "p": "Se rompe al girar",
+    "fix": "Cuajado insuficiente de la base. Espera a que los bordes se suelten y usa un plato grande."
+   },
+   {
+    "p": "Se pega",
+    "fix": "Sartén vieja o fría. Calienta bien con una gota de aceite antes de verter."
+   }
+  ],
+  "history": "La tortilla de patatas es un clásico de toda España, con debate permanente sobre la cebolla y el punto del huevo. Necesita la patata, llegada de América, así que es posterior a su difusión en las cocinas españolas; sobre el lugar exacto de origen hay varias versiones y ninguna es segura.",
+  "uses": [
+   "Pincho o ración",
+   "Bocadillo",
+   "Mesa de compartir",
+   "Aperitivo en cuñas",
+   "Guarnición con ensalada"
+  ],
+  "keep": "Entera, 2 días en frío. Sírvela tibia o a temperatura ambiente, y no la dejes fuera del frío más de 2 horas. No recalientes la jugosa; la cuajada admite 1 minuto de plancha.",
+  "pro": "Poche la patata para toda la jornada y guárdala sin huevo; cuaja por tandas en sartenes de 24 cm. Si va a salir jugosa para mucha gente, usa huevo pasteurizado. Para el pase, hornea tortillas finas a 180 °C 12 minutos y termina en plancha.",
+  "related": [
+   "patata-y-boniato",
+   "aceite-de-oliva",
+   "huevos",
+   "puntos-del-huevo",
+   "cebolla-y-ajo",
+   "tostadas-y-montaditos"
+  ]
+ },
+ {
+  "id": "huevos-al-plato",
+  "name": "Huevos al plato",
+  "name_en": "Baked eggs in a dish",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "horno",
+  "aka": [
+   "huevos a la flamenca",
+   "huevos al horno",
+   "huevos en cazuelita",
+   "huevos en cocotte",
+   "oeufs sur le plat",
+   "baked eggs"
+  ],
+  "summary": "Huevos cuajados al horno en cazuela individual sobre una base de salsa, verdura o embutido, con la yema aún cremosa.",
+  "what": "Es una cocción en cazuelita de barro o hierro: una base caliente en el fondo, los huevos encima y horno hasta que la clara cuaja y la yema queda viscosa. La versión flamenca lleva sofrito de tomate, guisantes, jamón y chorizo; también sirve con espinacas, crema, setas o [[salsa-de-tomate]]. Es un plato rápido que parte de bases hechas de antemano.",
+  "base": {
+   "for": "4 cazuelitas",
+   "items": [
+    [
+     "Salsa de tomate espesa o sofrito",
+     "300 g"
+    ],
+    [
+     "Huevos",
+     "8"
+    ],
+    [
+     "Jamón serrano en tiras",
+     "60 g"
+    ],
+    [
+     "Chorizo en rodajas",
+     "60 g"
+    ],
+    [
+     "Guisantes cocidos",
+     "80 g"
+    ],
+    [
+     "Aceite de oliva",
+     "20 ml"
+    ],
+    [
+     "Sal en escamas y pimentón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Calienta el horno a 200 °C, con calor arriba y abajo.",
+    "Unta las cazuelitas con aceite y reparte la salsa de tomate caliente, el jamón, el chorizo y los guisantes.",
+    "Calienta las cazuelitas 5 minutos en el horno o al fuego para que la base esté a más de 70 °C antes de poner el huevo.",
+    "Casca 2 huevos en cada una, sin romper la yema, y sazona la clara.",
+    "Hornea 6-8 minutos: la clara opaca y firme, la yema brillante y móvil.",
+    "Sirve en la propia cazuela con pan, espolvorea escamas y pimentón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Huevos por cazuela",
+    "ratio": "2 huevos",
+    "note": "8 huevos para 4 cazuelitas."
+   },
+   {
+    "use": "Base",
+    "ratio": "75 g de salsa por cazuela",
+    "note": "300 g para 4; capa de 1-1,5 cm."
+   },
+   {
+    "use": "Horno",
+    "ratio": "200 °C, 6-8 minutos",
+    "note": "Yema cremosa; 10 si se quiere cuajada."
+   },
+   {
+    "use": "Variante cremosa",
+    "ratio": "30 ml de nata por cazuela",
+    "note": "Sobre espinacas o setas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-de-tomate",
+    "name": "Con tomate",
+    "note": "Versión flamenca."
+   },
+   {
+    "id": "setas",
+    "name": "Con setas",
+    "note": "Salteadas con ajo."
+   },
+   {
+    "id": "pisto-y-sanfaina",
+    "name": "Con pisto",
+    "note": "Base de verduras guisadas."
+   },
+   {
+    "id": "puntos-del-huevo",
+    "name": "Punto de la yema",
+    "note": "Temperaturas del huevo."
+   }
+  ],
+  "keys": [
+   "Base caliente antes del huevo: si no, la clara tarda y la yema se pasa.",
+   "Cazuelita engrasada y del tamaño justo; la clara se apoya en el borde.",
+   "Cuaja la clara, deja la yema móvil: sacar a tiempo, que sigue cociendo.",
+   "Sazona la clara, no la yema.",
+   "La base debe estar espesa; una salsa líquida enfría el huevo."
+  ],
+  "errors": [
+   {
+    "p": "Clara líquida y yema dura",
+    "fix": "Calor desde abajo y base fría. Precalienta la cazuela y usa horno con calor arriba."
+   },
+   {
+    "p": "Yema pasada",
+    "fix": "Horneado largo. Saca en 6-8 minutos; el calor de la cazuela remata."
+   },
+   {
+    "p": "Agua en el plato",
+    "fix": "Verdura sin escurrir. Reduce o escurre la base."
+   },
+   {
+    "p": "Huevo roto al cascar",
+    "fix": "Cascar contra superficie plana y verter desde cerca."
+   }
+  ],
+  "history": "El huevo cuajado al horno en recipiente individual se cocina en muchas regiones europeas con el nombre de «al plato». En la cocina española se vincula a la versión flamenca, con tomate, guisante, jamón y chorizo, de tradición andaluza.",
+  "uses": [
+   "Desayuno o brunch",
+   "Entrante caliente",
+   "Plato de cuchara rápido",
+   "Cena ligera con pan"
+  ],
+  "keep": "La base se guarda 3 días en frío; el huevo se cuaja siempre al pedido. No se regenera.",
+  "pro": "Mise en place de cazuelas con base y fiambres; al pedido se calientan en el josper o el horno, se casca el huevo y se hornea. En servicio de mucho volumen, usa el horno a 220 °C y 5-6 minutos con ventilación baja.",
+  "related": [
+   "huevos",
+   "puntos-del-huevo",
+   "salsa-de-tomate",
+   "jamon-curado",
+   "chorizo-y-embutidos-curados",
+   "cazuelas-de-barro-y-hierro"
+  ]
+ },
+ {
+  "id": "solomillo-al-cabrales",
+  "name": "Solomillo al cabrales",
+  "name_en": "Beef tenderloin with Cabrales blue cheese sauce",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "plancha",
+  "aka": [
+   "solomillo con salsa de cabrales",
+   "solomillo con queso azul",
+   "filete de solomillo al cabrales",
+   "lomo de ternera al cabrales",
+   "tournedos con queso azul"
+  ],
+  "summary": "Solomillo de ternera sellado a la plancha o a la brasa y servido con una salsa de nata y queso azul asturiano.",
+  "what": "Plato de carne con salsa de queso azul, muy extendido en Asturias y en las cartas de todo el país. El corte noble, el [[cortes-de-vacuno|solomillo]], se cocina rápido y se acompaña de una salsa de [[quesos-azules|queso azul]] intensa, ligada con nata. El equilibrio es el reto: una carne tierna y de sabor suave frente a un queso salado y picante.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Solomillo de ternera, medallones de 180 g y 4-5 cm",
+     "4"
+    ],
+    [
+     "Queso azul tipo Cabrales",
+     "100 g"
+    ],
+    [
+     "Nata para cocinar",
+     "200 ml"
+    ],
+    [
+     "Chalota picada fina",
+     "40 g"
+    ],
+    [
+     "Sidra o vino blanco seco",
+     "50 ml"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ],
+    [
+     "Mantequilla",
+     "20 g"
+    ],
+    [
+     "Sal y pimienta negra",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Saca los medallones del frío 20 minutos antes y séalos con papel.",
+    "Rehoga la chalota en la mantequilla 3 minutos sin color, desglasa con la sidra y reduce a la mitad.",
+    "Añade la nata, hierve suave 4 minutos, retira del fuego y deslíe el queso desmenuzado con varillas; no hiervas ya.",
+    "Ajusta: el queso aporta sal, así que prueba antes de sazonar. Si espesa de más, aclara con nata o caldo.",
+    "Sazona los medallones y séllalos en plancha o parrilla muy caliente: 3 minutos por cara para poco hecho, 4 para al punto.",
+    "Reposa 4 minutos y sirve con la salsa nappe al lado o debajo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Queso en la salsa",
+    "ratio": "25 g por ración",
+    "note": "100 g para 4; sube a 35 g si es muy suave."
+   },
+   {
+    "use": "Nata",
+    "ratio": "50 ml por ración",
+    "note": "200 ml para 4."
+   },
+   {
+    "use": "Cocción del medallón",
+    "ratio": "3 min por cara: poco hecho (50-52 °C)",
+    "note": "Con 4-5 cm de grosor; 4 min por cara da 56-58 °C."
+   },
+   {
+    "use": "Reposo",
+    "ratio": "4 minutos",
+    "note": "Con la carne tapada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "quesos-azules",
+    "name": "Otros azules",
+    "note": "Cada azul pide ajustar la sal."
+   },
+   {
+    "id": "salsas-de-queso",
+    "name": "Salsas de queso",
+    "note": "Ligazón con nata."
+   },
+   {
+    "id": "punto-de-la-carne",
+    "name": "Punto de la carne",
+    "note": "Temperaturas de núcleo."
+   },
+   {
+    "id": "sellado-y-reposo",
+    "name": "Sellado y reposo",
+    "note": "El sellado correcto."
+   }
+  ],
+  "keys": [
+   "No hiervas el queso: fuera del fuego, se funde y no se corta.",
+   "Prueba antes de salar: el azul manda en la sal.",
+   "Carne a temperatura ambiente un rato y plancha muy caliente.",
+   "Reposo de 4 minutos para que los jugos se asienten.",
+   "Salsa al lado: no tape el sabor de la carne."
+  ],
+  "errors": [
+   {
+    "p": "Salsa granulosa",
+    "fix": "Hervor con el queso dentro. Fúndelo fuera del fuego."
+   },
+   {
+    "p": "Salsa salada",
+    "fix": "Queso excesivo o poca nata. Aclara con nata y reduce el queso en la próxima."
+   },
+   {
+    "p": "Solomillo gris",
+    "fix": "Plancha fría o carne mojada. Seca y calienta bien."
+   },
+   {
+    "p": "Carne dura o seca",
+    "fix": "Punto pasado. El solomillo pide poco hecho o al punto, nunca muy hecho."
+   }
+  ],
+  "history": "El queso Cabrales es un azul asturiano de leche de vaca, o mezcla con oveja y cabra, curado en cuevas de los Picos de Europa. La salsa de queso azul con carne es una combinación clásica en la cocina española moderna.",
+  "uses": [
+   "Plato principal de carne",
+   "Con patatas fritas o puré",
+   "Medallones de ternera o cerdo",
+   "Salsa para hamburguesa"
+  ],
+  "keep": "La salsa, 3 días en frío; recalienta al baño maría sin pasar de 75 °C. La carne se hace al pedido.",
+  "pro": "Salsa base hecha de antemano y sin queso final; al pedido, funde el queso. Medallones atemperados en la brasa del josper a 4 minutos por cara. Mantén la salsa caliente al baño maría a 65-70 °C.",
+  "related": [
+   "quesos-azules",
+   "cortes-de-vacuno",
+   "punto-de-la-carne",
+   "sellado-y-reposo",
+   "plancha-y-sarten",
+   "salsas-de-queso"
+  ]
+ },
+ {
+  "id": "calamares-a-la-romana",
+  "name": "Calamares a la romana",
+  "name_en": "Battered fried squid rings",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "fritura",
+  "aka": [
+   "calamares rebozados",
+   "anillas de calamar",
+   "calamares fritos",
+   "calamares fritos rebozados",
+   "fried calamari"
+  ],
+  "summary": "Anillas de calamar rebozadas en harina y huevo o en pasta ligera, fritas en aceite a 180 °C hasta quedar crujientes y jugosas.",
+  "what": "El calamar se limpia, se corta en anillas y se reboza. «A la romana» es el rebozado clásico de harina y huevo batido (aquí con un chorro de cerveza para aligerar), frito en abundante aceite caliente; no es una masa tipo tempura. La clave es freír rápido: el [[cefalopodos|cefalópodo]] se pone duro si pasa de 2 minutos o si el aceite está frío.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Calamar limpio, anillas de 1 cm",
+     "600 g"
+    ],
+    [
+     "Harina de trigo",
+     "80 g"
+    ],
+    [
+     "Huevos",
+     "2"
+    ],
+    [
+     "Cerveza fría o agua con gas",
+     "80 ml"
+    ],
+    [
+     "Sal fina",
+     "6 g"
+    ],
+    [
+     "Aceite de girasol alto oleico o de oliva suave",
+     "2 l para freír"
+    ],
+    [
+     "Limón",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Quita la piel, la pluma y las vísceras; lava, corta en anillas de 1 cm y deja los tentáculos enteros. Seca bien con papel.",
+    "Sazona las anillas con 3 g de sal y deja 10 minutos; seca otra vez.",
+    "Bate los huevos con la cerveza y 3 g de sal; pasa las anillas por harina, sacude el exceso, mójalas en el huevo y vuelve a la harina para doble capa.",
+    "Calienta el aceite a 180 °C en freidora, con 2 l para este lote.",
+    "Fríe en tandas pequeñas 1 minuto y medio a 2 minutos, hasta dorar claro.",
+    "Escurre sobre rejilla con papel, sala al instante y sirve con limón en menos de 3 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Harina",
+    "ratio": "Alrededor del 13 % del peso del calamar",
+    "note": "80 g para 600 g."
+   },
+   {
+    "use": "Huevo",
+    "ratio": "1 huevo por 300 g de calamar",
+    "note": "2 huevos en este lote."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "Unos 2 l por cada 150-200 g de calamar en cada tanda",
+    "note": "Para no bajar de temperatura; 600 g, en 3-4 tandas."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "180 °C, 90-120 s",
+    "note": "Más de 2 minutos endurece."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados",
+    "note": "Tipos de rebozado."
+   },
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Control del aceite."
+   },
+   {
+    "id": "pescaito-frito",
+    "name": "Pescaíto frito",
+    "note": "Mismo método."
+   },
+   {
+    "id": "tempura",
+    "name": "Tempura",
+    "note": "Masa más ligera."
+   }
+  ],
+  "keys": [
+   "Calamar bien seco antes de pasar por harina.",
+   "Aceite a 180 °C y tandas pequeñas para que no baje.",
+   "Máximo 2 minutos de fritura; más, y se endurece.",
+   "Sal al sacarlo, no antes.",
+   "Servir al instante: se ablanda en 5 minutos."
+  ],
+  "errors": [
+   {
+    "p": "Rebozado empapado y aceitoso",
+    "fix": "Aceite frío o freidora cargada. Fríe a 180 °C en tandas."
+   },
+   {
+    "p": "Calamar gomoso",
+    "fix": "Fritura larga. Máximo 2 minutos."
+   },
+   {
+    "p": "Rebozado que se cae",
+    "fix": "Producto húmedo o sin doble harina. Seca y repasa por harina."
+   },
+   {
+    "p": "Aceite con sabor a pescado",
+    "fix": "Aceite sin filtrar. Cuela tras cada servicio y renuévalo."
+   }
+  ],
+  "history": "Los calamares a la romana son un clásico de bares y marisquerías de todo el litoral español. El nombre alude al rebozado de harina y huevo y no a un origen romano.",
+  "uses": [
+   "Ración para compartir",
+   "Bocadillo",
+   "Con alioli o limón",
+   "Tapa de barra"
+  ],
+  "keep": "Se fríen al pedido. El calamar limpio y cortado, 1 día en frío; congelado, hasta 3 meses. No se guarda frito.",
+  "pro": "Limpieza y corte de la mañana, calamar seco en bandeja con papel. Enharinar al pedido, freír en la freidora a 180 °C y servir en 3 minutos. Cambia el filtro cada servicio.",
+  "related": [
+   "cefalopodos",
+   "fritura",
+   "rebozados-y-empanados",
+   "pescaito-frito",
+   "tempura",
+   "limpiar-y-abrir-marisco"
+  ]
+ },
+ {
+  "id": "cordero-al-chilindron",
+  "name": "Cordero al chilindrón",
+  "name_en": "Lamb chilindrón stew",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "cordero chilindrón",
+   "chilindrón de cordero",
+   "pollo al chilindrón",
+   "chilindrón",
+   "ternasco al chilindrón",
+   "lamb with peppers and tomato"
+  ],
+  "summary": "Guiso de cordero con pimiento, tomate, cebolla y jamón, de color rojo intenso y de sabor dulce y ligeramente picante.",
+  "what": "El chilindrón es una salsa de [[pimientos|pimiento]] rojo, tomate y cebolla, con jamón o panceta, típica de Aragón, Navarra y La Rioja. Se hace con [[cordero]], pollo o conejo. El cordero se sella, el sofrito se cocina despacio y todo se guisa hasta que la carne se deshace sobre el hueso. La salsa debe quedar espesa, brillante y dulce, sin vinagre ni agua de más.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Cordero troceado (paletilla o cuello)",
+     "1,2 kg"
+    ],
+    [
+     "Pimientos rojos asados y en tiras",
+     "400 g"
+    ],
+    [
+     "Cebolla picada",
+     "250 g"
+    ],
+    [
+     "Tomate triturado",
+     "300 g"
+    ],
+    [
+     "Jamón curado en tacos",
+     "80 g"
+    ],
+    [
+     "Ajos",
+     "4 dientes"
+    ],
+    [
+     "Pimentón dulce",
+     "8 g"
+    ],
+    [
+     "Vino blanco",
+     "150 ml"
+    ],
+    [
+     "Caldo o agua",
+     "300 ml"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ],
+    [
+     "Laurel",
+     "1 hoja"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Sazona el cordero y séllalo en tandas en aceite caliente hasta dorar; reserva.",
+    "En la misma cazuela, dora el jamón 2 minutos y añade la cebolla; poche 12 minutos a fuego medio.",
+    "Agrega el ajo, el pimentón y el tomate; sofríe 10 minutos hasta que suelte el aceite.",
+    "Devuelve el cordero, desglasa con el vino y reduce a la mitad.",
+    "Añade el caldo, el laurel y los pimientos; tapa y cuece 70-90 minutos a 150 °C en horno o a fuego mínimo.",
+    "Retira la tapa los últimos 15 minutos para espesar; ajusta de sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pimiento y tomate",
+    "ratio": "Pimiento : tomate = 4 : 3",
+    "note": "400 g y 300 g."
+   },
+   {
+    "use": "Cebolla",
+    "ratio": "20 % del peso de la carne",
+    "note": "250 g sobre 1,2 kg."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "Unos 375 ml por kg de carne",
+    "note": "Total de caldo y vino (450 ml para 1,2 kg)."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "70-90 min a 150 °C",
+    "note": "Con cordero joven; más si es mayor."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pimientos-asados-alinados",
+    "name": "Pimientos asados",
+    "note": "Aroma ahumado."
+   },
+   {
+    "id": "pollo-y-aves",
+    "name": "Pollo al chilindrón",
+    "note": "Misma salsa, cocción de unos 35 minutos."
+   },
+   {
+    "id": "ternasco-y-lechazo-asado",
+    "name": "Ternasco",
+    "note": "Cordero joven."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Guisos largos",
+    "note": "Técnica general."
+   }
+  ],
+  "keys": [
+   "Sellado fuerte del cordero antes de nada.",
+   "Pimiento asado a la brasa para dar sabor.",
+   "Sofrito largo hasta que el aceite aflore.",
+   "Salsa sin agua de más: se concentra al final.",
+   "Mejor de un día para otro: reposa en la salsa."
+  ],
+  "errors": [
+   {
+    "p": "Salsa acuosa",
+    "fix": "Tapado todo el tiempo. Destapa al final y reduce."
+   },
+   {
+    "p": "Pimentón amargo",
+    "fix": "Quemado. Añádelo con el fuego bajo y baja con tomate."
+   },
+   {
+    "p": "Cordero seco",
+    "fix": "Cocción fuerte. Hazlo a fuego mínimo con el líquido cubriendo."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Poco sofrito. Poche más la cebolla y concentra el tomate."
+   }
+  ],
+  "history": "El chilindrón es un plato tradicional de Aragón y Navarra, con salsa de pimiento y tomate, ambos llegados de América. Se hace con cordero, pollo o conejo según la zona.",
+  "uses": [
+   "Plato principal de invierno",
+   "Con patatas panadera",
+   "Menú de carne",
+   "Relleno de empanadas"
+  ],
+  "keep": "4 días en frío, abatido; congela bien 3 meses. Regenera tapado a 150 °C o en olla con un chorro de agua.",
+  "pro": "Hazlo el día antes. Pimientos asados en el josper. Porciona en cazuela y regenera con la salsa; terminar con un aceite de oliva crudo da brillo.",
+  "related": [
+   "cordero",
+   "pimientos",
+   "guisos-largos",
+   "jamon-curado",
+   "despiece-de-cordero",
+   "sofrito"
+  ]
+ },
+ {
+  "id": "pollo-al-ajillo",
+  "name": "Pollo al ajillo",
+  "name_en": "Garlic chicken",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "salteado",
+  "aka": [
+   "pollo con ajos",
+   "pollo al ajillo a la castellana",
+   "pollo frito con ajo",
+   "pollo al ajo",
+   "poulet à l'ail",
+   "garlic chicken"
+  ],
+  "summary": "Pollo troceado dorado en aceite con muchos ajos, desglasado con vino y terminado hasta quedar jugoso, con la salsa justa y el ajo dorado.",
+  "what": "Pollo troceado con hueso, dorado en aceite de oliva y cocinado con ajos con piel o laminados, vino blanco o jerez y laurel o guindilla. Es un plato de sartén o cazuela de barro, sencillo, donde mandan el ajo y el dorado. El ajo aporta sabor dulce si se cocina a fuego medio y amargo si se quema, así que se añade con el pollo ya casi hecho o entero y con piel para protegerlo. Partes con hueso, muslos y contramuslos, dan más jugo que la pechuga.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Pollo troceado en 8 piezas, mejor muslos y contramuslos",
+     "1,4 kg"
+    ],
+    [
+     "Ajos con piel, machacados",
+     "12 dientes"
+    ],
+    [
+     "Aceite de oliva",
+     "80 ml"
+    ],
+    [
+     "Vino blanco seco o jerez fino",
+     "150 ml"
+    ],
+    [
+     "Caldo de ave o agua",
+     "100 ml"
+    ],
+    [
+     "Laurel",
+     "1 hoja"
+    ],
+    [
+     "Guindilla (opcional)",
+     "1"
+    ],
+    [
+     "Perejil picado y sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Sazona el pollo con sal 20 minutos antes y sécalo bien.",
+    "Calienta el aceite en cazuela ancha a fuego medio-alto y dora el pollo por todos lados, 8-10 minutos; no la sobrecargues.",
+    "Baja a fuego medio, añade los ajos con piel, el laurel y la guindilla y rehoga 3 minutos.",
+    "Vierte el vino, reduce a la mitad y añade el caldo.",
+    "Tapa y cuece 20-25 minutos a fuego bajo, hasta 82-85 °C en el muslo, que se despega fácil del hueso.",
+    "Destapa, reduce 3-4 minutos hasta una salsa corta, añade perejil y sirve."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ajo",
+    "ratio": "3 dientes por ración",
+    "note": "12 dientes para 4 raciones."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "60 ml por ración",
+    "note": "Vino y caldo juntos."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "20 ml por ración",
+    "note": "Se queda en la salsa."
+   },
+   {
+    "use": "Temperatura segura",
+    "ratio": "Mínimo 74 °C en el centro",
+    "note": "Para muslo, 82-85 °C da mejor textura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "al-ajillo",
+    "name": "Al ajillo",
+    "note": "La técnica con otros productos."
+   },
+   {
+    "id": "pollo-y-aves",
+    "name": "Pollo",
+    "note": "Cortes y calidad."
+   },
+   {
+    "id": "despiece-de-aves",
+    "name": "Despiece",
+    "note": "Cómo trocear el pollo."
+   },
+   {
+    "id": "conejo",
+    "name": "Conejo al ajillo",
+    "note": "Misma receta."
+   }
+  ],
+  "keys": [
+   "Pollo seco y sazonado antes: dora mejor.",
+   "Ajo con piel: se cocina sin quemarse.",
+   "Vino reducido a la mitad antes del caldo.",
+   "Núcleo mínimo de 74 °C; en muslo, mejor 82 °C.",
+   "Salsa corta y brillante, no caldo."
+  ],
+  "errors": [
+   {
+    "p": "Ajo amargo",
+    "fix": "Quemado. Añádelo con el pollo ya dorado y a fuego medio."
+   },
+   {
+    "p": "Pollo pálido",
+    "fix": "Piezas húmedas o cazuela llena. Seca y dora por tandas."
+   },
+   {
+    "p": "Pechuga seca",
+    "fix": "Cocción igual que el muslo. Sácala antes, a 72-74 °C."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "Líquido de más. Destapa y reduce al final."
+   }
+  ],
+  "history": "El pollo al ajillo es un plato de ajos y aceite muy repartido por la cocina casera española, con variantes en cada región. El ajo, el aceite y el vino son la base de muchos guisos y fritos de ave tradicionales.",
+  "uses": [
+   "Plato principal",
+   "Tapa en cazuelita",
+   "Con patatas fritas",
+   "Relleno de bocadillo"
+  ],
+  "keep": "3 días en frío; congela bien. Regenera tapado con un chorro de caldo a 160 °C, 15 minutos.",
+  "pro": "Dora el pollo en el horno a 220 °C o en la plancha para ahorrar sartén; termina en cazuela con ajo y vino al pedido. En el josper, el pollo con piel queda más aromático.",
+  "related": [
+   "pollo-y-aves",
+   "al-ajillo",
+   "despiece-de-aves",
+   "cebolla-y-ajo",
+   "aceite-de-oliva",
+   "vinos-y-licores"
+  ]
+ },
+ {
+  "id": "manitas-de-cerdo-guisadas",
+  "name": "Manitas de cerdo guisadas",
+  "name_en": "Braised pig's trotters",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "manitas de cerdo",
+   "manos de cerdo",
+   "manitas guisadas",
+   "manitas de cerdo en salsa",
+   "manitas a la riojana",
+   "pieds de porc",
+   "pig trotters"
+  ],
+  "summary": "Manitas de cerdo cocidas hasta quedar blandas, desosadas y guisadas en una salsa de tomate o de chorizo, de textura gelatinosa y untuosa.",
+  "what": "La manita es una pieza de hueso, piel y colágeno. Cocida mucho tiempo, el [[colageno-y-gelatina|colágeno]] se vuelve gelatina y da cuerpo a la salsa. Primero se cuecen en agua con aromáticos hasta que se deshuesan sin romperse, y después se guisan con sofrito, vino y, en la versión más típica, chorizo y jamón. Es una pieza económica que luce si se trabaja con paciencia.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Manitas de cerdo limpias, cortadas por la mitad",
+     "4 (1,2 kg)"
+    ],
+    [
+     "Cebolla",
+     "1"
+    ],
+    [
+     "Zanahoria",
+     "1"
+    ],
+    [
+     "Laurel y pimienta en grano",
+     "1 hoja, 6 granos"
+    ],
+    [
+     "Sofrito de cebolla y tomate",
+     "300 g"
+    ],
+    [
+     "Chorizo fresco o curado",
+     "80 g"
+    ],
+    [
+     "Jamón en tacos",
+     "50 g"
+    ],
+    [
+     "Vino blanco",
+     "150 ml"
+    ],
+    [
+     "Pimentón dulce",
+     "6 g"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Chamusca los pelos que queden y blanquea las manitas 10 minutos en agua hirviendo; escurre y lava.",
+    "Cuece con la cebolla, la zanahoria, el laurel y la pimienta, cubiertas de agua fría, a hervor suave 2 horas y media a 3 horas, hasta que el hueso salga limpio.",
+    "Saca, deja templar y deshuesa; deja la piel en trozos. Cuela y guarda 400 ml del caldo.",
+    "En cazuela, dora el chorizo y el jamón, añade el sofrito y el pimentón y el vino; reduce a la mitad.",
+    "Agrega las manitas y el caldo guardado y cuece 25-30 minutos hasta que la salsa esté ligada y las piezas melosas.",
+    "Ajusta de sal y deja reposar 10 minutos antes de servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cocción en agua",
+    "ratio": "Cubiertas y a 90-95 °C, 150-180 min",
+    "note": "Sin hervor fuerte."
+   },
+   {
+    "use": "Caldo de guiso",
+    "ratio": "100 ml por manita",
+    "note": "400 ml en total."
+   },
+   {
+    "use": "Sofrito",
+    "ratio": "75 g por ración",
+    "note": "300 g para 4."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "35-40 % del peso en carne y piel",
+    "note": "El resto es hueso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fondo-de-cerdo-y-manitas",
+    "name": "Fondo de manitas",
+    "note": "Gelatina para jugos."
+   },
+   {
+    "id": "callos",
+    "name": "Callos",
+    "note": "Mismo tipo de salsa."
+   },
+   {
+    "id": "casqueria",
+    "name": "Casquería",
+    "note": "Compra y limpieza."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Guisos largos",
+    "note": "Técnica base."
+   }
+  ],
+  "keys": [
+   "Blanquear para limpiar y eliminar olor fuerte.",
+   "Hervor suave durante horas: el colágeno se vuelve gelatina.",
+   "Deshuesa templadas, no frías: la gelatina las pega.",
+   "Usa el caldo de cocción para ligar la salsa.",
+   "Reposo de una noche mejora el sabor."
+  ],
+  "errors": [
+   {
+    "p": "Manitas duras",
+    "fix": "Cocción corta o hervor fuerte. Más tiempo a 90-95 °C."
+   },
+   {
+    "p": "Olor fuerte",
+    "fix": "Sin blanquear. Blanquea 10 minutos y lava."
+   },
+   {
+    "p": "Salsa pegajosa de más",
+    "fix": "Mucho caldo reducido. Añade agua caliente y rebaja."
+   },
+   {
+    "p": "Piel deshecha",
+    "fix": "Hervido violento. Cuece suave y sácalas antes."
+   }
+  ],
+  "history": "Las manitas de cerdo son parte de la cocina de aprovechamiento española; se guisan en salsa de tomate, a la riojana con chorizo o rebozadas y fritas. El colágeno de la pata siempre se ha usado para dar cuerpo a caldos y guisos.",
+  "uses": [
+   "Plato de cuchara",
+   "Tapa de invierno",
+   "Base de terrina",
+   "Gelatina para jugos"
+  ],
+  "keep": "4 días en frío, abatidas en su salsa; congelan bien 3 meses. Regenera lento, a 90 °C, tapadas.",
+  "pro": "Cuece una tanda grande, deshuesa y guarda en su gelatina. Para el servicio, regenera en cazuelita y termina con pimentón. El caldo de cocción sirve para ligar otros guisos.",
+  "related": [
+   "colageno-y-gelatina",
+   "casqueria",
+   "guisos-largos",
+   "callos",
+   "fondo-de-cerdo-y-manitas",
+   "cerdo-iberico"
+  ]
+ },
+ {
+  "id": "habas-a-la-catalana",
+  "name": "Habas a la catalana",
+  "name_en": "Catalan broad beans with butifarra",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "faves a la catalana",
+   "favas a la catalana",
+   "habas con butifarra",
+   "faves ofegades",
+   "habas a la catalana con butifarra",
+   "Catalan broad beans"
+  ],
+  "summary": "Habas tiernas guisadas con butifarra, panceta, cebolla y hierbabuena, con un fondo ligero de vino y caldo, de primavera.",
+  "what": "Guiso de primavera de Cataluña: habas frescas con butifarra, panceta o tocino y cebolla, aromatizadas con hierbabuena y a veces con un chorro de vino rancio o anís. Las [[judia-verde-y-habas|habas]] tiernas se hacen en pocos minutos; las grandes se pelan antes. El resultado es un plato de cuchara de poco caldo, con la hierbabuena como acento.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Habas desgranadas y peladas si son grandes",
+     "800 g"
+    ],
+    [
+     "Butifarra negra y blanca, en rodajas",
+     "200 g"
+    ],
+    [
+     "Panceta o tocino en tacos",
+     "80 g"
+    ],
+    [
+     "Cebolla fina picada",
+     "120 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Vino blanco o rancio",
+     "80 ml"
+    ],
+    [
+     "Caldo de cocido o agua",
+     "150 ml"
+    ],
+    [
+     "Hierbabuena fresca",
+     "8 hojas"
+    ],
+    [
+     "Aceite de oliva y sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Dora la panceta en aceite 4 minutos en cazuela de barro; añade la cebolla y el ajo y poche 10 minutos a fuego medio.",
+    "Añade las rodajas de butifarra y dóralas 3 minutos por cada lado.",
+    "Incorpora las habas, rehoga 2 minutos y moja con el vino; reduce.",
+    "Añade el caldo, tapa y cuece 12-15 minutos a fuego suave, hasta que las habas estén tiernas.",
+    "Destapa, reduce hasta que quede poco jugo y agrega la hierbabuena picada fuera del fuego.",
+    "Deja reposar 5 minutos y rectifica de sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Habas",
+    "ratio": "200 g por ración",
+    "note": "Ya desgranadas."
+   },
+   {
+    "use": "Embutido",
+    "ratio": "50 g por ración",
+    "note": "Mitad butifarra blanca, mitad negra."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "Unos 55-60 ml por ración",
+    "note": "Vino y caldo juntos, poco."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "12-15 min en habas tiernas",
+    "note": "20-25 si son grandes o congeladas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "morcilla-y-embutidos-de-sangre",
+    "name": "Morcilla",
+    "note": "Butifarra negra."
+   },
+   {
+    "id": "sobrasada-y-embutidos",
+    "name": "Embutidos",
+    "note": "Otros embutidos."
+   },
+   {
+    "id": "menestra-de-verduras",
+    "name": "Menestra",
+    "note": "Verduras de primavera."
+   },
+   {
+    "id": "judia-verde-y-habas",
+    "name": "Habas",
+    "note": "Producto y temporada."
+   }
+  ],
+  "keys": [
+   "Habas tiernas de temporada: cocción corta.",
+   "Hierbabuena fuera del fuego para que no amargue.",
+   "Embutido dorado para dar grasa y sabor.",
+   "Poco líquido: las habas no se ahogan.",
+   "Peladas si son grandes: la piel es dura."
+  ],
+  "errors": [
+   {
+    "p": "Habas duras",
+    "fix": "Grandes y con piel. Pélalas y alarga 8 minutos."
+   },
+   {
+    "p": "Plato grasiento",
+    "fix": "Embutido pasado. Escurre la grasa antes de añadir las habas."
+   },
+   {
+    "p": "Hierbabuena apagada",
+    "fix": "Cocida. Añádela al final, picada."
+   },
+   {
+    "p": "Habas grises",
+    "fix": "Cocción larga. Cuece lo justo y sirve al instante."
+   }
+  ],
+  "history": "Las habas a la catalana son un plato tradicional de la primavera catalana, con butifarra y hierbabuena, y a menudo se atribuye su variedad a cada comarca. No hay una receta única.",
+  "uses": [
+   "Plato de cuchara de primavera",
+   "Tapa en cazuelita",
+   "Guarnición de carne",
+   "Con huevo frito"
+  ],
+  "keep": "2 días en frío; pierden color. Congela mal. Regenera suave y añade hierbabuena fresca.",
+  "pro": "Habas escaldadas y peladas en la mise en place; sofrito y embutido hechos. Al pedido, une todo y cuece 6-8 minutos en cazuelita al horno a 200 °C.",
+  "related": [
+   "judia-verde-y-habas",
+   "morcilla-y-embutidos-de-sangre",
+   "sobrasada-y-embutidos",
+   "hierbas-frescas",
+   "guisos-largos",
+   "menestra-de-verduras"
+  ]
+ },
+ {
+  "id": "rape-en-salsa-de-almendras",
+  "name": "Rape en salsa de almendras",
+  "name_en": "Monkfish in almond sauce",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "rape con almendras",
+   "rape a la salsa de almendras",
+   "rape en salsa de almendra",
+   "rape en picada",
+   "monkfish in almond sauce"
+  ],
+  "summary": "Rape enharinado y sellado, guisado en una salsa ligada con picada de almendra, ajo y pan, con fumet y vino blanco.",
+  "what": "El [[raya-y-pescados-de-fondo|rape]] es un pescado de carne firme que aguanta el guiso. En este plato se sella, se cuece en una salsa de fumet, vino y cebolla, y se liga con una picada de almendra tostada, ajo y pan frito. Es una receta de tradición catalana y levantina. La picada se añade al final para que la salsa quede espesa, con sabor a fruto seco.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Rape limpio en rodajas de 3 cm",
+     "800 g"
+    ],
+    [
+     "Harina para enharinar",
+     "30 g"
+    ],
+    [
+     "Cebolla",
+     "150 g"
+    ],
+    [
+     "Tomate rallado",
+     "100 g"
+    ],
+    [
+     "Vino blanco",
+     "100 ml"
+    ],
+    [
+     "Fumet de pescado",
+     "400 ml"
+    ],
+    [
+     "Almendras crudas tostadas",
+     "40 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Pan frito",
+     "20 g"
+    ],
+    [
+     "Perejil",
+     "1 cucharada"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Sala el rape 10 minutos, sécalo y pásalo por harina.",
+    "Dora las rodajas en aceite 1 minuto por lado; reserva.",
+    "En la misma cazuela, poche la cebolla 12 minutos, añade el tomate y sofríe 5 minutos.",
+    "Vierte el vino, reduce a la mitad y añade el fumet; hierve 8 minutos.",
+    "Machaca en el mortero o tritura las almendras, el ajo, el pan frito y el perejil con un cazo de salsa; añade a la cazuela.",
+    "Mete el rape, cuece 6-8 minutos a fuego suave y deja reposar 3 minutos antes de servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Picada",
+    "ratio": "10 g de almendra por ración",
+    "note": "40 g para 4."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "100 ml de fumet por ración",
+    "note": "400 ml en total."
+   },
+   {
+    "use": "Cocción del rape",
+    "ratio": "6-8 minutos en salsa",
+    "note": "Núcleo a 60-63 °C."
+   },
+   {
+    "use": "Pan en la picada",
+    "ratio": "20 g por 40 g de almendra",
+    "note": "Ayuda a ligar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "picada",
+    "name": "Picada",
+    "note": "Ligazón catalana."
+   },
+   {
+    "id": "fumet",
+    "name": "Fumet",
+    "note": "Base del guiso."
+   },
+   {
+    "id": "almendra",
+    "name": "Almendra",
+    "note": "Producto y tostado."
+   },
+   {
+    "id": "mar-i-muntanya",
+    "name": "Mar i muntanya",
+    "note": "Mismo espíritu."
+   }
+  ],
+  "keys": [
+   "Fumet casero: es la mitad del sabor.",
+   "Almendra tostada y fresca, no rancia.",
+   "Picada al final, con poca ebullición.",
+   "Rape sellado: no se deshace.",
+   "Núcleo de 60-63 °C: más y se vuelve seco."
+  ],
+  "errors": [
+   {
+    "p": "Salsa granulosa",
+    "fix": "Picada con hervor fuerte. Añádela y cocina a fuego suave."
+   },
+   {
+    "p": "Rape gomoso",
+    "fix": "Cocción larga. Máximo 8 minutos."
+   },
+   {
+    "p": "Salsa amarga",
+    "fix": "Ajo o almendra quemados. Tuesta suave y no pases del dorado."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "Fumet de más. Reduce antes de ligar."
+   }
+  ],
+  "history": "La picada de almendra y ajo para ligar guisos es una técnica clásica de la cocina catalana, y el pescado en salsa de almendras aparece en recetarios catalanes y levantinos.",
+  "uses": [
+   "Plato principal de pescado",
+   "Cazuelita de media ración",
+   "Con arroz blanco",
+   "Con patata cocida"
+  ],
+  "keep": "La salsa, 3 días en frío; el rape se cuece al momento. Regenera la salsa y añade el pescado al final.",
+  "pro": "Salsa y picada hechas de antemano; el rape en rodajas se sella al pedido y se termina 6 minutos en la salsa. Mantén la salsa a 80 °C, no hirviendo.",
+  "related": [
+   "raya-y-pescados-de-fondo",
+   "picada",
+   "fumet",
+   "almendra",
+   "guisos-largos",
+   "sofrito"
+  ]
+ },
+ {
+  "id": "bonito-con-tomate",
+  "name": "Bonito con tomate",
+  "name_en": "Bonito with tomato",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "bonito en tomate",
+   "bonito encebollado",
+   "bonito con tomate frito",
+   "atún con tomate",
+   "bonito del norte con tomate",
+   "bonito in tomato sauce"
+  ],
+  "summary": "Lomos de bonito sellados y terminados en un sofrito de tomate, cebolla y pimiento, con el centro rosado y la salsa untuosa.",
+  "what": "Plato de la cocina costera española, de verano y otoño. El [[atun-rojo-y-bonito|bonito]] es un pescado azul que se seca si se cuece de más. Se hace un sofrito largo de tomate, cebolla y pimiento, se sellan los lomos y se acaban justo en la salsa o se sirven sobre ella. Es un plato que se hace en 10 minutos con el sofrito preparado.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Lomo de bonito limpio, en porciones de 180 g",
+     "720 g"
+    ],
+    [
+     "Tomate maduro rallado",
+     "600 g"
+    ],
+    [
+     "Cebolla",
+     "200 g"
+    ],
+    [
+     "Pimiento verde",
+     "100 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ],
+    [
+     "Azúcar (si el tomate es ácido)",
+     "1 pizca"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Prepara el sofrito: poche la cebolla, el pimiento y el ajo en 40 ml de aceite 20 minutos a fuego medio-bajo.",
+    "Añade el tomate rallado y cuece 30-35 minutos hasta que suelte el aceite y espese; ajusta de sal y acidez.",
+    "Sazona el bonito y séllalo en una sartén caliente con 20 ml de aceite, 1 minuto por cara, solo para dorar.",
+    "Calienta el sofrito, coloca el bonito sobre él y deja 2-3 minutos a fuego suave con la sartén tapada.",
+    "Retira cuando el centro esté rosado, a 50-55 °C, y sirve en el momento."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sofrito",
+    "ratio": "150 g de tomate por ración",
+    "note": "600 g para 4."
+   },
+   {
+    "use": "Sellado",
+    "ratio": "1 min por cara",
+    "note": "Sartén muy caliente."
+   },
+   {
+    "use": "Final en salsa",
+    "ratio": "2-3 min a fuego suave",
+    "note": "Centro a 50-55 °C."
+   },
+   {
+    "use": "Cebolla y pimiento",
+    "ratio": "50 % del peso del tomate",
+    "note": "300 g sobre 600 g."
+   }
+  ],
+  "variants": [
+   {
+    "id": "atun-rojo-y-bonito",
+    "name": "Bonito o atún",
+    "note": "Producto y cortes."
+   },
+   {
+    "id": "pescado-azul",
+    "name": "Pescado azul",
+    "note": "Familia y manejo."
+   },
+   {
+    "id": "sofrito",
+    "name": "Sofrito",
+    "note": "La base del plato."
+   },
+   {
+    "id": "marmitako",
+    "name": "Marmitako",
+    "note": "Otro plato de bonito."
+   }
+  ],
+  "keys": [
+   "Sofrito largo: tomate sin agua y con aceite aflorado.",
+   "Bonito sellado y poco cocido.",
+   "Congela antes (-20 °C, 24 h) si va a quedar rosado, por seguridad frente al anisakis.",
+   "Sirve al instante: sigue cociendo.",
+   "Equilibra la acidez del tomate con una pizca de azúcar."
+  ],
+  "errors": [
+   {
+    "p": "Bonito seco",
+    "fix": "Cocción larga. Termina fuera del fuego, 2-3 minutos."
+   },
+   {
+    "p": "Salsa ácida",
+    "fix": "Tomate poco maduro. Cuece más y corrige con azúcar."
+   },
+   {
+    "p": "Sofrito aguado",
+    "fix": "Poco tiempo. Reduce hasta que suelte el aceite."
+   },
+   {
+    "p": "Sabor a pescado fuerte",
+    "fix": "Bonito poco fresco. Lávalo en agua fría con limón y sécalo."
+   }
+  ],
+  "history": "El bonito con tomate es un plato tradicional de las costas del norte y del sur de España, donde se pescaba el bonito en temporada. Cada puerto lo hace con su sofrito.",
+  "uses": [
+   "Plato principal de verano",
+   "Media ración en cazuelita",
+   "Con patatas o arroz blanco",
+   "Relleno de empanada"
+  ],
+  "keep": "El sofrito, 5 días en frío; el bonito se hace al momento. Guarda ya cocinado 24 horas en frío.",
+  "pro": "Sofrito en bandeja y pescado en porciones secas. Al pedido, el bonito sellado en plancha del josper y el final en la cazuelita. Congela los lomos a -20 °C al menos 24 horas antes de usarlos si van a salir rosados.",
+  "related": [
+   "atun-rojo-y-bonito",
+   "pescado-azul",
+   "sofrito",
+   "salsa-de-tomate",
+   "marmitako",
+   "sellado-y-reposo"
+  ]
+ },
+ {
+  "id": "carrillada-al-vino-tinto",
+  "name": "Carrillada al vino tinto",
+  "name_en": "Red wine braised cheeks",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "carrilleras al vino tinto",
+   "carrillera de cerdo al vino",
+   "carrilleras de ternera",
+   "carrilladas estofadas",
+   "joues de boeuf au vin",
+   "braised beef cheeks"
+  ],
+  "summary": "Carrilleras de cerdo ibérico o de ternera selladas y estofadas en vino tinto hasta que se deshacen, con una salsa reducida y brillante.",
+  "what": "La carrillada es el músculo de la mejilla, muy trabajado y lleno de [[colageno-y-gelatina|colágeno]]. Necesita cocción lenta y húmeda para volverse tierna y jugosa. Se sella, se rehoga con verdura, se moja con vino tinto reducido y caldo, y se cuece 2-3 horas. La salsa se cuela y se reduce hasta napar. Funciona con carrillera de cerdo ibérico, de ternera o de cordero, con tiempos distintos.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Carrilleras de cerdo ibérico limpias",
+     "8 (1 kg)"
+    ],
+    [
+     "Cebolla",
+     "200 g"
+    ],
+    [
+     "Zanahoria",
+     "100 g"
+    ],
+    [
+     "Puerro",
+     "80 g"
+    ],
+    [
+     "Ajo",
+     "4 dientes"
+    ],
+    [
+     "Vino tinto con cuerpo",
+     "500 ml"
+    ],
+    [
+     "Caldo de carne o agua",
+     "400 ml"
+    ],
+    [
+     "Laurel y tomillo",
+     "1 hoja, 3 ramitas"
+    ],
+    [
+     "Aceite de oliva",
+     "50 ml"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Quita la membrana plateada, sazona y sella las carrilleras en aceite muy caliente hasta dorar por ambos lados; reserva.",
+    "Poche la verdura en la misma cazuela 12 minutos hasta que esté dorada.",
+    "Añade el vino, hierve 8-10 minutos para evaporar el alcohol y reducir a la mitad.",
+    "Devuelve la carne, añade el caldo y las hierbas; el líquido debe cubrirla a tres cuartos.",
+    "Tapa y cuece a 150 °C en horno 2 horas a 2 horas y media (cerdo) o 3 horas (ternera), hasta que un cuchillo entre sin resistencia.",
+    "Saca la carne, cuela la salsa y redúcela a fuego fuerte hasta napar. Baña las carrilleras y sirve."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Vino",
+    "ratio": "500 ml por kg de carne",
+    "note": "Reducido a la mitad antes del caldo."
+   },
+   {
+    "use": "Verdura",
+    "ratio": "40 % del peso de la carne",
+    "note": "380 g sobre 1 kg."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "150 °C, 2-2,5 h cerdo; 3 h ternera",
+    "note": "Núcleo a 90 °C."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "Unos 650 ml de líquido a 250-300 ml",
+    "note": "Cuela y reduce hasta napar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cortes-de-guiso-de-vacuno",
+    "name": "Cortes de guiso",
+    "note": "Otros cortes."
+   },
+   {
+    "id": "estofados-al-vino",
+    "name": "Estofados al vino",
+    "note": "Técnica madre."
+   },
+   {
+    "id": "braseado",
+    "name": "Braseado",
+    "note": "Cocción húmeda en horno."
+   },
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "Carrillera en vacío, muchas horas a temperatura baja."
+   }
+  ],
+  "keys": [
+   "Sellado fuerte y oscuro: de ahí sale el color.",
+   "Vino reducido y cocido antes de añadir el caldo.",
+   "Cocción baja y tapada: sin hervor fuerte.",
+   "Reposo en la salsa antes de servir.",
+   "Cuela y reduce la salsa aparte."
+  ],
+  "errors": [
+   {
+    "p": "Carne dura",
+    "fix": "Poco tiempo. Cuece hasta que el cuchillo entre sin resistencia."
+   },
+   {
+    "p": "Salsa ácida o áspera",
+    "fix": "Vino sin reducir. Hierve el vino antes."
+   },
+   {
+    "p": "Salsa sin cuerpo",
+    "fix": "Poco colágeno o sin reducir. Cuela y reduce a fuego fuerte."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Cocción sin líquido suficiente. Cubre a tres cuartos y tapa."
+   }
+  ],
+  "history": "Las carrilleras se guisan desde siempre como carne de aprovechamiento, al vino tinto en las zonas vinícolas. Hoy son un corte muy valorado en la cocina de bar y de restaurante.",
+  "uses": [
+   "Plato principal",
+   "Con puré o patata",
+   "Relleno de canelones",
+   "Tapa de invierno"
+  ],
+  "keep": "5 días en frío en su salsa; congela bien 3 meses. Regenera tapada a 150 °C o en olla a fuego bajo.",
+  "pro": "Cuece una bandeja grande, abate en la salsa y regenera por raciones. Mejora al día siguiente. En el pase, napa con la salsa reducida y brillante.",
+  "related": [
+   "cortes-de-guiso-de-vacuno",
+   "guisos-largos",
+   "estofados-al-vino",
+   "braseado",
+   "colageno-y-gelatina",
+   "cerdo-iberico"
+  ]
+ },
+ {
+  "id": "pimientos-del-piquillo-rellenos",
+  "name": "Pimientos del piquillo rellenos",
+  "name_en": "Stuffed piquillo peppers",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "horno",
+  "aka": [
+   "piquillos rellenos",
+   "pimientos rellenos de bacalao",
+   "pimientos rellenos de carne",
+   "piquillos rellenos de bacalao",
+   "pimientos de piquillo rellenos",
+   "stuffed piquillo peppers"
+  ],
+  "summary": "Piquillos asados rellenos de bacalao en bechamel o de carne guisada, pasados por la salsa y calentados al horno.",
+  "what": "El pimiento del piquillo es un [[pimientos|pimiento]] pequeño y picudo de Navarra que se asa y pela a mano, y se vende en conserva. Se rellena de bacalao desmigado ligado con bechamel, o de carne guisada, y se sirve en salsa de pimiento o de tomate. Es un plato frío o caliente que se prepara casi entero de antemano.",
+  "base": {
+   "for": "4 raciones (12 piquillos)",
+   "items": [
+    [
+     "Piquillos enteros en conserva, sin rotos",
+     "12"
+    ],
+    [
+     "Bacalao desalado y desmigado",
+     "300 g"
+    ],
+    [
+     "Bechamel espesa",
+     "300 g"
+    ],
+    [
+     "Cebolla",
+     "80 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ],
+    [
+     "Salsa de piquillo (piquillos rotos, nata, aceite)",
+     "250 ml"
+    ],
+    [
+     "Pan rallado",
+     "20 g"
+    ],
+    [
+     "Sal y pimienta blanca",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Escurre los piquillos, abre cada uno por el lado de arriba y sécalos con papel.",
+    "Poche la cebolla 8 minutos y añade el bacalao desmigado, cocinando 2 minutos.",
+    "Mezcla con la bechamel templada y deja enfriar; debe quedar masa firme.",
+    "Rellena cada piquillo con unos 50 g de masa con manga, sin llenar del todo.",
+    "Ponlos en una bandeja con aceite y calienta a 180 °C, 12 minutos.",
+    "Sirve sobre salsa de piquillo caliente, espolvorea pan rallado si quieres gratinar 3 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "45-55 g por piquillo",
+    "note": "Hasta 3 piquillos por ración."
+   },
+   {
+    "use": "Bechamel",
+    "ratio": "1 de bechamel por 1 de bacalao",
+    "note": "300 g y 300 g; masa firme."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "60 ml por ración",
+    "note": "Salsa de piquillos rotos."
+   },
+   {
+    "use": "Horno",
+    "ratio": "180 °C, 12 minutos",
+    "note": "Hasta 70 °C de núcleo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "note": "Desalado y desmigado."
+   },
+   {
+    "id": "desalado-y-remojo",
+    "name": "Desalado",
+    "note": "Tiempos de remojo."
+   },
+   {
+    "id": "bechamel",
+    "name": "Bechamel",
+    "note": "Masa del relleno."
+   },
+   {
+    "id": "croquetas",
+    "name": "Croquetas",
+    "note": "Misma masa."
+   }
+  ],
+  "keys": [
+   "Relleno frío y firme para que no manche.",
+   "Piquillos escurridos y secos.",
+   "Manga sin boquilla para rellenar rápido.",
+   "Salsa aparte, caliente.",
+   "Bacalao bien desalado."
+  ],
+  "errors": [
+   {
+    "p": "Relleno que se sale",
+    "fix": "Masa floja. Aumenta el roux o enfría más."
+   },
+   {
+    "p": "Piquillo roto",
+    "fix": "Escurrir con prisa. Abre con cuidado y rellena con manga."
+   },
+   {
+    "p": "Plato salado",
+    "fix": "Bacalao mal desalado. Prueba antes de usarlo."
+   },
+   {
+    "p": "Piquillo seco",
+    "fix": "Horno largo. Máximo 12 minutos."
+   }
+  ],
+  "history": "El piquillo es un pimiento de la zona de Lodosa, en Navarra, con denominación de origen. El relleno de bacalao ligado con bechamel es una forma tradicional del norte de preparar este producto.",
+  "uses": [
+   "Entrante caliente",
+   "Plato de tapeo",
+   "Guarnición de carne",
+   "Menú degustación"
+  ],
+  "keep": "Rellenos, 2 días en frío tapados; no congelan bien. La salsa, 4 días. Regenera 12 minutos a 180 °C.",
+  "pro": "Rellena con manga de víspera. En el servicio, calienta en el horno y salsa aparte. Para carne, usa rabo o carrillada guisada.",
+  "related": [
+   "pimientos",
+   "bacalao",
+   "desalado-y-remojo",
+   "bechamel",
+   "croquetas",
+   "pimientos-asados-alinados"
+  ]
+ },
+ {
+  "id": "tortillitas-de-camarones",
+  "name": "Tortillitas de camarones",
+  "name_en": "Shrimp fritters",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "fritura",
+  "aka": [
+   "tortillitas de camarón",
+   "tortilla de camarones",
+   "tortillitas gaditanas",
+   "buñuelos de camarones",
+   "camarones fritos",
+   "shrimp fritters"
+  ],
+  "summary": "Tortillitas finas de masa de harina, cebolla, perejil y camarones pequeños enteros, fritas en aceite hasta quedar crujientes.",
+  "what": "Plato típico de Cádiz y su costa. La masa lleva harina de trigo y a veces de garbanzo, agua o vino, cebolleta, perejil y camarones pequeños sin pelar. Se fríe en forma de crepe fino, que se pone crujiente por los bordes. La clave es una masa líquida y reposada, la sartén muy caliente y poco volumen por tortillita.",
+  "base": {
+   "for": "20 tortillitas",
+   "items": [
+    [
+     "Camarones pequeños frescos o descongelados",
+     "200 g"
+    ],
+    [
+     "Harina de trigo",
+     "200 g"
+    ],
+    [
+     "Harina de garbanzo (opcional)",
+     "50 g"
+    ],
+    [
+     "Agua fría con gas",
+     "450 ml"
+    ],
+    [
+     "Cebolleta picada fina",
+     "60 g"
+    ],
+    [
+     "Perejil picado",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Aceite de girasol o de oliva suave para freír",
+     "500 ml"
+    ]
+   ],
+   "steps": [
+    "Mezcla las harinas, la sal y el agua fría con varillas hasta masa sin grumos, y deja reposar 1 hora en frío.",
+    "Añade la cebolleta, el perejil y los camarones, y mezcla sin machacar.",
+    "Calienta 1 cm de aceite en una sartén ancha a 180 °C.",
+    "Echa 1 cucharada de masa por tortillita, extiéndela fina con el dorso y fríe 40-60 segundos por cada lado.",
+    "Escurre sobre papel absorbente, sala con escamas y sirve inmediatamente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "1 de harina : 1,8 de agua",
+    "note": "250 g de harinas (trigo y garbanzo) y 450 ml; líquida, como crepe."
+   },
+   {
+    "use": "Camarones",
+    "ratio": "Casi 1 parte por cada 1 de harina",
+    "note": "200 g de camarones con 250 g de harina."
+   },
+   {
+    "use": "Freído",
+    "ratio": "180 °C, 40-60 s por cara",
+    "note": "Doradas y crujientes."
+   },
+   {
+    "use": "Cantidad",
+    "ratio": "4-5 tortillitas por ración",
+    "note": "20 para 4."
+   }
+  ],
+  "variants": [
+   {
+    "id": "langostino-y-gamba-blanca",
+    "name": "Gamba blanca",
+    "note": "Alternativa, picada."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados",
+    "note": "Masa de fritura."
+   },
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Aceite y temperatura."
+   },
+   {
+    "id": "pescaito-frito",
+    "name": "Pescaíto frito",
+    "note": "Mismo servicio."
+   }
+  ],
+  "keys": [
+   "Masa muy líquida y fina: ahí está el crujiente.",
+   "Agua fría con gas: ligereza.",
+   "Aceite a 180 °C y sartén ancha.",
+   "Camarones secos y sin pelar.",
+   "Sal al sacar, y servir enseguida."
+  ],
+  "errors": [
+   {
+    "p": "Tortillita gruesa y blanda",
+    "fix": "Masa espesa. Aclara con agua fría."
+   },
+   {
+    "p": "Aceitosa",
+    "fix": "Aceite frío. Calienta a 180 °C."
+   },
+   {
+    "p": "Camarones duros",
+    "fix": "Cocción larga. Máximo 1 minuto por cara."
+   },
+   {
+    "p": "Se deshacen",
+    "fix": "Masa sin reposo o poca harina. Reposa 1 hora."
+   }
+  ],
+  "history": "Las tortillitas de camarones son un plato típico de Cádiz, con camarones de la bahía y masa de harina muy líquida. Se asocian a las freidurías y a la cocina de barra de la costa gaditana.",
+  "uses": [
+   "Tapa",
+   "Ración en barra",
+   "Aperitivo",
+   "Con vino fino"
+  ],
+  "keep": "La masa, 24 horas en frío. Las tortillitas fritas se comen en 10 minutos; si hay que guardarlas, regenera 2 minutos a 200 °C.",
+  "pro": "Masa lista de víspera; al pedido, fríe en sartén ancha o en la plancha con aceite. Si no hay camarones frescos, usa gambas blancas picadas, secas.",
+  "related": [
+   "fritura",
+   "rebozados-y-empanados",
+   "pescaito-frito",
+   "langostino-y-gamba-blanca",
+   "cebolla-y-ajo",
+   "hierbas-frescas"
+  ]
+ },
+ {
+  "id": "lomo-de-orza",
+  "name": "Lomo de orza",
+  "name_en": "Pork loin preserved in fat",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "confitado",
+  "aka": [
+   "lomo en orza",
+   "lomo de cerdo en orza",
+   "lomo adobado en manteca",
+   "lomo en adobo frito",
+   "lomo de orza andaluz",
+   "pork loin in a crock"
+  ],
+  "summary": "Lomo de cerdo adobado con pimentón, ajo y orégano, frito y conservado cubierto de su propia grasa en una orza o recipiente.",
+  "what": "Conserva tradicional andaluza de cerdo. El [[cerdo-iberico|lomo]] se adoba en pimentón, ajo, orégano y vinagre o vino, se fríe o confita y se guarda sumergido en aceite o manteca. Es una conserva casera que hoy se hace en frío, con cobertura de grasa. Debe tratarse con rigor higiénico: la grasa sola no esteriliza.",
+  "base": {
+   "for": "1 kg de lomo",
+   "items": [
+    [
+     "Lomo de cerdo en piezas de 5 cm",
+     "1 kg"
+    ],
+    [
+     "Sal",
+     "18 g"
+    ],
+    [
+     "Pimentón dulce",
+     "15 g"
+    ],
+    [
+     "Ajos machacados",
+     "6 dientes"
+    ],
+    [
+     "Orégano seco",
+     "4 g"
+    ],
+    [
+     "Vino blanco o vinagre de vino",
+     "100 ml"
+    ],
+    [
+     "Aceite de oliva para freír y cubrir",
+     "500 ml"
+    ],
+    [
+     "Manteca de cerdo para cubrir",
+     "300 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla sal, pimentón, ajo, orégano y vino; cubre el lomo y deja adobar 24-48 horas en frío.",
+    "Escurre y seca la carne.",
+    "Fríe las piezas en aceite a 130-140 °C unos 20-25 minutos, dándoles la vuelta, hasta 70-72 °C de núcleo y buen color.",
+    "Deja templar y colócalas en un recipiente limpio, esterilizado.",
+    "Cubre con la grasa filtrada y templada, de modo que no quede carne al aire.",
+    "Enfría rápido y guarda en frío, a menos de 4 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal del adobo",
+    "ratio": "1,8 % del peso de la carne",
+    "note": "18 g por kg."
+   },
+   {
+    "use": "Pimentón",
+    "ratio": "1,5 % del peso",
+    "note": "15 g por kg."
+   },
+   {
+    "use": "Adobo",
+    "ratio": "24-48 h en frío",
+    "note": "Menos, y queda soso."
+   },
+   {
+    "use": "Grasa de cobertura",
+    "ratio": "800 ml por kg de carne",
+    "note": "Cubre 1 cm por encima."
+   }
+  ],
+  "variants": [
+   {
+    "id": "adobo",
+    "name": "Adobo",
+    "note": "Marinada de pimentón y vinagre."
+   },
+   {
+    "id": "confitado",
+    "name": "Confitado",
+    "note": "Cocción en grasa."
+   },
+   {
+    "id": "conservas-en-aceite",
+    "name": "Conservas en aceite",
+    "note": "Seguridad de la conserva."
+   },
+   {
+    "id": "mantecas-y-grasas-animales",
+    "name": "Mantecas",
+    "note": "Grasa de cobertura."
+   }
+  ],
+  "keys": [
+   "Adobo de 24-48 horas: sabor y sal por dentro.",
+   "Fritura suave (130-140 °C) y núcleo de 70-72 °C.",
+   "Grasa que cubra todo: sin carne al aire.",
+   "Guardado en frío, no a temperatura ambiente.",
+   "Reposo de una semana mejora el sabor."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca",
+    "fix": "Fritura fuerte. Baja a 130 °C."
+   },
+   {
+    "p": "Rancidez",
+    "fix": "Grasa mala o aire. Usa grasa fresca y cubre del todo."
+   },
+   {
+    "p": "Soso",
+    "fix": "Poco adobo. Mínimo 24 horas."
+   },
+   {
+    "p": "Riesgo de botulismo",
+    "fix": "Guardada a temperatura ambiente. Mantén siempre en frío, y no la hagas en conserva sin esterilizar."
+   }
+  ],
+  "history": "La orza es una vasija de barro vidriado que se usaba en casa para guardar carne frita cubierta de grasa, antes de la refrigeración. El lomo de orza se asocia a Andalucía, aunque conservas parecidas existen en toda España.",
+  "uses": [
+   "Tapa en frío o caliente",
+   "Bocadillo",
+   "Tostas",
+   "Guarnición de huevos"
+  ],
+  "keep": "En frío, cubierto de grasa, como mucho 2-3 semanas, siempre a menos de 4 °C (la grasa crea un ambiente sin oxígeno donde puede crecer el botulismo si se calienta). Si el aceite se enturbia, hay burbujas u olor raro, tíralo. No lo guardes a temperatura ambiente. Para conserva larga a temperatura ambiente hace falta esterilizar en autoclave con un proceso validado; si no lo tienes, no la hagas.",
+  "pro": "Hazlo por lotes en recipientes de 1 kg, con fecha. Sirve en rodajas finas a temperatura ambiente tras 20 minutos fuera del frío, o dorado en plancha.",
+  "related": [
+   "cerdo-iberico",
+   "adobo",
+   "confitado",
+   "conservas-en-aceite",
+   "mantecas-y-grasas-animales",
+   "tostadas-y-montaditos"
+  ]
+ },
+ {
+  "id": "bocadillo-de-calamares",
+  "name": "Bocadillo de calamares",
+  "name_en": "Fried squid sandwich",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "fritura",
+  "aka": [
+   "bocata de calamares",
+   "bocadillo de calamares fritos",
+   "sándwich de calamares",
+   "calamari sandwich"
+  ],
+  "summary": "Anillas de calamar rebozadas y fritas en pan crujiente, con alioli o limón, para comer caliente y al momento.",
+  "what": "El bocadillo de calamares es el mejor ejemplo de bar madrileño y de costa. Lleva [[calamares-a-la-romana|calamares a la romana]] recién fritos en una barra de pan crujiente, con mayonesa o alioli y a veces limón. La clave es que el calamar esté caliente y crujiente, el pan de miga ligera y la salsa en cantidad justa para que no empape.",
+  "base": {
+   "for": "4 bocadillos",
+   "items": [
+    [
+     "Calamares a la romana recién fritos",
+     "400 g"
+    ],
+    [
+     "Barra de pan de 20 cm (miga abierta)",
+     "4"
+    ],
+    [
+     "Alioli o mayonesa",
+     "80 g"
+    ],
+    [
+     "Limón",
+     "1"
+    ],
+    [
+     "Sal en escamas",
+     "2 g"
+    ],
+    [
+     "Lechuga (opcional)",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Fríe los calamares a la romana a 180 °C, 90-120 segundos.",
+    "Abre el pan por la mitad y tuéstalo 1 minuto en plancha, por la cara de dentro.",
+    "Unta 20 g de alioli en cada base.",
+    "Escurre los calamares, salpimienta y reparte 100 g por bocadillo.",
+    "Exprime unas gotas de limón y cierra.",
+    "Sirve en 2 minutos, antes de que el pan se ablande."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Calamar",
+    "ratio": "100 g por bocadillo",
+    "note": "400 g para 4."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "20 g por bocadillo",
+    "note": "Una capa fina."
+   },
+   {
+    "use": "Pan",
+    "ratio": "Barra de 20 cm de miga abierta",
+    "note": "Mejor del día."
+   },
+   {
+    "use": "Servicio",
+    "ratio": "Menos de 2 minutos del aceite al plato",
+    "note": "Si no, se ablanda."
+   }
+  ],
+  "variants": [
+   {
+    "id": "calamares-a-la-romana",
+    "name": "Calamares a la romana",
+    "note": "El relleno base."
+   },
+   {
+    "id": "alioli",
+    "name": "Alioli",
+    "note": "Salsa del bocadillo."
+   },
+   {
+    "id": "pan-del-dia-y-pan-viejo",
+    "name": "Pan",
+    "note": "Elección del pan."
+   },
+   {
+    "id": "tostadas-y-montaditos",
+    "name": "Montaditos",
+    "note": "Versión pequeña."
+   }
+  ],
+  "keys": [
+   "Calamar recién frito y bien escurrido.",
+   "Pan tostado por dentro para frenar la humedad.",
+   "Salsa en capa fina.",
+   "Montaje al momento y servicio inmediato.",
+   "Pan de miga ligera y corteza crujiente."
+  ],
+  "errors": [
+   {
+    "p": "Pan empapado",
+    "fix": "Calamar aceitoso o salsa de más. Escurre y unta menos."
+   },
+   {
+    "p": "Calamar gomoso",
+    "fix": "Fritura larga. Máximo 2 minutos."
+   },
+   {
+    "p": "Pan duro",
+    "fix": "Pan del día anterior sin calentar. Pásalo 1 minuto por plancha."
+   },
+   {
+    "p": "Bocadillo frío",
+    "fix": "Montaje lento. Organiza la línea antes de freír."
+   }
+  ],
+  "history": "El bocadillo de calamares se asocia a los bares de Madrid, lejos del mar, y se ha extendido por toda España como un clásico popular de barra.",
+  "uses": [
+   "Bocadillo de bar",
+   "Plato de barra",
+   "Menú informal",
+   "Tapa grande"
+  ],
+  "keep": "No se guarda. Los calamares enharinados esperan 15 minutos en frío, pero se fríen al pedido.",
+  "pro": "Pan abierto y tostado en la mise en place, salsa en biberón y calamares fritos al pedido. Un calamar a 180 °C, 100 segundos, con pan listo, sirve el bocadillo en 3 minutos.",
+  "related": [
+   "calamares-a-la-romana",
+   "fritura",
+   "alioli",
+   "pan-del-dia-y-pan-viejo",
+   "tostadas-y-montaditos",
+   "cefalopodos"
+  ]
+ },
+ {
+  "id": "lengua-de-ternera-en-salsa",
+  "name": "Lengua de ternera en salsa",
+  "name_en": "Beef tongue in sauce",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "lengua estofada",
+   "lengua de vaca en salsa",
+   "lengua en salsa",
+   "lengua de ternera guisada",
+   "lengua a la jardinera",
+   "langue de boeuf sauce",
+   "braised beef tongue"
+  ],
+  "summary": "Lengua de ternera cocida hasta quedar tierna, pelada y cortada en lonchas, que se termina en una salsa de verduras, vino y tomate.",
+  "what": "La lengua es un músculo magro y compacto. Se cuece primero en agua con aromáticos hasta que cede al cuchillo y se pela caliente. Después se corta y se termina en una salsa de verduras y vino, con tomate, que puede llevar alcaparras o encurtidos. Es un clásico de [[casqueria|casquería]] fino y de textura casi de ternera estofada.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Lengua de ternera entera",
+     "1,2 kg"
+    ],
+    [
+     "Cebolla, zanahoria y puerro para cocer",
+     "300 g"
+    ],
+    [
+     "Laurel y pimienta",
+     "2 hojas, 8 granos"
+    ],
+    [
+     "Cebolla en pluma para la salsa",
+     "250 g"
+    ],
+    [
+     "Zanahoria",
+     "100 g"
+    ],
+    [
+     "Tomate triturado",
+     "200 g"
+    ],
+    [
+     "Vino tinto o amontillado",
+     "200 ml"
+    ],
+    [
+     "Caldo de cocción de la lengua",
+     "400 ml"
+    ],
+    [
+     "Harina",
+     "15 g"
+    ],
+    [
+     "Aceite de oliva",
+     "50 ml"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Lava la lengua y ponla en agua fría con las verduras, el laurel y la pimienta; lleva a hervor suave y espuma.",
+    "Cuece 2 horas y media a 3 horas a 90-95 °C, hasta que un cuchillo pinche sin resistencia en la parte gruesa.",
+    "Saca, pela la piel blanca caliente (debajo del grifo de agua fría si quema) y quita grasa y cartílago de la base.",
+    "Corta en lonchas de 1 cm. Cuela y reserva el caldo.",
+    "Poche la cebolla y la zanahoria 15 minutos, añade la harina, el tomate y el vino; reduce a la mitad.",
+    "Añade el caldo y cuece 15 minutos, mete las lonchas y calienta 15 minutos a fuego suave."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cocción",
+    "ratio": "2,5-3 h por 1,2 kg",
+    "note": "90-95 °C; más con lenguas grandes."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "65-70 % tras pelar",
+    "note": "Unos 800 g de carne."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "130 g por ración",
+    "note": "Cuela o deja con la verdura."
+   },
+   {
+    "use": "Loncha",
+    "ratio": "1 cm de grosor",
+    "note": "A contrafibra."
+   }
+  ],
+  "variants": [
+   {
+    "id": "casqueria",
+    "name": "Casquería",
+    "note": "Compra y manejo."
+   },
+   {
+    "id": "estofados-al-vino",
+    "name": "Estofado al vino",
+    "note": "Salsa de vino."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Guisos largos",
+    "note": "Técnica base."
+   },
+   {
+    "id": "salsa-de-tomate",
+    "name": "Con tomate",
+    "note": "Versión clásica."
+   }
+  ],
+  "keys": [
+   "Cocer entera y pelar caliente.",
+   "Cocción suave, sin hervor fuerte.",
+   "Corta a contrafibra, en lonchas de 1 cm.",
+   "Aprovecha el caldo de cocción para la salsa.",
+   "Termina en la salsa para que absorba sabor."
+  ],
+  "errors": [
+   {
+    "p": "Piel que no sale",
+    "fix": "Fría. Pela templada y con la lengua escurrida."
+   },
+   {
+    "p": "Lengua dura",
+    "fix": "Poca cocción. Alarga hasta que un cuchillo entre sin resistencia."
+   },
+   {
+    "p": "Salsa pastosa",
+    "fix": "Harina de más. Usa 10-15 g y cocina el roux."
+   },
+   {
+    "p": "Sabor fuerte",
+    "fix": "Sin espumar. Espuma al inicio y lava."
+   }
+  ],
+  "history": "La lengua de ternera se cocina en estofado en toda la cocina europea y española, a menudo con salsa de tomate o de vino. Es uno de los platos de casquería más extendidos.",
+  "uses": [
+   "Plato principal",
+   "Tapa",
+   "Bocadillo",
+   "Pasta de relleno"
+  ],
+  "keep": "En la salsa, 4 días en frío; congela 3 meses. Regenera lento y tapada.",
+  "pro": "Cuece y pela de víspera, corta a la hora de servir y calienta en su salsa. Si sobra, úsala en tosta o ensaladilla.",
+  "related": [
+   "casqueria",
+   "guisos-largos",
+   "estofados-al-vino",
+   "salsa-de-tomate",
+   "colageno-y-gelatina",
+   "cortes-de-guiso-de-vacuno"
+  ]
+ },
+ {
+  "id": "zurrukutuna",
+  "name": "Zurrukutuna",
+  "name_en": "Basque garlic and salt cod soup",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "zurrukutuna de bacalao",
+   "sopa de ajo y bacalao",
+   "sopa de bacalao vasca",
+   "zurrukutuna vasca",
+   "Basque salt cod and garlic soup"
+  ],
+  "summary": "Sopa espesa de ajo, pan duro y bacalao desmigado, con pimiento choricero, típica del País Vasco.",
+  "what": "Plato de cuchara de la cocina vasca, económico y contundente. Se hace con pan duro, ajos, bacalao desalado y caldo, con un toque de pimiento choricero o pimentón. Es una variante de la [[sopas-de-ajo|sopa de ajo]] con [[bacalao]] y se come espesa, casi como un puré. Se sirve caliente en cazuela de barro.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Bacalao desalado y desmigado",
+     "250 g"
+    ],
+    [
+     "Pan duro en rebanadas",
+     "200 g"
+    ],
+    [
+     "Ajos laminados",
+     "8 dientes"
+    ],
+    [
+     "Carne de pimiento choricero",
+     "2 cucharadas"
+    ],
+    [
+     "Aceite de oliva",
+     "80 ml"
+    ],
+    [
+     "Agua o caldo de bacalao",
+     "1,2 l"
+    ],
+    [
+     "Huevos (opcional)",
+     "2"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Dora los ajos laminados en el aceite a fuego bajo 3-4 minutos, sin pasar del dorado.",
+    "Añade el choricero y rehoga 30 segundos.",
+    "Agrega el pan troceado y rehoga 2 minutos para que absorba aceite.",
+    "Vierte el agua o caldo caliente, hierve y cuece 15 minutos a fuego bajo, removiendo.",
+    "Añade el bacalao desmigado y cuece 5 minutos más; la sopa debe quedar muy espesa.",
+    "Ajusta de sal, deja reposar 5 minutos y sirve; con huevo, escálfalo en la sopa los últimos 3 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pan",
+    "ratio": "50 g por ración",
+    "note": "200 g para 4."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "300 ml por ración",
+    "note": "1,2 l; espeso, como puré."
+   },
+   {
+    "use": "Bacalao",
+    "ratio": "60 g por ración",
+    "note": "Desalado y desmigado."
+   },
+   {
+    "use": "Ajo",
+    "ratio": "2 dientes por ración",
+    "note": "8 para 4."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sopas-de-ajo",
+    "name": "Sopas de ajo",
+    "note": "Base castellana."
+   },
+   {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "note": "Producto y calidades."
+   },
+   {
+    "id": "desalado-y-remojo",
+    "name": "Desalado",
+    "note": "Tiempos de remojo."
+   },
+   {
+    "id": "pan-del-dia-y-pan-viejo",
+    "name": "Pan viejo",
+    "note": "Usos del pan duro."
+   }
+  ],
+  "keys": [
+   "Ajo dorado, no quemado: amarga.",
+   "Pan duro, que absorbe y espesa.",
+   "Bacalao bien desalado, desmigado al final.",
+   "Textura espesa, de cuchara.",
+   "Reposo de 5 minutos antes de servir."
+  ],
+  "errors": [
+   {
+    "p": "Sopa salada",
+    "fix": "Bacalao poco desalado. Desala 24-48 horas y cambia el agua."
+   },
+   {
+    "p": "Ajo amargo",
+    "fix": "Quemado. Dóralo a fuego bajo."
+   },
+   {
+    "p": "Sopa aguada",
+    "fix": "Poco pan o mucho líquido. Añade pan y reduce."
+   },
+   {
+    "p": "Bacalao seco",
+    "fix": "Cocción larga. Añádelo al final."
+   }
+  ],
+  "history": "La zurrukutuna es una sopa tradicional vasca de ajo y bacalao con pan, de la cocina de aprovechamiento. Su nombre y su receta varían según la zona.",
+  "uses": [
+   "Plato de cuchara",
+   "Cena de invierno",
+   "Entrante caliente",
+   "Base de caldo"
+  ],
+  "keep": "2 días en frío; espesa de más al enfriar, aclara con agua caliente. Regenera a fuego bajo.",
+  "pro": "Prepara la base de ajo y pan de víspera y añade el bacalao al regenerar. Ajusta la textura con agua caliente.",
+  "related": [
+   "sopas-de-ajo",
+   "bacalao",
+   "desalado-y-remojo",
+   "pan-del-dia-y-pan-viejo",
+   "pimientos",
+   "cebolla-y-ajo"
+  ]
+ },
+ {
+  "id": "olla-podrida",
+  "name": "Olla podrida",
+  "name_en": "Olla podrida",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "olla podrida burgalesa",
+   "olla de Burgos",
+   "olla podrida castellana",
+   "olla podrida de alubias",
+   "olla"
+  ],
+  "summary": "Guiso largo de alubias rojas con cerdo, tocino, chorizo y morcilla, de la cocina castellana, de caldo oscuro y espeso.",
+  "what": "Plato tradicional de Castilla, con alubias rojas, hortalizas y carnes de cerdo: oreja, costilla, tocino, chorizo, morcilla. El nombre histórico se usa en la literatura antigua para designar un cocido muy cargado. Hoy se asocia a la olla podrida de Burgos. Es un [[cocido]] de cuchara con todo junto, lento y de caldo oscuro, que se come con pan y vino tinto.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Alubias rojas, remojadas",
+     "500 g"
+    ],
+    [
+     "Costilla de cerdo adobada",
+     "300 g"
+    ],
+    [
+     "Oreja de cerdo",
+     "1"
+    ],
+    [
+     "Tocino",
+     "150 g"
+    ],
+    [
+     "Chorizo",
+     "200 g"
+    ],
+    [
+     "Morcilla de Burgos",
+     "200 g"
+    ],
+    [
+     "Cebolla",
+     "1"
+    ],
+    [
+     "Zanahoria",
+     "2"
+    ],
+    [
+     "Pimiento verde",
+     "1"
+    ],
+    [
+     "Ajos",
+     "3 dientes"
+    ],
+    [
+     "Pimentón dulce",
+     "6 g"
+    ],
+    [
+     "Agua",
+     "2,5 l"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ]
+   ],
+   "steps": [
+    "Remoja las alubias 12 horas; desala la costilla y la oreja 12 horas.",
+    "Pon las carnes saladas y la oreja en agua fría, hierve, espuma y cuece 1 hora a fuego suave.",
+    "Añade las alubias, las verduras enteras y el ajo; las alubias rojas deben hervir con fuerza los primeros 10 minutos (por sus lectinas) y luego a fuego suave; no cortes el hervor con agua fría.",
+    "Cuece 1 hora y 15 minutos más; añade el chorizo y la morcilla los últimos 30 minutos.",
+    "Haz un sofrito con aceite, ajo y pimentón, añádelo a la olla y cuece 10 minutos.",
+    "Deja reposar 30 minutos, sirve las alubias con el caldo y las carnes aparte."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Alubias",
+    "ratio": "80 g por ración en seco",
+    "note": "500 g para 6."
+   },
+   {
+    "use": "Agua",
+    "ratio": "5 de agua por 1 de alubia",
+    "note": "2,5 l para 500 g."
+   },
+   {
+    "use": "Cocción total",
+    "ratio": "Unas 2 horas y 30-45 minutos",
+    "note": "A hervor suave."
+   },
+   {
+    "use": "Embutido",
+    "ratio": "60 g por ración",
+    "note": "Chorizo y morcilla."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocido",
+    "name": "Cocido",
+    "note": "Con garbanzo."
+   },
+   {
+    "id": "fabada-y-potajes",
+    "name": "Fabada",
+    "note": "Otro guiso de alubias."
+   },
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Técnica de cocción."
+   },
+   {
+    "id": "chorizo-y-embutidos-curados",
+    "name": "Chorizo",
+    "note": "Embutido de la olla."
+   }
+  ],
+  "keys": [
+   "Hervor suave: las alubias no se rompen.",
+   "Agua caliente si hay que añadir, nunca fría.",
+   "Embutidos al final para no pasarlos.",
+   "Reposo antes de servir.",
+   "Desalar las carnes saladas."
+  ],
+  "errors": [
+   {
+    "p": "Alubias duras",
+    "fix": "Agua dura o fría. Usa agua caliente y cuece más."
+   },
+   {
+    "p": "Caldo muy salado",
+    "fix": "Carnes sin desalar. Desala 12 horas."
+   },
+   {
+    "p": "Alubias deshechas",
+    "fix": "Hervor fuerte. Cuece a fuego suave."
+   },
+   {
+    "p": "Caldo graso",
+    "fix": "Falta de desgrasado. Enfría y retira la grasa."
+   }
+  ],
+  "history": "La olla podrida es un guiso antiguo de la cocina castellana, mencionado en la literatura del Siglo de Oro. Se considera antecesor del cocido y se conserva en Burgos con alubias rojas.",
+  "uses": [
+   "Plato de cuchara",
+   "Menú de invierno",
+   "Plato único",
+   "Comida de domingo"
+  ],
+  "keep": "4 días en frío; congela bien 3 meses. Mejora al segundo día. Regenera lento.",
+  "pro": "Hazla en olla grande de víspera y abate en recipientes. Porciona carnes y alubias; el caldo, aparte, para regenerar.",
+  "related": [
+   "cocido",
+   "fabada-y-potajes",
+   "legumbres",
+   "chorizo-y-embutidos-curados",
+   "morcilla-y-embutidos-de-sangre",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "gallinejas-y-entresijos",
+  "name": "Gallinejas y entresijos",
+  "name_en": "Fried lamb tripe and mesentery",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "fritura",
+  "aka": [
+   "gallinejas",
+   "entresijos",
+   "gallinejas de cordero",
+   "fritura de menudos de cordero",
+   "menudos fritos madrileños",
+   "tripas de cordero fritas"
+  ],
+  "summary": "Menudos de cordero lechal, tripas y mesenterio, limpios y fritos hasta quedar crujientes, un plato popular de Madrid.",
+  "what": "Las gallinejas son las tripas del cordero lechal y los entresijos son el mesenterio, la membrana grasa del intestino. Se limpian a fondo, se cuecen o escaldan y se fríen en abundante grasa hasta que quedan crujientes por fuera y tiernas dentro. Es plato de [[casqueria|casquería]] popular de Madrid, de sabor intenso, que se sirve caliente con limón.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Gallinejas (intestinos de cordero lechal)",
+     "600 g"
+    ],
+    [
+     "Entresijos",
+     "300 g"
+    ],
+    [
+     "Sal gorda para limpiar",
+     "50 g"
+    ],
+    [
+     "Vinagre",
+     "100 ml"
+    ],
+    [
+     "Limón",
+     "2"
+    ],
+    [
+     "Aceite de oliva o grasa para freír",
+     "1,5 l"
+    ],
+    [
+     "Sal en escamas",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Lava bajo agua fría, vuelve del revés las tripas, frota con sal gorda y vinagre y enjuaga varias veces hasta que el agua salga clara.",
+    "Escalda 10 minutos en agua hirviendo, escurre y seca bien.",
+    "Trenza las gallinejas y corta los entresijos en tiras.",
+    "Fríe a 160 °C unos 10 minutos para cocinar el interior; saca y escurre.",
+    "Sube el aceite a 190 °C y fríe 2-3 minutos más hasta que doren y crujan.",
+    "Escurre sobre papel, sala y sirve con limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Limpieza",
+    "ratio": "50 g de sal y 100 ml de vinagre por kg",
+    "note": "Enjuaga hasta agua clara."
+   },
+   {
+    "use": "Escaldado",
+    "ratio": "10 min a hervor",
+    "note": "Antes de freír."
+   },
+   {
+    "use": "Doble fritura",
+    "ratio": "160 °C 10 min + 190 °C 2-3 min",
+    "note": "Cocina y crujiente."
+   },
+   {
+    "use": "Ración",
+    "ratio": "225 g por persona",
+    "note": "Peso limpio."
+   }
+  ],
+  "variants": [
+   {
+    "id": "casqueria",
+    "name": "Casquería",
+    "note": "Compra y limpieza."
+   },
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Aceite y temperatura."
+   },
+   {
+    "id": "cordero",
+    "name": "Cordero lechal",
+    "note": "Producto."
+   },
+   {
+    "id": "chicharrones-y-cortezas",
+    "name": "Chicharrones",
+    "note": "Otro frito de grasa."
+   }
+  ],
+  "keys": [
+   "La limpieza decide el plato: agua clara.",
+   "Escaldar antes de freír.",
+   "Doble fritura: cuece dentro y crujiente fuera.",
+   "Cordero lechal, fresco y del día.",
+   "Servir al instante con limón."
+  ],
+  "errors": [
+   {
+    "p": "Olor fuerte",
+    "fix": "Limpieza insuficiente. Repite con sal y vinagre."
+   },
+   {
+    "p": "Gomosas",
+    "fix": "Sin escaldar o fritura corta. Escalda y fríe 10 minutos."
+   },
+   {
+    "p": "Salpican",
+    "fix": "Humedad. Seca bien antes de freír."
+   },
+   {
+    "p": "Grasa saturada",
+    "fix": "Aceite frío. Mantén 160 y 190 °C."
+   }
+  ],
+  "history": "Las gallinejas y entresijos son un plato popular madrileño, de la tradición de casquería frita que se vendía en puestos y freidurías de la ciudad.",
+  "uses": [
+   "Ración de barra",
+   "Plato popular",
+   "Tapa de casquería",
+   "Con vino tinto"
+  ],
+  "keep": "Se fríen al pedido. Limpias y escaldadas, 24 horas en frío.",
+  "pro": "Compra las tripas limpias y escaldadas de víspera. Trenzadas y en frío, la fritura se hace en 12 minutos con doble temperatura. Respeta la higiene: superficie separada para casquería cruda.",
+  "related": [
+   "casqueria",
+   "cordero",
+   "fritura",
+   "chicharrones-y-cortezas",
+   "ternasco-y-lechazo-asado",
+   "despiece-de-cordero"
+  ]
+ },
+ {
+  "id": "alcachofas-a-la-montillana",
+  "name": "Alcachofas con jamón y vino",
+  "name_en": "Artichokes with ham and Montilla wine",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "salteado",
+  "aka": [
+   "alcachofas a la montillana",
+   "alcachofas con jamón",
+   "alcachofas con vino de Montilla",
+   "alcachofas a la cordobesa",
+   "alcachofas rehogadas con jamón",
+   "artichokes with ham and wine"
+  ],
+  "summary": "Alcachofas limpias rehogadas con jamón y ajo y guisadas con vino fino de Montilla-Moriles hasta quedar tiernas y aromáticas.",
+  "what": "Plato de Córdoba, de la zona de Montilla-Moriles. Se limpian las [[alcachofas]] a fondo, se rehogan en aceite con ajo y tacos de [[jamon-curado|jamón]], y se guisan con vino fino o amontillado y un poco de caldo. El vino aporta aroma de fruto seco y acidez. El punto es tierno, con poco jugo, y el jamón da sal y grasa.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Alcachofas medianas",
+     "12 (1,2 kg)"
+    ],
+    [
+     "Limón y agua",
+     "1 y 1 l"
+    ],
+    [
+     "Jamón curado en tacos",
+     "80 g"
+    ],
+    [
+     "Ajos laminados",
+     "3 dientes"
+    ],
+    [
+     "Vino fino o amontillado",
+     "150 ml"
+    ],
+    [
+     "Caldo de ave o agua",
+     "100 ml"
+    ],
+    [
+     "Aceite de oliva",
+     "50 ml"
+    ],
+    [
+     "Perejil y sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Quita las hojas exteriores duras y corta las puntas; pela el tallo, saca el heno si lo hay y corta en cuartos. Sumerge en agua con limón.",
+    "Rehoga el jamón y el ajo en aceite 2 minutos a fuego medio.",
+    "Escurre las alcachofas, añádelas y rehoga 4 minutos hasta que cojan color.",
+    "Vierte el vino, reduce a la mitad y añade el caldo.",
+    "Tapa y cuece 15-20 minutos a fuego suave hasta que el corazón esté tierno.",
+    "Destapa, reduce 2 minutos, añade perejil y sirve."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Alcachofa",
+    "ratio": "3 por ración",
+    "note": "12 para 4; rendimiento del 40 % tras limpiar."
+   },
+   {
+    "use": "Vino",
+    "ratio": "38 ml por ración",
+    "note": "Y 25 ml de caldo."
+   },
+   {
+    "use": "Jamón",
+    "ratio": "20 g por ración",
+    "note": "80 g en total."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "15-20 min tapadas",
+    "note": "Según tamaño."
+   }
+  ],
+  "variants": [
+   {
+    "id": "alcachofas",
+    "name": "Alcachofas",
+    "note": "Producto y limpieza."
+   },
+   {
+    "id": "alcachofas-a-la-brasa",
+    "name": "A la brasa",
+    "note": "Versión de josper."
+   },
+   {
+    "id": "vinos-y-licores",
+    "name": "Vinos de cocina",
+    "note": "Fino y amontillado."
+   },
+   {
+    "id": "jamon-curado",
+    "name": "Jamón",
+    "note": "Elección y corte."
+   }
+  ],
+  "keys": [
+   "Limpia pronto y sumerge en agua con limón para que no oscurezcan.",
+   "Rehoga antes de mojar.",
+   "Vino reducido antes del caldo.",
+   "Poco líquido: salteadas, no hervidas.",
+   "Jamón para sazonar: cuidado con la sal."
+  ],
+  "errors": [
+   {
+    "p": "Alcachofas oscuras",
+    "fix": "Sin limón. Sumérgelas al limpiar."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Hojas duras o heno. Limpia hasta el corazón."
+   },
+   {
+    "p": "Plato salado",
+    "fix": "Jamón y sal juntos. Prueba antes de salar."
+   },
+   {
+    "p": "Alcachofas deshechas",
+    "fix": "Cocción larga. Cuece 15-20 minutos."
+   }
+  ],
+  "history": "Montilla-Moriles es una zona vinícola de Córdoba conocida por sus finos, y su cocina utiliza el vino en guisos de verdura y de carne. Las alcachofas con jamón y vino son un plato tradicional de la provincia.",
+  "uses": [
+   "Entrante caliente",
+   "Guarnición de carne",
+   "Plato de temporada",
+   "Tapa"
+  ],
+  "keep": "3 días en frío; regenera suave. Congelar no es recomendable.",
+  "pro": "Alcachofas limpias en agua con limón y rehogadas de víspera; vino y caldo al regenerar. Para el josper, pasa antes por la brasa 3 minutos.",
+  "related": [
+   "alcachofas",
+   "jamon-curado",
+   "vinos-y-licores",
+   "aceite-de-oliva",
+   "alcachofas-a-la-brasa",
+   "caldo-de-alcachofas"
+  ]
  }
 ]

@@ -23163,5 +23163,2575 @@
    "tarta-opera-y-entremets",
    "montaje-y-cobertura-de-tartas"
   ]
+ },
+ {
+  "id": "pan-de-centeno",
+  "name": "Pan de centeno",
+  "name_en": "Rye bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan de centeno con masa madre",
+   "rye bread",
+   "roggenbrot",
+   "pan negro"
+  ],
+  "summary": "Pan de centeno acidificado con masa madre, denso y de miga húmeda, que aguanta días y pide cuchillo fino.",
+  "what": "El centeno casi no forma red de gluten: la estructura la dan los pentosanos y el almidón, y por eso la masa es pegajosa, más parecida a una pasta que a una masa de trigo. Necesita acidez (masa madre) para que las enzimas del grano no destruyan la miga durante la cocción. Con [[masa-madre]] de centeno y harina en proporción alta se consigue un pan oscuro; mezclado con trigo se hace más ligero.",
+  "base": {
+   "for": "2 panes de 900 g (molde o hogaza)",
+   "items": [
+    [
+     "Harina de centeno integral",
+     "600 g"
+    ],
+    [
+     "Harina de trigo de fuerza",
+     "300 g"
+    ],
+    [
+     "Masa madre de centeno activa (100 % hidratación)",
+     "300 g"
+    ],
+    [
+     "Agua a 30 °C",
+     "700 g"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Comino o semillas de cilantro (opcional)",
+     "6 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla todo a mano o a velocidad lenta solo 4-5 minutos, hasta que no quede harina seca. No busques elasticidad: no la va a tener.",
+    "Reposa en bloque 60-90 minutos tapado a 26 °C.",
+    "Forma sin tensar demasiado, con las manos húmedas o con un poco de harina de centeno, y coloca en molde engrasado o cesta enharinada.",
+    "Fermenta 60-90 minutos más, hasta que la superficie se agriete ligeramente o suba un tercio.",
+    "Hornea con vapor a 250 °C los primeros 10 minutos y baja a 200 °C hasta 50-60 minutos totales (temperatura interior 96-98 °C).",
+    "Deja reposar 12-24 horas antes de cortar: la miga necesita asentarse."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Centeno suave (40 % centeno)",
+    "ratio": "400 g centeno, 600 g trigo, hidratación 75-78 %",
+    "note": "Más fácil de formar; buen primer paso."
+   },
+   {
+    "use": "Centeno denso (80-100 %)",
+    "ratio": "Hidratación 85-95 %, masa madre 25-30 % de la harina",
+    "note": "Siempre en molde; se mide la masa a cuchara, no se amasa."
+   },
+   {
+    "use": "Sal",
+    "ratio": "1,8-2 % del peso de harina",
+    "note": "El centeno tolera bien la sal y el comino."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-semillas",
+    "name": "Con semillas",
+    "note": "Remojo de semillas dentro de la masa de centeno."
+   },
+   {
+    "id": "pan-integral-y-de-espelta",
+    "name": "Integral de trigo",
+    "note": "Otra harina completa, con comportamiento distinto."
+   },
+   {
+    "id": null,
+    "name": "Pumpernickel",
+    "note": "Cocción muy larga y baja, de horas, para un pan casi negro y dulce."
+   }
+  ],
+  "keys": [
+   "Acidez primero: sin masa madre el centeno queda gomoso.",
+   "No amases: mezcla hasta homogéneo y deja que la fermentación haga el trabajo.",
+   "Hornea con la miga muy cocida; por debajo de 96 °C queda pegajosa.",
+   "Reposa el pan un día entero antes de cortarlo.",
+   "Usa molde o cesta para sostener una masa que no se sostiene sola."
+  ],
+  "errors": [
+   {
+    "p": "Miga pegajosa y compacta",
+    "fix": "Cortado demasiado pronto o cocción corta. Reposa 12 horas y llega a 96-98 °C interior."
+   },
+   {
+    "p": "Se hunde en el horno",
+    "fix": "Fermentó de más; el centeno se pasa rápido. Hornea cuando la superficie empiece a agrietarse."
+   },
+   {
+    "p": "Corteza muy dura",
+    "fix": "Falta vapor inicial o exceso de horno. Pincela con agua al sacar y envuelve en paño."
+   },
+   {
+    "p": "Sabor demasiado ácido",
+    "fix": "Masa madre muy vieja o fermentación larga y cálida. Refresca antes y acorta."
+   }
+  ],
+  "history": "El centeno es el cereal tradicional del pan en gran parte del norte y el centro de Europa, donde el trigo crecía mal por clima y suelo. La combinación con masa madre es la forma clásica de conservar y mejorar esos panes.",
+  "uses": [
+   "Tostas con pescado ahumado o encurtidos",
+   "Bocadillos de embutido y queso",
+   "Tabla de quesos",
+   "Base para tostadas de paté o pescado azul a la brasa"
+  ],
+  "keep": "Envuelto en paño, 5-7 días; mejora el segundo día. Congela en rebanadas hasta 3 meses y tuesta directamente.",
+  "pro": "Cuece con antelación, un día antes del servicio, y corta fino con cuchillo de sierra. En una cocina de brasa sirve muy bien tostado en la parrilla con aceite, para tostas de anchoa, sobrasada o pescado azul. Alimenta la masa madre de centeno cada día y guárdala fría en tiempos de poca producción.",
+  "related": [
+   "masa-madre",
+   "harinas-y-almidones",
+   "pan-y-focaccia",
+   "pan-de-semillas",
+   "pan-integral-y-de-espelta"
+  ]
+ },
+ {
+  "id": "pan-payes",
+  "name": "Pan payés",
+  "name_en": "Catalan country bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pa de pagès",
+   "pan de payés",
+   "pa de pagés",
+   "pan rústico catalán",
+   "hogaza payesa"
+  ],
+  "summary": "Hogaza redonda de miga tierna y corteza fina que se rompe, hecha con masa de hidratación media y fermentación en frío.",
+  "what": "El pan payés es una hogaza redonda, normalmente con greñas cruzadas o un corte, de miga blanda y corteza fina y crujiente, más tierna que la de un pan de leña pesado. Es el pan de mesa de Cataluña y Baleares: sirve para el pan con tomate, bocadillos y para untar en salsas. Cada obrador lo hace a su manera; esta es una base sólida y fácil de repetir.",
+  "base": {
+   "for": "3 hogazas de unos 630 g de masa (unos 570 g cocidas)",
+   "items": [
+    [
+     "Harina de trigo panadera (W 220-260)",
+     "1 kg"
+    ],
+    [
+     "Agua",
+     "650 g"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Levadura fresca",
+     "8 g"
+    ],
+    [
+     "Masa madre o prefermento (opcional)",
+     "200 g"
+    ],
+    [
+     "Aceite de oliva",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Amasa todo menos la sal 5 minutos a velocidad lenta y deja 20 minutos de autólisis.",
+    "Añade la sal y amasa 6-8 minutos a velocidad media hasta que la masa se despegue de la cuba.",
+    "Primera fermentación en bloque, 90 minutos a 24 °C, con un doblado a los 45.",
+    "Divide en piezas de unos 630 g, boleta y deja reposar 20 minutos.",
+    "Forma bolas con tensión, coloca en cesta o en bandeja con paño enharinado y fermenta 60-90 minutos (o 12 horas en frío a 4 °C, bajando entonces la levadura a 2-3 g).",
+    "Greña con cruz o con una línea. Hornea a 240 °C con vapor 12 minutos; baja a 210 °C otros 25-28 minutos hasta dorar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "62-68 % sobre harina",
+    "note": "Más alta da más alveolo; más baja, miga más cerrada para bocadillos."
+   },
+   {
+    "use": "Levadura con fermentación fría",
+    "ratio": "2-3 g por kg de harina",
+    "note": "La fermentación larga mejora el sabor."
+   },
+   {
+    "use": "Peso de pieza",
+    "ratio": "500-1000 g",
+    "note": "Más grande necesita más cocción y menos temperatura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "baguette",
+    "name": "Barra más fina",
+    "note": "La misma lógica con formado largo y corteza más fina."
+   },
+   {
+    "id": "hogaza-gallega",
+    "name": "Hogaza gallega",
+    "note": "Pan de gran tamaño con miga más alveolada."
+   },
+   {
+    "id": "panecillos-de-mesa",
+    "name": "Panecillos",
+    "note": "La misma masa dividida en piezas de 60 g."
+   }
+  ],
+  "keys": [
+   "Autólisis corta para que el gluten se organice sin amasar de más.",
+   "Tensión en el boleado para que la hogaza suba, no se aplaste.",
+   "Vapor inicial: corteza fina y brillante.",
+   "Cocción completa: sonido hueco al golpear el fondo.",
+   "Enfría sobre rejilla para que no se humedezca la corteza."
+  ],
+  "errors": [
+   {
+    "p": "Corteza gruesa y dura",
+    "fix": "Poco vapor o horno demasiado largo. Mete vapor al principio y baja la temperatura al final."
+   },
+   {
+    "p": "Se aplasta al hornear",
+    "fix": "Sobrefermentó o poca tensión. Acorta la fermentación y tensa mejor."
+   },
+   {
+    "p": "Miga gomosa",
+    "fix": "Cocción insuficiente o corte en caliente. Llega a 96 °C y espera 30 minutos."
+   }
+  ],
+  "history": "Es el pan tradicional del campo catalán, elaborado en hornos de pueblo y, hoy, también en obradores y panaderías de ciudad. Su forma y el uso en el pan con tomate lo hacen símbolo de la mesa catalana.",
+  "uses": [
+   "Pan con tomate",
+   "Bocadillos",
+   "Pan para sopas y untar en caldos",
+   "Tostadas en la brasa"
+  ],
+  "keep": "En paño, 2-3 días; tostado después. Congela en rebanadas y regenera a 180 °C 5 minutos.",
+  "pro": "Hornea por tandas escalonadas para tener pan tibio en servicio. Con brasa, corta rebanadas gruesas y tuéstalas en la parrilla con un hilo de aceite justo antes de servir. Con fermentación fría en cámara, forma por la tarde y hornea por la mañana.",
+  "related": [
+   "pan-y-focaccia",
+   "masa-madre",
+   "gluten-y-reposo-de-masas",
+   "formado-y-corte-del-pan",
+   "el-servicio-de-pan"
+  ]
+ },
+ {
+  "id": "bagels",
+  "name": "Bagels",
+  "name_en": "Bagels",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "bagel",
+   "beigel",
+   "panecillo hervido",
+   "bagels de masa madre"
+  ],
+  "summary": "Panecillos en forma de anillo, de masa firme, hervidos brevemente y horneados: miga densa y corteza brillante.",
+  "what": "El bagel se distingue por la masa seca (hidratación baja, alrededor del 55 %), el formado en anillo y la cocción doble: primero en agua con azúcar o malta y luego al horno. El escaldado gelatiniza la superficie y da esa corteza tersa, brillante y algo elástica. La miga es densa y masticable, nada que ver con un panecillo de leche.",
+  "base": {
+   "for": "12 bagels de 95 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "700 g"
+    ],
+    [
+     "Agua fría",
+     "390 g"
+    ],
+    [
+     "Sal",
+     "14 g"
+    ],
+    [
+     "Levadura fresca",
+     "6 g"
+    ],
+    [
+     "Malta o miel",
+     "20 g"
+    ],
+    [
+     "Para hervir: agua",
+     "3 l"
+    ],
+    [
+     "Para hervir: malta o azúcar moreno",
+     "40 g"
+    ],
+    [
+     "Para decorar: semillas de sésamo, amapola o cebolla seca",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa 10-12 minutos; es una masa firme, y la amasadora debe trabajar con ganas.",
+    "Reposa 30 minutos tapada.",
+    "Divide en piezas de 95 g, boleta y deja 15 minutos.",
+    "Forma un cilindro y cierra en anillo, o haz un agujero con el dedo y estira girando.",
+    "Fermenta en frío 12-16 horas a 4 °C sobre bandeja con papel.",
+    "Hierve el agua con la malta. Cuece los bagels 30-45 segundos por lado.",
+    "Escurre, pasa por las semillas y hornea a 230 °C 18-20 minutos hasta dorado profundo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "54-58 %",
+    "note": "Masa firme que aguanta el hervido sin deformarse."
+   },
+   {
+    "use": "Agua de cocción",
+    "ratio": "1-2 % de malta o azúcar",
+    "note": "Ayuda al color y al brillo."
+   },
+   {
+    "use": "Tiempo de hervido",
+    "ratio": "30-60 segundos por cara",
+    "note": "Más tiempo, corteza más gruesa y masticable."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pretzels",
+    "name": "Pretzel",
+    "note": "Otra masa escaldada en baño alcalino."
+   },
+   {
+    "id": null,
+    "name": "Bagel de masa madre",
+    "note": "Con 20 % de masa madre y menos levadura."
+   },
+   {
+    "id": "panecillos-de-mesa",
+    "name": "Panecillo de servicio",
+    "note": "Versión mini para mesa."
+   }
+  ],
+  "keys": [
+   "Masa firme: si queda blanda, el anillo se desinfla.",
+   "Fermentación en frío para sabor y para poder hervir con la masa fría.",
+   "Agua a punto de hervir suave, no a borbotones violentos.",
+   "Hornea sobre bandeja caliente o directamente en piedra.",
+   "Mete los toppings con la superficie aún húmeda."
+  ],
+  "errors": [
+   {
+    "p": "Se desinfla al hervir",
+    "fix": "Sobrefermentó. Hierve directamente del frío y no los dejes atemperar demasiado."
+   },
+   {
+    "p": "Corteza sin brillo",
+    "fix": "Falta de malta o poco hervido. Sube la malta y alarga unos segundos."
+   },
+   {
+    "p": "Se pega a la bandeja",
+    "fix": "Papel de horno o un poco de sémola gruesa."
+   }
+  ],
+  "history": "Es un pan de tradición centroeuropea asociado a las comunidades judías de Europa del Este, que se popularizó después en Norteamérica. Su rasgo clave, el hervido previo, es anterior a su fama actual.",
+  "uses": [
+   "Sándwiches de salmón ahumado y crema",
+   "Desayunos y brunch",
+   "Panecillo para hamburguesas o pollo a la brasa",
+   "Tostado con paté"
+  ],
+  "keep": "El día que se hornea es el mejor; luego, 2 días en bolsa. Congela enteros y descongela a temperatura ambiente; vuelve a hornear 5 minutos a 200 °C.",
+  "pro": "Forma y fermenta en frío la noche anterior; por la mañana solo queda hervir y hornear. Un bagel tostado en la plancha por dentro y con la corteza intacta aguanta muy bien rellenos jugosos de pescado a la brasa.",
+  "related": [
+   "pretzels",
+   "pan-y-focaccia",
+   "gluten-y-reposo-de-masas",
+   "brioche",
+   "formado-y-corte-del-pan"
+  ]
+ },
+ {
+  "id": "pretzels",
+  "name": "Pretzels",
+  "name_en": "Pretzels",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "brezel",
+   "pretzel",
+   "laugenbrezel",
+   "pretzel alemán",
+   "laugengebäck",
+   "pan de lejía"
+  ],
+  "summary": "Masa de pan escaldada en un baño alcalino que, al hornear, da una corteza brillante, de color caoba y sabor característico.",
+  "what": "Lo que hace pretzel a un pretzel es el baño alcalino (lejía de sosa o bicarbonato horneado) antes de entrar al horno: eleva el pH de la superficie y favorece la reacción de Maillard, con un color oscuro y un aroma tostado inconfundible. La masa es firme, con algo de grasa, y la forma clásica es un nudo, aunque con la misma masa se hacen barras y panecillos.",
+  "base": {
+   "for": "12 pretzels de 80 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "600 g"
+    ],
+    [
+     "Agua templada",
+     "330 g"
+    ],
+    [
+     "Mantequilla blanda",
+     "30 g"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ],
+    [
+     "Azúcar o malta",
+     "10 g"
+    ],
+    [
+     "Levadura seca",
+     "4 g"
+    ],
+    [
+     "Baño: agua",
+     "1 l"
+    ],
+    [
+     "Baño: bicarbonato (horneado 1 h a 120 °C)",
+     "60 g"
+    ],
+    [
+     "Sal gruesa para decorar",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa todo 8-10 minutos hasta masa lisa y firme.",
+    "Reposa 45 minutos y divide en 12 piezas.",
+    "Haz cilindros de 50-60 cm, de centro más grueso y extremos finos.",
+    "Forma el nudo clásico y refrigera 30 minutos para que se endurezca la superficie.",
+    "Prepara el baño con cuidado: guantes, gafas y recipiente no reactivo (acero inoxidable o plástico alimentario). El bicarbonato sin hornear no sirve: el horneado se convierte en carbonato sódico, mucho más alcalino y también irritante.",
+    "Sumerge cada pretzel 15-30 segundos, escurre y colócalo sobre papel.",
+    "Corta la parte gruesa con cuchilla, espolvorea sal gruesa y hornea a 220 °C unos 14-16 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Baño con bicarbonato horneado",
+    "ratio": "60 g por litro de agua",
+    "note": "Más suave que la sosa cáustica, pero también irritante; el bicarbonato sin hornear no funciona."
+   },
+   {
+    "use": "Baño con sosa alimentaria",
+    "ratio": "3-4 % (30-40 g por litro)",
+    "note": "Solo con guantes, gafas y recipiente de acero inoxidable o plástico; añade siempre la sosa al agua, nunca al revés, y etiqueta el baño."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "55 %",
+    "note": "Masa firme que mantiene el nudo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bagels",
+    "name": "Bagels",
+    "note": "Cocción en agua, no alcalina."
+   },
+   {
+    "id": "panecillos-de-mesa",
+    "name": "Panecillo de lejía",
+    "note": "Misma masa en bolas pequeñas o barras."
+   },
+   {
+    "id": null,
+    "name": "Pretzel de queso",
+    "note": "Con queso fundido por encima para gratinar."
+   }
+  ],
+  "keys": [
+   "La lejía es lo que da sabor y color: no sustituyas por un huevo.",
+   "Manipula sosa o bicarbonato horneado con guantes y gafas, sin aluminio, que reacciona, y añade siempre el sólido al agua.",
+   "Enfría la masa formada para sumergirla sin deformar.",
+   "Corta o greña la parte gruesa para que abra en el horno.",
+   "Sal gruesa solo después del baño."
+  ],
+  "errors": [
+   {
+    "p": "Color pálido",
+    "fix": "Baño poco alcalino o poco tiempo. Hornea más el bicarbonato o alarga el baño."
+   },
+   {
+    "p": "Corteza agrietada y amarga",
+    "fix": "Baño demasiado fuerte. Rebaja la concentración."
+   },
+   {
+    "p": "Se desinfla al sumergir",
+    "fix": "Sobrefermentación. Enfría 30 minutos antes del baño."
+   }
+  ],
+  "history": "Es un pan tradicional del sur de Alemania y de zonas vecinas, y se come desde hace siglos. El nudo y el baño alcalino se han mantenido como rasgos esenciales.",
+  "uses": [
+   "Acompañamiento de cerveza y salchichas",
+   "Panecillo para hamburguesa o salchicha a la brasa",
+   "Aperitivo con mostaza y queso",
+   "Picatostes"
+  ],
+  "keep": "Mejor el mismo día. Congela crudo formado, ya bañado; hornea desde congelado a 200 °C. Una vez horneado, 1 día en bolsa de papel.",
+  "pro": "Prepara el baño en un recipiente aparte y señalizado, nunca en una zona de uso común. Maneja siempre con guantes y no uses aluminio. Para servicio, hornea tandas pequeñas cada 30 minutos.",
+  "related": [
+   "bagels",
+   "pan-y-focaccia",
+   "salmuera",
+   "formado-y-corte-del-pan",
+   "panecillos-de-mesa"
+  ]
+ },
+ {
+  "id": "baguette",
+  "name": "Baguette",
+  "name_en": "Baguette",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "barra de pan",
+   "barra francesa",
+   "baguete",
+   "pain baguette",
+   "barra de pan francesa"
+  ],
+  "summary": "Barra larga de harina, agua, sal y levadura, de corteza crujiente y miga alveolada, que depende de la fermentación y el vapor.",
+  "what": "Una baguette solo lleva harina, agua, sal y levadura (o masa madre), así que todo está en el proceso: fermentación larga y fría, formado largo con tensión y horno muy fuerte con vapor. Una buena barra tiene corteza fina que cruje, miga irregular y cremosa, y sabor a cereal. El corte (greñado) ayuda a que abra con forma.",
+  "base": {
+   "for": "7 baguettes de 250 g (8 si usas el prefermento)",
+   "items": [
+    [
+     "Harina panadera T55 o equivalente (W 200-240)",
+     "1 kg"
+    ],
+    [
+     "Agua",
+     "700 g"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Levadura fresca",
+     "3 g"
+    ],
+    [
+     "Masa madre o poolish (opcional)",
+     "200 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla harina y agua y deja 30 minutos en autólisis.",
+    "Añade sal y levadura y amasa 6-8 minutos a velocidad lenta, solo hasta lisa.",
+    "Fermenta en bloque 2 horas con 2 pliegues cada 30-40 minutos; después 12 horas a 4 °C si quieres más sabor.",
+    "Divide en piezas de 250 g, preforma y reposa 20 minutos.",
+    "Forma barras de 50-55 cm, de centro a extremos, con poca presión al final.",
+    "Fermenta 45-60 minutos sobre lienzo.",
+    "Greña con 5 cortes oblicuos. Hornea a 250 °C con vapor, 20-25 minutos, hasta corteza muy dorada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "68-72 %",
+    "note": "Más alta da alveolo grande pero más difícil de formar."
+   },
+   {
+    "use": "Poolish",
+    "ratio": "20-30 % del peso de harina",
+    "note": "Aporta sabor y extensibilidad."
+   },
+   {
+    "use": "Vapor",
+    "ratio": "0,5 l de agua caliente en bandeja",
+    "note": "O vapor del propio horno."
+   }
+  ],
+  "variants": [
+   {
+    "id": "formado-y-corte-del-pan",
+    "name": "Formado y corte",
+    "note": "Técnica clave de la barra."
+   },
+   {
+    "id": "pan-de-viena",
+    "name": "Pan de Viena",
+    "note": "Barra más tierna, con leche."
+   },
+   {
+    "id": "pan-payes",
+    "name": "Pan payés",
+    "note": "Hogaza de miga más tierna."
+   }
+  ],
+  "keys": [
+   "Autólisis y pliegues: ahorran amasado y dan alveolo.",
+   "Manipulación suave: no desgasifiques la masa.",
+   "Tensión superficial al formar, sin romper la piel.",
+   "Horno muy caliente con vapor los primeros 10 minutos.",
+   "Deja las barras unos minutos con el horno abierto para que sequen la corteza."
+  ],
+  "errors": [
+   {
+    "p": "Corteza blanda",
+    "fix": "Poco vapor o horno frío. Sube temperatura y retira vapor a mitad de cocción."
+   },
+   {
+    "p": "Miga compacta",
+    "fix": "Poca hidratación o desgasificado. Aumenta agua y trabaja con suavidad."
+   },
+   {
+    "p": "Greña sin abrir",
+    "fix": "Corte superficial o fermentación pasada. Corta a 30° de inclinación y 3-4 mm de profundidad."
+   }
+  ],
+  "history": "La barra larga y fina es un pan característico de Francia, popularizado como pan de uso diario a lo largo del siglo XX. Su forma facilita una cocción rápida y mucha corteza.",
+  "uses": [
+   "Bocadillos",
+   "Tostas y crostini",
+   "Pan con tomate",
+   "Cesta de pan de servicio"
+  ],
+  "keep": "Mejor el mismo día. Congela recién horneada y regenera a 200 °C 5-6 minutos. Al día siguiente, convierte en picatostes o pan rallado.",
+  "pro": "Programa dos horneadas al servicio (comida y cena) para tener pan caliente. La precocción congelada es práctica para regenerar a demanda. Corta en bies para tostas y pasa por la brasa.",
+  "related": [
+   "formado-y-corte-del-pan",
+   "pan-y-focaccia",
+   "panes-de-alta-hidratacion",
+   "masa-madre",
+   "pan-del-dia-y-pan-viejo"
+  ]
+ },
+ {
+  "id": "fougasse",
+  "name": "Fougasse",
+  "name_en": "Fougasse",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "fogassa",
+   "fogasse",
+   "pan de hojas",
+   "pan de hierbas provenzal",
+   "focaccia provenzal"
+  ],
+  "summary": "Pan plano provenzal con forma de hoja, hecho con masa de pan hidratada, aceite y cortes que se abren al hornear.",
+  "what": "La fougasse es una masa de pan plana a la que se hacen cortes grandes y se abren para dejar agujeros y formar una especie de hoja o espiga. Esos huecos dejan mucha corteza crujiente y poca miga. Lleva aceite de oliva y admite hierbas, aceitunas, queso, cebolla o anchoas. Pariente de la focaccia y de [[panes-planos]] de la cuenca mediterránea.",
+  "base": {
+   "for": "4 fougasses de 300 g",
+   "items": [
+    [
+     "Harina de trigo panadera",
+     "600 g"
+    ],
+    [
+     "Agua",
+     "390 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "40 g"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ],
+    [
+     "Levadura fresca",
+     "6 g"
+    ],
+    [
+     "Hierbas provenzales secas (tomillo, romero)",
+     "4 g"
+    ],
+    [
+     "Aceitunas negras sin hueso (opcional)",
+     "120 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla harina, agua y levadura y deja 20 minutos.",
+    "Añade sal y aceite y amasa 8 minutos hasta masa lisa y suave.",
+    "Incorpora hierbas y aceitunas a baja velocidad.",
+    "Fermenta 90 minutos a 24 °C con un pliegue a los 45.",
+    "Divide en 4 piezas, boleta y reposa 20 minutos.",
+    "Estira cada pieza en forma de óvalo o triángulo de 1 cm de grosor.",
+    "Haz tres cortes oblicuos a cada lado y uno central; abre los cortes con los dedos para que se vean los agujeros.",
+    "Hornea a 240 °C con vapor 12-15 minutos, hasta dorado profundo; pincela con aceite al salir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "64-68 %",
+    "note": "Masa elástica pero fácil de estirar."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "5-8 % de la harina",
+    "note": "Más aceite da miga más tierna y corteza más fina."
+   },
+   {
+    "use": "Rellenos",
+    "ratio": "10-20 % del peso de masa",
+    "note": "Más hace que los cortes no se mantengan abiertos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-y-focaccia",
+    "name": "Focaccia",
+    "note": "Hermana italiana más gruesa y esponjosa."
+   },
+   {
+    "id": "coca-y-masas-saladas",
+    "name": "Coca",
+    "note": "Tradición ibicenca y catalana de masa plana."
+   },
+   {
+    "id": "panes-planos",
+    "name": "Panes planos",
+    "note": "Familia de masas planas del Mediterráneo."
+   }
+  ],
+  "keys": [
+   "Abre bien los cortes con los dedos, porque se cierran al subir.",
+   "Estira a 1 cm, no más fino: tiene que quedar tierna dentro.",
+   "Aceite en la masa y por encima al salir del horno.",
+   "Horno fuerte: poco tiempo, corteza crujiente.",
+   "Mete los rellenos al amasar o repártelos en superficie, no en exceso."
+  ],
+  "errors": [
+   {
+    "p": "Los cortes se cierran",
+    "fix": "Corte corto o masa muy hidratada. Corta más largo y abre con los dedos."
+   },
+   {
+    "p": "Queda dura como galleta",
+    "fix": "Estirada demasiado fina o muy horneada. Mantén 1 cm y baja el tiempo."
+   },
+   {
+    "p": "Se quema el relleno",
+    "fix": "Aceitunas o queso expuestos. Mételos en la masa o añade al final."
+   }
+  ],
+  "history": "Es un pan de la cocina provenzal, con parientes en toda la costa mediterránea. La forma de hoja es tradicional, aunque cada región usa sus propios rellenos.",
+  "uses": [
+   "Aperitivo para compartir",
+   "Acompañamiento de sopas y guisos",
+   "Base de tapas con anchoa o queso",
+   "Pan de mesa"
+  ],
+  "keep": "El mismo día, templada. Al día siguiente regenera 5 minutos a 200 °C. Congela formada y cruda o ya horneada.",
+  "pro": "Es un pan de producción rápida y vistoso para mesa. Puede hornearse en el horno de leña o en horno de convección con piedra. Tuesta ligeramente en la brasa para servirla caliente junto a aceite y anchoas.",
+  "related": [
+   "panes-planos",
+   "pan-y-focaccia",
+   "coca-y-masas-saladas",
+   "aceite-de-oliva",
+   "pan-payes"
+  ]
+ },
+ {
+  "id": "pan-de-semillas",
+  "name": "Pan de semillas",
+  "name_en": "Seeded bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan multisemillas",
+   "pan de cereales y semillas",
+   "pan de pipas",
+   "seeded loaf",
+   "pan de semillas de lino y girasol"
+  ],
+  "summary": "Pan de trigo con mezcla de semillas remojadas en la masa y por fuera, de miga jugosa y corteza crujiente.",
+  "what": "Las semillas secas robarían agua a la masa y la dejarían seca. Por eso se remojan antes, en caliente, en una proporción de agua igual o algo superior a su peso, y se incorporan al final del amasado. Con semillas de lino, girasol, sésamo, calabaza o amapola se consigue un pan sabroso, con grasa y fibra.",
+  "base": {
+   "for": "2 panes de 900 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "700 g"
+    ],
+    [
+     "Harina integral",
+     "200 g"
+    ],
+    [
+     "Masa madre activa (100 % hidratación)",
+     "200 g"
+    ],
+    [
+     "Agua",
+     "520 g"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Remojo: semillas mezcladas (lino, girasol, sésamo, calabaza)",
+     "200 g"
+    ],
+    [
+     "Remojo: agua hirviendo",
+     "200 g"
+    ],
+    [
+     "Semillas para rebozar el exterior",
+     "60 g"
+    ]
+   ],
+   "steps": [
+    "Cubre las semillas con el agua hirviendo y deja 4 horas o toda la noche.",
+    "Mezcla harinas, masa madre y agua y deja 40 minutos de autólisis.",
+    "Añade la sal y amasa 8 minutos hasta que la masa tome fuerza.",
+    "Incorpora las semillas con su remojo, a velocidad lenta, hasta repartir.",
+    "Fermenta en bloque 3 horas con pliegues cada 40 minutos.",
+    "Divide, forma con tensión, humedece la superficie y reboza con semillas.",
+    "Fermenta 60-90 minutos en cesta. Hornea a 240 °C con vapor 10 minutos y a 210 °C hasta 45 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Semillas totales",
+    "ratio": "20-30 % del peso de harina",
+    "note": "Más hace la miga fría y apretada."
+   },
+   {
+    "use": "Agua de remojo",
+    "ratio": "100 % del peso de semillas",
+    "note": "Se cuenta como hidratación de la masa."
+   },
+   {
+    "use": "Hidratación total",
+    "ratio": "78-82 % con remojo",
+    "note": "Las semillas absorben mientras fermenta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-centeno",
+    "name": "Con centeno",
+    "note": "Semillas dentro de un pan de centeno denso."
+   },
+   {
+    "id": "pan-integral-y-de-espelta",
+    "name": "Con integral y espelta",
+    "note": "Harinas completas en lugar de blanca."
+   },
+   {
+    "id": null,
+    "name": "Pan de lino",
+    "note": "Más lino remojado, miga muy húmeda."
+   }
+  ],
+  "keys": [
+   "Remoja siempre: semillas secas dejan la miga seca.",
+   "Cuenta el agua del remojo en la hidratación.",
+   "Las semillas se incorporan al final para no triturarlas.",
+   "Rebozar con las semillas húmedas para que se peguen.",
+   "Tuesta una parte si buscas más aroma."
+  ],
+  "errors": [
+   {
+    "p": "Miga seca",
+    "fix": "No remojaste o remojo escaso. Aumenta agua y tiempo."
+   },
+   {
+    "p": "Semillas que se caen",
+    "fix": "Superficie seca. Humedece con agua pulverizada antes de rebozar."
+   },
+   {
+    "p": "Miga con sabor amargo",
+    "fix": "Semillas de lino enranciadas. Compra poca cantidad y conserva fría."
+   }
+  ],
+  "history": "Los panes con semillas y cereales enteros son habituales en muchas tradiciones panaderas europeas. La forma actual de remojar las semillas es una técnica profesional extendida.",
+  "uses": [
+   "Tostas de aguacate o queso fresco",
+   "Pan de mesa con aceite",
+   "Acompañamiento de ensaladas",
+   "Bocadillos"
+  ],
+  "keep": "En paño, 4-5 días (por la grasa de las semillas, mejor frío). Se congela en rebanadas.",
+  "pro": "Prepara el remojo la noche anterior y guárdalo en frío. Controla la rancidez de las semillas guardándolas en nevera. Tuesta rebanadas en la plancha con aceite de oliva.",
+  "related": [
+   "pan-integral-y-de-espelta",
+   "pan-de-centeno",
+   "masa-madre",
+   "frutos-secos",
+   "pan-y-focaccia"
+  ]
+ },
+ {
+  "id": "pan-integral-y-de-espelta",
+  "name": "Pan integral y de espelta",
+  "name_en": "Wholemeal and spelt bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan integral",
+   "pan de espelta",
+   "wholemeal bread",
+   "spelt bread",
+   "pan de harina completa",
+   "pan de trigo integral"
+  ],
+  "summary": "Panes de harina completa: absorben más agua, fermentan más rápido y piden menos amasado y más reposo.",
+  "what": "La harina integral lleva salvado y germen, que cortan la red de gluten, absorben mucha agua y hacen la masa más pegajosa y de fermentación rápida. La espelta tiene un gluten más frágil y soluble: se sobreamasa fácilmente y la masa se rompe. Los dos panes mejoran con remojo previo (autólisis larga) y amasado corto.",
+  "base": {
+   "for": "2 panes de 800 g",
+   "items": [
+    [
+     "Harina integral de trigo o espelta integral",
+     "700 g"
+    ],
+    [
+     "Harina de fuerza",
+     "200 g"
+    ],
+    [
+     "Agua",
+     "700 g"
+    ],
+    [
+     "Masa madre (opcional)",
+     "150 g"
+    ],
+    [
+     "Levadura fresca",
+     "4 g"
+    ],
+    [
+     "Sal",
+     "18 g"
+    ],
+    [
+     "Miel o malta",
+     "15 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla las harinas con el agua y la masa madre y deja 60 minutos (la harina completa necesita ese remojo).",
+    "Añade sal, levadura y miel y amasa solo 4-6 minutos a velocidad lenta.",
+    "Fermenta en bloque 2 horas con 2 pliegues suaves.",
+    "Forma con poca tensión, sobre todo si es espelta, y coloca en molde o cesta.",
+    "Fermenta 45-60 minutos o 10-12 horas en frío.",
+    "Hornea a 230 °C con vapor 10 minutos y a 200 °C hasta 40-45 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación integral",
+    "ratio": "80-90 %",
+    "note": "El salvado absorbe: la masa parece muy mojada y se asienta."
+   },
+   {
+    "use": "Hidratación espelta",
+    "ratio": "65-72 %",
+    "note": "Menos agua que el trigo integral; masa que se afloja. Con espelta baja el agua de la receta a unos 600-640 g."
+   },
+   {
+    "use": "Mezcla con trigo blanco",
+    "ratio": "30-50 % de integral",
+    "note": "Para un pan más ligero."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-centeno",
+    "name": "Pan de centeno",
+    "note": "Otra harina de baja fuerza, con acidez."
+   },
+   {
+    "id": "pan-de-semillas",
+    "name": "Con semillas",
+    "note": "Remojo y fibra extra."
+   },
+   {
+    "id": "masa-madre",
+    "name": "Masa madre",
+    "note": "Mejora conservación y sabor."
+   }
+  ],
+  "keys": [
+   "Remoja la harina integral antes de amasar.",
+   "Amasa poco y fermenta con tiempo.",
+   "La espelta se pasa rápido: vigila la masa.",
+   "Integral lleva más agua, pero tolera menos manipulación.",
+   "La cocción debe ser completa para evitar miga pegajosa."
+  ],
+  "errors": [
+   {
+    "p": "Pan denso y pesado",
+    "fix": "Poca hidratación o poco reposo. Añade agua y alarga el remojo."
+   },
+   {
+    "p": "Masa que se desgarra",
+    "fix": "Espelta sobreamasada. Menos amasado, pliegues suaves."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Salvado rancio o fermentación excesiva. Usa harina fresca."
+   }
+  ],
+  "history": "El pan de harina completa fue durante siglos el pan común en la mayor parte de Europa. La espelta es un trigo antiguo cuyo cultivo ha vuelto a ganar presencia en la cocina actual.",
+  "uses": [
+   "Tostadas de desayuno",
+   "Bocadillos",
+   "Cesta de pan con aceite",
+   "Acompañamiento de ensaladas y quesos"
+  ],
+  "keep": "3-4 días en paño; la espelta se seca antes. Congela en rebanadas.",
+  "pro": "Guarda la harina integral en frío: el germen se enrancia con rapidez. Amasa menos y reposa más. Para brasa, tuesta con un hilo de aceite.",
+  "related": [
+   "harinas-y-almidones",
+   "gluten-y-reposo-de-masas",
+   "pan-de-semillas",
+   "pan-de-centeno",
+   "panes-de-alta-hidratacion"
+  ]
+ },
+ {
+  "id": "pan-de-maiz",
+  "name": "Pan de maíz",
+  "name_en": "Cornbread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "cornbread",
+   "pan de harina de maíz",
+   "broa",
+   "bizcocho de maíz salado",
+   "pan de polenta"
+  ],
+  "summary": "Pan rápido sin fermentación larga: harina de maíz, huevo y leche con gasificante, de miga desmigable y costra dorada.",
+  "what": "No es un pan de masa fermentada: es una masa de batido, como la de un bizcocho salado, que se gasifica con levadura química. La harina de maíz no tiene gluten, así que la miga es arenosa y desmigable. Se hornea en sartén de hierro bien caliente para conseguir una costra crujiente en el fondo y los lados. Combina con carnes a la brasa y salsas picantes.",
+  "base": {
+   "for": "1 sartén de hierro de 24 cm",
+   "items": [
+    [
+     "Harina de maíz fina",
+     "150 g"
+    ],
+    [
+     "Harina de trigo",
+     "100 g"
+    ],
+    [
+     "Levadura química",
+     "12 g"
+    ],
+    [
+     "Sal",
+     "5 g"
+    ],
+    [
+     "Azúcar (opcional)",
+     "20 g"
+    ],
+    [
+     "Huevos",
+     "2 (100 g)"
+    ],
+    [
+     "Leche o suero de leche",
+     "250 ml"
+    ],
+    [
+     "Mantequilla derretida o grasa de cerdo",
+     "60 g"
+    ],
+    [
+     "Para la sartén: mantequilla o grasa",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Precalienta la sartén de hierro en el horno a 210 °C con la grasa.",
+    "Mezcla los secos en un bol.",
+    "Bate huevos, leche y mantequilla templada y vierte sobre los secos.",
+    "Mezcla solo hasta unir; los grumos pequeños no importan.",
+    "Vierte en la sartén caliente: debe chisporrotear.",
+    "Hornea 20-25 minutos a 210 °C hasta dorar y que un palillo salga limpio.",
+    "Deja reposar 5 minutos antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Maíz y trigo",
+    "ratio": "60:40 en peso",
+    "note": "Más maíz, más desmigable."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "100 ml por 100 g de harina total",
+    "note": "Masa espesa pero vertible."
+   },
+   {
+    "use": "Levadura química",
+    "ratio": "4-5 % sobre harina",
+    "note": "Más da sabor metálico."
+   }
+  ],
+  "variants": [
+   {
+    "id": "maiz",
+    "name": "Maíz",
+    "note": "El cereal y sus harinas."
+   },
+   {
+    "id": "tortillas-de-maiz-y-nixtamal",
+    "name": "Tortillas de maíz",
+    "note": "Otra tradición de masa de maíz, nixtamalizada."
+   },
+   {
+    "id": "panes-rapidos-sin-levadura",
+    "name": "Panes rápidos",
+    "note": "Familia de panes sin fermentar."
+   }
+  ],
+  "keys": [
+   "Sartén de hierro muy caliente con grasa: la costra lo es todo.",
+   "No batas de más: queda gomoso.",
+   "Usa harina de maíz fina para miga fina.",
+   "Grasa de cerdo o mantequilla dan más sabor que el aceite neutro.",
+   "Sírvelo templado, no caliente."
+  ],
+  "errors": [
+   {
+    "p": "Miga seca y arenosa",
+    "fix": "Poca grasa o líquido. Sube la grasa o añade yogur."
+   },
+   {
+    "p": "Costra pálida",
+    "fix": "Sartén fría. Caliéntala antes de verter."
+   },
+   {
+    "p": "Sabor metálico",
+    "fix": "Exceso de gasificante. Mide con báscula."
+   }
+  ],
+  "history": "El pan de maíz es muy tradicional en el sur de Estados Unidos y en otros lugares de América y de Portugal (la broa). La harina de maíz sustituyó al trigo donde este escaseaba.",
+  "uses": [
+   "Acompañamiento de costillas y carne a la brasa",
+   "Base de tapas con queso o jalapeños",
+   "Pan para guisos y chili",
+   "Picatostes para sopas"
+  ],
+  "keep": "El día que se hace; al siguiente, tostado. Congela por porciones.",
+  "pro": "Hornea en sartenes pequeñas individuales para servicio. Se puede preparar la mezcla de secos con antelación y juntar justo antes de hornear.",
+  "related": [
+   "maiz",
+   "panes-rapidos-sin-levadura",
+   "levaduras-y-gasificantes",
+   "tortillas-de-maiz-y-nixtamal",
+   "harinas-y-almidones"
+  ]
+ },
+ {
+  "id": "pan-de-viena",
+  "name": "Pan de Viena",
+  "name_en": "Vienna bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "viena",
+   "pan vienés",
+   "barra de viena",
+   "pan de leche en barra",
+   "vienna loaf"
+  ],
+  "summary": "Masa enriquecida con leche, algo de grasa y azúcar, formada en barra y horneada con vapor: miga fina y corteza fina y brillante.",
+  "what": "Es un pan blando de miga fina y corteza delgada, más suave que una baguette gracias a la leche, la mantequilla y un toque de azúcar. Se hornea con vapor para dar brillo y expansión. Es muy habitual para bocadillos y para panes de hamburguesa o perritos calientes, porque no se desmorona.",
+  "base": {
+   "for": "8 barras de 120 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "600 g"
+    ],
+    [
+     "Leche entera",
+     "300 g"
+    ],
+    [
+     "Mantequilla blanda",
+     "40 g"
+    ],
+    [
+     "Azúcar",
+     "30 g"
+    ],
+    [
+     "Sal",
+     "11 g"
+    ],
+    [
+     "Levadura fresca",
+     "15 g"
+    ],
+    [
+     "Huevo para pintar",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Amasa todos los ingredientes menos la mantequilla 5 minutos a lenta y 3 a media.",
+    "Añade la mantequilla en dos veces y amasa 6-8 minutos hasta masa lisa y brillante.",
+    "Reposa en bloque 60 minutos a 26 °C.",
+    "Divide en 8 piezas de 120 g, preforma y reposa 15 minutos.",
+    "Forma barras de 20 cm y colócalas sobre bandeja con papel.",
+    "Fermenta 45-60 minutos hasta casi doblar.",
+    "Pinta con huevo, greña con 3 cortes y hornea a 220 °C con vapor 12-14 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "50 % de leche",
+    "note": "Masa más seca que la de baguette."
+   },
+   {
+    "use": "Grasa",
+    "ratio": "6-8 % de la harina",
+    "note": "Más da más ternura, pero menos corteza."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "4-6 %",
+    "note": "Color y sabor, no dulzor."
+   }
+  ],
+  "variants": [
+   {
+    "id": "baguette",
+    "name": "Baguette",
+    "note": "Barra sin enriquecer."
+   },
+   {
+    "id": "pan-de-hamburguesa",
+    "name": "Pan de hamburguesa",
+    "note": "Masa similar en forma redonda."
+   },
+   {
+    "id": "pan-de-leche-japones",
+    "name": "Pan de leche japonés",
+    "note": "Todavía más tierno, con tangzhong."
+   }
+  ],
+  "keys": [
+   "Leche fría o templada: la masa sube despacio y con sabor.",
+   "Mantequilla al final del amasado.",
+   "Vapor inicial para brillo.",
+   "Huevo solo en superficie, sin exagerar.",
+   "Corteza fina: no sobrehornear."
+  ],
+  "errors": [
+   {
+    "p": "Corteza oscura y dura",
+    "fix": "Horno demasiado fuerte o poco vapor. Baja 10 °C y revisa vapor."
+   },
+   {
+    "p": "Miga seca",
+    "fix": "Poca grasa o cocción larga. Sube mantequilla o reduce tiempo."
+   },
+   {
+    "p": "Barras que se abren mal",
+    "fix": "Greña poco profunda. Corta en oblicuo y con cuchilla."
+   }
+  ],
+  "history": "El pan de Viena es un estilo de pan enriquecido asociado a la panadería centroeuropea y adoptado en muchos países. Su uso de vapor en el horno influyó en la panadería moderna.",
+  "uses": [
+   "Bocadillos finos",
+   "Perritos calientes y sándwiches",
+   "Pan de aperitivo en miniatura",
+   "Desayunos"
+  ],
+  "keep": "1-2 días en bolsa. Congela horneado y regenera a 180 °C 4 minutos.",
+  "pro": "Ideal para mini bocadillos con relleno a la brasa: embutido, pescado azul, verduras asadas. Hornéalo por la mañana para el servicio de comida.",
+  "related": [
+   "baguette",
+   "brioche",
+   "pan-de-hamburguesa",
+   "pan-de-leche-japones",
+   "panecillos-de-mesa"
+  ]
+ },
+ {
+  "id": "hogaza-gallega",
+  "name": "Hogaza gallega",
+  "name_en": "Galician country loaf",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan gallego",
+   "pan de Cea",
+   "hogaza de pan gallego",
+   "pan de leña gallego",
+   "fogaza"
+  ],
+  "summary": "Hogaza grande de masa muy hidratada y fermentación larga, cocida en horno de leña, de miga alveolada y corteza gruesa que crepita.",
+  "what": "Es un pan de gran tamaño (1 kg o más) con miga abierta, húmeda y algo ácida, y una corteza gruesa, tostada y crujiente que aguanta días. El secreto es una hidratación alta, fermentación lenta con masa madre o levadura mínima y una cocción larga, tradicionalmente en horno de leña. Para el tamaño de pieza y la humedad, necesita un horno que mantenga calor.",
+  "base": {
+   "for": "2 hogazas de 1,2 kg",
+   "items": [
+    [
+     "Harina de trigo de fuerza media (W 250)",
+     "1,2 kg"
+    ],
+    [
+     "Masa madre activa (100 % hidratación)",
+     "300 g"
+    ],
+    [
+     "Agua",
+     "900 g"
+    ],
+    [
+     "Sal",
+     "26 g"
+    ],
+    [
+     "Levadura fresca (opcional)",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla harina y agua y deja 45 minutos de autólisis.",
+    "Añade masa madre, sal y levadura y amasa 8-10 minutos hasta masa lisa pero pegajosa.",
+    "Fermenta en bloque 4-5 horas a 24 °C con 3 pliegues en la primera mitad.",
+    "Divide en 2 piezas, preforma y reposa 20 minutos.",
+    "Forma bolas grandes con tensión y colócalas en cesta con harina de arroz o en paño.",
+    "Retarda en frío 12-16 horas a 4 °C.",
+    "Hornea a 250 °C con vapor 15 minutos; baja a 210-220 °C y sigue 40-45 minutos hasta corteza muy oscura y fondo hueco."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "72-78 %",
+    "note": "Alta, para miga abierta; la masa se trabaja con manos mojadas."
+   },
+   {
+    "use": "Masa madre",
+    "ratio": "20-25 % de la harina",
+    "note": "Aporta sabor y conservación."
+   },
+   {
+    "use": "Tiempo de cocción",
+    "ratio": "1 hora en 1,2 kg",
+    "note": "Con calor descendente en horno de leña."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-payes",
+    "name": "Pan payés",
+    "note": "Hogaza más pequeña y tierna."
+   },
+   {
+    "id": "panes-de-alta-hidratacion",
+    "name": "Pan de alta hidratación",
+    "note": "La técnica general detrás de la miga abierta."
+   },
+   {
+    "id": "horno-de-lena",
+    "name": "Horno de leña",
+    "note": "La cocción tradicional de este pan."
+   }
+  ],
+  "keys": [
+   "Autólisis y pliegues: ahorran amasado en masas húmedas.",
+   "Retardo en frío para sabor y mejor corte.",
+   "Vapor inicial muy generoso para que suba.",
+   "Cocción larga: la corteza es parte del pan.",
+   "Reposo de 2 horas antes de cortar."
+  ],
+  "errors": [
+   {
+    "p": "Se aplasta y no sube",
+    "fix": "Poca tensión o sobrefermentación. Tensa mejor y vigila la fermentación."
+   },
+   {
+    "p": "Miga cruda en el centro",
+    "fix": "Pieza grande con cocción corta. Alarga y baja temperatura."
+   },
+   {
+    "p": "Corteza gomosa",
+    "fix": "Falta de secado final. Deja el pan 10 minutos con el horno apagado y la puerta entreabierta."
+   }
+  ],
+  "history": "El pan gallego de miga abierta y corteza gruesa tiene una larga tradición artesanal en Galicia, con panes de varios kilos que se hacían para toda una semana. Existen denominaciones propias de pan y harina en la región.",
+  "uses": [
+   "Acompañamiento de pulpo, caldo gallego y empanada",
+   "Tostas con aceite",
+   "Pan con embutido y queso",
+   "Sopas de pan"
+  ],
+  "keep": "Una semana en paño por la corteza gruesa; mejora al segundo día. Congela en cuñas.",
+  "pro": "Una hogaza grande luce en mesa y se corta delante del cliente. Prepara la masa un día antes y hornea por la mañana. Las sobras se vuelven miga para sopas y picadas.",
+  "related": [
+   "panes-de-alta-hidratacion",
+   "masa-madre",
+   "horno-de-lena",
+   "pan-del-dia-y-pan-viejo",
+   "empanada-gallega"
+  ]
+ },
+ {
+  "id": "pao-de-queijo",
+  "name": "Pão de queijo",
+  "name_en": "Brazilian cheese bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan de queso brasileño",
+   "pan de queso",
+   "pao de queijo",
+   "cheese bread brasileño",
+   "bolitas de queso"
+  ],
+  "summary": "Bolitas de almidón de yuca y queso, sin gluten, que se hinchan en el horno con corteza fina y miga elástica y tierna.",
+  "what": "Es una masa sin harina de trigo: almidón de yuca (tapioca), escaldado con leche y aceite, y enriquecido con huevo y queso. No hay gluten, así que la estructura sale del almidón gelatinizado y del vapor. El resultado es una bolita ligera, elástica por dentro y con una corteza fina. Es naturalmente sin gluten.",
+  "base": {
+   "for": "unas 38 bolitas de 30 g",
+   "items": [
+    [
+     "Almidón de yuca ácido o dulce",
+     "500 g"
+    ],
+    [
+     "Leche entera",
+     "250 ml"
+    ],
+    [
+     "Aceite de girasol",
+     "100 ml"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Huevos",
+     "2 (100 g)"
+    ],
+    [
+     "Queso curado rallado (parmesano, curado de oveja)",
+     "200 g"
+    ]
+   ],
+   "steps": [
+    "Lleva a ebullición leche, aceite y sal.",
+    "Vierte sobre el almidón en un bol, mezcla enérgicamente y deja templar hasta unos 40 °C.",
+    "Incorpora los huevos de uno en uno, mezclando hasta que se integren.",
+    "Añade el queso y amasa hasta obtener una masa blanda y pegajosa.",
+    "Con las manos untadas en aceite, forma bolas de 30 g.",
+    "Hornea a 200 °C sobre papel, 20-25 minutos, hasta que estén dorados y hinchados."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Queso",
+    "ratio": "30-40 % del peso de almidón",
+    "note": "Más hace que se aplasten y se vuelvan grasientos."
+   },
+   {
+    "use": "Escaldado",
+    "ratio": "1 parte de leche por 2 de almidón (más el aceite)",
+    "note": "Hidrata el almidón sin cocerlo del todo."
+   },
+   {
+    "use": "Huevo",
+    "ratio": "1 por cada 250 g de almidón",
+    "note": "Estructura y color."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-sin-gluten",
+    "name": "Pan sin gluten",
+    "note": "Otras formas de hacer pan sin trigo."
+   },
+   {
+    "id": "quesos-en-cocina",
+    "name": "Quesos en cocina",
+    "note": "Cómo elegir el queso de relleno."
+   },
+   {
+    "id": null,
+    "name": "Rellenas",
+    "note": "Con guayaba, queso crema o jamón en el centro."
+   }
+  ],
+  "keys": [
+   "Escalda el almidón con líquido hirviendo y deja templar antes de los huevos.",
+   "Textura final de masa blanda pegajosa, no de masa de pan.",
+   "Queso curado y seco, que funde sin soltar agua.",
+   "Hornea con calor alto desde el principio.",
+   "Come templado: frío pierde la elasticidad."
+  ],
+  "errors": [
+   {
+    "p": "Se aplasta y queda graso",
+    "fix": "Exceso de grasa o de queso. Ajusta proporciones."
+   },
+   {
+    "p": "Dura por fuera y seca",
+    "fix": "Horno largo o masa seca. Añade leche y baja el tiempo."
+   },
+   {
+    "p": "Sin hinchar",
+    "fix": "Masa fría al hornear o falta de vapor del líquido. Escalda bien."
+   }
+  ],
+  "history": "El pão de queijo es una receta tradicional brasileña, típica de la región de Minas Gerais. Se basa en el almidón de yuca, un ingrediente local.",
+  "uses": [
+   "Aperitivo con salsa",
+   "Acompañamiento de desayuno",
+   "Opción sin gluten en carta",
+   "Guarnición de platos a la brasa"
+  ],
+  "keep": "Mejor recién hecho. Congela crudos en bola y hornea desde congelados 5 minutos más.",
+  "pro": "Congela crudos en bandeja y hornea por tandas en el pase. Puede ser una opción sin gluten para mesa; confirma que no haya contaminación cruzada.",
+  "related": [
+   "pan-sin-gluten",
+   "harinas-y-almidones",
+   "quesos-en-cocina",
+   "postres-sin-gluten-y-lacteos",
+   "panes-rapidos-sin-levadura"
+  ]
+ },
+ {
+  "id": "formado-y-corte-del-pan",
+  "name": "Formado y corte del pan",
+  "name_en": "Shaping and scoring bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "boleado",
+   "greñado",
+   "tensado del pan",
+   "scoring",
+   "formado de piezas",
+   "greñas"
+  ],
+  "summary": "Cómo dar forma y tensión superficial a la pieza y cómo cortar la corteza para que el pan abra donde quieres.",
+  "what": "Formar bien una pieza es crear una piel tensa que retenga el gas de la fermentación y el horno; cortar (greñar) es dar a la masa una vía controlada para expandirse en el horno. Los dos pasos deciden el volumen, la forma y el aspecto de la corteza. Se trabaja con poca harina en la mesa: la mesa debe agarrar la masa para poder tensarla.",
+  "method": [
+   "Divide en piezas del peso exacto, con cortes limpios con la rasqueta.",
+   "Preforma: boleado suave en bola floja y reposo de 15-20 minutos tapadas.",
+   "Gira la pieza con la cara lisa hacia abajo y estira ligeramente para crear tensión.",
+   "Para bola: arrastra la masa hacia ti sobre la mesa, con el borde de las manos, hasta que la superficie esté tensa y lisa.",
+   "Para barra: dobla en tres, sella con el talón de la mano y rueda desde el centro hacia fuera.",
+   "Para pieza de molde: extiende, enrolla apretado y sella los extremos.",
+   "Coloca con el cierre hacia abajo en cesta o lienzo y, si es hogaza, enharina con harina de arroz.",
+   "Antes de hornear, invierte sobre lámina o pala y greña con cuchilla afilada en ángulo de 30° y 3-5 mm de profundidad.",
+   "Hornea inmediatamente con vapor."
+  ],
+  "ratios": [
+   {
+    "use": "Profundidad del corte",
+    "ratio": "3-5 mm en baguette, 8-10 mm en hogaza",
+    "note": "Más profundo en masas muy hidratadas."
+   },
+   {
+    "use": "Ángulo de cuchilla",
+    "ratio": "30° para greña con oreja; 90° para apertura plana",
+    "note": "Define el aspecto de la corteza."
+   },
+   {
+    "use": "Reposo intermedio",
+    "ratio": "15-20 minutos",
+    "note": "Relaja el gluten y facilita el formado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "baguette",
+    "name": "Baguette",
+    "note": "Formado largo con cinco cortes oblicuos."
+   },
+   {
+    "id": "pan-payes",
+    "name": "Pan payés",
+    "note": "Bola con cruz o línea."
+   },
+   {
+    "id": "panes-trenzados",
+    "name": "Trenzados",
+    "note": "Formado por trenzas."
+   }
+  ],
+  "keys": [
+   "Mesa sin demasiada harina para poder tensar.",
+   "Cierre de la pieza siempre abajo en la fermentación.",
+   "Cuchilla muy afilada: una cuchilla roma desgarra.",
+   "Corta con decisión y de una sola pasada.",
+   "Corta justo antes de hornear, no antes."
+  ],
+  "errors": [
+   {
+    "p": "La pieza se aplana",
+    "fix": "Poca tensión o fermentación excesiva. Tensa más y vigila el tiempo."
+   },
+   {
+    "p": "Corte que se cierra",
+    "fix": "Poca profundidad o masa seca en superficie. Corta más hondo y humedece."
+   },
+   {
+    "p": "Rotura de la piel",
+    "fix": "Exceso de manipulación. Menos pasadas, más suaves."
+   }
+  ],
+  "history": "El greñado es una práctica antigua con un fin práctico: dirigir la expansión del pan. Algunos panaderos marcan sus piezas con un dibujo propio.",
+  "uses": [
+   "Baguettes y barras",
+   "Hogazas",
+   "Panecillos",
+   "Pan de molde"
+  ],
+  "keep": "Las piezas formadas se pueden retardar en frío 12-16 horas con la superficie tapada.",
+  "pro": "Entrena la mano repitiendo el mismo gesto con piezas del mismo peso. Un cuchillo de greñar con hoja curva ahorra tiempo. Marca tus panes para distinguir variedades en el horno.",
+  "related": [
+   "baguette",
+   "pan-payes",
+   "gluten-y-reposo-de-masas",
+   "panes-trenzados",
+   "pan-y-focaccia"
+  ]
+ },
+ {
+  "id": "pan-sin-gluten",
+  "name": "Pan sin gluten",
+  "name_en": "Gluten-free bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan para celíacos",
+   "gluten free bread",
+   "pan apto para celíacos",
+   "pan sin trigo"
+  ],
+  "summary": "Pan hecho con mezcla de harinas sin gluten e hidrocoloides que sustituyen la red de gluten, con masa de batido en molde.",
+  "what": "Sin gluten no hay red que retenga el gas, así que se usa un hidrocoloide (psyllium, goma xantana o similar) que da viscosidad y atrapa burbujas. La masa es húmeda, casi un batido, y se hornea en molde. Se mezclan harinas (arroz, trigo sarraceno, maíz) con almidones (patata, tapioca) para equilibrar sabor y textura. Si es para celíacos, evita cualquier contaminación cruzada en superficies, utensilios y horno.",
+  "base": {
+   "for": "1 pan de molde de 1 kg",
+   "items": [
+    [
+     "Harina de arroz integral",
+     "200 g"
+    ],
+    [
+     "Harina de trigo sarraceno",
+     "100 g"
+    ],
+    [
+     "Almidón de tapioca",
+     "100 g"
+    ],
+    [
+     "Almidón de patata",
+     "50 g"
+    ],
+    [
+     "Psyllium en polvo",
+     "20 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Azúcar",
+     "10 g"
+    ],
+    [
+     "Levadura seca",
+     "7 g"
+    ],
+    [
+     "Agua templada",
+     "500 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla en seco las harinas, almidones, psyllium, sal, azúcar y levadura.",
+    "Añade agua y aceite y bate 3-4 minutos hasta una masa espesa, tipo batido grueso.",
+    "Deja reposar 10 minutos: el psyllium gelifica.",
+    "Vierte en molde engrasado y alisa con espátula húmeda.",
+    "Fermenta 40-60 minutos hasta subir un tercio.",
+    "Hornea a 220 °C con vapor 10 minutos y baja a 190 °C hasta 45-50 minutos.",
+    "Desmolda y enfría sobre rejilla al menos 2 horas antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidrocoloide",
+    "ratio": "3-5 % del peso de harina (psyllium) o 1-1,5 % (xantana)",
+    "note": "Más hace la miga gomosa."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "100-115 %",
+    "note": "Alta; la masa es un batido."
+   },
+   {
+    "use": "Mezcla harina/almidón",
+    "ratio": "2:1 (300 g de harinas y 150 g de almidones)",
+    "note": "Aporta sabor y estructura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pao-de-queijo",
+    "name": "Pão de queijo",
+    "note": "Pan sin gluten por escaldado de almidón de yuca."
+   },
+   {
+    "id": "postres-sin-gluten-y-lacteos",
+    "name": "Postres sin gluten",
+    "note": "Otra faceta de la cocina sin gluten."
+   },
+   {
+    "id": "harinas-y-almidones",
+    "name": "Harinas y almidones",
+    "note": "Qué aporta cada una."
+   }
+  ],
+  "keys": [
+   "Hidrocoloide imprescindible para retener gas.",
+   "Masa de batido, no de amasado.",
+   "Cocción larga y completa (98 °C en el centro); si no, miga húmeda.",
+   "Deja enfriar del todo antes de cortar.",
+   "Evita la contaminación cruzada con harina de trigo."
+  ],
+  "errors": [
+   {
+    "p": "Miga gomosa",
+    "fix": "Exceso de hidrocoloide o corte en caliente. Ajusta y espera."
+   },
+   {
+    "p": "Se hunde",
+    "fix": "Fermentación pasada o masa muy húmeda. Hornea antes."
+   },
+   {
+    "p": "Se desmorona",
+    "fix": "Falta de hidrocoloide o de grasa. Sube el psyllium un 1 %."
+   }
+  ],
+  "history": "El pan sin gluten se desarrolló sobre todo a partir de que se entendió la celiaquía y se multiplicó la demanda de opciones seguras. Las mezclas de harinas e hidrocoloides se han ido refinando.",
+  "uses": [
+   "Pan de mesa apto para celíacos",
+   "Tostadas",
+   "Bocadillos",
+   "Base de picatostes"
+  ],
+  "keep": "1-2 días; después se seca. Congela en rebanadas y tuesta.",
+  "pro": "Si ofreces opción sin gluten, trabaja con utensilios, bandejas y espacio dedicados y avisa al personal de sala. Hornea aparte en molde y etiqueta. Congela en rebanadas.",
+  "related": [
+   "harinas-y-almidones",
+   "pao-de-queijo",
+   "postres-sin-gluten-y-lacteos",
+   "gluten-y-reposo-de-masas",
+   "levaduras-y-gasificantes"
+  ]
+ },
+ {
+  "id": "pan-de-hamburguesa",
+  "name": "Pan de hamburguesa",
+  "name_en": "Burger bun",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "bun",
+   "burger bun",
+   "pan de bocata de hamburguesa",
+   "pan brioche de hamburguesa",
+   "bollo de hamburguesa"
+  ],
+  "summary": "Panecillo tierno de masa enriquecida, de unos 90 g de masa, que aguanta el jugo de la carne y se tuesta en plancha.",
+  "what": "Un buen pan de hamburguesa es blando pero resistente: debe soportar jugo y salsa sin deshacerse. Lleva leche, huevo, grasa y azúcar, con una miga fina y una corteza tierna y brillante. El tamaño importa: unos 10-11 cm de diámetro para carne de 150-180 g. Se tuesta en la plancha o la brasa con mantequilla para crear una barrera crujiente.",
+  "base": {
+   "for": "12 panes de 90 g de masa",
+   "items": [
+    [
+     "Harina de fuerza",
+     "600 g"
+    ],
+    [
+     "Leche",
+     "270 g"
+    ],
+    [
+     "Huevo",
+     "1 (50 g)"
+    ],
+    [
+     "Mantequilla blanda",
+     "60 g"
+    ],
+    [
+     "Azúcar",
+     "50 g"
+    ],
+    [
+     "Sal",
+     "11 g"
+    ],
+    [
+     "Levadura fresca",
+     "15 g"
+    ],
+    [
+     "Para pintar: huevo y leche",
+     "1 huevo, 20 ml"
+    ],
+    [
+     "Semillas de sésamo",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa todo menos la mantequilla 6 minutos.",
+    "Añade la mantequilla poco a poco y amasa 6-8 minutos más hasta masa lisa y sedosa.",
+    "Reposa 60 minutos a 26 °C.",
+    "Divide en piezas de 90 g, boleta firme y coloca en bandeja con 6 cm entre ellas.",
+    "Aplasta ligeramente con la palma al colocar.",
+    "Fermenta 60-70 minutos hasta casi doblar.",
+    "Pinta con huevo y leche, añade sésamo y hornea a 190 °C 12-14 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Peso de masa",
+    "ratio": "85-95 g por pan",
+    "note": "Para carne de 150-180 g."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "45 % de leche más el huevo",
+    "note": "Masa tierna, no pegajosa."
+   },
+   {
+    "use": "Grasa",
+    "ratio": "10 % de la harina",
+    "note": "Más da más ternura, pero menos estructura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "brioche",
+    "name": "Brioche",
+    "note": "Versión más rica en mantequilla y huevo."
+   },
+   {
+    "id": "pan-de-patata",
+    "name": "Pan de patata",
+    "note": "Más húmedo y elástico."
+   },
+   {
+    "id": "pan-de-viena",
+    "name": "Pan de Viena",
+    "note": "Masa similar en barra."
+   }
+  ],
+  "keys": [
+   "Peso uniforme: todas las piezas iguales para que cuezan igual.",
+   "Aplana ligeramente antes de fermentar, que sube el doble.",
+   "Tuesta el interior con mantequilla antes de montar.",
+   "Corta después de enfriar para evitar que se aplaste.",
+   "Que la miga sea más ancha que el diámetro de la carne."
+  ],
+  "errors": [
+   {
+    "p": "Se deshace con el jugo",
+    "fix": "Miga abierta o sin tostar. Tuesta siempre y usa masa más cerrada."
+   },
+   {
+    "p": "Demasiado alto",
+    "fix": "No aplastaste. Aplana a 2 cm antes de fermentar."
+   },
+   {
+    "p": "Corteza oscura y dura",
+    "fix": "Horno demasiado fuerte o demasiado tiempo. Baja 10 °C y saca en cuanto dore."
+   }
+  ],
+  "history": "El pan de hamburguesa se asoció a la hamburguesa a lo largo del siglo XX, sobre todo en Estados Unidos. Hoy se hacen versiones artesanales con brioche o patata.",
+  "uses": [
+   "Hamburguesas a la brasa",
+   "Sándwiches de pollo, pescado o verdura",
+   "Sliders y minis",
+   "Bocadillos calientes"
+  ],
+  "keep": "1-2 días en bolsa. Congela horneado y descongela a temperatura ambiente.",
+  "pro": "Tuesta en la plancha con mantequilla clarificada unos segundos justo antes de montar. Hornea el pan por la mañana y corta bajo pedido para que no se seque.",
+  "related": [
+   "brioche",
+   "pan-de-viena",
+   "pan-de-patata",
+   "pan-de-leche-japones",
+   "panecillos-de-mesa"
+  ]
+ },
+ {
+  "id": "pan-de-patata",
+  "name": "Pan de patata",
+  "name_en": "Potato bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan con patata",
+   "potato bread",
+   "pan de puré de patata",
+   "bollos de patata"
+  ],
+  "summary": "Pan con puré o copos de patata en la masa: miga muy tierna, húmeda y de conservación más larga que la de un pan blanco.",
+  "what": "La patata cocida aporta almidón gelatinizado que retiene agua: la miga queda suave, húmeda, algo elástica y se mantiene tierna varios días. También alimenta la fermentación. Se puede usar patata cocida y pasada por tamiz o copos de patata deshidratada. Es la base de muchos panes de hamburguesa y de bocadillo.",
+  "base": {
+   "for": "2 panes de 700 g o 16 panecillos",
+   "items": [
+    [
+     "Harina de fuerza",
+     "700 g"
+    ],
+    [
+     "Patata cocida en puré, sin grasa y fría",
+     "250 g"
+    ],
+    [
+     "Agua de cocción de la patata, templada",
+     "300 g"
+    ],
+    [
+     "Mantequilla blanda",
+     "50 g"
+    ],
+    [
+     "Azúcar",
+     "30 g"
+    ],
+    [
+     "Sal",
+     "14 g"
+    ],
+    [
+     "Levadura fresca",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Cuece la patata con piel en agua sin sal, pela y pasa por tamiz. Debe estar fría.",
+    "Mezcla harina, patata, agua, azúcar y levadura 5 minutos.",
+    "Añade sal y mantequilla y amasa 8 minutos hasta masa lisa y suave.",
+    "Reposa 60-90 minutos hasta doblar.",
+    "Divide, forma y coloca en molde o bandeja.",
+    "Fermenta 45-60 minutos.",
+    "Hornea a 200 °C 25-30 minutos (panecillos, 14-16 minutos) hasta dorar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Patata sobre harina",
+    "ratio": "25-35 %",
+    "note": "Más de 40 % hace la masa pegajosa y difícil."
+   },
+   {
+    "use": "Copos de patata",
+    "ratio": "8-10 % de la harina, hidratados",
+    "note": "Equivalente a la patata fresca con menos trabajo."
+   },
+   {
+    "use": "Hidratación total",
+    "ratio": "65-70 % incluida la patata",
+    "note": "Cuenta el agua de la patata."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-hamburguesa",
+    "name": "Pan de hamburguesa",
+    "note": "Mismo concepto en panecillo."
+   },
+   {
+    "id": "patata-y-boniato",
+    "name": "Patata y boniato",
+    "note": "Tipos de patata y su almidón."
+   },
+   {
+    "id": "brioche",
+    "name": "Brioche",
+    "note": "Otra miga tierna, enriquecida con huevo y mantequilla."
+   }
+  ],
+  "keys": [
+   "Patata fría y bien escurrida: puré caliente mata la levadura.",
+   "Sin grumos: tamiza o pasa por prensa.",
+   "Cuenta el agua de la patata dentro de la hidratación.",
+   "Sal con cuidado: la patata cocida no aporta.",
+   "Hornea bien: la miga húmeda necesita cocción completa."
+  ],
+  "errors": [
+   {
+    "p": "Masa pegajosa e inmanejable",
+    "fix": "Demasiada patata o poca harina. Baja la patata o sube la harina."
+   },
+   {
+    "p": "Miga gomosa",
+    "fix": "Cocción corta o corte en caliente. Cuece más y enfría."
+   },
+   {
+    "p": "Grumos de patata",
+    "fix": "Puré sin tamizar. Pasa siempre por tamiz."
+   }
+  ],
+  "history": "Añadir patata a la masa es un recurso de panadería doméstica que alarga la vida del pan y aprovecha la patata. Se encuentra en varias tradiciones europeas y americanas.",
+  "uses": [
+   "Pan de hamburguesa y sándwiches",
+   "Tostadas",
+   "Pan de mesa tierno",
+   "Bocadillos de pescado a la brasa"
+  ],
+  "keep": "3-4 días en bolsa por la humedad de la patata. Congela y regenera sin problema.",
+  "pro": "Aprovecha el agua de cocer patatas, que lleva almidón, como parte del líquido. Reserva puré en porciones congeladas para la producción de pan.",
+  "related": [
+   "patata-y-boniato",
+   "pan-de-hamburguesa",
+   "brioche",
+   "pan-y-focaccia",
+   "harinas-y-almidones"
+  ]
+ },
+ {
+  "id": "pan-de-nueces-y-pasas",
+  "name": "Pan de nueces y pasas",
+  "name_en": "Walnut and raisin bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan de pasas y nueces",
+   "pan de frutos secos",
+   "walnut raisin bread",
+   "pan de nueces"
+  ],
+  "summary": "Pan rústico de masa madre o levadura con nueces tostadas y pasas hidratadas, con miga morada y corteza oscura.",
+  "what": "Es un pan de harina con algo de integral que lleva un 30-40 % de inclusiones: nueces tostadas y [[uva-y-pasas]] hidratadas. Las nueces aportan taninos que dan color a la miga y las pasas dulzor. Se incorporan al final del amasado para no triturarlas. Se hace como pan de cata y de mesa, ideal con quesos.",
+  "base": {
+   "for": "2 panes de 900 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "600 g"
+    ],
+    [
+     "Harina integral",
+     "200 g"
+    ],
+    [
+     "Masa madre activa",
+     "200 g"
+    ],
+    [
+     "Agua",
+     "600 g"
+    ],
+    [
+     "Sal",
+     "18 g"
+    ],
+    [
+     "Nueces tostadas troceadas",
+     "150 g"
+    ],
+    [
+     "Pasas de uva hidratadas y escurridas",
+     "150 g"
+    ],
+    [
+     "Agua para hidratar las pasas",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Hidrata las pasas en agua tibia 30 minutos y escurre bien.",
+    "Tuesta las nueces 8 minutos a 170 °C y trocéalas.",
+    "Mezcla harinas, masa madre y agua y deja 40 minutos.",
+    "Añade la sal y amasa 8 minutos.",
+    "Incorpora nueces y pasas a velocidad lenta hasta repartir.",
+    "Fermenta en bloque 3 horas con pliegues suaves.",
+    "Forma, retarda 12 horas en frío, hornea a 240 °C con vapor 10 minutos y a 210 °C hasta 45 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Inclusiones",
+    "ratio": "30-40 % sobre peso de harina",
+    "note": "Más rompe la red de gluten."
+   },
+   {
+    "use": "Nueces:pasas",
+    "ratio": "1:1",
+    "note": "Menos pasas, menos dulce y menos humedad."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "75-78 % más la humedad de las pasas",
+    "note": "Las pasas hidratadas ceden agua al hornear."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-semillas",
+    "name": "Pan de semillas",
+    "note": "Semillas en lugar de fruta seca."
+   },
+   {
+    "id": "pan-integral-y-de-espelta",
+    "name": "Pan integral",
+    "note": "Base de harina completa."
+   },
+   {
+    "id": "frutos-secos",
+    "name": "Frutos secos",
+    "note": "Otros frutos secos para sustituir las nueces."
+   }
+  ],
+  "keys": [
+   "Tuesta las nueces: ganan sabor y no amargan.",
+   "Hidrata las pasas y escúrrelas para que no quiten agua.",
+   "Incorpora las inclusiones al final.",
+   "Corta los frutos secos más grandes que un grano.",
+   "Cuece bien: las inclusiones aportan humedad."
+  ],
+  "errors": [
+   {
+    "p": "Masa que se rompe",
+    "fix": "Demasiadas inclusiones o amasado largo. Baja el porcentaje."
+   },
+   {
+    "p": "Pasas quemadas en superficie",
+    "fix": "Pasas en la corteza. Cubre con masa al formar."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Nueces rancias. Prueba antes de usar."
+   }
+  ],
+  "history": "Combinar cereal, fruto seco y fruta pasa es una forma muy antigua de enriquecer el pan. En la panadería artesanal actual es un pan habitual junto a quesos y vinos.",
+  "uses": [
+   "Tabla de quesos",
+   "Tostadas con queso fresco",
+   "Foie y patés",
+   "Postre salado"
+  ],
+  "keep": "4-5 días en paño. Se congela en rebanadas.",
+  "pro": "Tuesta nueces en cantidad y guarda en frío. Es un pan ideal para el final del servicio, con la tabla de quesos. Tuesta rebanadas finas en la plancha.",
+  "related": [
+   "pan-de-semillas",
+   "uva-y-pasas",
+   "frutos-secos",
+   "pan-integral-y-de-espelta",
+   "masa-madre"
+  ]
+ },
+ {
+  "id": "pan-de-chicharrones",
+  "name": "Pan de chicharrones",
+  "name_en": "Cracklings bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan de torreznos",
+   "pan de chicharrón",
+   "pan con chicharrones",
+   "pan de manteca y chicharrones",
+   "pan de cortezas"
+  ],
+  "summary": "Pan con trozos de chicharrón o torrezno y grasa de cerdo en la masa: miga jugosa, sabor a tocino y corteza dorada.",
+  "what": "La manteca y los chicharrones (restos crujientes de la fundición de grasa de cerdo) enriquecen la masa con sabor salado y graso. La grasa suaviza la miga y alarga la conservación; los trozos de chicharrón dan puntos crujientes y salados. Se usa grasa de cerdo en lugar de mantequilla. Es tradicional en panadería de varias regiones.",
+  "base": {
+   "for": "2 panes de 700 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "700 g"
+    ],
+    [
+     "Agua",
+     "420 g"
+    ],
+    [
+     "Manteca de cerdo blanda",
+     "60 g"
+    ],
+    [
+     "Chicharrones troceados",
+     "200 g"
+    ],
+    [
+     "Levadura fresca",
+     "12 g"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ],
+    [
+     "Pimienta negra",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Trocea los chicharrones en trozos de 5-8 mm y seca con papel.",
+    "Mezcla harina, agua y levadura 5 minutos.",
+    "Añade sal y manteca y amasa 8 minutos hasta masa lisa.",
+    "Incorpora chicharrones y pimienta a velocidad lenta.",
+    "Reposa 60 minutos y divide.",
+    "Forma bolas, fermenta 45-60 minutos.",
+    "Hornea a 220 °C con vapor 10 minutos y a 200 °C hasta 35-40 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chicharrones",
+    "ratio": "25-30 % del peso de harina",
+    "note": "Más hace la masa grasa y pesada."
+   },
+   {
+    "use": "Manteca",
+    "ratio": "8-10 % de la harina",
+    "note": "Sustituye a la mantequilla."
+   },
+   {
+    "use": "Sal total",
+    "ratio": "1,7 %",
+    "note": "Los chicharrones ya aportan sal."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chicharrones-y-cortezas",
+    "name": "Chicharrones y cortezas",
+    "note": "El ingrediente base."
+   },
+   {
+    "id": "coca-y-masas-saladas",
+    "name": "Cocas saladas",
+    "note": "Otra masa con grasa de cerdo."
+   },
+   {
+    "id": "pan-de-nueces-y-pasas",
+    "name": "Con nueces y pasas",
+    "note": "Otro pan de inclusiones."
+   }
+  ],
+  "keys": [
+   "Chicharrón seco y crujiente, sin grasa líquida.",
+   "Reduce la sal: el chicharrón ya la lleva.",
+   "Manteca en lugar de mantequilla, para un sabor más intenso.",
+   "Incorpora al final del amasado.",
+   "Hornea con vapor para una buena corteza."
+  ],
+  "errors": [
+   {
+    "p": "Chicharrones blandos",
+    "fix": "Humedad. Seca bien y añade tarde."
+   },
+   {
+    "p": "Pan graso y pesado",
+    "fix": "Exceso de grasa. Reduce a 25 % de chicharrones."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "No rebajaste la sal. Reduce sal."
+   }
+  ],
+  "history": "Aprovechar la grasa y los chicharrones de la matanza del cerdo para hacer pan es una práctica tradicional de la cocina de aprovechamiento en varias regiones de España.",
+  "uses": [
+   "Acompañamiento de embutidos y quesos",
+   "Bocadillos de tortilla o huevos",
+   "Pan de mesa",
+   "Tostas con huevo frito"
+  ],
+  "keep": "3 días en paño. La grasa de cerdo puede enranciar; mejor en frío. Congela rebanadas.",
+  "pro": "Aprovecha los chicharrones de la elaboración de manteca o de torreznos que se hagan en cocina. Tuesta en la brasa para recuperar el crujiente.",
+  "related": [
+   "chicharrones-y-cortezas",
+   "pan-y-focaccia",
+   "coca-y-masas-saladas",
+   "pan-del-dia-y-pan-viejo",
+   "gluten-y-reposo-de-masas"
+  ]
+ },
+ {
+  "id": "pan-de-calabaza-y-verdura",
+  "name": "Pan de calabaza y verdura",
+  "name_en": "Pumpkin and vegetable bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pan de calabaza",
+   "pan de zanahoria",
+   "pan de remolacha",
+   "pan de espinacas",
+   "pan de verduras",
+   "pan con puré de verdura"
+  ],
+  "summary": "Pan de trigo con puré de calabaza, zanahoria, remolacha o espinaca: da color, humedad y un sabor sutil si se ajusta bien el agua.",
+  "what": "Un puré de verdura en la masa aporta color, sabor suave y humedad, pero también agua: hay que restarla del líquido. La calabaza, la zanahoria y la remolacha dan masas anaranjadas o rosadas; la espinaca, verde. Los colores se atenúan con el horneado, y el pH y el calor influyen: la remolacha vira con el calor. Con [[calabaza]] asada se concentra el sabor.",
+  "base": {
+   "for": "2 panes de 650 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "700 g"
+    ],
+    [
+     "Puré de calabaza asada y escurrida",
+     "300 g"
+    ],
+    [
+     "Agua",
+     "220 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 g"
+    ],
+    [
+     "Levadura fresca",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "14 g"
+    ],
+    [
+     "Semillas de calabaza para decorar",
+     "30 g"
+    ]
+   ],
+   "steps": [
+    "Asa la calabaza a 190 °C 40 minutos, tritura y deja escurrir 30 minutos. Debe quedar un puré espeso.",
+    "Mezcla harina, puré, agua y levadura 5 minutos.",
+    "Añade sal y aceite y amasa 8 minutos.",
+    "Reposa 90 minutos hasta doblar.",
+    "Divide, forma y coloca en cesta o bandeja.",
+    "Fermenta 45-60 minutos; cubre con semillas.",
+    "Hornea a 220 °C con vapor 10 minutos y a 200 °C hasta 35-40 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Puré sobre harina",
+    "ratio": "30-45 %",
+    "note": "Más tiñe más pero debilita la masa."
+   },
+   {
+    "use": "Agua total",
+    "ratio": "cuenta como agua el 80-85 % del peso del puré",
+    "note": "La verdura asada contiene mucha agua."
+   },
+   {
+    "use": "Hidratación total",
+    "ratio": "65-70 %",
+    "note": "Cuenta el agua del puré."
+   }
+  ],
+  "variants": [
+   {
+    "id": "calabaza",
+    "name": "Calabaza",
+    "note": "Ingrediente principal en esta versión."
+   },
+   {
+    "id": "pan-de-patata",
+    "name": "Pan de patata",
+    "note": "Mismo principio con un tubérculo."
+   },
+   {
+    "id": "pan-de-semillas",
+    "name": "Con semillas",
+    "note": "Para decorar y aportar textura."
+   }
+  ],
+  "keys": [
+   "Asa o cuece la verdura y escurre: el agua descontrola la masa.",
+   "Descuenta el agua del puré de la hidratación.",
+   "El color baja con el horneado; usa más puré para marcarlo.",
+   "Sazona un poco más: la verdura diluye el sabor.",
+   "La remolacha y la espinaca dan más color que sabor."
+  ],
+  "errors": [
+   {
+    "p": "Masa pegajosa",
+    "fix": "Puré húmedo. Escurre y descuenta agua."
+   },
+   {
+    "p": "Color apagado",
+    "fix": "Poco puré o mucho horno. Sube puré y baja temperatura."
+   },
+   {
+    "p": "Miga gomosa",
+    "fix": "Exceso de puré. Baja al 30 %."
+   }
+  ],
+  "history": "Añadir calabaza o verduras a la masa es un recurso doméstico para ahorrar harina y dar humedad. En la panadería actual se emplea para dar color y sabor.",
+  "uses": [
+   "Pan de temporada de otoño",
+   "Acompañamiento de cremas y sopas",
+   "Tostas con queso de cabra",
+   "Bocadillos vegetales"
+  ],
+  "keep": "3 días en paño. Mejor en frío si lleva verdura fresca. Congela rebanadas.",
+  "pro": "Aprovecha calabaza asada de la brasa o del horno; el sabor ahumado queda muy bien. Es un pan de temporada que puede variar con lo que haya.",
+  "related": [
+   "calabaza",
+   "patata-y-boniato",
+   "pan-de-semillas",
+   "pan-y-focaccia",
+   "pan-de-patata"
+  ]
+ },
+ {
+  "id": "panecillos-de-mesa",
+  "name": "Panecillos de mesa",
+  "name_en": "Table rolls",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "panecillos",
+   "bollitos de mesa",
+   "pan de servicio",
+   "dinner rolls",
+   "mini panes",
+   "petit pain"
+  ],
+  "summary": "Piezas pequeñas de 40-60 g para el servicio de pan en sala: se hornean por tandas y se sirven templadas.",
+  "what": "El panecillo de mesa es una pieza de pocos bocados, con corteza fina y miga tierna, pensada para servirse templada con aceite, mantequilla o salsa. Se hace con una masa base de pan con un poco de grasa y leche, o con la masa del pan de la casa en formato pequeño. Lo importante es el peso uniforme, el horneado en el momento y la presentación.",
+  "base": {
+   "for": "20 panecillos de 50 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "600 g"
+    ],
+    [
+     "Agua y leche mezcladas",
+     "360 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 g"
+    ],
+    [
+     "Azúcar",
+     "12 g"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ],
+    [
+     "Levadura fresca",
+     "15 g"
+    ],
+    [
+     "Para pintar: leche",
+     "30 ml"
+    ]
+   ],
+   "steps": [
+    "Amasa todo 8-10 minutos hasta masa lisa y elástica.",
+    "Reposa 60 minutos tapada.",
+    "Divide en 20 piezas de 50 g con báscula.",
+    "Boleta con tensión, coloca en bandeja con papel, separadas 3 cm.",
+    "Fermenta 45 minutos.",
+    "Pinta con leche, greña con un corte o deja lisos.",
+    "Hornea a 220 °C con vapor 10-12 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Peso por pieza",
+    "ratio": "40-60 g",
+    "note": "Más grande obliga a más cocción."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "60 %",
+    "note": "Masa fácil de boleado."
+   },
+   {
+    "use": "Cuota de pan",
+    "ratio": "1-2 panecillos por comensal",
+    "note": "Para planificar la tanda del servicio."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-payes",
+    "name": "Pan payés",
+    "note": "La misma masa en formato hogaza."
+   },
+   {
+    "id": "bagels",
+    "name": "Bagels",
+    "note": "Otro panecillo de masa firme."
+   },
+   {
+    "id": "el-servicio-de-pan",
+    "name": "El servicio de pan",
+    "note": "Cómo se presenta y sirve el pan."
+   }
+  ],
+  "keys": [
+   "Peso exacto para tiempos iguales.",
+   "Boleado con tensión: panecillo alto y redondo.",
+   "Hornea por tandas pequeñas para servir templado.",
+   "Variantes con semillas o hierbas por encima.",
+   "Retarda en frío para tener masa lista."
+  ],
+  "errors": [
+   {
+    "p": "Panecillos planos",
+    "fix": "Poca tensión o fermentación larga. Boleta firme."
+   },
+   {
+    "p": "Duros al enfriar",
+    "fix": "Mucho horno o poca grasa. Baja el tiempo y sirve templado."
+   },
+   {
+    "p": "Tamaños desiguales",
+    "fix": "Divide con báscula o con divisora."
+   }
+  ],
+  "history": "El pan individual para la mesa es una costumbre de restauración, con equivalentes en cocinas de distintos países. Cada casa le da su sello con la masa y los acompañamientos.",
+  "uses": [
+   "Pan de bienvenida en sala",
+   "Acompañamiento de aceite y mantequilla",
+   "Mini bocadillos",
+   "Sopas y cremas"
+  ],
+  "keep": "El mismo día. Congela crudos formados y hornea desde congelados 3-5 minutos más.",
+  "pro": "Congela formados y hornea al momento, de modo que el panecillo caliente salga a la mesa a tiempo. Tuesta ligeramente en el horno de brasa para dar aroma.",
+  "related": [
+   "el-servicio-de-pan",
+   "pan-payes",
+   "pan-y-focaccia",
+   "formado-y-corte-del-pan",
+   "pan-del-dia-y-pan-viejo"
+  ]
  }
 ]
