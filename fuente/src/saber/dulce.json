@@ -25733,5 +25733,5623 @@
    "formado-y-corte-del-pan",
    "pan-del-dia-y-pan-viejo"
   ]
+ },
+ {
+  "id": "brioche-suisse",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Brioche suisse",
+  "name_en": "Brioche suisse (custard and chocolate chip brioche)",
+  "aka": [
+   "suisse",
+   "brioche con pepitas",
+   "brioche con crema y chocolate",
+   "brioche suizo",
+   "brioche pastelero"
+  ],
+  "summary": "Brioche aplanado y doblado sobre crema pastelera y pepitas de chocolate, de mordida blanda y corteza dorada: desayuno de obrador y postre de merienda.",
+  "what": "Es una pieza de [[brioche]] que se estira en óvalo, se dobla sobre sí misma o se cierra con una tapa, y lleva dentro crema pastelera y pepitas de chocolate que aguantan el horno. No es lo mismo que el [[bollos-suizos|bollo suizo]] de panadería: aquí la masa es mantecosa de bollería francesa y el relleno es la gracia de la pieza. La crema debe ser espesa para no escaparse; las pepitas, de las que no se funden del todo.",
+  "base": {
+   "for": "12 piezas de 90 g de masa",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Levadura fresca",
+     "20 g"
+    ],
+    [
+     "Huevos",
+     "250 g (5 uds)"
+    ],
+    [
+     "Leche entera fría",
+     "50 g"
+    ],
+    [
+     "Mantequilla en pomada",
+     "200 g"
+    ],
+    [
+     "Crema pastelera espesa",
+     "240 g"
+    ],
+    [
+     "Pepitas de chocolate para horno",
+     "120 g"
+    ],
+    [
+     "Huevo y leche para dorar",
+     "1 huevo y 1 cucharada"
+    ],
+    [
+     "Azúcar perlado",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, azúcar, sal, levadura, huevos y leche a velocidad media 8-10 minutos, hasta que la masa se despegue del bol.",
+    "Incorpora la mantequilla en tres veces y sigue amasando 8-10 minutos hasta que haga membrana fina sin romperse. Temperatura final de masa: 24-26 °C.",
+    "Fermenta 1 hora a temperatura ambiente y una noche a 4 °C. Divide en piezas de 90 g, boléalas y reposa 20 minutos en frío.",
+    "Estira cada pieza en un rectángulo de 10 x 14 cm. Escudilla 20 g de crema a lo largo, reparte 10 g de pepitas y cierra doblando la masa, o tapa con un segundo disco fino.",
+    "Coloca sobre bandeja con papel, deja fermentar 90 minutos a 26-28 °C hasta que casi doble.",
+    "Dora con huevo y leche, espolvorea azúcar perlado y hornea a 180 °C unos 14-16 minutos.",
+    "Enfría sobre rejilla."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "30 g de relleno por 90 g de masa (un tercio)",
+    "note": "Más crema revienta en el horno; menos se queda seco."
+   },
+   {
+    "use": "Crema para hornear",
+    "ratio": "Crema pastelera con 50 g de almidón por litro de leche",
+    "note": "Más firme de lo normal para que no corra."
+   }
+  ],
+  "variants": [
+   {
+    "id": "brioche",
+    "name": "Brioche base",
+    "note": "La masa de partida, sin relleno ni crema."
+   },
+   {
+    "id": "bollos-suizos",
+    "name": "Bollo suizo",
+    "note": "Masa más sencilla, sin crema, con pepitas o azúcar."
+   }
+  ],
+  "keys": [
+   "Crema pastelera bien espesa y fría: caliente funde la mantequilla de la masa al cerrar.",
+   "Pepitas aptas para horno: las normales se funden y se pierden.",
+   "Amasa hasta membrana; un brioche flojo se aplana y se abre.",
+   "No sobrepases la fermentación final: la crema desborda y la miga queda aérea y seca.",
+   "Cierra bien los bordes, con un poco de huevo si hace falta."
+  ],
+  "errors": [
+   {
+    "p": "Se escapa la crema",
+    "fix": "Crema floja o demasiada. Espésala, reduce a 20 g y sella los bordes con huevo."
+   },
+   {
+    "p": "Miga seca y apelmazada",
+    "fix": "Falta de amasado o horno largo. Amasa hasta membrana y saca en cuanto dore uniformemente."
+   },
+   {
+    "p": "Fondo pálido y tierno",
+    "fix": "Bandeja fría o muy abajo. Hornea con la bandeja en la parte media y precalentada."
+   },
+   {
+    "p": "Pepitas fundidas",
+    "fix": "Usa pepitas de horno o añádelas tras el reposo, sin amasarlas."
+   }
+  ],
+  "history": "La bollería francesa de masa enriquecida con mantequilla y huevo ha dado muchos formatos rellenos de crema pastelera. Esta combinación de brioche, crema y chocolate se hizo habitual en las panaderías y pastelerías francesas y de ahí pasó a otros países.",
+  "uses": [
+   "Desayuno de hotel",
+   "Merienda en carta",
+   "Brunch de fin de semana"
+  ],
+  "keep": "Mejor el mismo día. Con la crema dentro, no lo dejes más de 2 horas fuera de frío: guárdalo tapado a 0-4 °C hasta 24 horas y recalienta 4 minutos a 170 °C.",
+  "pro": "Forma la víspera y deja la bandeja en frío; por la mañana fermenta y hornea en tandas de 12. Para brunch, caliéntalo 3 minutos a 170 °C y sírvelo con una bola de [[helado-de-vainilla]].",
+  "related": [
+   "brioche",
+   "crema-pastelera",
+   "bollos-suizos",
+   "masas-laminadas-fermentadas",
+   "rollos-de-canela",
+   "helado-de-vainilla"
+  ]
+ },
+ {
+  "id": "pain-aux-raisins-y-caracolas",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Pain aux raisins y caracolas",
+  "name_en": "Pain aux raisins and spiral pastries",
+  "aka": [
+   "pain aux raisins",
+   "caracola de crema",
+   "caracolas de pasas",
+   "caracola de hojaldre",
+   "bollo de pasas y crema",
+   "escargot"
+  ],
+  "summary": "Masa laminada fermentada enrollada con crema pastelera y pasas en espiral: bollería de desayuno de miga abierta y capas visibles.",
+  "what": "Se parte de la masa de croissant (ver [[masas-laminadas-fermentadas]]), se estira en un rectángulo, se unta con crema pastelera, se reparten pasas maceradas y se enrolla. Los cortes en rodajas dejan la espiral. En España se llaman caracolas, y en Francia, pain aux raisins. Se diferencia del [[rollos-de-canela|rollo de canela]] en que aquí el laminado manda y no se baña en glaseado denso.",
+  "base": {
+   "for": "24 piezas de unos 65 g",
+   "items": [
+    [
+     "Masa de croissant laminada y reposada",
+     "1,1 kg"
+    ],
+    [
+     "Crema pastelera espesa",
+     "300 g"
+    ],
+    [
+     "Pasas sultanas",
+     "150 g"
+    ],
+    [
+     "Ron o agua caliente para macerar",
+     "60 ml"
+    ],
+    [
+     "Huevo para dorar",
+     "1"
+    ],
+    [
+     "Almíbar o albaricoque para brillo",
+     "60 g"
+    ]
+   ],
+   "steps": [
+    "Hidrata las pasas 30 minutos en ron y agua caliente a partes iguales, escurre y seca con paño.",
+    "Estira la masa laminada hasta 4 mm, en un rectángulo de 40 x 60 cm, sin romper las capas. Mantenla fría.",
+    "Extiende la crema pastelera en capa fina por toda la superficie, dejando 2 cm libres en el lado largo del final.",
+    "Reparte las pasas de manera uniforme y enrolla firme desde el lado largo, sin apretar en exceso.",
+    "Sella con un poco de huevo y congela 20 minutos para cortar limpio.",
+    "Corta rodajas de 2,5 cm con cuchillo de sierra y coloca sobre bandeja forrada, separadas.",
+    "Fermenta 2 horas a 26-27 °C, sin superar los 28 °C para que no sude la mantequilla.",
+    "Dora con huevo y hornea a 190 °C unos 15-18 minutos hasta dorado intenso. Pinta con almíbar nada más salir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "250-300 g de crema y 120-150 g de pasas por kilo de masa",
+    "note": "Capa fina para que el enrollado no se abra."
+   },
+   {
+    "use": "Fermentación",
+    "ratio": "2 h a 26-27 °C",
+    "note": "Por encima de 28 °C se funde la mantequilla del laminado."
+   },
+   {
+    "use": "Grosor de corte",
+    "ratio": "2,5 cm",
+    "note": "Más grueso, el centro queda crudo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rollos-de-canela",
+    "name": "Rollo de canela",
+    "note": "Masa enriquecida sin laminar, rellena de canela y azúcar."
+   },
+   {
+    "id": "kouign-amann",
+    "name": "Kouign-amann",
+    "note": "Laminado con azúcar en lugar de relleno."
+   },
+   {
+    "id": null,
+    "name": "Caracola de chocolate",
+    "note": "Sustituye pasas por pepitas y crema por ganache espeso."
+   }
+  ],
+  "keys": [
+   "Masa fría siempre: si suda, el laminado se pierde.",
+   "Crema espesa y fría; las pasas bien secas.",
+   "Corta con la masa firme, congelada 20 minutos: queda el corte limpio.",
+   "Un poco de sitio entre piezas: se expanden y se pegan si fermentan muy juntas.",
+   "Pinta con almíbar caliente justo al salir del horno para dar brillo y proteger la corteza."
+  ],
+  "errors": [
+   {
+    "p": "Se abre la espiral",
+    "fix": "Enrollado flojo o crema blanda. Aprieta suave y congela antes de cortar."
+   },
+   {
+    "p": "Sale mantequilla en la bandeja",
+    "fix": "Fermentación demasiado caliente o horno flojo. Fermenta por debajo de 28 °C y hornea a 190 °C."
+   },
+   {
+    "p": "Centro crudo",
+    "fix": "Rodajas muy gruesas o horno alto. Corta a 2,5 cm y baja a 180 °C los últimos 5 minutos."
+   },
+   {
+    "p": "Pasas quemadas",
+    "fix": "Estaban secas y expuestas. Maceradas, y bien cubiertas por la espiral."
+   }
+  ],
+  "history": "La bollería de masa laminada fermentada se desarrolló en la pastelería vienesa y francesa y se extendió a toda Europa. Las espirales con crema y pasas son un clásico del desayuno francés y español.",
+  "uses": [
+   "Desayuno",
+   "Merienda",
+   "Bandeja de bollería de brunch",
+   "Base para postre templado con nata"
+  ],
+  "keep": "El mismo día, crujiente. Con la crema pastelera dentro, guárdala tapada a 0-4 °C hasta 24 horas; 4 minutos a 170 °C recuperan el crujiente. La masa ya enrollada y cortada se puede congelar y fermentar al sacarla.",
+  "pro": "Enrolla y corta el día anterior, congela en bandeja y saca por la mañana a fermentar en cámara de 27 °C. Hornea en tandas de 12 o de 24 según el horno y pinta con almíbar al salir. Si la carta de brunch lo pide, corta una pieza por la mitad y sírvela con [[nata-montada-y-chantilly]] y fruta.",
+  "related": [
+   "masas-laminadas-fermentadas",
+   "crema-pastelera",
+   "rollos-de-canela",
+   "kouign-amann",
+   "hojaldre",
+   "nata-montada-y-chantilly"
+  ]
+ },
+ {
+  "id": "danesas",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Danesas",
+  "name_en": "Danish pastries",
+  "aka": [
+   "danish",
+   "danish pastry",
+   "danesas de crema",
+   "pasteles daneses",
+   "bollería danesa",
+   "wienerbrød"
+  ],
+  "summary": "Bollería de masa laminada fermentada con mantequilla, rellena de crema, mermelada o fruta: de miga ligera, capas finas y borde dorado.",
+  "what": "La danesa usa una masa parecida a la del croissant, pero más rica en huevo y azúcar, que se corta en cuadrados, se dobla de formas distintas (cometa, molinillo, corona, cesta) y se rellena con crema pastelera, frutos rojos o compota. Se hornea y se brilla con almíbar. A diferencia del [[hojaldre]], lleva levadura, así que sube por fermentación y por vapor. Los detalles de laminado están en [[masas-laminadas-fermentadas]].",
+  "base": {
+   "for": "16 piezas de unos 70 g de masa",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Levadura fresca",
+     "25 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2 uds)"
+    ],
+    [
+     "Leche fría",
+     "160 g"
+    ],
+    [
+     "Mantequilla en pomada para la masa",
+     "40 g"
+    ],
+    [
+     "Mantequilla para laminar (82 % MG)",
+     "250 g"
+    ],
+    [
+     "Crema pastelera",
+     "300 g"
+    ],
+    [
+     "Fruta (albaricoque, cereza o frutos rojos)",
+     "250 g"
+    ],
+    [
+     "Huevo para dorar y almíbar",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa todos los ingredientes menos la mantequilla de laminar hasta masa lisa, sin desarrollar demasiado. Reposa 1 hora en frío a 4 °C.",
+    "Aplana la mantequilla de laminar a 1 cm entre papeles, formando un cuadrado y mantenla a 14-16 °C.",
+    "Estira la masa, encierra la mantequilla y da 3 pliegues sencillos, con 30 minutos de reposo en frío entre cada uno.",
+    "Estira a 5 mm y corta cuadrados de 12 x 12 cm (unos 70 g).",
+    "Forma cometas: pliega las esquinas al centro, o molinillo con cortes diagonales; deja un hueco central.",
+    "Escudilla 25 g de crema en el centro y coloca fruta encima.",
+    "Fermenta 90 minutos a 26 °C, dora con huevo y hornea a 190 °C unos 16 minutos.",
+    "Brilla con almíbar o con mermelada de albaricoque colada y caliente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mantequilla de laminar",
+    "ratio": "25-30 % del peso de la masa sin mantequilla",
+    "note": "Por debajo hay pocas capas; por encima, el pliegue chorrea."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "1/3 del peso de la pieza",
+    "note": "Crema y fruta juntas para evitar que se seque la miga."
+   },
+   {
+    "use": "Temperatura de trabajo",
+    "ratio": "Masa y mantequilla a 14-16 °C",
+    "note": "Plástica, ni dura ni blanda."
+   }
+  ],
+  "variants": [
+   {
+    "id": "masas-laminadas-fermentadas",
+    "name": "Croissant y napolitana",
+    "note": "Misma técnica con menos azúcar y relleno."
+   },
+   {
+    "id": "kouign-amann",
+    "name": "Kouign-amann",
+    "note": "Laminado con azúcar."
+   },
+   {
+    "id": "milhojas-y-palmeras",
+    "name": "Hojaldre sin levadura",
+    "note": "Sube solo por el vapor; no lleva fermentación."
+   }
+  ],
+  "keys": [
+   "Mantequilla y masa a la misma consistencia: es lo que hace las capas.",
+   "Reposa en frío entre pliegues; sin descanso, la masa encoge.",
+   "Crema espesa y fruta escurrida: el agua de la fruta quema la masa por debajo.",
+   "Hornea sin prisa: más de 200 °C dora fuera y deja crudo el interior.",
+   "Brillo caliente al salir, sin esperar."
+  ],
+  "errors": [
+   {
+    "p": "Sale mantequilla al horno",
+    "fix": "Fermentó caliente o la masa se rompió al laminar. Fermenta por debajo de 28 °C."
+   },
+   {
+    "p": "Capas pegadas",
+    "fix": "Mantequilla demasiado fría al plegar. Atempérala a 14-16 °C."
+   },
+   {
+    "p": "Relleno hundido y húmedo",
+    "fix": "Fruta con agua. Escúrrela o saltéala antes."
+   },
+   {
+    "p": "Base blanda",
+    "fix": "Horno bajo o bandeja fría. Hornea a 190 °C con bandeja precalentada."
+   }
+  ],
+  "history": "El nombre indica Dinamarca, y la técnica suele atribuirse a la influencia de la pastelería vienesa; de ahí se extendió a todo el mundo con diferentes rellenos. Es una de las bollerías más imitadas.",
+  "uses": [
+   "Desayuno de hotel",
+   "Brunch",
+   "Bandeja de pastelería para café",
+   "Base de postre con helado de queso"
+  ],
+  "keep": "Mejor el día que se hacen. Con crema y fruta, a 0-4 °C hasta 24 horas; fuera de frío, solo el tiempo de servicio. Recupera con 4 minutos a 170 °C. Laminado y formado se congela crudo y se fermenta al sacarlo.",
+  "pro": "La masa se lamina el día anterior y se corta y rellena por la mañana. Formas distintas permiten variar la bandeja con una sola masa. Para servicio de fin de semana prepara 4 sabores y señala cada uno con un detalle distinto de plegado.",
+  "related": [
+   "masas-laminadas-fermentadas",
+   "hojaldre",
+   "crema-pastelera",
+   "kouign-amann",
+   "milhojas-y-palmeras",
+   "frutas-en-almibar"
+  ]
+ },
+ {
+  "id": "medialunas",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Medialunas",
+  "name_en": "Argentine medialunas (sweet crescents)",
+  "aka": [
+   "medialunas de manteca",
+   "medialunas de grasa",
+   "medialuna argentina",
+   "croissant argentino"
+  ],
+  "summary": "Bollería argentina de masa dulce laminada y fermentada, de forma de media luna, con almíbar brillante: la de manteca es más dulce y esponjosa, la de grasa más seca.",
+  "what": "La medialuna argentina es un cruasán más pequeño, más dulce y de miga más blanda, con una cobertura final de almíbar. Se hace con masa de leche, huevo y azúcar, y laminado ligero con mantequilla (de manteca) o con grasa de vaca (de grasa). Se toma en el café con leche. A diferencia del [[masas-laminadas-fermentadas|croissant]] francés, las capas son pocas y la miga queda más cercana a la del [[brioche]].",
+  "base": {
+   "for": "20 piezas de 60 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "80 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Levadura fresca",
+     "25 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2 uds)"
+    ],
+    [
+     "Leche",
+     "200 g"
+    ],
+    [
+     "Mantequilla en pomada para la masa",
+     "50 g"
+    ],
+    [
+     "Mantequilla para laminar",
+     "200 g"
+    ],
+    [
+     "Miel",
+     "20 g"
+    ],
+    [
+     "Esencia de vainilla",
+     "1 cucharadita"
+    ],
+    [
+     "Almíbar (1 de agua : 1 de azúcar)",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, azúcar, sal, levadura, huevos, leche, miel y vainilla hasta masa lisa. Añade los 50 g de mantequilla y amasa hasta absorber. Reposa 1 hora en frío.",
+    "Forma un bloque de 200 g de mantequilla laminar y mantenla a 15 °C.",
+    "Encierra la mantequilla y da 2 pliegues dobles, con 30 minutos de frío entre ellos.",
+    "Estira a 5 mm y corta triángulos largos de 12 cm de base por 20 de alto.",
+    "Enrolla desde la base hacia la punta, curva las puntas para dar forma de luna y pon la punta debajo.",
+    "Fermenta 90 minutos a 26 °C hasta que dupliquen. Dora con huevo y leche.",
+    "Hornea a 190 °C unos 14-16 minutos hasta dorado profundo.",
+    "Pinta con almíbar caliente nada más salir, en dos capas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa dulce",
+    "ratio": "16 % de azúcar sobre harina",
+    "note": "Es más dulce que un croissant francés (10 %)."
+   },
+   {
+    "use": "Mantequilla",
+    "ratio": "50 % sobre la harina entre masa y laminado",
+    "note": "Con 40 % salen más secas."
+   },
+   {
+    "use": "Almíbar",
+    "ratio": "1:1 azúcar y agua",
+    "note": "Cubierta final brillante."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Medialuna de grasa",
+    "note": "Masa menos dulce, laminada con grasa; más crujiente y seca."
+   },
+   {
+    "id": "masas-laminadas-fermentadas",
+    "name": "Croissant",
+    "note": "Más capas y menos azúcar."
+   },
+   {
+    "id": "brioche",
+    "name": "Brioche en media luna",
+    "note": "Sin laminar, mucho más blando."
+   }
+  ],
+  "keys": [
+   "Solo dos pliegues: no busques el alveolado del croissant.",
+   "Mantequilla y masa a la misma temperatura.",
+   "El almíbar es parte de la medialuna: debe cubrir y brillar.",
+   "Enrolla suelto: sin tensión la forma no se abre.",
+   "Fermenta sin prisa por debajo de 28 °C."
+  ],
+  "errors": [
+   {
+    "p": "Se abren al hornear",
+    "fix": "Enrollado muy flojo. Aprieta ligeramente y deja la punta debajo."
+   },
+   {
+    "p": "Secas",
+    "fix": "Demasiado horno. Baja a 180 °C y retira en cuanto doren."
+   },
+   {
+    "p": "Almíbar pegajoso",
+    "fix": "Muy espeso. Respeta 1:1 y aplícalo caliente."
+   },
+   {
+    "p": "Sin hojaldrado",
+    "fix": "Mantequilla blanda. Mantén 15 °C y reposa entre pliegues."
+   }
+  ],
+  "history": "Son una pieza esencial de las panaderías argentinas, donde se conocen como facturas junto con otros bollos. Derivan de la bollería vienesa y francesa traída por la inmigración europea.",
+  "uses": [
+   "Desayuno y merienda",
+   "Bocadillo pequeño con jamón y queso",
+   "Bandeja de café",
+   "Base para bread pudding"
+  ],
+  "keep": "El día que se hacen. Pasado un día se recuperan 4 minutos a 170 °C. Se congelan crudas formadas y se fermentan al sacar.",
+  "pro": "En producción se lamina el día anterior y se forman por la noche; por la mañana fermentan en cámara y se hornean. Se pueden rellenar de dulce de leche con manga tras hornear.",
+  "related": [
+   "masas-laminadas-fermentadas",
+   "brioche",
+   "danesas",
+   "kouign-amann",
+   "hojaldre"
+  ]
+ },
+ {
+  "id": "bomba-de-crema",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Bomba de crema",
+  "name_en": "Cream-filled doughnut (bomba)",
+  "aka": [
+   "bomba",
+   "bomba rellena",
+   "berlina de crema",
+   "bola de berlín rellena",
+   "bombas de nata",
+   "krapfen relleno"
+  ],
+  "summary": "Bola de masa de levadura frita, rellena de crema pastelera y rebozada en azúcar: pieza de pastelería de mostrador de miga esponjosa y aceite limpio.",
+  "what": "La bomba es una [[berlinas-y-donuts|berlina]] frita y rellena por dentro con manga de crema pastelera, nata o crema de chocolate. Esta ficha trata de la pieza terminada: el relleno, la fritura y el rebozado. La masa es de bollería con levadura, fermentada hasta casi duplicar, y debe freírse con un aro blanco alrededor del centro.",
+  "base": {
+   "for": "14 bombas de 70 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Levadura fresca",
+     "25 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2 uds)"
+    ],
+    [
+     "Leche",
+     "200 g"
+    ],
+    [
+     "Mantequilla",
+     "60 g"
+    ],
+    [
+     "Ralladura de limón",
+     "1"
+    ],
+    [
+     "Aceite de girasol alto oleico para freír",
+     "3 l"
+    ],
+    [
+     "Crema pastelera",
+     "400 g"
+    ],
+    [
+     "Azúcar para rebozar",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Amasa todo menos la mantequilla 8 minutos; añade la mantequilla y amasa hasta membrana. Reposa 1 hora.",
+    "Divide en 14 bolas de 70 g, bolea y deja fermentar 60-75 minutos a 28 °C sobre papel enharinado.",
+    "Calienta el aceite a 170-175 °C. Deja las bolas 20 minutos al aire para que formen costra fina.",
+    "Fríe 2 minutos por lado, sin tapar; la bola debe flotar y marcar el aro blanco.",
+    "Escurre sobre rejilla 1 minuto y reboza en azúcar mientras estén calientes.",
+    "Enfría por completo. Haz un agujero con la punta de un palillo o una boquilla y rellena con 25 g de crema.",
+    "Sirve el mismo día."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "25-30 g de crema por pieza de 70 g",
+    "note": "Al tacto debe quedar llena, sin que rezume."
+   },
+   {
+    "use": "Freír",
+    "ratio": "170-175 °C, 4 minutos en total",
+    "note": "Más caliente, quema por fuera y queda crudo dentro."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "100 g por 14 bombas",
+    "note": "Rebozar con la pieza caliente."
+   }
+  ],
+  "variants": [
+   {
+    "id": "berlinas-y-donuts",
+    "name": "Berlina clásica",
+    "note": "La masa sin rellenar o con mermelada."
+   },
+   {
+    "id": "xuixos",
+    "name": "Xuixo",
+    "note": "Bollo frito relleno de crema, de Girona."
+   },
+   {
+    "id": "cremas-untables-de-frutos-secos",
+    "name": "Rellena de crema de frutos secos",
+    "note": "Con crema de avellana o de pistacho."
+   }
+  ],
+  "keys": [
+   "Aceite estable a 170-175 °C, con termómetro.",
+   "Costra de aire antes de freír: absorbe menos grasa.",
+   "Rellena con la bomba ya fría: con la masa caliente la crema se afloja y se licúa.",
+   "Reboza en azúcar mientras la masa aún está caliente.",
+   "Aceite filtrado y renovado: el aceite viejo da sabor a rancio."
+  ],
+  "errors": [
+   {
+    "p": "Sin aro blanco",
+    "fix": "Masa pasada de fermentación o poco aceite. Fermenta menos y fríe con aceite de sobra para que las bolas floten libres."
+   },
+   {
+    "p": "Grasienta",
+    "fix": "Aceite frío o masa blanda. Mantén 170 °C y no cargues la freidora."
+   },
+   {
+    "p": "Cruda por dentro",
+    "fix": "Aceite muy caliente. Baja a 170 °C y fríe 2 minutos por lado."
+   },
+   {
+    "p": "Crema que se licúa",
+    "fix": "La bomba estaba tibia. Rellena fría."
+   }
+  ],
+  "history": "Las bolas de masa fritas con relleno de crema o mermelada son habituales en Europa central y se extendieron por España y Latinoamérica con distintos nombres.",
+  "uses": [
+   "Mostrador de pastelería",
+   "Postre de temporada",
+   "Con salsa de chocolate al lado",
+   "Merienda de feria"
+  ],
+  "keep": "El día que se hace. Con crema, a 0-4 °C hasta 24 horas, aunque pierde esponjosidad. Las bolas formadas sin freír aguantan hasta 12 horas en cámara, tapadas; atempéralas antes de freír.",
+  "pro": "Fermenta en bandejas, fríe por tandas de 4 o 5 y rellena al momento del pedido con manga y boquilla fina. Filtra el aceite al terminar. Para servicio, una bomba templada con una bola de helado es un postre rápido.",
+  "related": [
+   "berlinas-y-donuts",
+   "crema-pastelera",
+   "xuixos",
+   "churros-y-masas-fritas",
+   "brioche",
+   "cremas-untables-de-frutos-secos"
+  ]
+ },
+ {
+  "id": "muffins",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Muffins",
+  "name_en": "Muffins",
+  "aka": [
+   "magdalenas americanas",
+   "muffin de arándanos",
+   "muffin de chocolate",
+   "muffins caseros",
+   "magdalenas grandes"
+  ],
+  "summary": "Bizcochitos individuales de masa batida a mano por el método «de dos cuencos»: secos por un lado, húmedos por otro, mezclados al final y horneados con un golpe de calor inicial.",
+  "what": "El muffin es una masa de batido rápido, levantada con levadura química y sin amasar. Se llama método muffin al de mezclar ingredientes secos y líquidos por separado y juntarlos con pocos movimientos: se busca humedecer la harina, no desarrollarla. Con aceite o mantequilla fundida salen más jugosos y se conservan mejor que con mantequilla pomada, que es el del bizcocho clásico ([[bizcochos]]). No es una magdalena: lleva más líquido, sube más y tiene cúpula.",
+  "base": {
+   "for": "12 muffins de 85 g en molde de 150 ml",
+   "items": [
+    [
+     "Harina de repostería",
+     "300 g"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Levadura química",
+     "12 g"
+    ],
+    [
+     "Sal",
+     "3 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2 uds)"
+    ],
+    [
+     "Leche entera",
+     "200 g"
+    ],
+    [
+     "Aceite de girasol suave o mantequilla fundida",
+     "90 g"
+    ],
+    [
+     "Extracto de vainilla",
+     "1 cucharadita"
+    ],
+    [
+     "Arándanos o chocolate en trozos",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Precalienta el horno a 200 °C. Forra el molde con cápsulas de papel y engrásalas por encima.",
+    "Mezcla harina, azúcar, levadura y sal en un bol grande. Reserva un puñado de harina para pasar los arándanos.",
+    "En otro bol bate huevos, leche, aceite y vainilla.",
+    "Vierte los líquidos sobre los secos y mezcla con espátula 10-12 movimientos, hasta ver apenas harina seca. La masa debe quedar grumosa.",
+    "Incorpora los arándanos enharinados con dos movimientos más.",
+    "Rellena 3/4 de cada cápsula, unos 85 g, con cuchara de helado.",
+    "Hornea 5 minutos a 200 °C y baja a 180 °C 15-18 minutos más. Salen cuando un palillo sale limpio.",
+    "Deja 5 minutos en el molde y pasa a rejilla."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Líquidos",
+    "ratio": "1,3 partes de líquido (leche, huevo y grasa) por cada parte de harina",
+    "note": "Masa espesa pero que cae de la cuchara."
+   },
+   {
+    "use": "Levadura química",
+    "ratio": "4 % sobre el peso de la harina",
+    "note": "Más da sabor a producto químico y se hunde."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "40-45 % sobre la harina",
+    "note": "Menos y se vuelve pan; más y se quema."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bizcochos",
+    "name": "Magdalena y bizcocho",
+    "note": "Se baten huevos y azúcar; miga más fina."
+   },
+   {
+    "id": "scones",
+    "name": "Scone",
+    "note": "Masa rápida con mantequilla fría, más seca."
+   },
+   {
+    "id": "panes-rapidos-sin-levadura",
+    "name": "Pan de soda",
+    "note": "Misma lógica de masa rápida salada."
+   }
+  ],
+  "keys": [
+   "Mezcla poco: los grumos son buenos, el exceso de amasado da túneles y miga gomosa.",
+   "Golpe inicial de 200 °C para formar la cúpula, después baja a 180 °C.",
+   "Todo a temperatura ambiente, sobre todo huevos y leche.",
+   "Enharina la fruta para que no se hunda en el fondo.",
+   "Con aceite se conservan más tiernos; con mantequilla, más sabor."
+  ],
+  "errors": [
+   {
+    "p": "Túneles y miga gomosa",
+    "fix": "Exceso de mezcla. Para en cuanto desaparezca la harina seca."
+   },
+   {
+    "p": "Se hunde el centro",
+    "fix": "Horno bajo o demasiada levadura. Respeta 4 % y mantén el golpe inicial."
+   },
+   {
+    "p": "Fruta en el fondo",
+    "fix": "Masa floja o fruta mojada. Seca y enharina la fruta."
+   },
+   {
+    "p": "Cúpula plana",
+    "fix": "Masa reposada demasiado: la levadura química actúa al mojar. Hornea enseguida."
+   }
+  ],
+  "history": "El muffin de masa rápida con levadura química se consolidó en la repostería de los países anglosajones y en Estados Unidos, donde es de consumo diario. El del método de dos cuencos es lo que hoy se entiende por muffin.",
+  "uses": [
+   "Desayuno",
+   "Merienda",
+   "Bandeja de café",
+   "Base de postre con crema",
+   "Muffin salado de queso y hierbas"
+  ],
+  "keep": "Cubierto, a temperatura ambiente hasta 2 días. Se congelan cocidos y se recuperan 8 minutos a 160 °C. La masa cruda no se guarda: la levadura se agota.",
+  "pro": "Pesa los secos de antemano en bolsas y los líquidos, en recipiente, y junta al momento. Hornea en tandas con cuchara dosificadora. Cambia la fruta por producto de temporada: higos de la isla en septiembre, naranja en invierno.",
+  "related": [
+   "bizcochos",
+   "scones",
+   "panes-rapidos-sin-levadura",
+   "bizcochos-humedos",
+   "precision-en-pasteleria"
+  ]
+ },
+ {
+  "id": "scones",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Scones",
+  "name_en": "Scones",
+  "aka": [
+   "scone",
+   "bollitos de té",
+   "panecillos de té",
+   "scones de pasas"
+  ],
+  "summary": "Bollos de masa rápida con mantequilla fría, levadura química y poca mano: miga tierna, corteza fina y se parten para servir con nata y mermelada.",
+  "what": "El scone es un bollo de masa corta levantada con levadura química, cercano a la masa de [[masa-quebrada]] por la mantequilla fría trabajada con la harina. No se amasa: se junta y se pliega. Sube en vertical, con un lado quebradizo, y se sirve templado, partido por la mitad. Los salados con queso son una variante de [[panes-rapidos-sin-levadura]].",
+  "base": {
+   "for": "12 scones de 6 cm",
+   "items": [
+    [
+     "Harina de repostería",
+     "500 g"
+    ],
+    [
+     "Levadura química",
+     "20 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Sal",
+     "5 g"
+    ],
+    [
+     "Mantequilla muy fría en dados",
+     "125 g"
+    ],
+    [
+     "Leche fría",
+     "200 g"
+    ],
+    [
+     "Huevo",
+     "1 (50 g)"
+    ],
+    [
+     "Huevo y leche para dorar",
+     "1 huevo y 1 cucharada"
+    ],
+    [
+     "Pasas o ralladura de limón (opcional)",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Precalienta el horno a 210 °C con la bandeja dentro.",
+    "Mezcla harina, levadura, azúcar y sal. Añade la mantequilla fría y arena con las yemas de los dedos hasta migas del tamaño de guisante.",
+    "Bate leche y huevo y vierte de golpe. Une con espátula hasta que no quede harina seca. Añade las pasas si las usas.",
+    "Vuelca sobre mesa enharinada, junta sin amasar y pliega en tres, dos veces.",
+    "Estira a 3 cm de grosor y corta con cortapastas de 6 cm, empujando recto sin girar.",
+    "Coloca separados por 2 cm sobre papel, dora solo la parte superior sin que chorree por los lados.",
+    "Hornea 14-16 minutos hasta dorado. Enfría en rejilla 10 minutos y sirve templados."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mantequilla",
+    "ratio": "25 % sobre el peso de la harina",
+    "note": "Más da bollo mantecoso; menos, seco."
+   },
+   {
+    "use": "Levadura química",
+    "ratio": "4 % sobre la harina",
+    "note": "La cantidad estándar de las masas rápidas."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "50 % entre leche y huevo",
+    "note": "Masa blanda, algo pegajosa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "panes-rapidos-sin-levadura",
+    "name": "Scone salado",
+    "note": "Sin azúcar, con queso curado, hierbas o beicon."
+   },
+   {
+    "id": "muffins",
+    "name": "Muffin",
+    "note": "Masa batida más húmeda; método distinto."
+   },
+   {
+    "id": "bollos-suizos",
+    "name": "Bollo de leche",
+    "note": "Con levadura de panadería, más pan."
+   }
+  ],
+  "keys": [
+   "Mantequilla fría y poco manoseo: el calor y el amasado endurecen.",
+   "Corta recto hacia abajo; si giras el cortapastas, los bordes se sellan y no suben.",
+   "Estira grueso, 3 cm: de más fino salen bizcochitos planos.",
+   "Horno bien caliente desde el principio para el golpe de subida.",
+   "Dora solo arriba, sin tocar los bordes."
+  ],
+  "errors": [
+   {
+    "p": "Salen duros",
+    "fix": "Amasado en exceso o masa muy seca. Junta con menos manoseo y algo más de leche."
+   },
+   {
+    "p": "No suben",
+    "fix": "Levadura vencida o cortes con giro. Corta recto y hornea a 210 °C."
+   },
+   {
+    "p": "Torcidos",
+    "fix": "Dorado cayó por los lados. Pinta solo la parte superior."
+   },
+   {
+    "p": "Planos y anchos",
+    "fix": "Masa blanda o mantequilla templada. Enfría los scones 15 minutos antes de hornear."
+   }
+  ],
+  "history": "Es un bollo tradicional de las Islas Británicas, ligado a la merienda con té. Se conocen versiones con y sin huevo, dulces y salados, en muchas regiones.",
+  "uses": [
+   "Merienda con nata y mermelada",
+   "Desayuno",
+   "Scone salado con queso y cebolla",
+   "Guarnición de sopa"
+  ],
+  "keep": "El mismo día, templados. Hasta 2 días en recipiente cerrado y recuperados 5 minutos a 160 °C. Se congelan crudos cortados y se hornean sin descongelar, con 2-3 minutos más.",
+  "pro": "Congela los scones cortados en bandejas y hornea según la demanda. Hornea directamente del congelador, sin descongelar. Con una nata semimontada y un poco de mermelada de fruta de temporada, salen un postre rápido y barato. Para versión salada, 80 g de queso curado rallado y romero.",
+  "related": [
+   "masa-quebrada",
+   "panes-rapidos-sin-levadura",
+   "muffins",
+   "nata-montada-y-chantilly",
+   "bollos-suizos"
+  ]
+ },
+ {
+  "id": "croissant-de-pistacho",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Croissant de pistacho",
+  "name_en": "Pistachio croissant",
+  "aka": [
+   "cruasán de pistacho",
+   "croissant relleno de pistacho",
+   "croissant con crema de pistacho",
+   "pistachio croissant"
+  ],
+  "summary": "Croissant horneado, relleno de crema de pistacho y acabado con glaseado y pistacho picado: bollería de alta gama con mucho sabor de fruto seco.",
+  "what": "Es un croissant de masa laminada (ver [[masas-laminadas-fermentadas]]) al que, ya horneado y frío, se le inyecta una crema de pistacho. La crema es [[crema-pastelera]] con pasta de pistacho y un poco de nata montada, para que sea untuosa y sostenga. Se corona con glaseado de pistacho y trozos tostados. El peso del relleno es la clave: sin dulzor excesivo, con sabor a pistacho tostado.",
+  "base": {
+   "for": "10 croissants",
+   "items": [
+    [
+     "Croissants horneados y fríos",
+     "10 (70 g)"
+    ],
+    [
+     "Leche entera",
+     "300 g"
+    ],
+    [
+     "Yemas",
+     "60 g (3 uds)"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Almidón de maíz",
+     "20 g"
+    ],
+    [
+     "Pasta de pistacho 100 %",
+     "90 g"
+    ],
+    [
+     "Nata 35 % semimontada",
+     "100 g"
+    ],
+    [
+     "Pistachos tostados picados",
+     "60 g"
+    ],
+    [
+     "Azúcar glas",
+     "100 g"
+    ],
+    [
+     "Agua o leche",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Haz una crema pastelera con leche, yemas, azúcar y almidón. Cuece 2 minutos tras el hervor, retira.",
+    "Añade 70 g de pasta de pistacho caliente y mezcla con túrmix. Enfría en film a contacto a 4 °C.",
+    "Bate la crema para aflojar y pliega la nata semimontada. Pásala a manga con boquilla fina.",
+    "Abre los croissants por un lado con cuchillo de sierra o haz tres orificios con la boquilla.",
+    "Rellena con unos 45 g de crema por pieza, hasta que el croissant se note lleno y pesado.",
+    "Mezcla azúcar glas, 20 g de agua y 20 g de pasta de pistacho para un glaseado espeso.",
+    "Pinta la parte superior, espolvorea pistacho picado y deja secar 10 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Crema de pistacho",
+    "ratio": "15-20 % de pasta de pistacho sobre la crema pastelera",
+    "note": "Por encima se vuelve pesada y grasa."
+   },
+   {
+    "use": "Relleno por pieza",
+    "ratio": "40-50 g por croissant de 70 g",
+    "note": "Algo más de un tercio del peso final de la pieza."
+   },
+   {
+    "use": "Glaseado",
+    "ratio": "5 partes de azúcar glas por 1 de líquido",
+    "note": "Para que corra poco."
+   }
+  ],
+  "variants": [
+   {
+    "id": "croissant-de-almendra",
+    "name": "Croissant de almendra",
+    "note": "Reaprovecha croissants del día anterior con frangipane."
+   },
+   {
+    "id": "cremas-untables-de-frutos-secos",
+    "name": "Crema de pistacho pura",
+    "note": "Pasta con azúcar y aceite, sin base de leche."
+   },
+   {
+    "id": "frutos-secos",
+    "name": "Con otros frutos secos",
+    "note": "Avellana o cacahuete en la misma crema."
+   }
+  ],
+  "keys": [
+   "Pasta de pistacho 100 %, sin azúcar ni aceite añadido: es el sabor.",
+   "Rellena fría y justo antes de servir; la crema ablanda la capa de masa.",
+   "Nata semimontada, no firme: la crema debe correr por la boquilla.",
+   "Glaseado fino para que no tape el croissant.",
+   "Pistachos tostados a 150 °C 8 minutos, sin colorear."
+  ],
+  "errors": [
+   {
+    "p": "Crema muy dulce",
+    "fix": "Poca pasta o demasiado azúcar. Baja el azúcar y sube la pasta hasta el 20 %."
+   },
+   {
+    "p": "Croissant blando",
+    "fix": "Rellenado con antelación. Rellena en el servicio."
+   },
+   {
+    "p": "Crema que se corta",
+    "fix": "Pasta fría sobre crema caliente. Mezcla con túrmix."
+   },
+   {
+    "p": "Color verde apagado",
+    "fix": "Pistacho tostado en exceso. Tuesta suave."
+   }
+  ],
+  "history": "La combinación de bollería de mantequilla con pasta de pistacho es de la pastelería europea moderna, y se popularizó en pocos años en muchos obradores. No tiene un origen único documentado.",
+  "uses": [
+   "Desayuno de lujo",
+   "Postre de merienda con té",
+   "Base para postre con helado de pistacho",
+   "Bandeja de brunch"
+  ],
+  "keep": "Croissant horneado: a temperatura ambiente un día. Con crema, a 0-4 °C hasta 24 horas, sin glaseado. La crema aguanta 2 días en frío en manga.",
+  "pro": "Hornea los croissants por la mañana, rellena en el servicio y glasea al momento. La crema en manga con boquilla permite 30 piezas en 10 minutos. Aprovecha las puntas que sobran de laminado.",
+  "related": [
+   "masas-laminadas-fermentadas",
+   "crema-pastelera",
+   "frutos-secos",
+   "croissant-de-almendra",
+   "cremas-untables-de-frutos-secos",
+   "helados-de-frutos-secos"
+  ]
+ },
+ {
+  "id": "cabello-de-angel",
+  "cat": "dulce",
+  "group": "Fruta",
+  "name": "Cabello de ángel",
+  "name_en": "Angel hair (candied squash)",
+  "aka": [
+   "cabello de angel",
+   "cidra cayote",
+   "calabaza cidra",
+   "confitura de calabaza"
+  ],
+  "summary": "Dulce de hebras de calabaza cidra cocidas en almíbar con limón y canela, relleno clásico de bollería y pastelería: se prepara en hebras largas y translúcidas.",
+  "what": "Es la pulpa blanca y fibrosa de la calabaza de cidra (cayote, que no es la cidra cítrica), que se cuece, se deshace en hebras y se confita en almíbar. Es una de las conservas dulces más habituales de la repostería española. Se usa de relleno en [[ensaimada]], empanadillas dulces y pastas de hojaldre, y se diferencia de la [[calabaza]] de cocina por la textura de hilo que se conserva.",
+  "base": {
+   "for": "1 kg de hebras escurridas",
+   "items": [
+    [
+     "Calabaza cidra entera",
+     "2,5-3 kg"
+    ],
+    [
+     "Azúcar",
+     "1 kg"
+    ],
+    [
+     "Agua",
+     "100 ml"
+    ],
+    [
+     "Corteza de limón",
+     "1 pieza"
+    ],
+    [
+     "Canela en rama",
+     "1"
+    ],
+    [
+     "Zumo de limón",
+     "30 ml"
+    ]
+   ],
+   "steps": [
+    "Lava la calabaza y pínchala. Cuece entera al vapor o en agua 60-90 minutos, o en horno a 180 °C una hora larga, hasta que ceda al pinchar.",
+    "Deja enfriar. Abre, retira las pepitas y la piel dura con cuchara.",
+    "Deshaz la pulpa en hebras con un tenedor y escúrrelas 12 horas en un colador, en la cámara a 0-4 °C, para quitar agua.",
+    "Prensa con un paño y pesa. Debes tener 1 kg de hebras bien secas.",
+    "En una olla ancha, cuece el azúcar con 100 ml de agua, canela y corteza de limón hasta 105 °C.",
+    "Añade las hebras con cuidado, sin aplastar, y cuece a fuego muy suave 45-60 minutos, removiendo con tenedor, hasta que sean translúcidas y el almíbar espese (cuando una gota se mantenga en el plato).",
+    "Añade el zumo de limón, retira canela y limón y envasa en caliente en tarros esterilizados, ciérralos y, si no vas a gastarlos en pocas semanas, pasteuriza los tarros 10 minutos en agua a punto de hervor."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Azúcar",
+    "ratio": "1 kg por 1 kg de hebras escurridas",
+    "note": "Proporción de conserva estable; con menos, se estropea antes."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "2,5-3 kg de calabaza por 1 kg de hebras",
+    "note": "Piel, pepitas y agua restan mucho."
+   },
+   {
+    "use": "Punto final",
+    "ratio": "Almíbar a 65-70 °Brix",
+    "note": "Medida con refractómetro; a ojo, gota que se sostiene."
+   }
+  ],
+  "variants": [
+   {
+    "id": "frutas-en-almibar",
+    "name": "Fruta confitada",
+    "note": "Misma lógica de almíbar con fruta troceada."
+   },
+   {
+    "id": "calabaza",
+    "name": "Calabaza dulce",
+    "note": "Con otras calabazas, textura de puré; no se usa en hebras."
+   },
+   {
+    "id": "ensaimada",
+    "name": "Ensaimada rellena",
+    "note": "Su uso más extendido en las islas."
+   }
+  ],
+  "keys": [
+   "Escurre y prensa las hebras antes de confitar: el agua es lo que estropea el dulce.",
+   "Cuece suave: el hervor fuerte rompe las hebras.",
+   "Corteza de limón y canela sin triturar; se retiran al final.",
+   "Envasa caliente, con tarro esterilizado, sin burbujas.",
+   "Deja reposar 24 horas antes de usar."
+  ],
+  "errors": [
+   {
+    "p": "Hebras cortas y pasta",
+    "fix": "Hirvió fuerte o se removió con cuchara. Remueve con tenedor, a fuego mínimo."
+   },
+   {
+    "p": "Moho o fermenta",
+    "fix": "Poco azúcar o hebras húmedas. Respeta 1:1 y escurre bien."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Corteza de limón con parte blanca. Usa solo la capa externa."
+   },
+   {
+    "p": "Muy líquido",
+    "fix": "Falta cocción. Sigue 10 minutos más a fuego muy suave."
+   }
+  ],
+  "history": "Se conoce en la cocina española y de muchos países mediterráneos y americanos desde hace siglos. La calabaza cidra es de origen americano y se asentó como base de conserva dulce en la repostería tradicional.",
+  "uses": [
+   "Relleno de ensaimada",
+   "Empanadillas dulces",
+   "Tartas de hojaldre",
+   "Pasta de pan dulce",
+   "Acompañamiento de queso fresco"
+  ],
+  "keep": "En tarros esterilizados y cerrados al vacío, hasta 12 meses en lugar fresco y oscuro. Abierto, tapado en nevera a 0-4 °C hasta 3 semanas.",
+  "pro": "Es dulce de temporada, de otoño. Haz una tanda grande de 6-8 kg y envasa en tarros. Para servicio, es útil como relleno de [[ensaimada]] o con requesón; sin gluten y sin lácteos.",
+  "related": [
+   "ensaimada",
+   "calabaza",
+   "frutas-en-almibar",
+   "miel-y-azucares",
+   "confituras-y-mermeladas",
+   "hojaldre"
+  ]
+ },
+ {
+  "id": "chaussons-aux-pommes",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Chaussons aux pommes",
+  "name_en": "Apple turnovers",
+  "aka": [
+   "chausson de manzana",
+   "empanadilla de manzana",
+   "apple turnover",
+   "hojaldre de manzana",
+   "pasteles de manzana"
+  ],
+  "summary": "Hojaldre en forma de media luna relleno de compota de manzana espesa: crujiente por fuera, sin que se escape el jugo.",
+  "what": "El chausson es un disco u óvalo de [[hojaldre]] doblado sobre una compota de manzana y sellado. Lo importante es la compota: tiene que ser espesa y fría, porque si lleva agua rompe el hojaldre desde dentro. Se hornea hasta dorado profundo y se brilla con almíbar. Se diferencia de la [[tarte-fine-de-hojaldre|tarta fina]] en que va cerrada y se come con la mano.",
+  "base": {
+   "for": "12 chaussons de 100 g",
+   "items": [
+    [
+     "Hojaldre (3 mm)",
+     "700 g"
+    ],
+    [
+     "Manzana reineta",
+     "700 g (pelada y sin corazón)"
+    ],
+    [
+     "Mantequilla",
+     "30 g"
+    ],
+    [
+     "Azúcar",
+     "70 g"
+    ],
+    [
+     "Zumo de limón",
+     "10 ml"
+    ],
+    [
+     "Canela",
+     "1 cucharadita"
+    ],
+    [
+     "Huevo para dorar",
+     "1"
+    ],
+    [
+     "Almíbar para brillo",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Corta las manzanas en dados de 1 cm. Rehoga con la mantequilla, azúcar, limón y canela 15-20 minutos, tapada y luego destapada, hasta compota espesa.",
+    "Escurre el líquido sobrante si lo hay y enfría por completo en bandeja a 4 °C.",
+    "Estira el hojaldre a 3 mm y corta discos de 14 cm. Reposa 20 minutos en frío.",
+    "Humedece el borde con agua, pon 35 g de compota en un lado y dobla sellando con presión suave.",
+    "Marca el borde con un tenedor y deja 20 minutos en frío.",
+    "Dora con huevo, haz tres cortes diagonales en la parte superior y hornea a 200 °C 10 minutos.",
+    "Baja a 180 °C y sigue 15-18 minutos hasta dorado oscuro.",
+    "Pinta con almíbar al salir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Compota",
+    "ratio": "35 g de compota por 50-60 g de hojaldre",
+    "note": "Más y se desborda."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "200 °C 10 min + 180 °C 15-18 min",
+    "note": "Golpe inicial de subida y luego acabado."
+   },
+   {
+    "use": "Compota espesa",
+    "ratio": "10-12 % de azúcar sobre la manzana",
+    "note": "Con manzana ácida; con dulce, menos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "hojaldre",
+    "name": "Hojaldre base",
+    "note": "De mantequilla, la mejor para este dulce; el rápido sirve en producción."
+   },
+   {
+    "id": "tarte-fine-de-hojaldre",
+    "name": "Tarta fina",
+    "note": "Abierta, con manzana laminada."
+   },
+   {
+    "id": "miguelitos",
+    "name": "Relleno de crema",
+    "note": "Hojaldre relleno de crema, otro formato."
+   }
+  ],
+  "keys": [
+   "Compota espesa y fría; la caliente funde la mantequilla del hojaldre.",
+   "Sella bien y agujerea la parte superior para que salga el vapor.",
+   "No toques el canto al dorar: si cae huevo en el borde, no sube.",
+   "Horno fuerte para subir y bajar después para cocer el centro.",
+   "Bandeja con papel, sin engrasar."
+  ],
+  "errors": [
+   {
+    "p": "Se abre al hornear",
+    "fix": "Borde húmedo o relleno excesivo. Reduce a 35 g y sella con presión."
+   },
+   {
+    "p": "Hojaldre sin subir",
+    "fix": "Masa caliente al hornear. Descansa 20 minutos en frío."
+   },
+   {
+    "p": "Fondo húmedo",
+    "fix": "Compota floja. Reduce hasta que no suelte líquido."
+   },
+   {
+    "p": "Manzana dura",
+    "fix": "Cortada gruesa. Dados de 1 cm y cocción previa completa."
+   }
+  ],
+  "history": "Es un clásico de panadería y pastelería francesa, a base de hojaldre y manzana. Existen versiones en toda Europa con otros rellenos de fruta cocida.",
+  "uses": [
+   "Desayuno francés",
+   "Merienda",
+   "Postre templado con helado",
+   "Bandeja de pastelería"
+  ],
+  "keep": "El día que se hornea, crujiente. Después, 4 minutos a 170 °C. Formados y sin hornear se congelan y se hornean sin descongelar con 5 minutos extra.",
+  "pro": "La compota se prepara con antelación y se guarda en manga en frío 3 días. Congela los chaussons formados y hornea según demanda. Con una cucharada de [[crema-pastelera]] en el fondo hay una versión más rica.",
+  "related": [
+   "hojaldre",
+   "manzana-y-pera",
+   "tartas-de-fruta",
+   "frutas-en-almibar",
+   "miguelitos",
+   "crema-pastelera"
+  ]
+ },
+ {
+  "id": "tarte-fine-de-hojaldre",
+  "cat": "dulce",
+  "group": "Fruta",
+  "name": "Tarta fina de hojaldre",
+  "name_en": "Tarte fine (thin puff pastry tart)",
+  "aka": [
+   "tarte fine",
+   "tarta fina de manzana",
+   "tarta fina de fruta",
+   "tarta fina",
+   "hojaldre con fruta"
+  ],
+  "summary": "Lámina fina de hojaldre cubierta de fruta cortada muy fina y horneada de una vez: postre a la carta que se hace al momento y sale crujiente.",
+  "what": "La tarte fine es una base de [[hojaldre]] de 2-3 mm, pinchada y cubierta con fruta laminada en abanico, con mantequilla y azúcar por encima. Se hornea alta, lo justo para dorar el hojaldre y caramelizar la fruta. A diferencia de las [[tartas-de-fruta]] clásicas, sin crema ni molde: sirve el mismo día, templada. Es plato de servicio por el tiempo corto y el montaje fácil.",
+  "base": {
+   "for": "6 tartas individuales de 18 cm",
+   "items": [
+    [
+     "Hojaldre de mantequilla",
+     "450 g"
+    ],
+    [
+     "Manzanas reineta",
+     "4 (600 g)"
+    ],
+    [
+     "Mantequilla fundida",
+     "40 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Mermelada de albaricoque",
+     "60 g"
+    ],
+    [
+     "Agua",
+     "20 ml"
+    ],
+    [
+     "Sal en escamas",
+     "1 pizca"
+    ]
+   ],
+   "steps": [
+    "Estira el hojaldre a 2 mm y corta 6 discos de 18 cm. Colócalos en bandeja con papel y pínchalos con tenedor dejando 1 cm de borde libre.",
+    "Reposa 30 minutos a 4 °C.",
+    "Pela las manzanas, quítales el corazón y lamínalas a 2 mm con mandolina.",
+    "Coloca la manzana en rosetón sobre cada disco, solapando, hasta el borde marcado.",
+    "Pinta con mantequilla fundida, espolvorea azúcar y sal.",
+    "Hornea a 200 °C 20-22 minutos con una rejilla encima durante los 10 primeros para frenar el vuelo del hojaldre. Retírala y termina.",
+    "Calienta la mermelada con el agua, pasa por colador y pinta en cuanto salga del horno."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fruta",
+    "ratio": "100 g de fruta por tarta de 18 cm",
+    "note": "En capas finas para que cueza antes de que el hojaldre se queme."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "10 % del peso de la fruta",
+    "note": "Con fruta muy dulce, 5 %."
+   },
+   {
+    "use": "Hojaldre",
+    "ratio": "75 g por tarta",
+    "note": "Fino pero que sostenga la fruta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tartas-de-fruta",
+    "name": "Tarta de fruta con crema",
+    "note": "Con frangipane o crema pastelera debajo."
+   },
+   {
+    "id": null,
+    "name": "Con higos o pera",
+    "note": "Higos de la isla en agosto-septiembre; pera en invierno."
+   },
+   {
+    "id": "coca-y-masas-saladas",
+    "name": "Versión salada",
+    "note": "Con tomate, cebolla o queso."
+   }
+  ],
+  "keys": [
+   "Hojaldre pinchado y frío: es lo que impide que suba como una bola.",
+   "Fruta laminada fina y del mismo grosor, o no cuecen igual.",
+   "Un peso (rejilla) los 10 primeros minutos para mantener el hojaldre plano.",
+   "Brillo caliente al salir: protege de la humedad.",
+   "Servir templada, sin esperar."
+  ],
+  "errors": [
+   {
+    "p": "Sube como un globo",
+    "fix": "Hojaldre sin pinchar o sin peso. Pincha y coloca una rejilla."
+   },
+   {
+    "p": "Fondo mojado",
+    "fix": "Fruta con mucha agua. Seca la fruta o añade 5 g de almendra molida debajo."
+   },
+   {
+    "p": "Fruta cruda",
+    "fix": "Cortes gruesos. Mandolina a 2 mm."
+   },
+   {
+    "p": "Bordes quemados",
+    "fix": "Baja a 190 °C o cubre con papel los últimos 5 minutos."
+   }
+  ],
+  "history": "Es un postre de bistró francés que se hizo habitual en cartas de restaurante por su rapidez y su aspecto limpio. No hay una receta única, y en cada casa varía la fruta.",
+  "uses": [
+   "Postre a la carta",
+   "Postre de temporada con helado",
+   "Aperitivo salado cortado en tiras",
+   "Bandeja de pastelería"
+  ],
+  "keep": "Cruda y montada, 2 horas en frío. Horneada, se come el mismo día; al reposar la fruta humedece la base. Los discos de hojaldre cortados se congelan.",
+  "pro": "Ten los discos cortados y pinchados en bandejas, y la fruta laminada en vacío con limón. Hornea a la orden, 20 minutos, mientras se sirven los platos anteriores. Acompaña con helado de vainilla o nata semimontada.",
+  "related": [
+   "hojaldre",
+   "tartas-de-fruta",
+   "manzana-y-pera",
+   "helado-de-vainilla",
+   "frutas-en-almibar",
+   "milhojas-y-palmeras"
+  ]
+ },
+ {
+  "id": "conchas-mexicanas",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Conchas mexicanas",
+  "name_en": "Conchas (Mexican sweet bread)",
+  "aka": [
+   "conchas",
+   "concha",
+   "pan de concha",
+   "pan dulce mexicano",
+   "conchas de vainilla",
+   "conchas de chocolate"
+  ],
+  "summary": "Panecillo de masa enriquecida y blanda con una cubierta de pasta de azúcar, mantequilla y harina marcada en forma de concha.",
+  "what": "La concha es pan dulce mexicano: una masa blanda tipo [[brioche]], aunque menos rica, y encima una cubierta de pasta de azúcar, grasa y harina, que se marca con un cortador para dibujar la concha. En el horno la cubierta se agrieta formando el dibujo. Se toma en el desayuno con café o chocolate. Es de masa tierna y cubierta de textura arenosa y crujiente.",
+  "base": {
+   "for": "12 conchas de 80 g de masa",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "100 g"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Levadura fresca",
+     "20 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2 uds)"
+    ],
+    [
+     "Leche tibia",
+     "150 g"
+    ],
+    [
+     "Mantequilla",
+     "100 g"
+    ],
+    [
+     "Vainilla",
+     "1 cucharadita"
+    ],
+    [
+     "Cubierta: mantequilla blanda",
+     "100 g"
+    ],
+    [
+     "Cubierta: azúcar glas",
+     "100 g"
+    ],
+    [
+     "Cubierta: harina",
+     "100 g"
+    ],
+    [
+     "Cacao en polvo para versión de chocolate",
+     "15 g"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, azúcar, sal, levadura, huevos, leche y vainilla 8 minutos. Añade la mantequilla y amasa hasta masa lisa y elástica.",
+    "Fermenta 1 hora, divide en 12 bolas de 80 g y bolea apretado.",
+    "Para la cubierta, mezcla mantequilla, azúcar glas y harina hasta pasta lisa. Divide en 12 bolitas de 25 g y aplánalas en discos de 7 cm entre dos plásticos.",
+    "Coloca cada disco sobre una bola, presiona suave, y marca con un cortador de concha, sin traspasar la cubierta.",
+    "Deja fermentar 90 minutos a 26 °C sobre bandeja con papel.",
+    "Hornea a 180 °C 18-20 minutos hasta dorar la base; la cubierta debe quedar clara, sin tostar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cubierta",
+    "ratio": "1:1:1 mantequilla, azúcar glas y harina",
+    "note": "Con cacao, 15 g por 300 g de pasta."
+   },
+   {
+    "use": "Mantequilla en la masa",
+    "ratio": "20 % sobre la harina",
+    "note": "Más blanda que un brioche (40 % o más)."
+   },
+   {
+    "use": "Cubierta por pieza",
+    "ratio": "25 g por 80 g de masa",
+    "note": "Más pesa y rompe la forma."
+   }
+  ],
+  "variants": [
+   {
+    "id": "brioche",
+    "name": "Brioche",
+    "note": "Más mantequilla y huevo."
+   },
+   {
+    "id": "pan-de-muerto",
+    "name": "Pan de muerto",
+    "note": "Otro pan dulce mexicano de masa enriquecida."
+   },
+   {
+    "id": "roscon-y-panes-dulces",
+    "name": "Panes dulces",
+    "note": "Masas parecidas de fiesta."
+   }
+  ],
+  "keys": [
+   "Cubierta a temperatura ambiente, no fría: si no, se rompe al marcar.",
+   "Marca con poca presión: la cubierta no debe traspasar.",
+   "Masa algo más blanda que pan; fermenta con calma.",
+   "Bandeja en horno medio, el azúcar de arriba no debe dorar.",
+   "Con cacao o con fresa en polvo da versiones de colores."
+  ],
+  "errors": [
+   {
+    "p": "La cubierta se cae",
+    "fix": "Masa seca por fuera. Humedece la bola con un poco de leche antes."
+   },
+   {
+    "p": "Cubierta quemada",
+    "fix": "Horno alto o bandeja alta. Baja a 170 °C."
+   },
+   {
+    "p": "Masa seca",
+    "fix": "Fermenta bien y no hornees más de 20 minutos."
+   },
+   {
+    "p": "Dibujo borroso",
+    "fix": "Marcado profundo o masa muy fermentada. Marca suave y hornea al llegar al punto."
+   }
+  ],
+  "history": "El pan dulce mexicano nace de la panadería europea, sobre todo la francesa, y se transformó con ingredientes y formas locales. Las conchas son de las piezas más reconocidas.",
+  "uses": [
+   "Desayuno con café o chocolate",
+   "Merienda",
+   "Base de postre templado",
+   "Sándwich dulce con crema"
+  ],
+  "keep": "Mejor el mismo día. Hasta 2 días en bolsa a temperatura ambiente. Se congelan cocidas.",
+  "pro": "Prepara las bolitas de cubierta en bandeja y márcalas al formar. Para carta de brunch, abre una concha templada y rellena con nata montada y fresas, o con helado de vainilla.",
+  "related": [
+   "brioche",
+   "pan-de-muerto",
+   "roscon-y-panes-dulces",
+   "helado-de-vainilla",
+   "nata-montada-y-chantilly"
+  ]
+ },
+ {
+  "id": "pan-de-muerto",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Pan de muerto",
+  "name_en": "Pan de muerto (Day of the Dead bread)",
+  "aka": [
+   "pan de muertos",
+   "pan de día de muertos",
+   "pan de muerto mexicano"
+  ],
+  "summary": "Pan dulce mexicano de masa enriquecida y aroma de azahar y naranja, con «huesos» de masa y cubierta de azúcar, que se hace por Día de Muertos.",
+  "what": "Es un pan de masa blanda de mantequilla y huevo, perfumada con agua de azahar, ralladura de naranja y a veces anís. Lleva tiras de masa en forma de huesos y una bola central, y se pinta con mantequilla y azúcar tras hornear. Se prepara para el Día de Muertos, el 1 y 2 de noviembre, en México. Es de miga más tupida que un [[roscon-y-panes-dulces|roscón]] y se toma con chocolate.",
+  "base": {
+   "for": "8 panes de 130 g",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "120 g"
+    ],
+    [
+     "Sal",
+     "5 g"
+    ],
+    [
+     "Levadura fresca",
+     "25 g"
+    ],
+    [
+     "Huevos",
+     "150 g (3 uds)"
+    ],
+    [
+     "Yemas",
+     "40 g (2 uds)"
+    ],
+    [
+     "Leche entera",
+     "100 g"
+    ],
+    [
+     "Mantequilla",
+     "150 g"
+    ],
+    [
+     "Agua de azahar",
+     "30 ml"
+    ],
+    [
+     "Ralladura de naranja",
+     "1"
+    ],
+    [
+     "Semillas de anís",
+     "3 g"
+    ],
+    [
+     "Huevo para dorar",
+     "1"
+    ],
+    [
+     "Mantequilla derretida y azúcar para el acabado",
+     "80 g y 100 g"
+    ]
+   ],
+   "steps": [
+    "Calienta la leche con el anís 3 minutos, cuela y deja entibiar. Añade agua de azahar.",
+    "Amasa harina, azúcar, sal, levadura, huevos, yemas y leche aromatizada 8 minutos. Añade la mantequilla en dos veces y la ralladura; amasa hasta que haga membrana.",
+    "Fermenta 1,5 horas a 26 °C hasta que doble.",
+    "Aparta 100 g de masa para los huesos. Divide el resto en 8 bolas de 130 g y bolea.",
+    "Con la masa apartada forma 24 tiras finas en forma de huesos y 8 bolitas. Humedécelas y colócalas encima de cada bola, cruzadas, con la bolita en el centro.",
+    "Fermenta 1 hora 15 minutos a 26 °C. Dora con huevo.",
+    "Hornea a 180 °C 25 minutos.",
+    "Pinta con mantequilla derretida cuando salgan y rebózalos en azúcar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mantequilla",
+    "ratio": "30 % sobre la harina",
+    "note": "Masa suave pero que no se funde."
+   },
+   {
+    "use": "Azahar",
+    "ratio": "6 ml por cada 100 g de harina",
+    "note": "Más amarga y perfuma en exceso."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "24 % sobre la harina",
+    "note": "Dulce moderado; el resto, en el rebozado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "conchas-mexicanas",
+    "name": "Conchas",
+    "note": "Otro pan dulce mexicano, con cubierta de pasta."
+   },
+   {
+    "id": "roscon-y-panes-dulces",
+    "name": "Roscón",
+    "note": "Pan dulce de fiesta con fruta y azahar."
+   },
+   {
+    "id": "panes-trenzados",
+    "name": "Pan trenzado dulce",
+    "note": "Mismo tipo de masa con otro formado."
+   }
+  ],
+  "keys": [
+   "Azahar y naranja deben notarse sin amargar: mide el agua de azahar.",
+   "Huesos finos y bien pegados con agua o huevo, para no despegar al hornear.",
+   "Amasa hasta la membrana, con la mantequilla en tandas.",
+   "Pinta con mantequilla derretida tibia, que se absorba.",
+   "Fermenta con calma: la masa rica sube lento."
+  ],
+  "errors": [
+   {
+    "p": "Huesos despegados",
+    "fix": "Masa seca. Humedece con agua antes de pegar."
+   },
+   {
+    "p": "Sabor a jabón",
+    "fix": "Exceso de agua de azahar. Mide y respeta."
+   },
+   {
+    "p": "Miga densa",
+    "fix": "Poco amasado o frío en la fermentación. Amasa y fermenta a 26 °C."
+   },
+   {
+    "p": "Azúcar no se pega",
+    "fix": "Mantequilla fría. Pinta con ella tibia sobre el pan caliente."
+   }
+  ],
+  "history": "Es una tradición mexicana ligada al Día de Muertos, que se hace en las casas y panaderías en torno al 1 de noviembre. Hay muchas versiones regionales con formas y aromas distintos.",
+  "uses": [
+   "Día de Muertos",
+   "Desayuno con chocolate",
+   "Postre de otoño",
+   "Base de pudin de pan"
+  ],
+  "keep": "Mejor el día que se hace. Envuelto 2 días a temperatura ambiente. Se congela horneado.",
+  "pro": "Elabora la masa con antelación y fermenta en cámara. Hornea por tandas, que sean para venta del mismo día. Se pueden hacer en versión individual de 60 g para carta.",
+  "related": [
+   "conchas-mexicanas",
+   "roscon-y-panes-dulces",
+   "brioche",
+   "panes-trenzados",
+   "miel-y-azucares"
+  ]
+ },
+ {
+  "id": "rosquilletas",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Rosquilletas",
+  "name_en": "Rosquilletas (small valencian rings)",
+  "aka": [
+   "rosquilletes",
+   "rosquilleta",
+   "rosquilletas valencianas",
+   "rosquillas pequeñas de anís",
+   "rosquilletas de anís"
+  ],
+  "summary": "Aros pequeños de masa dulce con aceite de oliva, anís y limón, horneados y glaseados: un dulce de merienda de estilo valenciano.",
+  "what": "El nombre rosquilleta se usa para varias cosas en el área valenciana. En esta ficha se trata de la versión dulce: una rosquilla pequeña de masa tierna con aceite de oliva, anís y ralladura de limón, horneada y con un baño de azúcar. No es la rosquilla frita ni el roscón: se parece a las [[galletas-de-aceite]] pero con forma de aro y más blanda. Ojo: en algunos sitios la rosquilleta es de pan salado, así que conviene aclarar siempre a cuál se refiere el cliente.",
+  "base": {
+   "for": "32 rosquilletas de 30 g",
+   "items": [
+    [
+     "Harina de repostería",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Aceite de oliva suave",
+     "110 g"
+    ],
+    [
+     "Huevos",
+     "150 g (3 uds)"
+    ],
+    [
+     "Licor de anís",
+     "50 ml"
+    ],
+    [
+     "Ralladura de limón",
+     "1"
+    ],
+    [
+     "Levadura química",
+     "10 g"
+    ],
+    [
+     "Sal",
+     "3 g"
+    ],
+    [
+     "Glaseado: azúcar glas",
+     "200 g"
+    ],
+    [
+     "Glaseado: clara pasteurizada",
+     "30 g"
+    ],
+    [
+     "Glaseado: zumo de limón",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Bate huevos y azúcar 2 minutos, sin montar. Añade aceite, anís y ralladura.",
+    "Mezcla harina, levadura y sal. Incorpora a los líquidos y junta hasta masa lisa y tierna. Reposa 30 minutos tapada.",
+    "Pesa porciones de 30 g, haz un churro de 14 cm y cierra en aro, solapando las puntas.",
+    "Coloca en bandejas con papel, separadas.",
+    "Hornea a 180 °C 14-16 minutos, hasta que estén firmes y apenas doradas.",
+    "Mezcla el glaseado hasta crema fluida. Baña la cara superior de las rosquilletas todavía tibias y deja secar 30 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "22 % sobre la harina",
+    "note": "Masa tierna que no se pega; más, se desmigan."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "30 % sobre la harina",
+    "note": "En la masa; el baño añade más."
+   },
+   {
+    "use": "Glaseado",
+    "ratio": "200 g de azúcar glas por 40 g de líquido",
+    "note": "Fluido pero que cubra."
+   }
+  ],
+  "variants": [
+   {
+    "id": "galletas-de-aceite",
+    "name": "Galletas de aceite",
+    "note": "Más secas y planas."
+   },
+   {
+    "id": "rosquillas-de-san-isidro",
+    "name": "Rosquillas de San Isidro",
+    "note": "Rosquillas de Madrid con baño de limón."
+   },
+   {
+    "id": "pestinos-y-dulces-de-sarten",
+    "name": "Rosquilla frita",
+    "note": "Mismo formato, pero frita."
+   }
+  ],
+  "keys": [
+   "Aceite de oliva suave: si es intenso se nota demasiado en un dulce.",
+   "Masa tierna, sin amasar demasiado, para que no encoja.",
+   "Aros del mismo grosor para que cuezan igual.",
+   "Hornea pálidas: el color intenso las seca.",
+   "Baña tibias para que el glaseado se agarre."
+  ],
+  "errors": [
+   {
+    "p": "Se abren al hornear",
+    "fix": "Puntas sin solapar. Presiona la unión con un poco de agua."
+   },
+   {
+    "p": "Secas y duras",
+    "fix": "Horneado largo. Retira al primer tono dorado."
+   },
+   {
+    "p": "Grasa en la bandeja",
+    "fix": "Exceso de aceite o masa floja. Respeta el 22 %."
+   },
+   {
+    "p": "Glaseado transparente",
+    "fix": "Muy líquido. Añade azúcar glas."
+   }
+  ],
+  "history": "Las masas con aceite de oliva, anís y limón son tradicionales en la repostería del Mediterráneo español, y las rosquillas en distintos formatos se hacen en toda la región valenciana, sobre todo en fiestas.",
+  "uses": [
+   "Merienda con café o chocolate",
+   "Fiestas locales",
+   "Con vino dulce",
+   "Caja de dulces de regalo"
+  ],
+  "keep": "En lata cerrada hasta 7 días a temperatura ambiente. Se congelan sin glasear.",
+  "pro": "Se pueden preparar masas por adelantado y hornear la víspera. Con una máquina de dosificar, 32 aros salen en 10 minutos. Para carta, una rosquilleta con vino dulce de la isla o café es un cierre simple.",
+  "related": [
+   "galletas-de-aceite",
+   "rosquillas-de-san-isidro",
+   "pestinos-y-dulces-de-sarten",
+   "fartons",
+   "vinos-y-licores"
+  ]
+ },
+ {
+  "id": "lenguas-de-gato",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Lenguas de gato",
+  "name_en": "Langues de chat (cat's tongue cookies)",
+  "aka": [
+   "langues de chat",
+   "lengua de gato",
+   "galletas lengua de gato",
+   "galleta fina de mantequilla"
+  ],
+  "summary": "Galletas finas de masa líquida a partes iguales, escudilladas con manga en bastones y horneadas hasta dorar los bordes: crujientes, ligeras y de sabor a mantequilla.",
+  "what": "Son galletas largas y planas que se hacen con la proporción clásica de mantequilla, azúcar glas, clara de huevo y harina a partes iguales. La masa es una crema fluida que se dispone con manga sobre papel. Se hornean poco para que queden claras en el centro y doradas en el borde. Acompañan helados, cremas y mousses, y con la misma masa se pueden hacer cigarrillos o cestas, parecidas a las [[tejas-y-crujientes-dulces]].",
+  "base": {
+   "for": "unas 60 piezas de 7 cm",
+   "items": [
+    [
+     "Mantequilla en pomada",
+     "100 g"
+    ],
+    [
+     "Azúcar glas",
+     "100 g"
+    ],
+    [
+     "Claras de huevo a temperatura ambiente",
+     "100 g"
+    ],
+    [
+     "Harina de repostería tamizada",
+     "100 g"
+    ],
+    [
+     "Vainilla",
+     "1 cucharadita"
+    ],
+    [
+     "Sal",
+     "1 pizca"
+    ]
+   ],
+   "steps": [
+    "Bate la mantequilla con el azúcar glas hasta cremar suave, sin incorporar mucho aire.",
+    "Añade las claras a temperatura ambiente poco a poco, sin que se corte. Debe quedar crema fluida y lisa.",
+    "Incorpora la harina tamizada con espátula, junto con vainilla y sal. Pasa a manga con boquilla lisa de 8 mm.",
+    "Escudilla bastones de 7 cm sobre papel o lámina antiadherente, separados 3 cm porque se extienden.",
+    "Hornea a 180 °C 8-10 minutos, hasta que los bordes se doren y el centro quede claro.",
+    "Retira con espátula mientras están calientes y deja enfriar plano. Se endurecen al enfriar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa clásica",
+    "ratio": "1:1:1:1 mantequilla, azúcar glas, clara y harina",
+    "note": "Fácil de recordar y de escalar."
+   },
+   {
+    "use": "Más fluida",
+    "ratio": "Añade 20 g de clara por 400 g de masa",
+    "note": "Para cigarrillos y cestas."
+   },
+   {
+    "use": "Con cacao",
+    "ratio": "Sustituye 15 g de harina por cacao",
+    "note": "Mismo comportamiento."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tejas-y-crujientes-dulces",
+    "name": "Tejas",
+    "note": "Masa parecida pero más fina; se moldea caliente."
+   },
+   {
+    "id": "soletillas",
+    "name": "Soletillas",
+    "note": "Bizcocho de claras escudillado, esponjoso."
+   },
+   {
+    "id": "macarons",
+    "name": "Macaron",
+    "note": "También se escuda, pero con almendra."
+   }
+  ],
+  "keys": [
+   "Mantequilla pomada y claras a temperatura ambiente: si no, la masa se corta.",
+   "Escudilla con presión constante y parar rápido para dejar bastones iguales.",
+   "Hornea poco: los bordes dorados y el centro pálido.",
+   "Sácalas calientes de la bandeja: frías se pegan.",
+   "Guarda en lata hermética, con sílice si hay humedad."
+  ],
+  "errors": [
+   {
+    "p": "Se extienden demasiado",
+    "fix": "Masa muy fluida o mantequilla excesiva. Añade 10 g de harina o enfría la masa 20 minutos."
+   },
+   {
+    "p": "Se pegan",
+    "fix": "Esperaste a enfriar. Retira con espátula mientras están calientes."
+   },
+   {
+    "p": "Blandas",
+    "fix": "Humedad. Seca 5 minutos en horno a 100 °C y guarda en lata cerrada."
+   },
+   {
+    "p": "Bordes quemados",
+    "fix": "Horno alto. Baja a 170 °C y gira la bandeja."
+   }
+  ],
+  "history": "Son un clásico de la pastelería francesa y europea, y el nombre viene de su forma alargada. Se sirven desde hace mucho en cartas de restaurante como acompañamiento.",
+  "uses": [
+   "Acompañamiento de helado y sorbete",
+   "Crema o mousse",
+   "Base de cestas con la masa caliente",
+   "Caja de pastas de té"
+  ],
+  "keep": "En lata hermética a temperatura ambiente, 10-15 días. Se pueden congelar. La masa cruda aguanta 3 días en manga en frío.",
+  "pro": "Escudila sobre lámina de silicona en bandejas grandes y hornea de una en una. Puedes usar la misma masa con cacao y combinar colores. Un clásico de carta: lengua de gato junto a [[helado-de-vainilla]] o sorbete de limón.",
+  "related": [
+   "tejas-y-crujientes-dulces",
+   "soletillas",
+   "macarons",
+   "helado-de-vainilla",
+   "manga-pastelera-y-escudillado",
+   "precision-en-pasteleria"
+  ]
+ },
+ {
+  "id": "soletillas",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Soletillas",
+  "name_en": "Ladyfingers (savoiardi)",
+  "aka": [
+   "soletilla",
+   "bizcochos de soletilla",
+   "savoiardi",
+   "ladyfingers",
+   "bizcochos de champán",
+   "biscuits à la cuillère"
+  ],
+  "summary": "Bizcochos ligeros de masa de claras y yemas, escudillados en barritas, espolvoreados de azúcar y horneados hasta dorar: secos y absorbentes, para tiramisú y charlotas.",
+  "what": "La soletilla es un bizcocho de espuma de claras con yemas y poca harina, escudillado en bastones y horneado hasta quedar seco por fuera y esponjoso por dentro. El doble espolvoreado de azúcar da la costra brillante. Se emplea para montar tartas frías y para el [[tiramisu-y-mascarpone|tiramisú]], por su capacidad de absorber líquido sin deshacerse de inmediato. Entre los [[bizcochos]], es el más práctico para postres fríos.",
+  "base": {
+   "for": "unas 24 soletillas de 8 cm",
+   "items": [
+    [
+     "Yemas",
+     "80 g (4 uds)"
+    ],
+    [
+     "Claras",
+     "120 g (4 uds)"
+    ],
+    [
+     "Azúcar",
+     "120 g (40 para yemas y 80 para claras)"
+    ],
+    [
+     "Harina de repostería",
+     "100 g"
+    ],
+    [
+     "Vainilla",
+     "1 cucharadita"
+    ],
+    [
+     "Azúcar glas para espolvorear",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Bate las yemas con 40 g de azúcar y la vainilla hasta que blanqueen y doblen volumen, unos 5 minutos.",
+    "Monta las claras con 80 g de azúcar, añadida en tres veces, a punto firme y brillante.",
+    "Mezcla un tercio de claras con las yemas con varilla; pliega el resto con espátula en movimientos amplios.",
+    "Tamiza la harina sobre la mezcla y pliega con cuidado, sin bajar la masa.",
+    "Pasa a manga con boquilla lisa de 12 mm. Escudilla barritas de 8 cm sobre papel, separadas 2 cm.",
+    "Espolvorea azúcar glas, espera 5 minutos y vuelve a espolvorear.",
+    "Hornea a 180 °C 10-12 minutos, hasta dorar. Enfría y despega del papel.",
+    "Si las quieres bien secas (tiramisú, charlotas), déjalas 20 minutos más a 100 °C con la puerta entreabierta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa base",
+    "ratio": "Por cada huevo, 30 g de azúcar y 25 g de harina",
+    "note": "Proporción general, pesos en cantidades pequeñas."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "40 g para las yemas y 80 g para las claras por cada 100 g de harina",
+    "note": "Reparte para estabilizar la espuma."
+   },
+   {
+    "use": "Para tiramisú",
+    "ratio": "2 segundos por lado en café",
+    "note": "No empapes; absorben mucho."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bizcochos",
+    "name": "Plancha de bizcocho",
+    "note": "Misma masa extendida en bandeja para brazos de gitano."
+   },
+   {
+    "id": "lenguas-de-gato",
+    "name": "Lengua de gato",
+    "note": "Galleta de mantequilla, más crujiente."
+   },
+   {
+    "id": "baba-y-savarin",
+    "name": "Savarin",
+    "note": "Masa de levadura para empapar."
+   }
+  ],
+  "keys": [
+   "Claras firmes pero no secas: si están granuladas, no se mezclan bien.",
+   "Pliega con rapidez y con pocos movimientos para no perder aire.",
+   "Doble espolvoreado de azúcar para la costra brillante.",
+   "Escudilla enseguida: la masa pierde aire en 10 minutos.",
+   "Seca bien para que se mantengan en la tarta."
+  ],
+  "errors": [
+   {
+    "p": "Aplanadas",
+    "fix": "Masa muy trabajada. Pliega con menos movimientos y escudilla enseguida."
+   },
+   {
+    "p": "Sin costra",
+    "fix": "Sin segundo espolvoreado. Espera 5 minutos y repite."
+   },
+   {
+    "p": "Se pegan al papel",
+    "fix": "Horneado corto. Seca 10 minutos más a 100 °C."
+   },
+   {
+    "p": "Se deshacen al mojar",
+    "fix": "Sécalas más."
+   }
+  ],
+  "history": "Es una receta tradicional italiana y francesa que se ha mantenido casi sin cambios. En España se conocen simplemente como soletillas o bizcochos de soletilla.",
+  "uses": [
+   "Tiramisú",
+   "Charlotas",
+   "Postres fríos en vaso",
+   "Tarta de capas con crema"
+  ],
+  "keep": "Bien secas, en lata cerrada 2-3 semanas. Congeladas hasta 3 meses.",
+  "pro": "Haz planchas cortadas a medida cuando necesites volumen. Para tiramisú en vaso, puedes cortar soletillas a la medida del recipiente. Mojar justo al montar.",
+  "related": [
+   "bizcochos",
+   "tiramisu-y-mascarpone",
+   "lenguas-de-gato",
+   "baba-y-savarin",
+   "manga-pastelera-y-escudillado",
+   "postres-de-cafe"
+  ]
+ },
+ {
+  "id": "croissant-de-almendra",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Croissant de almendra",
+  "name_en": "Almond croissant (twice-baked)",
+  "aka": [
+   "cruasán de almendra",
+   "croissant aux amandes",
+   "croissant relleno de almendra",
+   "croissant del día anterior",
+   "almond croissant"
+  ],
+  "summary": "Croissant del día anterior bañado en almíbar, relleno y cubierto de frangipane y almendra laminada, y horneado de nuevo: el aprovechamiento más rentable de la bollería.",
+  "what": "Se parte de [[masas-laminadas-fermentadas|croissants]] horneados el día anterior, que ya están algo secos. Se abren, se empapan ligeramente en almíbar, se rellenan con frangipane (crema de almendra) y se cubren con más frangipane y almendra laminada. El segundo horneado cuece la crema y reseca la corteza. El resultado es una pieza densa, tostada y aromática, distinta del croissant fresco.",
+  "base": {
+   "for": "10 croissants de 70 g",
+   "items": [
+    [
+     "Croissants del día anterior",
+     "10"
+    ],
+    [
+     "Mantequilla en pomada",
+     "150 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Huevos",
+     "150 g (3 uds)"
+    ],
+    [
+     "Almendra molida",
+     "150 g"
+    ],
+    [
+     "Almidón de maíz",
+     "15 g"
+    ],
+    [
+     "Ron o amaretto",
+     "15 g"
+    ],
+    [
+     "Almíbar (1 de agua : 1 de azúcar)",
+     "100 g"
+    ],
+    [
+     "Almendra laminada",
+     "80 g"
+    ],
+    [
+     "Azúcar glas para espolvorear",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Frangipane: bate mantequilla y azúcar hasta crema blanca, sin montar. Añade los huevos de uno en uno, luego almendra molida, almidón y ron. Reserva en frío 30 minutos.",
+    "Calienta el almíbar a 50 °C. Abre los croissants por la mitad en horizontal y pinta las dos caras con almíbar, sin empapar.",
+    "Escudilla 25 g de frangipane sobre la base, cierra y cubre la parte superior con 30 g de frangipane extendido con espátula.",
+    "Reparte almendra laminada, presionando ligeramente.",
+    "Coloca sobre bandeja con papel y hornea a 170 °C 18-20 minutos, hasta que la superficie dore y el centro esté cocido.",
+    "Enfría 10 minutos y espolvorea azúcar glas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Frangipane",
+    "ratio": "1:1:1:1 mantequilla, azúcar, huevo y almendra molida",
+    "note": "Más 10 % de almidón sobre la almendra para ligar."
+   },
+   {
+    "use": "Relleno por pieza",
+    "ratio": "55 g entre relleno y cubierta",
+    "note": "Más rompe el croissant; menos queda seco."
+   },
+   {
+    "use": "Almíbar",
+    "ratio": "1:1, 10 g por croissant",
+    "note": "Solo para humedecer, no empapar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "croissant-de-pistacho",
+    "name": "Croissant de pistacho",
+    "note": "Relleno de crema de pistacho, croissant sin segundo horneado."
+   },
+   {
+    "id": "tartas-de-frutos-secos",
+    "name": "Frangipane en tarta",
+    "note": "La misma crema sobre masa quebrada."
+   },
+   {
+    "id": "pantxineta",
+    "name": "Hojaldre con almendra",
+    "note": "Hojaldre relleno de crema y almendra."
+   }
+  ],
+  "keys": [
+   "Sirve el croissant del día anterior: el fresco no absorbe el almíbar y se aplasta.",
+   "Almíbar templado y poco; solo ablanda la miga.",
+   "Frangipane a temperatura ambiente para que se extienda sin romper.",
+   "No abuses de la cobertura: el horno la expande.",
+   "Hornea a 170 °C para cocer el relleno sin quemar la almendra."
+  ],
+  "errors": [
+   {
+    "p": "Blando y empapado",
+    "fix": "Demasiado almíbar. Una capa fina por dentro y por fuera."
+   },
+   {
+    "p": "Frangipane crudo",
+    "fix": "Horno alto o cobertura gruesa. Baja a 170 °C y alarga el tiempo."
+   },
+   {
+    "p": "Almendra quemada",
+    "fix": "Colocada con demasiado horno. Cubre con papel los últimos 5 minutos."
+   },
+   {
+    "p": "Frangipane cortado",
+    "fix": "Huevos fríos. Atempéralos y añade uno a uno."
+   }
+  ],
+  "history": "El aprovechamiento de bollería del día anterior con una crema de almendra es una práctica de pastelería francesa y se ha extendido en todo el mundo. No tiene una fecha concreta documentada.",
+  "uses": [
+   "Desayuno",
+   "Merienda",
+   "Bandeja de café",
+   "Postre templado con helado de vainilla"
+  ],
+  "keep": "El frangipane se guarda 3 días en frío a 0-4 °C. Los croissants rellenos y crudos se conservan un día en frío antes de hornear. Ya horneados, se comen ese día o al siguiente, recalentados 5 minutos a 160 °C.",
+  "pro": "Guarda los croissants que no vendas cada tarde, secos, en bolsa. Al día siguiente, rellénalos y hornéalos. Mantén una manga de frangipane en frío para servicio y no desperdicies el producto.",
+  "related": [
+   "masas-laminadas-fermentadas",
+   "almendra",
+   "tartas-de-frutos-secos",
+   "croissant-de-pistacho",
+   "pantxineta",
+   "pan-del-dia-y-pan-viejo"
+  ]
+ },
+ {
+  "id": "bollos-prenaos",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Bollos preñaos",
+  "name_en": "Bollos preñaos (Asturian chorizo-stuffed bread)",
+  "aka": [
+   "bollo preñau",
+   "bollu preñáu",
+   "bollos preñados",
+   "pan relleno de chorizo",
+   "bollo de chorizo asturiano"
+  ],
+  "summary": "Bollo de masa blanda de pan con un chorizo curado de sarta dentro, que suelta su grasa al hornear y perfuma la miga: tradicional en Asturias.",
+  "what": "Es un panecillo de masa de pan enriquecida con grasa y leche, en cuyo interior se coloca un chorizo curado entero o en trozos. En el horno el chorizo suelta grasa y pimentón, que tiñe la miga. Es una merienda tradicional asturiana y se come caliente o templado. Aunque aquí figura entre la bollería, es una elaboración salada que se cuece con una técnica de pan ([[pan-y-focaccia]]).",
+  "base": {
+   "for": "8 bollos de 110 g de masa",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Leche",
+     "150 g"
+    ],
+    [
+     "Agua",
+     "100 g"
+    ],
+    [
+     "Mantequilla",
+     "60 g"
+    ],
+    [
+     "Huevo",
+     "1 (50 g)"
+    ],
+    [
+     "Azúcar",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Levadura fresca",
+     "15 g"
+    ],
+    [
+     "Chorizo curado asturiano",
+     "360 g (8 trozos de 45 g)"
+    ],
+    [
+     "Huevo para dorar",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, leche, agua, huevo, azúcar, sal y levadura 8 minutos. Añade la mantequilla y amasa 5 minutos más, hasta masa lisa.",
+    "Fermenta 1 hora a 26 °C hasta que doble.",
+    "Divide en 8 porciones de 110 g y bolea. Reposa 15 minutos.",
+    "Aplana cada bola en un disco de 12 cm, coloca un trozo de chorizo en el centro y cierra bien, sellando la unión hacia abajo.",
+    "Coloca con la unión hacia abajo sobre papel, y deja fermentar 45 minutos a 26 °C.",
+    "Dora con huevo y hornea a 200 °C 22-25 minutos, hasta dorado intenso.",
+    "Reposa 10 minutos antes de comer; el chorizo caliente quema."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "40 % del peso de la masa en chorizo",
+    "note": "Suficiente para dar sabor sin romper el bollo."
+   },
+   {
+    "use": "Mantequilla",
+    "ratio": "12 % sobre la harina",
+    "note": "Miga tierna sin ser brioche."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "50 % entre leche y agua",
+    "note": "Masa blanda y fácil de cerrar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chorizo-y-embutidos-curados",
+    "name": "Con otro embutido",
+    "note": "Con lomo o panceta curada."
+   },
+   {
+    "id": "coca-y-masas-saladas",
+    "name": "Coca salada",
+    "note": "Masas saladas de la isla."
+   },
+   {
+    "id": "pan-y-focaccia",
+    "name": "Pan de masa directa",
+    "note": "Misma base sin leche ni mantequilla."
+   }
+  ],
+  "keys": [
+   "Chorizo curado de buena calidad, sin piel gruesa: la grasa da el sabor.",
+   "Cierra con cuidado; si se abre, el chorizo sale y se quema.",
+   "Fermenta con el cierre hacia abajo.",
+   "Horno fuerte para fijar la corteza.",
+   "Deja reposar antes de servir."
+  ],
+  "errors": [
+   {
+    "p": "Se abre al hornear",
+    "fix": "Sellado flojo o masa muy fermentada. Cierra firme y no pases la segunda fermentación."
+   },
+   {
+    "p": "Chorizo duro",
+    "fix": "Excesivo tiempo de horno. Quita a los 22 minutos."
+   },
+   {
+    "p": "Masa grasienta",
+    "fix": "Chorizo muy graso. Pica en trozos y quita el exceso de grasa."
+   },
+   {
+    "p": "Corteza pálida",
+    "fix": "Horno bajo. Sube a 200 °C."
+   }
+  ],
+  "history": "Es un producto tradicional de Asturias, vinculado a fiestas, romerías y meriendas. Existen versiones con distintos tamaños y masas según la zona.",
+  "uses": [
+   "Merienda",
+   "Pica-pica caliente",
+   "Bocadillo para ruta",
+   "Acompañamiento de sidra o vino"
+  ],
+  "keep": "Mejor el mismo día. Envuelto 2 días a temperatura ambiente y recalentado 6 minutos a 170 °C. Se congela horneado.",
+  "pro": "Se pueden hacer bollos más pequeños, de 40 g, para pica-pica. Para carta isleña, sustituye el chorizo por bolitas de sobrasada balear de 35-40 g, que sueltan grasa y pimentón igual. Pásalos por el horno antes de servir.",
+  "related": [
+   "chorizo-y-embutidos-curados",
+   "pan-y-focaccia",
+   "coca-y-masas-saladas",
+   "panes-rapidos-sin-levadura",
+   "pan-del-dia-y-pan-viejo"
+  ]
+ },
+ {
+  "id": "pastelitos-de-gloria",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Pastelitos de gloria",
+  "name_en": "Pastelitos de gloria (sweet potato and almond sweets)",
+  "aka": [
+   "pasteles de gloria",
+   "pastelito de gloria",
+   "gloria",
+   "dulces de boniato y almendra",
+   "pastel de gloria"
+  ],
+  "summary": "Dulces de repostería andaluza de masa de boniato y almendra, rellenos de crema de yema y bañados en fondant: bocados pequeños de mucho azúcar y sabor a almendra.",
+  "what": "Son bolitas de una masa de boniato cocido, azúcar y almendra molida, que se rellenan con crema de yema y se bañan en fondant blanco. La masa se parece al mazapán pero con boniato, más blanda y húmeda. Es repostería de tradición del sur de España, de fiesta, en cápsula de papel. Para el boniato, mira [[patata-y-boniato]]; para la almendra, [[mazapanes-y-pastas-de-almendra]].",
+  "base": {
+   "for": "30 pastelitos de 30 g",
+   "items": [
+    [
+     "Boniato cocido y escurrido (pulpa)",
+     "400 g"
+    ],
+    [
+     "Azúcar",
+     "300 g"
+    ],
+    [
+     "Almendra molida",
+     "300 g"
+    ],
+    [
+     "Ralladura de limón",
+     "1"
+    ],
+    [
+     "Yemas",
+     "100 g (5 uds)"
+    ],
+    [
+     "Azúcar (para la crema de yema)",
+     "100 g"
+    ],
+    [
+     "Agua (para la crema de yema)",
+     "60 g"
+    ],
+    [
+     "Azúcar glas para el fondant",
+     "300 g"
+    ],
+    [
+     "Agua para el fondant",
+     "50 g"
+    ]
+   ],
+   "steps": [
+    "Cuece o asa el boniato hasta tierno, pela y tritura en puré. Pesa 400 g.",
+    "Mezcla el puré con 300 g de azúcar en cazo y cuece a fuego medio 15 minutos, removiendo, hasta que la masa se despegue de las paredes.",
+    "Fuera del fuego, añade almendra y ralladura. Cubre al contacto y enfría 4 horas.",
+    "Crema de yema: cuece 100 g de azúcar con 60 g de agua a 110 °C, vierte sobre las yemas batidas y cuece a 82-85 °C sin hervir. Espesa y enfría.",
+    "Forma bolas de 30 g, haz un hueco con el dedo, rellena con 5 g de crema de yema y cierra.",
+    "Deja secar 12 horas en la cámara, sin tapar, antes de bañar.",
+    "Mezcla azúcar glas con agua, calienta a 40 °C y baña. Deja secar y coloca en cápsulas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "1:0,75:0,75 boniato, azúcar y almendra",
+    "note": "Masa blanda pero que se pueda moldear."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "5 g de crema de yema por pastelito",
+    "note": "Poco: se debe notar sin que reviente."
+   },
+   {
+    "use": "Fondant",
+    "ratio": "6 partes de azúcar glas por 1 de agua",
+    "note": "A 40 °C para que no se agriete."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mazapanes-y-pastas-de-almendra",
+    "name": "Mazapán",
+    "note": "Sin boniato, solo almendra y azúcar."
+   },
+   {
+    "id": "patata-y-boniato",
+    "name": "Boniato dulce",
+    "note": "Otros dulces con boniato."
+   },
+   {
+    "id": "cabello-de-angel",
+    "name": "Relleno de cabello de ángel",
+    "note": "Otra opción de relleno de repostería."
+   }
+  ],
+  "keys": [
+   "Escurre bien el boniato: el agua es el enemigo de la masa.",
+   "Cocina el puré con azúcar hasta que se despegue; es lo que da estructura.",
+   "Crema de yema cocida a 82-85 °C por seguridad.",
+   "Seca antes de bañar para que el fondant agarre.",
+   "Baña a 40 °C; más caliente se funde, más frío se agrieta."
+  ],
+  "errors": [
+   {
+    "p": "Masa pegajosa",
+    "fix": "Boniato con agua. Cuece más el puré o añade 30 g de almendra."
+   },
+   {
+    "p": "Fondant agrietado",
+    "fix": "Muy frío o seco. Calienta a 40 °C y añade unas gotas de agua."
+   },
+   {
+    "p": "Relleno sale",
+    "fix": "Cierre débil. Sella con cuidado y seca."
+   },
+   {
+    "p": "Sabe a verdura",
+    "fix": "Boniato poco dulce o crudo. Cuece más y sube el azúcar."
+   }
+  ],
+  "history": "Es un dulce de la repostería del sur de España, que usa el boniato, llegado de América, junto a la almendra mediterránea. No hay una fecha de origen fiable.",
+  "uses": [
+   "Caja de dulces",
+   "Bandeja de postre pequeño",
+   "Con café",
+   "Fiestas locales"
+  ],
+  "keep": "Por el relleno de yema, en frío a 0-4 °C, en recipiente cerrado, hasta 5 días; fuera de frío, solo el tiempo de servicio.",
+  "pro": "Se puede preparar la masa con antelación y formar los pastelitos el día anterior para bañar a la mañana. La crema de yema debe pasteurizarse a 82-85 °C y guardarse en frío.",
+  "related": [
+   "patata-y-boniato",
+   "mazapanes-y-pastas-de-almendra",
+   "almendra",
+   "cabello-de-angel",
+   "decoraciones-de-azucar-y-chocolate",
+   "miel-y-azucares"
+  ]
+ },
+ {
+  "id": "roscos-de-vino",
+  "cat": "dulce",
+  "group": "Masas",
+  "name": "Roscos de vino",
+  "name_en": "Roscos de vino (wine and olive oil rings)",
+  "aka": [
+   "rosquillas de vino",
+   "roscos de aceite y vino",
+   "roscos de vino dulce",
+   "rosquitos de vino"
+  ],
+  "summary": "Aros de masa con aceite de oliva y vino, horneados y pasados por azúcar y canela: crujientes por fuera y desmigables por dentro.",
+  "what": "Es una masa sin mantequilla ni huevo, hecha con aceite de oliva, vino y harina, que se forma en aros y se hornea. Se pasa por azúcar y canela mientras está tibia. El vino hace que la masa quede ligera y quebradiza, y el aceite da el aroma. Se parecen a las [[galletas-de-aceite]], pero aquí el vino es el líquido. Son tradicionales en la cocina española, sobre todo en celebraciones.",
+  "base": {
+   "for": "28 roscos de 30 g",
+   "items": [
+    [
+     "Harina de repostería",
+     "500 g"
+    ],
+    [
+     "Aceite de oliva suave",
+     "115 g"
+    ],
+    [
+     "Vino blanco o moscatel",
+     "125 ml"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Levadura química",
+     "5 g"
+    ],
+    [
+     "Ralladura de naranja",
+     "1"
+    ],
+    [
+     "Anís en grano o canela",
+     "1 cucharadita"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ],
+    [
+     "Azúcar y canela para rebozar",
+     "150 g y 5 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla aceite, vino, azúcar, ralladura y anís hasta emulsionar.",
+    "Añade harina, levadura y sal. Junta hasta masa lisa, sin amasar en exceso. Reposa 30 minutos tapada.",
+    "Pesa porciones de 30 g, haz cilindros de 12 cm de largo y cierra en aro, presionando la unión.",
+    "Coloca separados en bandeja con papel.",
+    "Hornea a 180 °C 20-25 minutos, hasta dorar la base y la superficie apenas tostada.",
+    "Deja 3 minutos y pasa por azúcar mezclado con canela mientras están tibios."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite y vino",
+    "ratio": "23 % de aceite y 25 % de vino sobre la harina",
+    "note": "Equilibrio entre ternura y estructura."
+   },
+   {
+    "use": "Azúcar en masa",
+    "ratio": "12 % sobre la harina",
+    "note": "Dulce moderado; el rebozado completa."
+   },
+   {
+    "use": "Levadura química",
+    "ratio": "1 % sobre la harina",
+    "note": "Solo para soltar la miga."
+   }
+  ],
+  "variants": [
+   {
+    "id": "galletas-de-aceite",
+    "name": "Galletas de aceite",
+    "note": "Con agua o zumo en vez de vino."
+   },
+   {
+    "id": "rosquillas-de-san-isidro",
+    "name": "Rosquillas listas",
+    "note": "Con baño de limón."
+   },
+   {
+    "id": "rosquilletas",
+    "name": "Rosquilletas",
+    "note": "Con huevo, anís y glaseado."
+   }
+  ],
+  "keys": [
+   "Vino que te guste beber: el sabor se queda en la masa.",
+   "Masa tierna, sin amasar en exceso, para que no encoja.",
+   "Aros del mismo grosor para que cuezan igual.",
+   "Rebozar tibios: fríos no se pega el azúcar y calientes se funde.",
+   "Horno medio: la masa debe secar sin quemar."
+  ],
+  "errors": [
+   {
+    "p": "Salen duros",
+    "fix": "Mucha harina o amasado excesivo. Mide y junta con suavidad."
+   },
+   {
+    "p": "Se abren al hornear",
+    "fix": "Unión sin presionar. Cierra con un poco de agua."
+   },
+   {
+    "p": "Azúcar no se pega",
+    "fix": "Demasiado frío. Rebozar tibios."
+   },
+   {
+    "p": "Sabor a aceite fuerte",
+    "fix": "Aceite intenso. Usa aceite suave."
+   }
+  ],
+  "history": "Las masas con aceite de oliva y vino son habituales en la repostería tradicional de muchas regiones de España, sobre todo en fiestas y celebraciones. Hay versiones con diferentes vinos, anís y aromas.",
+  "uses": [
+   "Merienda",
+   "Fiestas",
+   "Con vino dulce",
+   "Caja de dulces"
+  ],
+  "keep": "En lata cerrada 10-15 días a temperatura ambiente. Se congelan sin rebozar.",
+  "pro": "Se puede preparar la masa con antelación y formar los roscos en bandeja, que se hornean en tandas. Para carta de postres, sirve 3 roscos con un vino dulce de la isla o mistela.",
+  "related": [
+   "galletas-de-aceite",
+   "rosquillas-de-san-isidro",
+   "rosquilletas",
+   "vinos-y-licores",
+   "pestinos-y-dulces-de-sarten",
+   "polvorones-y-mantecados"
+  ]
+ },
+ {
+  "id": "madeleines-y-financiers",
+  "name": "Madeleines y financiers",
+  "name_en": "Madeleines and financiers",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "madeleine",
+   "madalenas francesas",
+   "financier",
+   "financiers",
+   "visitandine"
+  ],
+  "summary": "Dos bizcochitos franceses de molde, uno con huevo entero y miel, otro con clara y almendra, los dos con mantequilla noisette.",
+  "what": "La madeleine es una masa de bizcocho con huevo entero, miel y mantequilla que sube con su característica joroba. El financier se hace con claras, azúcar glas, almendra molida y harina, y sale más denso y húmedo, con bordes dorados. Lo que los une es la mantequilla noisette, tostada hasta oler a avellana, y el reposo de la masa en frío. Son piezas de petit four, de café y de final de menú. Ver también [[bizcochos]] y [[petit-fours]].",
+  "base": {
+   "for": "Unas 24 madeleines de 25 g",
+   "items": [
+    [
+     "Huevos",
+     "150 g (3)"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Miel",
+     "20 g"
+    ],
+    [
+     "Harina de trigo",
+     "150 g"
+    ],
+    [
+     "Levadura química",
+     "5 g"
+    ],
+    [
+     "Mantequilla noisette templada",
+     "150 g"
+    ],
+    [
+     "Ralladura de limón",
+     "1 limón"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Para 150 g de noisette funde unos 180 g de mantequilla a fuego medio, deja que la espuma baje y que los sólidos se doren (unos 140 °C, olor a avellana). Cuela y pesa.",
+    "Bate huevos, azúcar, miel y ralladura sin montar, solo hasta que el azúcar se disuelva.",
+    "Añade la harina con la levadura y la sal tamizadas, y al final la mantequilla a unos 45 °C.",
+    "Tapa a piel y reposa en frío entre 12 y 24 horas.",
+    "Engrasa y enharina los moldes y enfríalos. Rellena con manga hasta tres cuartas partes.",
+    "Hornea a 220 °C durante 2 minutos y baja a 180 °C otros 7-8 minutos. Desmolda en caliente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Madeleine",
+    "ratio": "Huevo, harina y mantequilla a partes iguales (150 g), azúcar algo menos",
+    "note": "El golpe de calor inicial forma la joroba."
+   },
+   {
+    "use": "Financier",
+    "ratio": "150 g de claras, 150 g de azúcar glas, 150 g de mantequilla noisette, 60 g de almendra molida y 60 g de harina",
+    "note": "Da unos 20 moldes de 30 g; hornea a 200 °C unos 12 minutos."
+   },
+   {
+    "use": "Rellenar el molde",
+    "ratio": "20-25 g por madeleine, 30 g por financier",
+    "note": "Si llenas hasta arriba, desbordan y pierden forma."
+   }
+  ],
+  "variants": [
+   {
+    "id": "croissant-de-almendra",
+    "name": "Relleno de almendra",
+    "note": "La crema de almendra de los financiers sirve también para rellenar bollería."
+   },
+   {
+    "id": null,
+    "name": "Visitandine",
+    "note": "Primo del financier, con la misma base de almendra, en molde redondo pequeño."
+   },
+   {
+    "id": null,
+    "name": "Madeleine de aceite de oliva",
+    "note": "Sustituye 100 g de mantequilla por aceite suave y queda más suave, con aroma de cítrico."
+   }
+  ],
+  "keys": [
+   "Noisette bien hecha: se dora, no se quema; los sólidos oscuros dan amargor.",
+   "Reposo en frío: la masa fría choca con el horno caliente y la madeleine sube.",
+   "Moldes fríos y bien engrasados; en antiadherente de silicona sale peor el color.",
+   "Mantequilla templada, nunca caliente, para no cuajar el huevo.",
+   "Sirve el mismo día, templadas: al segundo día se secan."
+  ],
+  "errors": [
+   {
+    "p": "Madeleine plana sin joroba",
+    "fix": "Masa sin reposar o horno flojo. Reposa 12 horas y empieza a 220 °C."
+   },
+   {
+    "p": "Se pegan al molde",
+    "fix": "Engrasa con mantequilla pomada y enharina, o usa spray desmoldante, y desmolda aún caliente."
+   },
+   {
+    "p": "Financier seco",
+    "fix": "Pasó de horno. Sácalo cuando el centro rebote al dedo, a unos 12 minutos."
+   },
+   {
+    "p": "Sabor a quemado",
+    "fix": "La noisette pasó de punto. Pásala a un cuenco frío en cuanto huela a avellana."
+   }
+  ],
+  "history": "Ambos son clásicos de la pastelería francesa. La madeleine se hornea en un molde acanalado con forma de concha; el financier se hace en molde rectangular y su forma recuerda a un lingote, de ahí el nombre. Nadie lo ha fijado con certeza más allá de eso.",
+  "uses": [
+   "Café y té",
+   "Petit fours de final de menú",
+   "Acompañar helados y sorbetes",
+   "Postres de fruta con crema",
+   "Cestas de mignardises"
+  ],
+  "keep": "Masa cruda, hasta 48 horas en frío. Cocidas, un día en recipiente hermético; congeladas, un mes, y se regeneran 4 minutos a 160 °C.",
+  "pro": "Haz la masa el día anterior y hornea por tandas pequeñas para servir templado. En una cocina de brasa el cítrico de la ralladura y un toque de romero o de miel de la isla funcionan bien. Los moldes llenos con manga salen más parejos que con cuchara.",
+  "related": [
+   "bizcochos",
+   "petit-fours",
+   "crema-inglesa",
+   "mazapanes-y-pastas-de-almendra",
+   "mantequilla-casera",
+   "almendra"
+  ]
+ },
+ {
+  "id": "religieuses",
+  "name": "Religieuses",
+  "name_en": "Religieuses",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "religiosa de choux",
+   "religieuse au chocolat",
+   "religieuse au café",
+   "monja de crema"
+  ],
+  "summary": "Dos choux, uno grande y otro pequeño encima, rellenos de crema pastelera de café o chocolate y glaseados, con forma de figura.",
+  "what": "La religieuse es un pastelito de [[pasta-choux]] hecho con un chou grande para el cuerpo y uno pequeño para la cabeza, unidos con crema de mantequilla. Se rellenan con [[crema-pastelera]] de chocolate o de café y se cubren con fondant del mismo sabor. Se decoran con un cordón de crema de mantequilla en el cuello. Es una pieza de precisión: la masa, el relleno y el montaje se hacen cada uno en su tiempo.",
+  "base": {
+   "for": "12 religieuses",
+   "items": [
+    [
+     "Agua",
+     "125 g"
+    ],
+    [
+     "Leche",
+     "125 g"
+    ],
+    [
+     "Mantequilla",
+     "110 g"
+    ],
+    [
+     "Harina",
+     "140 g"
+    ],
+    [
+     "Huevos",
+     "250 g (unos 5)"
+    ],
+    [
+     "Sal y azúcar",
+     "4 g y 5 g"
+    ],
+    [
+     "Crema pastelera de chocolate: leche",
+     "500 g"
+    ],
+    [
+     "Yemas",
+     "100 g"
+    ],
+    [
+     "Azúcar",
+     "90 g"
+    ],
+    [
+     "Maicena",
+     "45 g"
+    ],
+    [
+     "Chocolate negro 60-70 %",
+     "120 g"
+    ],
+    [
+     "Fondant o glaseado de chocolate",
+     "300 g"
+    ],
+    [
+     "Crema de mantequilla",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Haz la masa choux como se explica en [[pasta-choux]]: hierve agua, leche, mantequilla, sal y azúcar; añade la harina, seca la masa 2 minutos en el cazo y airea, y mezcla el huevo poco a poco hasta que la masa caiga en V.",
+    "Manga con boquilla lisa del 12: 12 bolas de 45 mm (unos 30 g) y 12 de 25 mm (unos 8 g), a distancia.",
+    "Alisa las puntas con un dedo mojado y hornea a 180 °C con tiro abierto durante 28-32 minutos los grandes y 18-20 los pequeños, sin abrir la puerta.",
+    "Haz la pastelera con la leche, las yemas, el azúcar y la maicena; hierve 2 minutos y funde dentro el chocolate. Enfría con film a piel.",
+    "Rellena por la base con manga y boquilla fina: 35 g en cada grande y 10 g en cada pequeño.",
+    "Moja la parte superior en el glaseado templado a unos 35 °C. Pega el pequeño sobre el grande con una gota de crema de mantequilla y haz un cordón de adorno."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Tamaño",
+    "ratio": "Cuerpo 4-5 cm, cabeza 2,5 cm",
+    "note": "La cabeza debe pesar un tercio del cuerpo, no más."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "30-35 g el grande y 8-10 g el pequeño",
+    "note": "Crema densa, que sostenga el peso del pequeño."
+   },
+   {
+    "use": "Huevo en la masa",
+    "ratio": "Unos 250 g por 140 g de harina",
+    "note": "Ajusta hasta la textura, no a la cuenta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "profiteroles",
+    "name": "Profiteroles",
+    "note": "Choux pequeños con helado y salsa caliente."
+   },
+   {
+    "id": "saint-honore",
+    "name": "Saint-honoré",
+    "note": "Base de hojaldre con choux de caramelo y crema chiboust."
+   },
+   {
+    "id": null,
+    "name": "Religieuse de pistacho o frambuesa",
+    "note": "Cambia el sabor de la pastelera y del fondant; la masa es la misma."
+   }
+  ],
+  "keys": [
+   "Choux bien secos por dentro: hornea hasta que estén dorados, no pálidos.",
+   "Rellena por abajo para que no se vea el agujero.",
+   "Fondant templado, justo para que fluya; si se calienta de más pierde brillo.",
+   "Pegar con crema de mantequilla da firmeza que la pastelera sola no tiene.",
+   "Monta en el último momento si el servicio es largo."
+  ],
+  "errors": [
+   {
+    "p": "Choux que se hunden",
+    "fix": "Salieron del horno antes de tiempo o se abrió la puerta pronto. Hornea hasta dorado profundo."
+   },
+   {
+    "p": "Cabeza que resbala",
+    "fix": "Crema de pegado demasiado blanda o glaseado aún húmedo. Usa crema firme."
+   },
+   {
+    "p": "Fondant con grietas o mate",
+    "fix": "Se calentó de más. Temple a 35 °C y añade jarabe 1:1 si espesa."
+   },
+   {
+    "p": "Cuerpos desiguales",
+    "fix": "Usa plantilla de círculos en el papel y pesa la masa."
+   }
+  ],
+  "history": "Es un pastelito de la repostería francesa del siglo XIX; su nombre alude al hábito de las monjas por su silueta de cuerpo grande y cabeza pequeña. Es primo de los éclairs y los profiteroles.",
+  "uses": [
+   "Final de menú",
+   "Carro de petit fours",
+   "Cesta de postres de banquete",
+   "Mesa de café"
+  ],
+  "keep": "Choux vacíos secos 3 días en hermético o congelados un mes. Rellenos, 24 horas en frío; el choux pierde el crujiente. Siempre en frío por la crema.",
+  "pro": "Haz choux y cremas el día anterior; rellena y glasea a primera hora de servicio. En tamaños mini son un bocado de petit four. Cuenta con 20-30 minutos de ventana para pegar las cabezas antes de que el glaseado cuaje.",
+  "related": [
+   "pasta-choux",
+   "crema-pastelera",
+   "cremas-de-mantequilla",
+   "profiteroles",
+   "saint-honore",
+   "manga-pastelera-y-escudillado"
+  ]
+ },
+ {
+  "id": "tartaletas-y-barquetas",
+  "name": "Tartaletas y barquetas",
+  "name_en": "Tartlets and barquettes",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "tartaleta",
+   "barqueta",
+   "tartelette",
+   "fondos de tartaleta",
+   "pâte sablée"
+  ],
+  "summary": "Pequeñas bases de masa sablée cocidas en ciego, en molde redondo o en forma de barca, para rellenar con crema, fruta o ganache.",
+  "what": "Una tartaleta es una base individual de masa dulce cocida antes de rellenarla; la barqueta es la misma idea con forma alargada. La [[masa-quebrada]] sablée lleva más azúcar, algo de almendra y huevo, y queda arenosa y fina. El proceso importa más que el relleno: masa fría, grosor parejo, cocción en ciego y sellado para que no se reblandezca.",
+  "base": {
+   "for": "Unas 12 tartaletas de 8 cm",
+   "items": [
+    [
+     "Mantequilla fría",
+     "150 g"
+    ],
+    [
+     "Azúcar glas",
+     "100 g"
+    ],
+    [
+     "Almendra molida",
+     "30 g"
+    ],
+    [
+     "Huevo",
+     "50 g"
+    ],
+    [
+     "Harina de trigo",
+     "250 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ],
+    [
+     "Para sellar: chocolate blanco o yema",
+     "30 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla mantequilla, azúcar, almendra y sal hasta que se integren sin airear.",
+    "Añade el huevo y por último la harina, solo hasta que la masa se junte. No la amases.",
+    "Aplana en un disco, envuelve y reposa en frío al menos 2 horas.",
+    "Estira a 2-3 mm entre dos papeles, deja 20 minutos en frío y corta discos 2 cm más grandes que el molde.",
+    "Forra los moldes, presiona en el borde y pincha el fondo. Congela 20 minutos.",
+    "Cuece en ciego con papel y peso a 170 °C durante 15 minutos; retira el peso y cuece 5-8 minutos más hasta dorado.",
+    "Pincela caliente con yema o chocolate blanco fundido y deja secar 2 minutos antes de rellenar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa sablée",
+    "ratio": "Harina 100, mantequilla 60, azúcar glas 40, huevo 20",
+    "note": "Más mantequilla y menos agua da más arenosa."
+   },
+   {
+    "use": "Peso de masa",
+    "ratio": "40-45 g por tartaleta de 8 cm",
+    "note": "Barquetas de 10 cm: 25-30 g."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "25-35 g de crema por tartaleta",
+    "note": "La fruta sobre la crema, no dentro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tartas-de-fruta",
+    "name": "Tartaletas de fruta",
+    "note": "Base con pastelera y fruta fresca abrillantada."
+   },
+   {
+    "id": "curds-y-cremas-de-citricos",
+    "name": "Tartaleta de limón",
+    "note": "Con curd y merengue flameado."
+   },
+   {
+    "id": "ganache",
+    "name": "Tartaleta de chocolate",
+    "note": "Ganache templada vertida en la base fría."
+   }
+  ],
+  "keys": [
+   "La masa fría al horno: si se calienta al manipular, se encoge.",
+   "Estirar fino y parejo; el borde grueso queda crudo.",
+   "Cuece en ciego bien: una tartaleta pálida se reblandece en cuanto lleva crema.",
+   "Sella la base caliente con yema o chocolate blanco para frenar la humedad.",
+   "Rellena en el último momento si la crema es húmeda."
+  ],
+  "errors": [
+   {
+    "p": "La masa se encoge",
+    "fix": "Estirada con tensión o sin reposo. Descansa la masa 2 horas y congela los moldes ya forrados 20 minutos."
+   },
+   {
+    "p": "Fondo húmedo",
+    "fix": "Poca cocción o sin sellar. Cuece hasta dorado y sella en caliente."
+   },
+   {
+    "p": "Borde roto al desmoldar",
+    "fix": "Mal engrasado o masa demasiado fina. Engrasa y deja enfriar 5 minutos antes."
+   },
+   {
+    "p": "Masa dura",
+    "fix": "Se trabajó de más. Mezcla solo hasta juntar."
+   }
+  ],
+  "history": "Las tartas individuales pequeñas son un recurso general de la pastelería francesa y europea; la masa sablée se distingue por su textura arenosa, de ahí su nombre (sablé, «arenoso»).",
+  "uses": [
+   "Tartaletas de fruta",
+   "Limón y merengue",
+   "Ganache de chocolate",
+   "Frangipane con pera",
+   "Aperitivos dulces"
+  ],
+  "keep": "Bases cocidas vacías, 5 días en hermético y seco, o congeladas un mes. Rellenas, según la crema, 24 horas en frío.",
+  "pro": "Prepara 100 bases de una vez, congélalas ya cocidas y rellena según pedido. La barqueta alargada se rellena con manga y luce más con fruta cortada fina. Marca los moldes con cortes iguales para que salgan homogéneas.",
+  "related": [
+   "masa-quebrada",
+   "sable-y-galletas",
+   "crema-pastelera",
+   "tartas-de-fruta",
+   "curds-y-cremas-de-citricos",
+   "ganache"
+  ]
+ },
+ {
+  "id": "frutas-escarchadas",
+  "name": "Frutas escarchadas",
+  "name_en": "Candied fruit",
+  "cat": "dulce",
+  "group": "Fruta",
+  "aka": [
+   "fruta confitada",
+   "fruta glaseada",
+   "fruta cristalizada",
+   "fruits confits",
+   "fruta escarchada"
+  ],
+  "summary": "Fruta entera o en trozos que sustituye su agua por azúcar en varios días, para conservarla y dejarla translúcida.",
+  "what": "Escarchar es sustituir poco a poco el agua de la fruta por azúcar, subiendo la concentración del almíbar día a día. Si se hace de golpe, la fruta se arruga y se endurece. Luego se escurre y se seca, o se pasa por azúcar para que brille. Difiere de los [[citricos-confitados]], que son cáscara, y de las [[frutas-en-almibar]], que se quedan húmedas.",
+  "base": {
+   "for": "1 kg de fruta (higos, peras, cerezas, albaricoques, kumquats)",
+   "items": [
+    [
+     "Fruta entera o en mitades",
+     "1 kg"
+    ],
+    [
+     "Azúcar",
+     "1,4 kg en total, repartido en 5 días"
+    ],
+    [
+     "Agua",
+     "600 ml"
+    ],
+    [
+     "Glucosa",
+     "150 g"
+    ],
+    [
+     "Limón",
+     "1, para el almíbar"
+    ]
+   ],
+   "steps": [
+    "Día 1: escalda la fruta firme 2-3 minutos (la blanda, como el higo, 30 segundos o nada) para que suelte aire, y pincha las piezas enteras. Hierve 600 ml de agua con 250 g de azúcar (unos 30 °Brix), la glucosa y el limón. Vierte sobre la fruta, cubre con papel y deja 24 horas.",
+    "Día 2: escurre el almíbar, añade 150 g de azúcar (40 °Brix), hierve y vuelve a verter sobre la fruta fría.",
+    "Día 3: añade 200 g (50 °Brix). Día 4: añade 300 g (60 °Brix). Comprueba con refractómetro, porque la fruta suelta agua.",
+    "Día 5: añade 500 g y llega a unos 70 °Brix; deja la fruta dentro 24-48 horas más, que se vuelva translúcida.",
+    "Escurre en rejilla y seca a 45-50 °C en horno o deshidratador 12-24 horas hasta que no pegue.",
+    "Para escarchar: pasa la fruta 1 minuto por un almíbar espeso y rueda por azúcar, o abrillanta con almíbar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almíbar del primer día",
+    "ratio": "Unos 30 °Brix",
+    "note": "Si empiezas más denso, la fruta se arruga."
+   },
+   {
+    "use": "Subida diaria",
+    "ratio": "5-10 puntos Brix al día",
+    "note": "Hasta llegar a 65-70 °Brix."
+   },
+   {
+    "use": "Fruta y almíbar",
+    "ratio": "1 parte de fruta por 1 a 1,5 de almíbar",
+    "note": "La fruta debe quedar cubierta siempre."
+   }
+  ],
+  "variants": [
+   {
+    "id": "citricos-confitados",
+    "name": "Cítricos confitados",
+    "note": "Cáscara blanqueada varias veces antes del almíbar."
+   },
+   {
+    "id": "orangettes-y-fruta-banada",
+    "name": "Fruta bañada en chocolate",
+    "note": "Se usa fruta ya escarchada y bien seca."
+   },
+   {
+    "id": "frutas-en-almibar",
+    "name": "Fruta en almíbar",
+    "note": "Mismo principio, pero se conserva dentro del almíbar."
+   }
+  ],
+  "keys": [
+   "Fruta firme y sana, apenas madura; la blanda se deshace.",
+   "Subida lenta y constante de azúcar: es el secreto.",
+   "La glucosa evita que el almíbar cristalice.",
+   "Un refractómetro evita adivinar; si no lo tienes, mide con densímetro.",
+   "Seca bien para que no fermente ni se pegue."
+  ],
+  "errors": [
+   {
+    "p": "Fruta arrugada y dura",
+    "fix": "Almíbar demasiado concentrado al inicio. Empieza con 30 °Brix."
+   },
+   {
+    "p": "Se deshace",
+    "fix": "Fruta muy madura o hervida. Solo se vierte el almíbar caliente, no se hierve la fruta."
+   },
+   {
+    "p": "Almíbar que cristaliza",
+    "fix": "Poca glucosa o impurezas. Añade glucosa y disuelve a fuego bajo."
+   },
+   {
+    "p": "Fermenta",
+    "fix": "Almíbar bajo de azúcar o humedad. Sube a 70 °Brix y guarda en seco."
+   }
+  ],
+  "history": "Conservar fruta en azúcar o en miel es una técnica antigua de la cocina mediterránea y europea. En la cocina profesional sigue siendo la base de panettone, roscones y guarniciones.",
+  "uses": [
+   "Roscones y panettone",
+   "Helados y turrones",
+   "Guarnición de postres",
+   "Tabla de fin de comida"
+  ],
+  "keep": "En seco y hermético, meses; en el almíbar espeso, varios meses en frío, en tarro limpio y siempre cubierta.",
+  "pro": "Es un trabajo de planificación: deja los tarros en la cámara mientras sirves. Aprovecha la fruta de la isla (higos, ciruelas) en temporada y trabaja siempre con lotes pequeños.",
+  "related": [
+   "citricos-confitados",
+   "frutas-en-almibar",
+   "orangettes-y-fruta-banada",
+   "caramelo",
+   "roscon-y-panes-dulces",
+   "gelificantes-y-espesantes"
+  ]
+ },
+ {
+  "id": "verrines-y-postres-en-vaso",
+  "name": "Verrines y postres en vaso",
+  "name_en": "Verrines and dessert cups",
+  "cat": "dulce",
+  "group": "Cremas",
+  "aka": [
+   "verrine",
+   "postre en vaso",
+   "postre en copa",
+   "vasitos",
+   "shooters dulces"
+  ],
+  "summary": "Postres montados por capas en un vaso pequeño, con un crujiente, una crema, una fruta y un punto ácido.",
+  "what": "Una verrine es un postre servido en vaso de cristal, pensado para que se vean las capas. Funciona como un plato en miniatura: cada capa aporta una textura distinta (crujiente, cremosa, ligera, fresca) y entre ellas se cuida el contraste de acidez y dulzor. Se monta con antelación y se sirve frío, lo que lo hace ideal para banquetes, catering y menú de degustación.",
+  "base": {
+   "for": "10 vasos de 120 ml",
+   "items": [
+    [
+     "Crumble o sablé troceado (base)",
+     "150 g"
+    ],
+    [
+     "Curd de limón",
+     "300 g"
+    ],
+    [
+     "Mousse de yogur: yogur griego 220 g, nata 35 % 200 g, azúcar glas 35 g, gelatina 4 g",
+     "unos 450 g"
+    ],
+    [
+     "Fruta macerada (fresas o melocotón)",
+     "250 g"
+    ],
+    [
+     "Hojas de menta o de albahaca",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Prepara el crumble crujiente y enfríalo. Haz el curd de limón y déjalo en nevera.",
+    "Mousse: calienta una parte del yogur, funde la gelatina hidratada, añade el resto y monta la nata a punto flojo para envolver.",
+    "Pasa la mousse a manga. Dosifica por vaso: 15 g de crumble, 30 g de curd, 45 g de mousse y 25 g de fruta.",
+    "Limpia el borde con papel. Repón en nevera al menos 2 horas.",
+    "Termina con menta o con un poco de crumble reservado, justo al servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Reparto de capas",
+    "ratio": "10-15 % crujiente, 60-65 % cremoso, 20-25 % fruta",
+    "note": "Lo cremoso lleva el peso."
+   },
+   {
+    "use": "Altura de capa",
+    "ratio": "1-2 cm cada una",
+    "note": "Más fina se pierde; más gruesa pesa."
+   },
+   {
+    "use": "Gelatina en el mousse",
+    "ratio": "8-9 g por kg",
+    "note": "Para comer con cuchara, no para desmoldar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mousses-y-cremosos",
+    "name": "Mousse de chocolate",
+    "note": "Capa cremosa que sostiene la fruta."
+   },
+   {
+    "id": "tiramisu-y-mascarpone",
+    "name": "Tiramisú en vaso",
+    "note": "Soletilla, café y mascarpone."
+   },
+   {
+    "id": "panna-cotta-y-cuajadas",
+    "name": "Panna cotta en vaso",
+    "note": "Cuajada con coulis encima."
+   }
+  ],
+  "keys": [
+   "Piensa el vaso como un plato: crujiente, cremoso, ácido y fresco.",
+   "Capa dura abajo, que aguante el peso.",
+   "Usa manga para llenar sin manchar el borde.",
+   "Enfría cada capa antes de poner la siguiente si quieres líneas limpias.",
+   "El crujiente más delicado se echa al servir."
+  ],
+  "errors": [
+   {
+    "p": "Capas que se mezclan",
+    "fix": "Mousse templada o curd flojo. Enfría cada capa antes."
+   },
+   {
+    "p": "Crujiente blando",
+    "fix": "Humedad de la fruta. Pon la fruta sobre la crema, no sobre el crumble."
+   },
+   {
+    "p": "Bordes sucios",
+    "fix": "Usa manga y limpia con papel antes de enfriar."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Añade una capa ácida (curd, coulis, yogur)."
+   }
+  ],
+  "history": "El postre en vaso se popularizó en la pastelería francesa contemporánea y en el catering. Su ventaja es práctica: se prepara por adelantado y se presenta sin cortar ni emplatar.",
+  "uses": [
+   "Banquetes y catering",
+   "Menú degustación",
+   "Postres de terraza",
+   "Cenas servidas a la mesa"
+  ],
+  "keep": "Hasta 48 horas en frío con film; el crujiente se añade al servir.",
+  "pro": "Monta en bandeja de 20 vasos con manga y trabaja una capa a la vez para toda la bandeja. Etiqueta con fecha. Con producto de mercado de la isla (higos, melón, albaricoque) cambia la capa de fruta cada semana.",
+  "related": [
+   "mousses-y-cremosos",
+   "curds-y-cremas-de-citricos",
+   "crumbles-de-fruta",
+   "coulis-y-geles-de-fruta",
+   "panna-cotta-y-cuajadas",
+   "tiramisu-y-mascarpone"
+  ]
+ },
+ {
+  "id": "whoopie-pies",
+  "name": "Whoopie pies",
+  "name_en": "Whoopie pies",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "whoopie",
+   "whoopies",
+   "bollos de chocolate rellenos",
+   "sandwich cookie blando"
+  ],
+  "summary": "Dos galletas blandas y esponjosas de chocolate unidas por una crema, entre bizcocho y galleta.",
+  "what": "El whoopie pie es un bollo blando, casi un bizcocho pequeño, que se hornea en discos y se rellena como un sándwich. La masa lleva bicarbonato y un lácteo ácido (suero, yogur o leche con limón) que la hace esponjosa, y el relleno suele ser crema de mantequilla o de malvavisco. Es de tradición norteamericana, con orígenes que se discuten entre varias regiones.",
+  "base": {
+   "for": "12 whoopie pies (24 mitades de 30 g)",
+   "items": [
+    [
+     "Mantequilla pomada",
+     "110 g"
+    ],
+    [
+     "Azúcar moreno",
+     "150 g"
+    ],
+    [
+     "Huevo",
+     "50 g"
+    ],
+    [
+     "Vainilla",
+     "5 g"
+    ],
+    [
+     "Cacao puro en polvo",
+     "40 g"
+    ],
+    [
+     "Harina de trigo",
+     "200 g"
+    ],
+    [
+     "Bicarbonato",
+     "4 g"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ],
+    [
+     "Yogur o leche con un chorrito de limón",
+     "120 g"
+    ],
+    [
+     "Relleno: crema de mantequilla o crema de malvavisco",
+     "360 g"
+    ]
+   ],
+   "steps": [
+    "Bate la mantequilla con el azúcar hasta que blanquee.",
+    "Añade el huevo y la vainilla.",
+    "Tamiza harina, cacao, bicarbonato y sal. Incorpora alternando con el yogur, sin sobrebatir.",
+    "Con manga o cuchara de helado, deposita 30 g de masa en discos separados 4 cm, sobre papel.",
+    "Hornea a 180 °C durante 10-12 minutos; deben recuperar al tocar. Enfría por completo.",
+    "Rellena con 30 g de crema entre dos mitades del mismo tamaño y aprieta suavemente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa por mitad",
+    "ratio": "28-30 g de masa",
+    "note": "Salen discos de unos 6-7 cm."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "25-30 g por pie",
+    "note": "La crema debe verse al borde, sin salirse."
+   },
+   {
+    "use": "Líquido ácido",
+    "ratio": "Unos 60 g por 100 g de harina",
+    "note": "Da miga húmeda."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cremas-de-mantequilla",
+    "name": "Con crema de mantequilla",
+    "note": "Estable y más firme."
+   },
+   {
+    "id": "malvaviscos",
+    "name": "Con crema de malvavisco",
+    "note": "Muy ligera y pegajosa."
+   },
+   {
+    "id": null,
+    "name": "Whoopie de calabaza",
+    "note": "Con especias y puré de calabaza en la masa."
+   }
+  ],
+  "keys": [
+   "Masa que se sostiene en la manga, ni líquida ni dura.",
+   "No pasar de horno: se vuelven secos.",
+   "Relleno a temperatura de pomada, no frío ni derretido.",
+   "Emparejar las mitades por tamaño antes de rellenar.",
+   "Dejar enfriar del todo antes de montar."
+  ],
+  "errors": [
+   {
+    "p": "Discos planos",
+    "fix": "Masa floja o mantequilla muy blanda. Reposa la masa 15 minutos en frío."
+   },
+   {
+    "p": "Secos",
+    "fix": "Exceso de horno. Sácalos cuando recuperen al tocar."
+   },
+   {
+    "p": "Relleno que se sale",
+    "fix": "Crema blanda o pie caliente. Enfría todo antes."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Demasiado bicarbonato o cacao sin compensar. Pesa con exactitud."
+   }
+  ],
+  "history": "Es un dulce típico de la repostería norteamericana de tradición casera; su origen exacto se atribuye a distintas regiones y no está documentado con seguridad.",
+  "uses": [
+   "Merienda",
+   "Mesa de postres informal",
+   "Carta de cafetería",
+   "Sándwich de helado"
+  ],
+  "keep": "En hermético a temperatura ambiente 2 días si el relleno es de mantequilla; en frío hasta 5. Congelados, 1 mes.",
+  "pro": "Hornea las mitades con una cuchara de helado para que salgan iguales y rellénalas por la mañana. Con helado en el centro funcionan como postre de verano.",
+  "related": [
+   "bizcochos",
+   "cremas-de-mantequilla",
+   "malvaviscos",
+   "cookies-de-chocolate",
+   "vainilla-y-cacao",
+   "sable-y-galletas"
+  ]
+ },
+ {
+  "id": "galette-des-rois",
+  "name": "Galette des rois",
+  "name_en": "Galette des rois (king cake)",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "galette de reyes",
+   "pastel de reyes francés",
+   "galette frangipane",
+   "tarta de reyes"
+  ],
+  "summary": "Dos discos de hojaldre rellenos de crema de almendra, con una figurita escondida, que se come en Reyes.",
+  "what": "Es una tarta plana de [[hojaldre]] relleno de frangipane, es decir, crema de almendra con algo de [[crema-pastelera]], que se come en Francia en torno al 6 de enero. Dentro se esconde una haba o figurita de porcelana; a quien le toca, le corresponde la corona de papel. Lo importante en cocina es que el hojaldre suba parejo, que el relleno no se escape y que quede dorado y brillante.",
+  "base": {
+   "for": "2 galettes de 24 cm (8 raciones cada una)",
+   "items": [
+    [
+     "Hojaldre de mantequilla",
+     "700 g"
+    ],
+    [
+     "Mantequilla en pomada",
+     "100 g"
+    ],
+    [
+     "Azúcar",
+     "100 g"
+    ],
+    [
+     "Almendra molida",
+     "100 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2)"
+    ],
+    [
+     "Ron",
+     "10 g"
+    ],
+    [
+     "Crema pastelera",
+     "100 g"
+    ],
+    [
+     "Yema y un chorro de leche para dorar",
+     "40 g"
+    ],
+    [
+     "Almíbar 1:1 para abrillantar",
+     "50 g"
+    ]
+   ],
+   "steps": [
+    "Bate mantequilla y azúcar hasta que se integren, sin airear. Añade la almendra, los huevos de uno en uno y el ron.",
+    "Mezcla esa crema de almendra con la pastelera ya fría y lisa. Guarda en manga en la nevera: unos 500 g de frangipane, de los que usas 400.",
+    "Estira el hojaldre a 3 mm y corta 4 discos de 24-26 cm. Reposa 30 minutos en frío.",
+    "Pon un disco sobre papel, humedece 2 cm del borde y extiende 200 g de frangipane dejando el borde libre. Esconde la figurita en el relleno.",
+    "Tapa con el segundo disco, aprieta los bordes sin dejar aire y sella con el dorso de un cuchillo.",
+    "Dora con yema y deja 15 minutos en frío; dora de nuevo. Raya rombos con la punta del cuchillo sin cortar del todo y haz un agujero de vapor en el centro.",
+    "Hornea a 200 °C durante 10 minutos y baja a 180 °C otros 25-30 minutos. Pincela con almíbar nada más sacar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Frangipane",
+    "ratio": "4 partes de crema de almendra por 1 de pastelera",
+    "note": "La pastelera la hace más ligera y evita que se seque."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "200 g por galette de 24 cm",
+    "note": "Más relleno rompe el sellado."
+   },
+   {
+    "use": "Dorado",
+    "ratio": "1 yema por 1 cucharada de leche, dos capas",
+    "note": "La segunda, tras enfriar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pithiviers",
+    "name": "Pithiviers",
+    "note": "Mismo relleno, bordes festoneados y rayado en espiral."
+   },
+   {
+    "id": "roscon-y-panes-dulces",
+    "name": "Roscón de Reyes",
+    "note": "Versión española, de masa de bollería."
+   },
+   {
+    "id": "pantxineta",
+    "name": "Pantxineta",
+    "note": "Hojaldre con crema pastelera y almendra laminada."
+   }
+  ],
+  "keys": [
+   "Hojaldre frío siempre: si se ablanda, no sube.",
+   "Humedece el borde para sellar, pero no untes yema entre las capas.",
+   "Corta el exceso con un cuchillo bien afilado, sin aplastar el borde.",
+   "Esconde la figurita en el centro y avisa del objeto al servir.",
+   "Agujero central para que escape el vapor y el disco no se abombe."
+  ],
+  "errors": [
+   {
+    "p": "Se abre y se sale el relleno",
+    "fix": "Poco sellado o relleno hasta el borde. Deja 2 cm limpios y aprieta."
+   },
+   {
+    "p": "Hojaldre que no sube",
+    "fix": "Masa caliente o yema sobre el borde cortado. Enfría y dora sin tocar el canto."
+   },
+   {
+    "p": "Fondo crudo",
+    "fix": "Horno bajo. Hornea sobre bandeja caliente y baja a 180 °C solo después."
+   },
+   {
+    "p": "Relleno seco",
+    "fix": "Faltó pastelera o huevo. Respeta la proporción."
+   }
+  ],
+  "history": "Es una tradición francesa de la Epifanía; el dulce acompaña desde hace siglos la costumbre de elegir un «rey» en una comida compartida. Su forma de hojaldre con almendra es la más extendida del norte de Francia.",
+  "uses": [
+   "Epifanía y fiestas de invierno",
+   "Postre de temporada con vinos dulces",
+   "Mesa de café"
+  ],
+  "keep": "Mejor el mismo día; 2 días a temperatura ambiente en hermético. Se regenera 8 minutos a 160 °C. Sin hornear, congelada cruda, hasta 1 mes.",
+  "pro": "Haz el relleno y los discos el día anterior y hornea por tandas para servir templado. Avisa del objeto duro a los comensales. Un toque de cítrico o de naranja confitada va bien en el frangipane.",
+  "related": [
+   "hojaldre",
+   "pithiviers",
+   "crema-pastelera",
+   "almendra",
+   "roscon-y-panes-dulces",
+   "pantxineta"
+  ]
+ },
+ {
+  "id": "pithiviers",
+  "name": "Pithiviers",
+  "name_en": "Pithiviers",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "pitivier",
+   "pithivier",
+   "pastel de hojaldre y almendra",
+   "pithiviers de almendra"
+  ],
+  "summary": "Tarta redonda y cerrada de hojaldre con crema de almendra, de borde festoneado y rayado en pétalos o espiral.",
+  "what": "Lleva el nombre de la ciudad francesa de Pithiviers. Es una tarta de [[hojaldre]] rellena de crema de almendra con ron, parecida a la [[galette-des-rois]], pero con un aspecto distinto: bordes festoneados, dorado intenso y rayado decorativo. Se hornea con un disco de hojaldre arriba y otro abajo. También existe en versión salada, con ave o setas.",
+  "base": {
+   "for": "1 pithiviers de 22 cm (8 raciones)",
+   "items": [
+    [
+     "Hojaldre",
+     "450 g"
+    ],
+    [
+     "Mantequilla en pomada",
+     "80 g"
+    ],
+    [
+     "Azúcar",
+     "80 g"
+    ],
+    [
+     "Almendra molida",
+     "80 g"
+    ],
+    [
+     "Huevo",
+     "50 g"
+    ],
+    [
+     "Ron",
+     "10 g"
+    ],
+    [
+     "Yema y leche para dorar",
+     "40 g"
+    ],
+    [
+     "Azúcar glas para glasear",
+     "30 g"
+    ]
+   ],
+   "steps": [
+    "Bate la mantequilla con el azúcar y añade almendra, huevo y ron. Reserva en frío unos 300 g de crema.",
+    "Estira el hojaldre a 3 mm y corta dos discos, uno de 22 cm y otro de 25 cm. Reposa en frío.",
+    "Sobre el disco pequeño, extiende 280 g de crema en cúpula, dejando 2 cm de borde. Humedece el borde.",
+    "Tapa con el disco grande, expulsa el aire y sella con los dedos. Recorta a 1 cm del relleno y festonea con el dorso de un cuchillo.",
+    "Dora, enfría 15 minutos y dora de nuevo. Raya del centro al borde en curvas, sin atravesar la masa, y haz un agujero de vapor.",
+    "Hornea a 200 °C 15 minutos y baja a 180 °C 25-30 minutos más.",
+    "Espolvorea azúcar glas y pasa 3 minutos por el horno a 220 °C para glasear. Sirve templado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "Unos 280 g por 22 cm",
+    "note": "Algo más de un tercio del peso total; no pases de ahí."
+   },
+   {
+    "use": "Hojaldre",
+    "ratio": "2 discos de 3 mm",
+    "note": "Con el pequeño de base y el grande de tapa."
+   },
+   {
+    "use": "Crema de almendra",
+    "ratio": "Mantequilla, azúcar y almendra a partes iguales, 1 huevo por 240 g",
+    "note": "Es la base del frangipane."
+   }
+  ],
+  "variants": [
+   {
+    "id": "galette-des-rois",
+    "name": "Galette des rois",
+    "note": "Plana, con bordes lisos y rombos."
+   },
+   {
+    "id": "tarte-fine-de-hojaldre",
+    "name": "Tarta fina de hojaldre",
+    "note": "Abierta, con fruta."
+   },
+   {
+    "id": null,
+    "name": "Pithiviers salado",
+    "note": "Relleno de ave, foie o setas; se hornea igual y se corta en cuñas."
+   }
+  ],
+  "keys": [
+   "Sellar bien y dejar vapor: el aire encerrado reventaría la tapa.",
+   "Dorado doble, con enfriado entre capas, para brillo profundo.",
+   "Rayado superficial; el cuchillo no debe cortar la masa.",
+   "Cúpula alta para el efecto, pero sin pasar de 280 g.",
+   "Glasear al final con azúcar glas da el brillo caramelizado."
+  ],
+  "errors": [
+   {
+    "p": "Se abre en horno",
+    "fix": "Mal sellado. Humedece y aprieta fuerte, y recorta el borde con cuchillo afilado."
+   },
+   {
+    "p": "Hojaldre sin volumen",
+    "fix": "Pieza caliente al hornear. Enfría 30 minutos antes."
+   },
+   {
+    "p": "Relleno cocido pero aguado",
+    "fix": "Exceso de huevo o ron. Ajusta cantidades."
+   },
+   {
+    "p": "Quemado antes de cocer",
+    "fix": "Baja a 180 °C tras el golpe inicial y tapa con papel si hace falta."
+   }
+  ],
+  "history": "Lleva el nombre de la ciudad francesa de Pithiviers, en el Loiret, donde es una especialidad local.",
+  "uses": [
+   "Postre de invierno con helado de vainilla",
+   "Postre de fiesta",
+   "Plato salado en versión de ave"
+  ],
+  "keep": "Mejor el mismo día; 2 días a temperatura ambiente. Sin hornear, congelado hasta 1 mes y se hornea directo.",
+  "pro": "Prepara varias unidades congeladas crudas y hornea a la carta; unos 45 minutos de horno exigen planificación. Si vas a servirlo salado, acompáñalo con salsa de vino y verdura braseada.",
+  "related": [
+   "galette-des-rois",
+   "hojaldre",
+   "tarte-fine-de-hojaldre",
+   "almendra",
+   "crema-pastelera",
+   "pantxineta"
+  ]
+ },
+ {
+  "id": "tarte-tropezienne",
+  "name": "Tarte tropézienne",
+  "name_en": "Tarte tropézienne",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "tropézienne",
+   "tropezienne",
+   "tarta de Saint-Tropez",
+   "brioche con crema"
+  ],
+  "summary": "Brioche en disco, perlado de azúcar y abierto como un bocadillo, relleno de crema pastelera con crema de mantequilla.",
+  "what": "Es un dulce de la costa mediterránea francesa que nació en Saint-Tropez a mediados del siglo XX. Consiste en un [[brioche]] plano, cubierto de azúcar en grano, que se corta por la mitad y se rellena de una crema que mezcla [[crema-pastelera]] y [[cremas-de-mantequilla]] (una crema parecida a la mousseline). Debe quedar suave y esponjosa, con crema abundante pero firme.",
+  "base": {
+   "for": "1 tarta de 20 cm (8 raciones)",
+   "items": [
+    [
+     "Harina de fuerza",
+     "300 g"
+    ],
+    [
+     "Azúcar",
+     "40 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Levadura fresca",
+     "12 g"
+    ],
+    [
+     "Leche",
+     "60 g"
+    ],
+    [
+     "Huevos",
+     "150 g"
+    ],
+    [
+     "Mantequilla",
+     "120 g"
+    ],
+    [
+     "Agua de azahar",
+     "10 g"
+    ],
+    [
+     "Azúcar perlado",
+     "50 g"
+    ],
+    [
+     "Crema pastelera",
+     "300 g"
+    ],
+    [
+     "Mantequilla pomada",
+     "120 g"
+    ],
+    [
+     "Nata montada",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, azúcar, sal, levadura, leche y huevos hasta que la masa se despegue del bol (unos 10 minutos).",
+    "Añade la mantequilla en dados poco a poco y el agua de azahar. Amasa hasta que sea elástica y brillante.",
+    "Fermenta 1 hora a 24 °C y refrigera toda la noche.",
+    "Forma una bola, aplánala en un molde de 20 cm y fermenta 1 h 30 min hasta que doble.",
+    "Pincela con huevo, espolvorea azúcar perlado y hornea a 180 °C 25-30 minutos. Enfría sobre rejilla.",
+    "Para la crema: bate la mantequilla pomada, incorpora la pastelera fría, a 20 °C, en 3 veces y termina con la nata montada.",
+    "Corta el brioche en 2 discos, rellena con la crema y cierra. Reposa 1 hora en frío."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Crema mousseline",
+    "ratio": "300 g de pastelera por 120 g de mantequilla y 100 g de nata",
+    "note": "Más mantequilla, más firme; más nata, más ligera."
+   },
+   {
+    "use": "Hidratación del brioche",
+    "ratio": "Huevos y leche 70 g por 100 g de harina",
+    "note": "Masa blanda, bien amasada."
+   },
+   {
+    "use": "Crema por tarta",
+    "ratio": "Unos 500 g",
+    "note": "Cantidad para que quede alta sin salirse."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bomba-de-crema",
+    "name": "Bomba de crema",
+    "note": "Brioche frito y relleno de crema pastelera."
+   },
+   {
+    "id": "pantxineta",
+    "name": "Pantxineta",
+    "note": "Hojaldre relleno de pastelera y almendra."
+   },
+   {
+    "id": null,
+    "name": "Tropézienne de frutos rojos",
+    "note": "Con una capa de fruta entre la crema."
+   }
+  ],
+  "keys": [
+   "Pastelera y mantequilla a la misma temperatura, unos 20 °C, para que la crema no se corte.",
+   "El brioche debe enfriar del todo antes de abrir.",
+   "Agua de azahar o ralladura de naranja le da el aroma característico.",
+   "Azúcar perlado: no se disuelve en horno.",
+   "Rellena y deja reposar para que se asiente."
+  ],
+  "errors": [
+   {
+    "p": "Crema cortada",
+    "fix": "Pastelera fría y mantequilla templada. Calienta el bol con la mano o añade un poco de crema tibia."
+   },
+   {
+    "p": "Brioche denso",
+    "fix": "Poca fermentación o amasado. Respeta tiempos y vigila la temperatura."
+   },
+   {
+    "p": "Se desliza",
+    "fix": "Poca firmeza de la crema. Enfría 1 hora antes de cortar."
+   },
+   {
+    "p": "Azúcar que se pierde",
+    "fix": "Pincela con huevo y usa perlado, no azúcar normal."
+   }
+  ],
+  "history": "Nació en la localidad de Saint-Tropez, en la Costa Azul, a mediados del siglo XX, y desde allí se extendió por la pastelería francesa. Se ha convertido en un dulce de verano.",
+  "uses": [
+   "Postre de terraza",
+   "Merienda",
+   "Mesa de café",
+   "Carta de verano"
+  ],
+  "keep": "Rellena, 24 horas en frío por la crema; el brioche vacío, 2 días en hermético o congelado un mes.",
+  "pro": "Haz el brioche el día anterior y la crema por la mañana. Corta con cuchillo de sierra mojado. En porciones individuales es un buen postre para el verano de la isla.",
+  "related": [
+   "brioche",
+   "crema-pastelera",
+   "cremas-de-mantequilla",
+   "nata-montada-y-chantilly",
+   "bomba-de-crema",
+   "pantxineta"
+  ]
+ },
+ {
+  "id": "dacquoise",
+  "name": "Dacquoise",
+  "name_en": "Dacquoise",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "dacquoise de almendra",
+   "dacquoise de avellana",
+   "fondo de merengue y almendra",
+   "bizcocho de almendra y merengue"
+  ],
+  "summary": "Discos de merengue con almendra molida, crujientes por fuera y tiernos por dentro, para montar tartas con cremas.",
+  "what": "La dacquoise es un merengue francés al que se añade almendra molida (a veces avellana) con azúcar glas. Se extiende en discos y se hornea suave, hasta quedar dorada y firme. Se usa como base de tartas de entremet con crema de mantequilla, mousse o praliné. Aporta textura crujiente y un sabor a fruto seco tostado. Para el merengue, mira [[merengues]].",
+  "base": {
+   "for": "2 discos de 20 cm",
+   "items": [
+    [
+     "Claras",
+     "200 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Almendra molida",
+     "120 g"
+    ],
+    [
+     "Azúcar glas",
+     "120 g"
+    ],
+    [
+     "Harina",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Tamiza juntos la almendra, el azúcar glas y la harina.",
+    "Monta las claras, añadiendo el azúcar en tres veces, hasta picos firmes y brillantes.",
+    "Incorpora los polvos con espátula y movimientos envolventes, sin bajar la masa.",
+    "Dibuja círculos de 20 cm en el papel y rellena con manga, en espiral o con espátula, a 8-10 mm de grosor.",
+    "Hornea a 170 °C durante 20-25 minutos, hasta dorado y firme al tacto.",
+    "Enfría sobre rejilla y recorta con aro. Guárdala seca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Polvos y claras",
+    "ratio": "130 g de polvos por 100 g de claras",
+    "note": "Base clásica; más almendra da más textura, menos aire."
+   },
+   {
+    "use": "Azúcar del merengue",
+    "ratio": "30 % del peso de las claras",
+    "note": "Más azúcar da un merengue más duro."
+   },
+   {
+    "use": "Almendra y azúcar glas",
+    "ratio": "1:1",
+    "note": "La proporción se mantiene al cambiar de fruto seco."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tarta-opera-y-entremets",
+    "name": "Entremet de dacquoise",
+    "note": "Fondos para tartas montadas con aros."
+   },
+   {
+    "id": "paris-brest",
+    "name": "Fondo de avellana",
+    "note": "Se usa avellana tostada y molida en lugar de almendra."
+   },
+   {
+    "id": "merengues",
+    "name": "Merengue de base",
+    "note": "Sin almendra, para pavlovas y tartas ligeras."
+   }
+  ],
+  "keys": [
+   "Claras sin rastro de yema ni grasa para montar.",
+   "Tamizar los polvos para que se integren sin pesar.",
+   "Mezclar suave: lo importante es conservar el aire.",
+   "Hornear a temperatura moderada, sin colorear de más.",
+   "Envolver las bases bien secas, o se reblandecen."
+  ],
+  "errors": [
+   {
+    "p": "Masa que se baja",
+    "fix": "Se mezcló con fuerza o claras mal montadas. Monta a picos firmes y envuelve suave."
+   },
+   {
+    "p": "Dacquoise blanda y pegajosa",
+    "fix": "Poca cocción o humedad ambiente. Hornea hasta firme y guarda seca."
+   },
+   {
+    "p": "Se parte al cortar",
+    "fix": "Estaba pasada de horno. Corta cuando aún está templada con aro caliente."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Reduce azúcar glas 10 % y compensa con cremas ácidas."
+   }
+  ],
+  "history": "Es una base clásica de la pastelería francesa, de nombre asociado a la zona de Dax, en el suroeste del país. Se emplea desde hace mucho en tartas de entremets, junto a la pasta de almendra y los merengues.",
+  "uses": [
+   "Tartas de entremet",
+   "Base de mousses",
+   "Pasteles de café y praliné",
+   "Postres de cumpleaños"
+  ],
+  "keep": "Discos secos, hasta 5 días en hermético; congelados, 1 mes. Montada con crema, 24-48 horas en frío porque se humedece.",
+  "pro": "Haz un lote grande de discos y guárdalos secos. Monta la tarta el día anterior si quieres que se integre el crujiente con la crema. Con almendra de la isla bien tostada gana carácter.",
+  "related": [
+   "merengues",
+   "almendra",
+   "cremas-de-mantequilla",
+   "tarta-opera-y-entremets",
+   "turrones-y-pralines",
+   "paris-brest"
+  ]
+ },
+ {
+  "id": "bavarois",
+  "name": "Bavarois",
+  "name_en": "Bavarois (Bavarian cream)",
+  "cat": "dulce",
+  "group": "Cremas",
+  "aka": [
+   "bavarois a la vainilla",
+   "crema bávara",
+   "bavaresa",
+   "crema bavarois",
+   "bavaroise"
+  ],
+  "summary": "Crema inglesa cuajada con gelatina y aligerada con nata semimontada; se sirve en vaso o desmoldada.",
+  "what": "El bavarois es una base de [[crema-inglesa]] a la que se añade gelatina y, ya templada, nata semimontada. Cuaja en frío y se desmolda o se sirve en vaso, con una textura entre un flan y una mousse. Sirve también como relleno de entremets y de [[charlottes]]. La variante de fruta sustituye la inglesa por puré.",
+  "base": {
+   "for": "6-8 porciones en moldes de 100 ml",
+   "items": [
+    [
+     "Leche entera",
+     "250 g"
+    ],
+    [
+     "Yemas",
+     "100 g"
+    ],
+    [
+     "Azúcar",
+     "80 g"
+    ],
+    [
+     "Vaina de vainilla",
+     "1"
+    ],
+    [
+     "Gelatina en hojas",
+     "8 g (unas 4 hojas)"
+    ],
+    [
+     "Nata 35 % semimontada",
+     "250 g"
+    ]
+   ],
+   "steps": [
+    "Hidrata la gelatina en agua fría 10 minutos.",
+    "Haz la crema inglesa con leche, vainilla, yemas y azúcar; cuécela a 82-84 °C hasta que cubra la cuchara (ver [[crema-inglesa]]).",
+    "Retira del fuego, escurre la gelatina y fúndela en la crema caliente.",
+    "Cuela y enfría sobre hielo hasta 25-28 °C, removiendo; empieza a espesar.",
+    "Monta la nata a punto cremoso, no firme. Incorpora en dos veces con espátula.",
+    "Vierte en moldes y deja cuajar 6 horas en frío, o congela para desmoldar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Para desmoldar",
+    "ratio": "10-12 g de gelatina por kg",
+    "note": "En esta receta, 8 g para unos 690 g: justo para desmoldar."
+   },
+   {
+    "use": "Para vaso",
+    "ratio": "6-8 g por kg",
+    "note": "Más suave, con cuchara."
+   },
+   {
+    "use": "Nata y crema inglesa",
+    "ratio": "1 parte de nata por 1,5-2 de crema",
+    "note": "Más nata da más ligereza y menos firmeza."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mousses-y-cremosos",
+    "name": "Mousse",
+    "note": "Con claras o nata, sin crema inglesa."
+   },
+   {
+    "id": "panna-cotta-y-cuajadas",
+    "name": "Panna cotta",
+    "note": "Nata y gelatina sin yema."
+   },
+   {
+    "id": "coulis-y-geles-de-fruta",
+    "name": "Bavarois de fruta",
+    "note": "Puré de fruta con azúcar y gelatina, sin crema inglesa."
+   }
+  ],
+  "keys": [
+   "Cocer la inglesa a 82-84 °C: pasar de 85 °C cuaja la yema.",
+   "Gelatina en la crema caliente y nata solo cuando está a 25-28 °C.",
+   "Nata semimontada: si se bate firme, la mezcla se corta.",
+   "Mezclar con movimientos envolventes.",
+   "Congelar 2 horas facilita desmoldar."
+  ],
+  "errors": [
+   {
+    "p": "Grumos de gelatina",
+    "fix": "Crema muy fría al incorporarla. Funde la gelatina en caliente."
+   },
+   {
+    "p": "Textura granulosa",
+    "fix": "La inglesa pasó de punto. Cuela y tritura con batidora."
+   },
+   {
+    "p": "No cuaja",
+    "fix": "Poca gelatina o fruta ácida con enzimas (piña, kiwi). Cuece la fruta antes."
+   },
+   {
+    "p": "Se parte al desmoldar",
+    "fix": "Exceso de nata. Congela y pasa por agua templada 2 segundos."
+   }
+  ],
+  "history": "Es un clásico de la pastelería francesa y centroeuropea del siglo XIX, y el nombre alude a Baviera. Se popularizó como relleno de entremets y postres de banquete.",
+  "uses": [
+   "Entremets",
+   "Postres de banquete",
+   "Relleno de charlottes",
+   "Postres en vaso"
+  ],
+  "keep": "Cuajado, 48 horas en frío con film. Congelado, hasta 1 mes, pero la textura mejora si se descongela lentamente.",
+  "pro": "Se prepara con el postre de un día para otro. Con vainilla, café, almendra o con puré de fruta. Cuenta la cadena de frío al ser un lácteo con huevo: enfría rápido y guárdalo a 4 °C.",
+  "related": [
+   "crema-inglesa",
+   "mousses-y-cremosos",
+   "panna-cotta-y-cuajadas",
+   "charlottes",
+   "gelificantes-y-espesantes",
+   "nata-montada-y-chantilly"
+  ]
+ },
+ {
+  "id": "crema-chiboust",
+  "name": "Crema chiboust",
+  "name_en": "Chiboust cream",
+  "cat": "dulce",
+  "group": "Cremas",
+  "aka": [
+   "chiboust",
+   "crema de saint-honoré",
+   "crema pastelera ligera con merengue",
+   "crème chiboust"
+  ],
+  "summary": "Crema pastelera con gelatina aligerada con merengue italiano, firme y aireada, clásica del saint-honoré.",
+  "what": "La chiboust es una [[crema-pastelera]] a la que se añade gelatina y se mezcla, aún caliente, con [[merengues]] italiano. El resultado es una crema ligera, brillante y estable que se corta en porciones. Lleva el nombre del pastelero parisino del siglo XIX que la ideó para el [[saint-honore]]. Suele terminarse con una capa de azúcar quemado.",
+  "base": {
+   "for": "Unos 650 g de crema",
+   "items": [
+    [
+     "Leche",
+     "250 g"
+    ],
+    [
+     "Yemas",
+     "60 g"
+    ],
+    [
+     "Azúcar (pastelera)",
+     "50 g"
+    ],
+    [
+     "Maicena",
+     "25 g"
+    ],
+    [
+     "Vainilla",
+     "1 vaina"
+    ],
+    [
+     "Gelatina en hojas",
+     "6 g (3)"
+    ],
+    [
+     "Claras (merengue)",
+     "120 g"
+    ],
+    [
+     "Azúcar (merengue)",
+     "150 g"
+    ],
+    [
+     "Agua",
+     "50 g"
+    ]
+   ],
+   "steps": [
+    "Hidrata la gelatina en agua fría.",
+    "Haz la pastelera: hierve la leche con la vainilla; bate yemas, azúcar y maicena; vierte la leche, vuelve al fuego y hierve 2 minutos removiendo.",
+    "Añade la gelatina escurrida y mantén la crema a 55-60 °C.",
+    "Merengue italiano: cuece azúcar y agua a 118-121 °C y viértelos en hilo sobre las claras semimontadas; sigue batiendo hasta que se enfríe a 40 °C.",
+    "Incorpora el merengue a la pastelera en tres veces, con espátula, desde el centro.",
+    "Usa enseguida: escuda en manga con boquilla y enfría 2 horas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pastelera y merengue",
+    "ratio": "Unas 1,3 partes de pastelera por 1 de merengue",
+    "note": "Más merengue da más ligereza y menos firmeza."
+   },
+   {
+    "use": "Gelatina",
+    "ratio": "8-10 g por kg de crema",
+    "note": "Para que se mantenga en porciones."
+   },
+   {
+    "use": "Azúcar quemado",
+    "ratio": "10 g por porción",
+    "note": "Con soplete, sobre azúcar glas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "saint-honore",
+    "name": "Saint-honoré",
+    "note": "El postre para el que se creó esta crema."
+   },
+   {
+    "id": "crema-pastelera",
+    "name": "Crema pastelera",
+    "note": "La base de partida, sin gelatina ni merengue."
+   },
+   {
+    "id": "nata-montada-y-chantilly",
+    "name": "Crema diplomática",
+    "note": "Pastelera con nata montada."
+   }
+  ],
+  "keys": [
+   "Pastelera todavía caliente para que el merengue la mezcle y la gelatina no cuaje.",
+   "El merengue italiano está cocido; es la versión segura con huevo.",
+   "Mezclar en tres tiempos para no perder volumen.",
+   "Usar enseguida: cuaja al enfriar.",
+   "Quemar azúcar al final para el contraste."
+  ],
+  "errors": [
+   {
+    "p": "Grumos de gelatina",
+    "fix": "Pastelera fría al añadirla. Mezcla a 55-60 °C."
+   },
+   {
+    "p": "Crema que se baja",
+    "fix": "Merengue sin picos o mezcla brusca. Monta bien y envuelve."
+   },
+   {
+    "p": "Pastelera pegada al fondo",
+    "fix": "Falta de remover. Cuela antes de mezclar."
+   },
+   {
+    "p": "Sabor a harina",
+    "fix": "Poca cocción de la maicena. Hierve 2 minutos."
+   }
+  ],
+  "history": "Se atribuye a un pastelero parisino del siglo XIX que la creó para el saint-honoré; hoy es una crema de pastelería clásica.",
+  "uses": [
+   "Saint-honoré",
+   "Tartas de fruta",
+   "Rellenos de choux",
+   "Postres de cuchara"
+  ],
+  "keep": "24 horas en frío con film a piel; pierde volumen si espera. No congelar.",
+  "pro": "Se hace y se usa en el momento. Mantén el merengue y la pastelera a la temperatura indicada y trabaja por lotes pequeños. Con cítricos o con vainilla de calidad ya tiene personalidad.",
+  "related": [
+   "crema-pastelera",
+   "merengues",
+   "saint-honore",
+   "pasta-choux",
+   "caramelo",
+   "nata-montada-y-chantilly"
+  ]
+ },
+ {
+  "id": "far-breton",
+  "name": "Far breton",
+  "name_en": "Far breton",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "far",
+   "flan bretón",
+   "far bretón",
+   "far aux pruneaux",
+   "flan de ciruelas"
+  ],
+  "summary": "Flan espeso de masa líquida de huevo, harina y leche, horneado con ciruelas pasas, típico de Bretaña.",
+  "what": "El far breton es un postre sencillo de la Bretaña francesa: una masa líquida como la de crepes, que se vierte en un molde con ciruelas pasas y se hornea hasta que cuaja. Queda entre un flan y un bizcocho, con superficie dorada y centro cremoso. Es pariente del [[clafoutis]] y se come templado o frío.",
+  "base": {
+   "for": "1 molde de 22 cm (8 raciones)",
+   "items": [
+    [
+     "Leche entera",
+     "500 g"
+    ],
+    [
+     "Huevos",
+     "200 g (4)"
+    ],
+    [
+     "Azúcar",
+     "100 g"
+    ],
+    [
+     "Harina",
+     "120 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g, fundida"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ],
+    [
+     "Vainilla",
+     "1 vaina o 5 g de extracto"
+    ],
+    [
+     "Ciruelas pasas sin hueso",
+     "200 g"
+    ],
+    [
+     "Té fuerte o ron para macerar",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Remoja las ciruelas en té caliente o en ron 2-3 horas y escúrrelas.",
+    "Bate huevos, azúcar y sal. Añade la harina tamizada, y luego la leche tibia y la vainilla poco a poco.",
+    "Incorpora la mantequilla fundida. Cuela y reposa la masa 1 hora en frío.",
+    "Engrasa el molde y reparte las ciruelas.",
+    "Vierte la masa y hornea a 200 °C 10 minutos; baja a 180 °C y sigue 30-35 minutos más.",
+    "Debe estar dorado y firme en los bordes, con centro ligeramente tembloroso. Deja templar antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa base",
+    "ratio": "Leche 500, huevos 200, harina 120, azúcar 100",
+    "note": "Más harina da más firme, más huevo más cremoso."
+   },
+   {
+    "use": "Ciruelas",
+    "ratio": "Unas 25 g por ración",
+    "note": "Se puede variar con pasas o manzana."
+   },
+   {
+    "use": "Reposo",
+    "ratio": "1 hora en frío",
+    "note": "Relaja el gluten y evita grumos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "clafoutis",
+    "name": "Clafoutis",
+    "note": "Mismo tipo de masa con cerezas o fruta fresca."
+   },
+   {
+    "id": "flao",
+    "name": "Flao",
+    "note": "Tarta de queso fresco y hierbabuena de Ibiza y Formentera, de otra familia."
+   },
+   {
+    "id": null,
+    "name": "Far sin fruta",
+    "note": "La versión sencilla, solo con la masa y vainilla."
+   }
+  ],
+  "keys": [
+   "Reposar la masa para un resultado fino y sin grumos.",
+   "Macerar las ciruelas con té o ron las hace más jugosas.",
+   "Empezar con calor alto y bajar para dorar sin secar.",
+   "Dejar templar para que cuaje y se corte limpio.",
+   "Molde bien engrasado: la superficie es delicada."
+  ],
+  "errors": [
+   {
+    "p": "Textura de goma",
+    "fix": "Masa sobrebatida o horno demasiado largo. Bate lo justo."
+   },
+   {
+    "p": "Ciruelas que se hunden todas",
+    "fix": "Masa muy líquida. Pon parte de la masa, reparte la fruta y termina de verter."
+   },
+   {
+    "p": "Agrietado y seco",
+    "fix": "Pasó de horno. Saca con el centro aún trémulo."
+   },
+   {
+    "p": "Demasiado líquido",
+    "fix": "Poca harina o poco horno. Prolonga 5-10 minutos."
+   }
+  ],
+  "history": "Es un postre tradicional de Bretaña, de elaboración casera, y se asocia con las comidas familiares. La versión con ciruelas pasas es la más conocida.",
+  "uses": [
+   "Postre casero",
+   "Postre de invierno",
+   "Merienda",
+   "Con helado de vainilla"
+  ],
+  "keep": "2-3 días en frío con film; se sirve templado, regenerado 8 minutos a 150 °C.",
+  "pro": "Puedes hacerlo en moldes individuales para el pase. Funciona bien con ciruelas, higos secos o pasas de la isla macerados en licor. Se prepara la masa el día anterior.",
+  "related": [
+   "clafoutis",
+   "crepes-y-gofres",
+   "frutas-maceradas",
+   "crema-catalana-y-flan",
+   "flao",
+   "postres-clasicos-espanoles"
+  ]
+ },
+ {
+  "id": "flan-patissier",
+  "name": "Flan pâtissier",
+  "name_en": "Flan pâtissier",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "flan parisino",
+   "flan pastelero",
+   "flan de pastelería",
+   "flan a la francesa",
+   "parisian flan"
+  ],
+  "summary": "Tarta de masa quebrada rellena de una crema espesa de leche, huevo y almidón, horneada hasta dorar y servida fría.",
+  "what": "No es el flan de huevo y caramelo. El flan pâtissier es una crema muy parecida a la [[crema-pastelera]], algo más líquida y con huevo entero, que se vierte caliente en una base de [[masa-quebrada]] y se hornea hasta cuajar y dorar por arriba. Se corta en cuñas firmes y se come frío. Es un clásico de las pastelerías francesas, sencillo y lleno de vainilla.",
+  "base": {
+   "for": "1 tarta de 22 cm (8 raciones)",
+   "items": [
+    [
+     "Masa quebrada",
+     "250 g"
+    ],
+    [
+     "Leche entera",
+     "500 g"
+    ],
+    [
+     "Nata 35 %",
+     "100 g"
+    ],
+    [
+     "Azúcar",
+     "120 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2)"
+    ],
+    [
+     "Yemas",
+     "40 g (2)"
+    ],
+    [
+     "Maicena",
+     "50 g"
+    ],
+    [
+     "Vainilla",
+     "1 vaina"
+    ],
+    [
+     "Mantequilla",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Estira la masa a 3 mm, forra un aro de 22 cm y reposa 30 minutos en frío. Cuece en ciego a 180 °C unos 12 minutos, solo hasta que se seque.",
+    "Calienta leche, nata, vainilla y la mitad del azúcar.",
+    "Bate huevos, yemas, resto del azúcar y maicena. Vierte la leche caliente en hilo y vuelve al fuego.",
+    "Hierve 1-2 minutos removiendo hasta que espese; fuera del fuego añade la mantequilla.",
+    "Vierte la crema caliente en la base de masa y alisa.",
+    "Hornea a 190 °C unos 30-35 minutos, hasta dorar con manchas oscuras.",
+    "Enfría a temperatura ambiente y refrigera al menos 4 horas antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almidón",
+    "ratio": "50 g de maicena por 600 g de líquido",
+    "note": "Da el corte firme, algo más que la pastelera."
+   },
+   {
+    "use": "Huevo",
+    "ratio": "Unos 140 g por 600 g de líquido",
+    "note": "Aporta cuerpo y color al hornear."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "Unos 850 g para 22 cm",
+    "note": "Llega casi al borde de la masa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pastel-de-nata",
+    "name": "Pastel de nata",
+    "note": "Hojaldre con crema de yema, de origen portugués."
+   },
+   {
+    "id": "crema-catalana-y-flan",
+    "name": "Flan de huevo",
+    "note": "Plato distinto, cocido al baño maría."
+   },
+   {
+    "id": null,
+    "name": "Flan con coco o pasas",
+    "note": "Variante habitual con coco rallado en la crema."
+   }
+  ],
+  "keys": [
+   "Cocer la crema como una pastelera: el almidón debe hervir para perder el sabor a harina.",
+   "Base semicocida: no debe quedar cruda, pero no se pasa.",
+   "Rellenar en caliente para que la masa y la crema se unan.",
+   "La superficie debe oscurecer; el color da sabor.",
+   "Reposo largo en frío: recién hecho no se corta."
+  ],
+  "errors": [
+   {
+    "p": "Fondo húmedo",
+    "fix": "Base poco cocida. Hornea en ciego más tiempo y sella con yema."
+   },
+   {
+    "p": "Corte que se derrumba",
+    "fix": "Poca cocción o poco frío. Reposa 4-6 horas."
+   },
+   {
+    "p": "Sabor harinoso",
+    "fix": "No hirvió el almidón. Hierve 2 minutos."
+   },
+   {
+    "p": "Superficie agrietada",
+    "fix": "Horno muy alto. Baja a 180 °C y vigila."
+   }
+  ],
+  "history": "Es una tarta de pastelería muy extendida en Francia, de sabor casero. Su aspecto de pastel de corte sencillo explica su éxito en mostradores.",
+  "uses": [
+   "Postre de pastelería",
+   "Merienda",
+   "Servicio de café",
+   "Postre de menú del día"
+  ],
+  "keep": "2-3 días en frío, tapado. No congelar: la crema se corta al descongelar.",
+  "pro": "Se hace en bandeja de gran formato y se porciona en cuadrados. Fría de un día para otro corta mejor. Un chorrito de ron o piel de naranja en la leche la hace más aromática.",
+  "related": [
+   "crema-pastelera",
+   "masa-quebrada",
+   "pastel-de-nata",
+   "crema-catalana-y-flan",
+   "tartas-de-fruta",
+   "clafoutis"
+  ]
+ },
+ {
+  "id": "croquembouche",
+  "name": "Croquembouche",
+  "name_en": "Croquembouche",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "croque-en-bouche",
+   "torre de profiteroles",
+   "pièce montée",
+   "pirámide de choux",
+   "torre de choux"
+  ],
+  "summary": "Torre cónica de pequeños choux rellenos de crema, pegados con caramelo, típica de bodas y fiestas.",
+  "what": "El croquembouche es una pirámide de profiteroles rellenos de crema pastelera, unidos entre sí con caramelo. El nombre significa «cruje en la boca» y describe el contraste entre el caramelo crujiente y el choux tierno. Es una pieza de pastelería de banquete, de montaje y no de receta, que exige tiempos medidos y una buena [[pasta-choux]].",
+  "base": {
+   "for": "Una torre de unos 30 cm (80-100 choux)",
+   "items": [
+    [
+     "Agua",
+     "125 g"
+    ],
+    [
+     "Leche",
+     "125 g"
+    ],
+    [
+     "Mantequilla",
+     "110 g"
+    ],
+    [
+     "Harina",
+     "140 g"
+    ],
+    [
+     "Huevos",
+     "250 g"
+    ],
+    [
+     "Sal y azúcar",
+     "3 g y 5 g"
+    ],
+    [
+     "Crema pastelera",
+     "800 g"
+    ],
+    [
+     "Azúcar para caramelo",
+     "400 g"
+    ],
+    [
+     "Agua",
+     "120 g"
+    ],
+    [
+     "Glucosa",
+     "80 g"
+    ]
+   ],
+   "steps": [
+    "Haz la masa choux como en [[pasta-choux]]. Con manga y boquilla lisa, escuda bolas de 3 cm (unos 7-8 g).",
+    "Hornea a 180 °C unos 20-22 minutos, hasta dorado fuerte y secos. Enfría.",
+    "Rellena por la base con pastelera: unos 8 g por choux, con boquilla fina.",
+    "Prepara un cono de metal o de cartón cubierto con papel y engrasado.",
+    "Caramelo: cuece azúcar, agua y glucosa hasta ámbar claro (155-160 °C). Frena la cocción metiendo el fondo del cazo en agua fría.",
+    "Moja la parte superior de cada choux en el caramelo y pégalos en el cono de abajo arriba, en círculos.",
+    "Decora con hilos de caramelo y almendras garrapiñadas, y retira el cono con cuidado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "8 g por choux de 3 cm",
+    "note": "Ni vacío ni a punto de reventar."
+   },
+   {
+    "use": "Caramelo",
+    "ratio": "Azúcar 100, agua 30, glucosa 20",
+    "note": "La glucosa lo mantiene flexible más tiempo."
+   },
+   {
+    "use": "Altura",
+    "ratio": "Cono de 30 cm de alto y 20 cm de base: unos 20 choux en el primer círculo y uno menos por piso",
+    "note": "Es una guía; cuenta los choux según tu cono."
+   }
+  ],
+  "variants": [
+   {
+    "id": "profiteroles",
+    "name": "Profiteroles",
+    "note": "Choux con helado y chocolate caliente."
+   },
+   {
+    "id": "saint-honore",
+    "name": "Saint-honoré",
+    "note": "Base de hojaldre con choux de caramelo."
+   },
+   {
+    "id": "paris-brest",
+    "name": "Paris-brest",
+    "note": "Corona de choux con praliné."
+   }
+  ],
+  "keys": [
+   "Choux muy secos y fríos: la humedad es el enemigo del caramelo.",
+   "Caramelo en su punto, con el cazo apoyado en agua fría para frenarlo.",
+   "Empieza por la base y sube; los choux inferiores sujetan los de arriba.",
+   "Monta lo más tarde posible: las horas lo ablandan.",
+   "Protege las manos: el caramelo da quemaduras graves."
+  ],
+  "errors": [
+   {
+    "p": "Caramelo que cristaliza",
+    "fix": "Se removió o hubo cristales. Añade agua y glucosa, y calienta sin remover."
+   },
+   {
+    "p": "Choux que se hunden al pegar",
+    "fix": "Choux húmedos o poco cocidos. Hornea más tiempo y seca."
+   },
+   {
+    "p": "Torre que se inclina",
+    "fix": "Base irregular. Usa plantilla y centra el cono."
+   },
+   {
+    "p": "Caramelo blando",
+    "fix": "Humedad ambiente. Monta en lugar seco y sirve pronto."
+   }
+  ],
+  "history": "Es una pieza de pastelería francesa de celebración, tradicional en banquetes de boda y bautizo.",
+  "uses": [
+   "Bodas y bautizos",
+   "Fiestas de Navidad",
+   "Fin de banquete"
+  ],
+  "keep": "Choux vacíos, 3 días en seco. Relleno, solo unas horas: se monta el mismo día y la torre no debe pasar más de 2 horas a temperatura ambiente, porque la pastelera es de riesgo. Mantén la crema en frío hasta el montaje y la torre en cámara hasta servir.",
+  "pro": "Es una pieza de banquete: rellena los choux por la mañana, mantén la crema a 4 °C y monta en el último momento. Si el calor sube, sirve ya o guarda la torre en cámara. Prepara caramelo extra para reparar.",
+  "related": [
+   "pasta-choux",
+   "profiteroles",
+   "crema-pastelera",
+   "caramelo",
+   "saint-honore",
+   "paris-brest"
+  ]
+ },
+ {
+  "id": "choux-craquelin",
+  "name": "Choux craquelin",
+  "name_en": "Craquelin choux",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "craquelin",
+   "choux con craquelin",
+   "cubierta crujiente de choux",
+   "chou à craquelin"
+  ],
+  "summary": "Choux cubiertos con un disco fino de masa de mantequilla y azúcar que se agrieta al hornear y deja una corteza crujiente.",
+  "what": "El craquelin es una masa de mantequilla, azúcar y harina a partes iguales, que se estira fina, se congela y se corta en discos. Se coloca sobre el choux crudo y, al hornear, se funde y se agrieta formando una costra dorada. Mantiene la forma redonda y da un crujiente marcado. Se usa con [[pasta-choux]] para éclairs, bombas y profiteroles.",
+  "base": {
+   "for": "30 choux de 4 cm",
+   "items": [
+    [
+     "Agua",
+     "125 g"
+    ],
+    [
+     "Leche",
+     "125 g"
+    ],
+    [
+     "Mantequilla",
+     "110 g"
+    ],
+    [
+     "Harina",
+     "140 g"
+    ],
+    [
+     "Huevos",
+     "250 g"
+    ],
+    [
+     "Sal y azúcar",
+     "3 g y 5 g"
+    ],
+    [
+     "Craquelin: mantequilla blanda",
+     "100 g"
+    ],
+    [
+     "Azúcar moreno",
+     "100 g"
+    ],
+    [
+     "Harina",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Craquelin: mezcla mantequilla blanda, azúcar y harina hasta masa lisa.",
+    "Estira entre papeles a 2 mm, congela 30 minutos y corta discos de unos 4 cm.",
+    "Haz la masa choux y escuda 30 bolas de 4 cm (unos 25 g) con manga.",
+    "Coloca un disco de craquelin congelado sobre cada una.",
+    "Hornea a 180 °C 30-35 minutos, sin abrir el horno los primeros 25 minutos.",
+    "Deben quedar dorados, ligeros y firmes. Enfría sobre rejilla y rellena con crema."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Craquelin",
+    "ratio": "1:1:1 de mantequilla, azúcar y harina",
+    "note": "Más azúcar crujiente, más harina estructura."
+   },
+   {
+    "use": "Disco",
+    "ratio": "Mismo diámetro que el choux",
+    "note": "Si es menor, no cubre; si es mayor, se escurre."
+   },
+   {
+    "use": "Grosor",
+    "ratio": "2 mm",
+    "note": "Más grueso pesa y hunde el choux."
+   }
+  ],
+  "variants": [
+   {
+    "id": "profiteroles",
+    "name": "Profiteroles craquelin",
+    "note": "Tamaño pequeño, con helado."
+   },
+   {
+    "id": "religieuses",
+    "name": "Religieuses",
+    "note": "Cabeza con craquelin para aportar textura."
+   },
+   {
+    "id": null,
+    "name": "Craquelin de color",
+    "note": "Añade colorante liposoluble en polvo a la masa de cubierta."
+   }
+  ],
+  "keys": [
+   "Discos congelados en el momento de colocarlos.",
+   "Choux de tamaño uniforme para que los discos cubran igual.",
+   "No abrir el horno los primeros minutos: el choux se hunde.",
+   "Cocción hasta bien dorado para que sequen.",
+   "Rellenar por la base con boquilla fina."
+  ],
+  "errors": [
+   {
+    "p": "Craquelin que resbala",
+    "fix": "Disco blando o choux húmedo. Mantenlo congelado y coloca al instante."
+   },
+   {
+    "p": "Choux plano",
+    "fix": "Masa floja o horno bajo. Ajusta huevo y temperatura."
+   },
+   {
+    "p": "Craquelin sin grietas",
+    "fix": "Disco demasiado fino o con poco azúcar. Estira a 2 mm y respeta el 1:1:1."
+   },
+   {
+    "p": "Costra muy dura",
+    "fix": "Mucho azúcar o horno largo. Respeta el equilibrio."
+   }
+  ],
+  "history": "Es una técnica de la pastelería francesa reciente, que cubre el choux con una masa que se abre sola al hornear. Se ha extendido en las últimas décadas por su resultado limpio y crujiente.",
+  "uses": [
+   "Profiteroles",
+   "Éclairs",
+   "Bombas de crema",
+   "Chouquettes y petit choux"
+  ],
+  "keep": "Choux horneados vacíos, 3 días en seco o 1 mes congelados. Discos de craquelin congelados, 1 mes. Rellenos, 24 horas en frío.",
+  "pro": "Deja listos los discos de craquelin en bandeja congelada y hornea según demanda. Sin craquelin ahorras un paso; con él el choux aguanta más tiempo crujiente. Se puede dar color a la cubierta para diferenciar sabores.",
+  "related": [
+   "pasta-choux",
+   "profiteroles",
+   "religieuses",
+   "croquembouche",
+   "sable-y-galletas",
+   "crema-pastelera"
+  ]
+ },
+ {
+  "id": "tarte-aux-noix-du-perigord",
+  "name": "Tarta de nueces del Perigord",
+  "name_en": "Périgord walnut tart",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "tarte aux noix",
+   "tarta de nueces y caramelo",
+   "tarta de nueces",
+   "walnut tart",
+   "tarte aux noix du Périgord"
+  ],
+  "summary": "Tarta de masa dulce rellena de nueces envueltas en un caramelo de nata, típica del suroeste de Francia.",
+  "what": "Es una tarta de nueces, caramelo y nata, con la masa horneada en ciego y el relleno vertido caliente. Es tradicional del Périgord, región del suroeste de Francia famosa por sus nueces. El caramelo se hace en seco y se corta con nata, que da un relleno tierno y pegajoso. Es parecida a la [[pecan-pie]], pero con nueces y más caramelo.",
+  "base": {
+   "for": "1 tarta de 24 cm (10 raciones)",
+   "items": [
+    [
+     "Masa sablée o quebrada dulce",
+     "250 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Nata 35 % caliente",
+     "150 g"
+    ],
+    [
+     "Mantequilla",
+     "30 g"
+    ],
+    [
+     "Huevo",
+     "50 g"
+    ],
+    [
+     "Nueces troceadas",
+     "250 g"
+    ],
+    [
+     "Sal en escamas",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Forra el molde con la masa y cuece en ciego a 170 °C unos 15 minutos con peso y 5 más sin peso.",
+    "Tuesta las nueces a 160 °C durante 8 minutos y deja enfriar.",
+    "Caramelo: funde el azúcar en seco hasta color ámbar (170-175 °C). Retira del fuego y añade la nata caliente poco a poco, con cuidado.",
+    "Añade la mantequilla y la sal; deja templar hasta 60 °C.",
+    "Incorpora el huevo batido y las nueces. Vierte en la base.",
+    "Hornea a 180 °C 25 minutos, hasta que el relleno burbujee y esté firme. Enfría antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Caramelo",
+    "ratio": "Azúcar y nata 1:1",
+    "note": "Más nata da un relleno más blando."
+   },
+   {
+    "use": "Nueces",
+    "ratio": "Unos 250 g por 24 cm",
+    "note": "Cubren bien la superficie."
+   },
+   {
+    "use": "Huevo",
+    "ratio": "1 por 600 g de relleno",
+    "note": "Liga sin cuajar a tortilla."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pecan-pie",
+    "name": "Pecan pie",
+    "note": "Con pacanas y sirope, de tradición norteamericana."
+   },
+   {
+    "id": "tarta-de-cafe-y-nueces",
+    "name": "Tarta de café y nueces",
+    "note": "Bizcocho de café con nueces."
+   },
+   {
+    "id": "tartas-de-frutos-secos",
+    "name": "Con almendra o avellana",
+    "note": "Se sustituye la nuez por otro fruto seco."
+   }
+  ],
+  "keys": [
+   "Nueces siempre frescas y tostadas: las rancias amargan.",
+   "Caramelo oscuro pero sin quemar.",
+   "Nata caliente al añadirla para no cortar el caramelo.",
+   "Dejar enfriar del todo: el relleno cuaja al templarse.",
+   "Una pizca de sal sube el sabor."
+  ],
+  "errors": [
+   {
+    "p": "Relleno líquido",
+    "fix": "Poca cocción. Hornea 5-10 minutos más hasta que burbujee en el centro."
+   },
+   {
+    "p": "Nueces amargas",
+    "fix": "Frutos secos viejos. Prueba antes de usar."
+   },
+   {
+    "p": "Caramelo en bloques",
+    "fix": "Nata fría. Añade caliente o vuelve a calentar."
+   },
+   {
+    "p": "Fondo blando",
+    "fix": "Base poco cocida. Sella con chocolate blanco antes de rellenar."
+   }
+  ],
+  "history": "Es una especialidad tradicional del Périgord, región del suroeste de Francia, donde la nuez tiene denominación de origen. Allí se hace como postre casero.",
+  "uses": [
+   "Postre de otoño e invierno",
+   "Con helado de vainilla",
+   "Con café",
+   "Mesa de queso y frutos secos"
+  ],
+  "keep": "2 días a temperatura ambiente tapada; hasta 1 semana en frío. Se regenera templada.",
+  "pro": "Se puede hacer en molde individual. Con nueces de cosecha reciente y un toque de miel o de naranja gana carácter. Sirve templada con helado de vainilla o nata semimontada.",
+  "related": [
+   "pecan-pie",
+   "tartas-de-frutos-secos",
+   "caramelo",
+   "masa-quebrada",
+   "frutos-secos",
+   "tarta-de-cafe-y-nueces"
+  ]
+ },
+ {
+  "id": "tarte-au-sucre",
+  "name": "Tarte au sucre",
+  "name_en": "Sugar pie",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "tarta de azúcar",
+   "tarte à la cassonade",
+   "tarta de azúcar moreno",
+   "sugar pie",
+   "tarta de azúcar y nata"
+  ],
+  "summary": "Tarta de masa rellena de azúcar moreno y nata, que cuaja a una crema densa de caramelo suave.",
+  "what": "Es una tarta muy simple, típica del norte de Francia, Bélgica y Quebec, con versiones locales. El relleno mezcla azúcar moreno, nata y un poco de huevo o de almidón, y se hornea en una base de masa quebrada o de masa de pan. Queda una crema de caramelo densa que se corta cuando se enfría. Es parienta de la [[tarta-de-la-abuela]] en su sencillez.",
+  "base": {
+   "for": "1 tarta de 24 cm (8-10 raciones)",
+   "items": [
+    [
+     "Masa quebrada",
+     "250 g"
+    ],
+    [
+     "Azúcar moreno",
+     "200 g"
+    ],
+    [
+     "Nata 35 %",
+     "250 g"
+    ],
+    [
+     "Huevo",
+     "50 g"
+    ],
+    [
+     "Maicena",
+     "15 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Vainilla",
+     "5 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Cuece la base en ciego a 180 °C durante 12 minutos.",
+    "Mezcla azúcar moreno, maicena y sal. Añade el huevo, la nata y la vainilla.",
+    "Vierte en la base y reparte la mantequilla en dados por encima.",
+    "Hornea a 180 °C durante 30-35 minutos. El relleno debe temblar ligeramente en el centro y cuajar al enfriar.",
+    "Deja enfriar por completo y sirve a temperatura ambiente o fría."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "Azúcar moreno y nata 4:5",
+    "note": "Más nata, más blando; más azúcar, más firme."
+   },
+   {
+    "use": "Almidón",
+    "ratio": "15 g por 500 g de relleno",
+    "note": "Ayuda a que cuaje sin ser gomoso."
+   },
+   {
+    "use": "Huevo",
+    "ratio": "1 por tarta",
+    "note": "Da cuerpo y brillo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pecan-pie",
+    "name": "Pecan pie",
+    "note": "Con frutos secos y sirope."
+   },
+   {
+    "id": "tarta-de-queso",
+    "name": "Tarta de queso",
+    "note": "Otro tipo de relleno de crema."
+   },
+   {
+    "id": "brioche",
+    "name": "Con masa de brioche",
+    "note": "Versión tradicional con masa de pan dulce en lugar de quebrada."
+   }
+  ],
+  "keys": [
+   "Azúcar moreno de calidad, para el aroma a caramelo.",
+   "Retirar cuando el centro todavía tiembla.",
+   "Reposo largo para que cuaje.",
+   "La mantequilla en dados se funde y da un acabado brillante.",
+   "Sal para equilibrar el dulzor."
+  ],
+  "errors": [
+   {
+    "p": "Relleno líquido",
+    "fix": "Poca cocción o poco frío. Hornea más y reposa 4 horas."
+   },
+   {
+    "p": "Superficie quemada",
+    "fix": "Horno alto. Baja a 170 °C y cubre con papel."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Añade una pizca de sal y sirve con fruta ácida."
+   },
+   {
+    "p": "Fondo húmedo",
+    "fix": "Cuece más la base antes de rellenar."
+   }
+  ],
+  "history": "Es una tarta tradicional del norte de Francia y de Bélgica, y también de Quebec, de elaboración casera. Cada zona tiene su variante, con masa de pan o de mantequilla.",
+  "uses": [
+   "Postre de invierno",
+   "Merienda",
+   "Con café",
+   "Tarta de mostrador"
+  ],
+  "keep": "1 día a temperatura ambiente, o hasta 4 en frío tapada.",
+  "pro": "Funciona bien en bandeja grande y se corta en cuadrados. Con una fruta ácida (manzana asada, frutos rojos) equilibra su dulzor. Se prepara el día anterior.",
+  "related": [
+   "masa-quebrada",
+   "caramelo",
+   "tarta-de-la-abuela",
+   "tartas-de-frutos-secos",
+   "nata-montada-y-chantilly",
+   "pecan-pie"
+  ]
+ },
+ {
+  "id": "gateau-nantais",
+  "name": "Gâteau nantais",
+  "name_en": "Gâteau nantais (Nantes rum cake)",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "gateau nantais",
+   "pastel de Nantes",
+   "bizcocho de almendra y ron",
+   "bizcocho de Nantes"
+  ],
+  "summary": "Bizcocho denso de almendra con ron, cubierto con un baño de ron y azúcar glas, que mejora con los días.",
+  "what": "El gâteau nantais es un bizcocho de la ciudad de Nantes con mantequilla, almendra molida, huevo y poca harina, empapado de ron y bañado con glasa. Es húmedo y compacto, y mejora al reposar. Va en la línea de los [[bizcochos-humedos]]. Aguanta bien y se corta en porciones finas.",
+  "base": {
+   "for": "1 molde de 20 cm",
+   "items": [
+    [
+     "Mantequilla pomada",
+     "125 g"
+    ],
+    [
+     "Azúcar",
+     "125 g"
+    ],
+    [
+     "Almendra molida",
+     "125 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2)"
+    ],
+    [
+     "Harina",
+     "50 g"
+    ],
+    [
+     "Ron",
+     "25 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ],
+    [
+     "Baño: azúcar glas",
+     "100 g"
+    ],
+    [
+     "Ron para pincelar y para el baño",
+     "35 g"
+    ]
+   ],
+   "steps": [
+    "Bate la mantequilla con el azúcar hasta que esté cremosa.",
+    "Añade los huevos de uno en uno, y luego la almendra, la harina, la sal y el ron.",
+    "Vierte en un molde engrasado y enharinado de 20 cm.",
+    "Hornea a 170 °C durante 30-35 minutos. Una aguja debe salir limpia.",
+    "Desmolda en caliente y pincela con 10 g del ron del baño.",
+    "Baño: mezcla el azúcar glas con los 25 g de ron restantes hasta una pasta fluida. Cubre el bizcocho ya frío.",
+    "Reposa 24 horas envuelto."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa",
+    "ratio": "Mantequilla, azúcar y almendra a partes iguales",
+    "note": "La harina es menor: 40 % del peso de la mantequilla."
+   },
+   {
+    "use": "Ron",
+    "ratio": "20 g por 500 g de masa",
+    "note": "Además del baño."
+   },
+   {
+    "use": "Baño",
+    "ratio": "4 partes de azúcar glas por 1 de ron",
+    "note": "Ajusta hasta que cubra sin gotear."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bizcochos-humedos",
+    "name": "Bizcocho húmedo de almendra",
+    "note": "Sin ron, con zumo o ralladura de naranja."
+   },
+   {
+    "id": "mazapanes-y-pastas-de-almendra",
+    "name": "Con pasta de almendra",
+    "note": "Aumenta la densidad y el aroma."
+   },
+   {
+    "id": "glaseados-y-glasa-real",
+    "name": "Glasa de limón",
+    "note": "Cambia el ron por zumo para una versión sin alcohol."
+   }
+  ],
+  "keys": [
+   "Mantequilla y huevo a temperatura ambiente para una mezcla fina.",
+   "Sin sobrebatir: se busca miga densa, no esponjosa.",
+   "Pincelar el bizcocho aún caliente: absorbe mejor el ron.",
+   "Esperar 24 horas para que los sabores se integren.",
+   "Baño espeso para que no se absorba."
+  ],
+  "errors": [
+   {
+    "p": "Masa cortada",
+    "fix": "Huevos fríos. Añade una cucharada de harina y bate."
+   },
+   {
+    "p": "Seco",
+    "fix": "Sobrecocción. Saca a los 30 minutos y comprueba."
+   },
+   {
+    "p": "Baño que se disuelve",
+    "fix": "Bizcocho aún caliente. Deja enfriar del todo antes."
+   },
+   {
+    "p": "Demasiado fuerte de ron",
+    "fix": "Reduce a la mitad el ron del baño o sustitúyelo por zumo."
+   }
+  ],
+  "history": "Es un pastel tradicional de la ciudad de Nantes, en el oeste de Francia, donde el comercio del ron y del azúcar fue importante. Se conserva bien y se come como pastel de viaje.",
+  "uses": [
+   "Merienda y café",
+   "Mesa de postres",
+   "Regalo",
+   "Servido con fruta ácida"
+  ],
+  "keep": "5-7 días envuelto en film a temperatura ambiente; mejora al segundo día. Congelado, 1 mes.",
+  "pro": "Se hace en molde grande y se porciona en rectángulos finos. Si el menú es sin alcohol, sustituye el ron por zumo de naranja con ralladura. Útil como base de postres de aprovechamiento.",
+  "related": [
+   "bizcochos-humedos",
+   "almendra",
+   "mazapanes-y-pastas-de-almendra",
+   "glaseados-y-glasa-real",
+   "vinos-y-licores",
+   "bizcochos"
+  ]
+ },
+ {
+  "id": "tarte-bourdaloue",
+  "name": "Tarte Bourdaloue",
+  "name_en": "Bourdaloue tart",
+  "cat": "dulce",
+  "group": "Fruta",
+  "aka": [
+   "bourdaloue",
+   "tarta de peras y almendra",
+   "tarta de pera con frangipane",
+   "pear and almond tart",
+   "tarte aux poires bourdaloue"
+  ],
+  "summary": "Tarta de masa sablée con frangipane y mitades de pera pochada encima, abrillantada.",
+  "what": "La Bourdaloue es una tarta de peras pochadas sobre una crema de almendra (frangipane), en base de masa sablée. Se hornea hasta que la crema sube y abraza la fruta. Se asocia a la pastelería parisina del siglo XIX y al nombre de una calle de París. El éxito depende de dos cosas: la pera bien escurrida y seca, y la cocción pareja de base y relleno.",
+  "base": {
+   "for": "1 tarta de 24 cm (8-10 raciones)",
+   "items": [
+    [
+     "Masa sablée",
+     "250 g"
+    ],
+    [
+     "Peras Williams o Conference",
+     "3 (6 mitades)"
+    ],
+    [
+     "Agua para el almíbar",
+     "1000 g"
+    ],
+    [
+     "Azúcar",
+     "300 g"
+    ],
+    [
+     "Mantequilla pomada",
+     "100 g"
+    ],
+    [
+     "Azúcar (frangipane)",
+     "100 g"
+    ],
+    [
+     "Almendra molida",
+     "100 g"
+    ],
+    [
+     "Huevos",
+     "100 g (2)"
+    ],
+    [
+     "Maicena",
+     "10 g"
+    ],
+    [
+     "Ron",
+     "10 g"
+    ],
+    [
+     "Almendra laminada",
+     "30 g"
+    ],
+    [
+     "Mermelada de albaricoque",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Peras: pela, parte por la mitad y saca el corazón. Pocha 10-15 minutos en el almíbar con vainilla y limón hasta que cedan al pinchar. Enfría y escurre sobre papel.",
+    "Forra el molde con la masa y cuece en ciego a 170 °C unos 12 minutos.",
+    "Frangipane: bate mantequilla y azúcar, añade almendra, maicena y ron, y luego los huevos, sin airear.",
+    "Extiende unos 400 g de frangipane en la base. Corta las peras en láminas sin separar y colócalas encima.",
+    "Espolvorea almendra laminada y hornea a 175 °C 35-40 minutos, hasta que dore y esté firme.",
+    "Calienta la mermelada de albaricoque con un chorrito de agua y pincela la tarta aún caliente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almíbar para pochar",
+    "ratio": "1000 g de agua por 300 g de azúcar",
+    "note": "Almíbar ligero que no empalague."
+   },
+   {
+    "use": "Frangipane",
+    "ratio": "Mantequilla, azúcar y almendra a partes iguales, 2 huevos por 300 g",
+    "note": "Más huevo, más esponjoso."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "Unos 400 g de crema y 6 mitades de pera",
+    "note": "La pera debe quedar medio cubierta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tartas-de-fruta",
+    "name": "Tarta de fruta",
+    "note": "Con melocotón, albaricoque o ciruela."
+   },
+   {
+    "id": "manzana-y-pera",
+    "name": "Con peras frescas",
+    "note": "Pera cruda y firme, sin pochar."
+   },
+   {
+    "id": "frutas-en-almibar",
+    "name": "Con pera en almíbar de bote",
+    "note": "Atajo en cocina de servicio."
+   }
+  ],
+  "keys": [
+   "Pera firme y no demasiado madura; si no, se deshace.",
+   "Escurrir y secar la pera: el agua estropea la crema.",
+   "No airear el frangipane, o crece y se agrieta.",
+   "Cubrir con papel si dora muy rápido.",
+   "Abrillantar en caliente para que agarre."
+  ],
+  "errors": [
+   {
+    "p": "Fruta que suelta agua",
+    "fix": "Pera mal escurrida. Seca con papel y deja reposar boca abajo."
+   },
+   {
+    "p": "Frangipane crudo en el centro",
+    "fix": "Horno alto. Hornea a 175 °C y prolonga el tiempo."
+   },
+   {
+    "p": "Base blanda",
+    "fix": "Base mal cocida. Sella con chocolate blanco."
+   },
+   {
+    "p": "Peras negras",
+    "fix": "Oxidación. Pocha enseguida con limón."
+   }
+  ],
+  "history": "Es un clásico de la pastelería francesa que se asocia a París en el siglo XIX. Pera pochada sobre frangipane: una combinación que sigue vigente.",
+  "uses": [
+   "Postre de otoño",
+   "Con helado de vainilla o de almendra",
+   "Mesa de café",
+   "Carta de temporada"
+  ],
+  "keep": "2 días en frío o a temperatura ambiente; se regenera 8 minutos a 160 °C.",
+  "pro": "Pocha las peras en lote y guárdalas en su almíbar, listas para la semana. Se puede hacer en molde individual. Con vino dulce o moscatel en el almíbar gana aroma.",
+  "related": [
+   "tartas-de-fruta",
+   "frutas-en-almibar",
+   "manzana-y-pera",
+   "almendra",
+   "masa-quebrada",
+   "crema-pastelera"
+  ]
  }
 ]

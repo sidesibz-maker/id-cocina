@@ -9905,5 +9905,2010 @@
    "emplatado",
    "fuego-y-brasa"
   ]
+ },
+ {
+  "id": "adaptar-una-receta-ajena",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Adaptar una receta ajena",
+  "name_en": "Adapting someone else's recipe",
+  "aka": [
+   "hacer tuya una receta",
+   "cocinar la receta de otro",
+   "adaptar receta de libro",
+   "receta de otro cocinero"
+  ],
+  "summary": "Método para leer una receta de otro, entender por qué funciona y llevarla a tu producto, tu equipo y tu carta sin destrozarla.",
+  "what": "Una receta ajena es un resultado escrito, no el proceso entero: faltan el producto exacto, el fuego y las manos de quien la ideó. Adaptarla es cocinarla primero tal cual, entender qué hace cada parte y cambiar solo lo que tu cocina necesita. Sirve para aprender y para ahorrarte años de prueba, pero lo que sirves debe ser tuyo y decirlo con honradez. Es la misma disciplina de [[leer-un-libro-de-cocina]], llevada al fogón.",
+  "method": [
+   "Léela entera dos veces antes de tocar nada y subraya cantidades, tiempos, temperaturas y verbos de técnica.",
+   "Cocínala tal cual está escrita, con el producto más parecido posible. Anota qué sale distinto de lo que dice.",
+   "Desmóntala en funciones: qué aporta acidez, grasa, textura, aroma y salinidad. Cada ingrediente debe poder explicarse así.",
+   "Marca lo que no puedes o no quieres hacer: producto que no consigues, equipo que no tienes, tiempo que no cabe en tu servicio.",
+   "Cambia una cosa por prueba y apúntala en el [[cuaderno-de-cocina]], con fecha y resultado.",
+   "Adapta a tu fuego: lo que el original hace en horno o salamandra, quizá lo resuelve mejor tu josper o tu plancha.",
+   "Cata comparada del original contra tu versión y quédate con la que defiendas por sabor, no por orgullo.",
+   "Fija la receta en tu formato, con tus gramajes y tu mise en place, y cita la fuente en el cuaderno."
+  ],
+  "ratios": [
+   {
+    "use": "Cambios por prueba",
+    "ratio": "1 variable cada vez",
+    "note": "Si cambias tres cosas a la vez no sabrás cuál funcionó."
+   },
+   {
+    "use": "Pruebas antes de servir",
+    "ratio": "3 a 5",
+    "note": "La primera copia, las siguientes ajustan."
+   },
+   {
+    "use": "Escalado de cantidades",
+    "ratio": "probar a 1 ración y luego a la tanda",
+    "note": "Sal, ácido y especias no escalan en línea recta; vuelve a catar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "reinterpretar-un-clasico",
+    "name": "Reinterpretar un clásico",
+    "note": "Cuando la receta es una referencia común y la transformas."
+   },
+   {
+    "id": "sustituir-un-ingrediente-clave",
+    "name": "Sustituir un ingrediente clave",
+    "note": "Cuando no tienes el producto original."
+   },
+   {
+    "id": "simplificar-un-plato",
+    "name": "Simplificar un plato",
+    "note": "Cuando el original no cabe en tu servicio."
+   }
+  ],
+  "keys": [
+   "Cocínala una vez exacta antes de cambiarla; así sabes qué es suyo y qué es tuyo.",
+   "Entiende la función de cada ingrediente, no solo su nombre.",
+   "Una variable por prueba y todo anotado.",
+   "Tu producto manda: ajusta sal, ácido y cocción a lo que tienes delante.",
+   "Cita siempre de dónde viene; es honradez y te enseña a mirar."
+  ],
+  "errors": [
+   {
+    "p": "Cambiar antes de haberla hecho",
+    "fix": "Hazla exacta primero. Sin referencia no puedes juzgar tu cambio."
+   },
+   {
+    "p": "Copiar cantidades sin catar",
+    "fix": "El producto varía de una partida a otra; las cantidades son guía, el paladar decide."
+   },
+   {
+    "p": "Quitar un paso que parecía inútil",
+    "fix": "Pregunta qué hace ese paso antes de eliminarlo: puede ser el que da textura o evita un fallo."
+   },
+   {
+    "p": "Presentarla como propia",
+    "fix": "Si el cambio es pequeño, di de quién es el origen. Si es grande, explica qué has cambiado."
+   }
+  ],
+  "history": "Aprender copiando al maestro es la forma más antigua de transmitir el oficio. Lo que ha cambiado es que hoy hay mucha receta escrita y en vídeo, y por eso importa más saber leerla con criterio.",
+  "uses": [
+   "Aprender técnica nueva",
+   "Incorporar un plato de un libro o de una estancia",
+   "Resolver un plato con el producto de temporada",
+   "Base para un plato propio"
+  ],
+  "keep": "Guarda original y adaptación juntas en el cuaderno, con la fuente, la fecha y qué cambiaste y por qué. Dentro de un año te servirá más que el resultado.",
+  "pro": "En una cocina de brasa, lo primero que cambia al adaptar es la cocción: traduce el horno o la sartén del original a la brasa, ajustando distancia al fuego y reposo. Prueba el plato en el turno de preparación, no en pleno servicio, y pásalo por el equipo con [[prueba-con-el-equipo]] antes de ponerlo en carta.",
+  "related": [
+   "leer-un-libro-de-cocina",
+   "cuaderno-de-cocina",
+   "reinterpretar-un-clasico",
+   "sustituir-un-ingrediente-clave",
+   "de-la-prueba-a-la-receta-fija",
+   "escribir-una-receta"
+  ]
+ },
+ {
+  "id": "dar-feedback-a-un-cocinero",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Dar feedback a un cocinero",
+  "name_en": "Giving feedback to a cook",
+  "aka": [
+   "corregir a un cocinero",
+   "dar una corrección",
+   "feedback en cocina",
+   "enseñar criterio",
+   "hacer una observación"
+  ],
+  "summary": "Cómo corregir un fallo en cocina de forma concreta y a tiempo, sin humillar, y dejando que el cocinero entienda el criterio.",
+  "what": "Dar feedback es decirle a alguien qué ha hecho, por qué importa y qué hacer la próxima vez. En cocina la corrección tiene dos riesgos: hacerla en mitad del servicio, cuando nadie escucha, o hacerla en público, donde solo se oye el reproche. Una buena corrección es breve, específica y enseña el criterio detrás de la norma, para que el cocinero la aplique también cuando tú no estés. Conecta con [[ensenar-una-tecnica]] y con [[tener-un-mentor]], pero visto desde quien guía.",
+  "method": [
+   "Decide si es momento: si el servicio aprieta, corrige lo urgente con una frase y deja la conversación para después.",
+   "Habla en privado o apartado, nunca delante de sala o de compañeros.",
+   "Describe el hecho, no a la persona: «el pescado salió pasado en la última mesa», no «eres descuidado».",
+   "Explica por qué importa para el plato o para el cliente. El criterio se queda; la orden se olvida.",
+   "Muestra el gesto correcto: hazlo tú delante o pídele que lo repita contigo al lado.",
+   "Pregunta qué ha pasado antes de concluir: a veces el fallo viene de la mise en place, del equipo o de una instrucción confusa.",
+   "Cierra con algo concreto para la próxima vez y, pasados unos días, mira si se aplicó.",
+   "Reconoce lo que sale bien con la misma precisión con que señalas lo que falla."
+  ],
+  "ratios": [
+   {
+    "use": "Duración de la corrección",
+    "ratio": "1 a 2 minutos",
+    "note": "Más tiempo se vuelve sermón."
+   },
+   {
+    "use": "Correcciones por conversación",
+    "ratio": "1 o 2",
+    "note": "Si hay cinco cosas, elige la que más importa."
+   },
+   {
+    "use": "Seguimiento",
+    "ratio": "a los 2 o 3 días",
+    "note": "Comprueba el cambio y reconócelo si lo hay."
+   }
+  ],
+  "variants": [
+   {
+    "id": "recibir-una-critica",
+    "name": "Recibir una crítica",
+    "note": "La misma conversación vista desde el otro lado."
+   },
+   {
+    "id": "ensenar-una-tecnica",
+    "name": "Enseñar una técnica",
+    "note": "Cuando lo que falta es el gesto, no la actitud."
+   },
+   {
+    "id": "prueba-con-el-equipo",
+    "name": "Prueba con el equipo",
+    "note": "Corregir sobre el plato, con todos catando."
+   }
+  ],
+  "keys": [
+   "Hecho concreto, no etiqueta sobre la persona.",
+   "En privado y fuera del pico de servicio.",
+   "Explica el porqué: el criterio sirve cuando no estás.",
+   "Enseña el gesto con las manos, no solo con palabras.",
+   "Reconoce lo bueno con la misma precisión."
+  ],
+  "errors": [
+   {
+    "p": "Corregir a gritos en el pase",
+    "fix": "El cocinero deja de escuchar y solo recuerda la vergüenza. Una frase corta en el momento y la charla después."
+   },
+   {
+    "p": "Generalizar («siempre lo haces mal»)",
+    "fix": "Cita el caso concreto y el momento; así se puede arreglar."
+   },
+   {
+    "p": "Corregir sin saber qué pasó",
+    "fix": "Pregunta primero. Puede que la instrucción fuera ambigua."
+   },
+   {
+    "p": "No volver sobre ello",
+    "fix": "Si no compruebas el cambio, la corrección no cuenta como tal."
+   }
+  ],
+  "history": "La cocina de brigada heredó un estilo de mando muy directo y jerárquico. Hoy se entiende que una corrección clara y respetuosa forma mejor y enseña mejor que el grito.",
+  "uses": [
+   "Corregir cortes, cocciones y limpieza",
+   "Formar a un cocinero nuevo",
+   "Preparar a un cocinero para dar el paso a otra partida",
+   "Revisar un plato en la prueba"
+  ],
+  "keep": "Apunta tus correcciones importantes y el seguimiento en una libreta tuya. Sirve para ver quién progresa y para no repetirte.",
+  "pro": "En servicio, corrige solo lo que afecta a la mesa que está saliendo y con una frase. Deja el análisis para el repaso de después, cuando la cocina está recogida. Con los cocineros nuevos, empieza enseñando el estándar del plato con uno hecho delante de ellos.",
+  "related": [
+   "ensenar-una-tecnica",
+   "recibir-una-critica",
+   "tener-un-mentor",
+   "prueba-con-el-equipo",
+   "de-segundo-a-jefe-de-cocina"
+  ]
+ },
+ {
+  "id": "redactar-el-cv-de-cocinero",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Redactar el currículum de cocinero",
+  "name_en": "Writing a cook's CV",
+  "aka": [
+   "currículum de cocina",
+   "cv de cocinero",
+   "hoja de vida cocinero",
+   "resume de cocinero"
+  ],
+  "summary": "Qué poner en el currículum de un cocinero, en qué orden y qué dejar fuera para que se lea en un minuto.",
+  "what": "El currículum de cocina es una página que debe decir en un minuto dónde has trabajado, qué sabes hacer y qué puedes aportar. El jefe que lo lee busca tres cosas: sitios y puestos reconocibles, tiempo de permanencia y especialidad. Una página limpia, honesta y verificable vale más que dos páginas de adjetivos. Piensa en él como la carta de un restaurante: poco, claro y bien ordenado.",
+  "method": [
+   "Cabecera: nombre, teléfono, correo, ciudad y, si lo tienes, un enlace a tu trabajo. Una foto sobria, solo si el país o el puesto la piden.",
+   "Una frase de perfil: puesto al que aspiras, años de oficio y tu fuerte, por ejemplo cocina de brasa o partida de pescado.",
+   "Experiencia en orden inverso: establecimiento, ciudad, puesto, fechas (mes y año) y 2 a 4 líneas con lo que hacías.",
+   "Cuantifica cuando puedas: cubiertos por servicio, tamaño de la brigada, partidas que cubriste, platos que desarrollaste.",
+   "Formación y cursos relevantes, con año. Las estancias y stages aparecen aparte, nombrando casa y duración.",
+   "Idiomas con nivel real y habilidades concretas: brasa, roner, obrador, pastelería básica, gestión de partida.",
+   "Referencias: indica que se facilitan, o nombra a un jefe con su permiso.",
+   "Revisa ortografía, nombra el archivo con tu nombre y envíalo en PDF."
+  ],
+  "ratios": [
+   {
+    "use": "Extensión",
+    "ratio": "1 página",
+    "note": "Dos solo si la trayectoria es larga y muy variada."
+   },
+   {
+    "use": "Líneas por puesto",
+    "ratio": "2 a 4",
+    "note": "El puesto más reciente puede llevar algo más."
+   },
+   {
+    "use": "Tiempo de lectura",
+    "ratio": "menos de 1 minuto",
+    "note": "Así lo leerá quien recibe muchos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "preparar-una-entrevista",
+    "name": "Preparar una entrevista",
+    "note": "El paso siguiente cuando el currículum funciona."
+   },
+   {
+    "id": "marca-personal",
+    "name": "Marca personal del cocinero",
+    "note": "Presentación pública de tu trabajo más allá del papel."
+   },
+   {
+    "id": "aprender-de-un-stage",
+    "name": "Aprender de un stage",
+    "note": "Cómo registrar y contar una estancia."
+   }
+  ],
+  "keys": [
+   "Una página, orden inverso, fechas claras.",
+   "Verbos y datos concretos: qué hacías y a qué escala.",
+   "Pon la especialidad arriba: brasa, pescado, pastelería.",
+   "Nada que no puedas demostrar en una prueba de cocina.",
+   "Adapta la frase de perfil a cada casa a la que escribes."
+  ],
+  "errors": [
+   {
+    "p": "Inflar puestos o fechas",
+    "fix": "Se comprueba con una llamada. Pon lo real y explica los huecos con naturalidad."
+   },
+   {
+    "p": "Adjetivos sin contenido («apasionado», «dinámico»)",
+    "fix": "Sustitúyelos por hechos: qué cocinabas, cuánto y con qué resultado."
+   },
+   {
+    "p": "Lista infinita de cursos",
+    "fix": "Deja los que se relacionan con el puesto y resume el resto."
+   },
+   {
+    "p": "Mandar el mismo documento a todo el mundo",
+    "fix": "Cambia la frase de perfil y ordena según lo que esa casa busca."
+   }
+  ],
+  "history": "El currículum de cocinero se ha ido pareciendo al de otras profesiones, pero en cocina sigue pesando mucho la referencia directa de otros jefes y la prueba práctica.",
+  "uses": [
+   "Candidatura a un puesto",
+   "Solicitud de stage",
+   "Presentación para un evento o colaboración",
+   "Base para tu web o perfil profesional"
+  ],
+  "keep": "Mantén una versión maestra completa y de ella saca versiones cortas. Actualízala al terminar cada etapa, mientras recuerdas fechas y cifras.",
+  "pro": "Antes de enviar, lee el anuncio y la carta del sitio: si es cocina de brasa mediterránea, deja arriba brasa, producto de temporada y servicio. Ten preparado un portafolio breve de platos con fotos buenas, listo para cuando te lo pidan.",
+  "related": [
+   "preparar-una-entrevista",
+   "marca-personal",
+   "aprender-de-un-stage",
+   "fotografiar-platos",
+   "plan-de-aprendizaje"
+  ]
+ },
+ {
+  "id": "preparar-una-entrevista",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Preparar una entrevista de trabajo",
+  "name_en": "Preparing a job interview",
+  "aka": [
+   "entrevista de cocina",
+   "prueba de cocina",
+   "entrevista con el jefe de cocina",
+   "prueba técnica"
+  ],
+  "summary": "Cómo prepararte para una entrevista y una prueba de cocina: qué averiguar de la casa, qué cocinar y cómo presentarte.",
+  "what": "La entrevista de cocina suele tener dos partes: la conversación y, a menudo, una prueba práctica. En la conversación se mide si encajas con el equipo y con el estilo de la casa; en la prueba se ve tu limpieza, tu orden y tu sentido del sabor. Prepararte significa conocer el sitio, saber contar tu trayectoria con claridad y llegar con preguntas tuyas. Va después del [[redactar-el-cv-de-cocinero|currículum]] y es la parte donde se decide casi todo.",
+  "method": [
+   "Estudia la casa: carta, producto, estilo, tamaño de la brigada y su fuego. Haz una visita como cliente si puedes.",
+   "Prepara tu relato en tres minutos: de dónde vienes, qué has aprendido, qué buscas y por qué esta casa.",
+   "Anota 4 o 5 preguntas propias: organización de partidas, horarios, formación, cómo se trabaja la carta, descansos.",
+   "Para una prueba, pregunta qué se espera. Si te dejan elegir, escoge algo que domines, con producto sencillo y bien tratado.",
+   "Lleva tu cuchillo, tu uniforme limpio y tu libreta. Llega con 15 minutos de margen.",
+   "En la prueba: organiza el puesto, limpia sobre la marcha, caza y rectifica de sal, y prueba lo que sirves.",
+   "Pregunta por dudas antes de empezar, no a media prueba. Si te equivocas, dilo y corrige.",
+   "Despídete con agradecimiento y, a los 2 o 3 días, escribe un mensaje breve."
+  ],
+  "ratios": [
+   {
+    "use": "Tu relato inicial",
+    "ratio": "unos 3 minutos",
+    "note": "Lo bastante corto para que te dejen preguntar."
+   },
+   {
+    "use": "Preguntas tuyas",
+    "ratio": "4 o 5",
+    "note": "Muestran criterio, no solo interés por el sueldo."
+   },
+   {
+    "use": "Margen de llegada",
+    "ratio": "15 minutos",
+    "note": "Para cambiarte y ubicarte sin prisa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "redactar-el-cv-de-cocinero",
+    "name": "Redactar el currículum",
+    "note": "El documento que abre la puerta."
+   },
+   {
+    "id": "de-segundo-a-jefe-de-cocina",
+    "name": "De segundo a jefe de cocina",
+    "note": "Entrevista para un puesto de mando."
+   },
+   {
+    "id": "preparar-un-concurso",
+    "name": "Preparar un concurso",
+    "note": "Estructura de preparación parecida, con jurado en lugar de jefe."
+   }
+  ],
+  "keys": [
+   "Conoce la casa antes de ir: su producto y su fuego.",
+   "Un relato breve y verdadero de tu trayectoria.",
+   "En la prueba mandan el orden, la limpieza y la cata, no la complejidad.",
+   "Lleva preguntas propias; eligen contigo tanto como tú a ellos.",
+   "Un mensaje de agradecimiento al cabo de unos días."
+  ],
+  "errors": [
+   {
+    "p": "Elegir un plato demasiado ambicioso para la prueba",
+    "fix": "Elige algo que hayas hecho cientos de veces. Se ve más oficio en una salsa bien hecha que en un plato fallido."
+   },
+   {
+    "p": "Hablar mal de tu último sitio",
+    "fix": "Cuenta qué aprendiste y qué buscas ahora. La crítica te retrata a ti."
+   },
+   {
+    "p": "No preguntar nada",
+    "fix": "Parece desinterés. Prepara preguntas sobre cómo se trabaja, no solo sobre horarios."
+   },
+   {
+    "p": "Olvidar el sabor por correr",
+    "fix": "Para antes de emplatar y prueba. Se nota cuando alguien no cata."
+   }
+  ],
+  "history": "La prueba de cocina como parte de la selección es muy habitual en el oficio: sigue siendo la forma más rápida de ver cómo trabaja alguien de verdad.",
+  "uses": [
+   "Cambio de restaurante",
+   "Primer empleo",
+   "Puesto de segundo o de jefe de partida",
+   "Temporada en una isla o en otro país"
+  ],
+  "keep": "Después de cada entrevista, anota qué preguntaron, qué contestaste mal y qué mejorarías. Es material para la siguiente.",
+  "pro": "Si la prueba es de brasa, llega con la idea de cómo controlar el fuego y el reposo; es lo que más se mira. Pregunta cómo se organiza el servicio para entender el ritmo antes de aceptar.",
+  "related": [
+   "redactar-el-cv-de-cocinero",
+   "marca-personal",
+   "de-segundo-a-jefe-de-cocina",
+   "aprender-de-un-stage",
+   "fuego-como-lenguaje"
+  ]
+ },
+ {
+  "id": "cuidar-el-cuerpo-en-la-cocina",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Cuidar el cuerpo en la cocina",
+  "name_en": "Looking after your body in the kitchen",
+  "aka": [
+   "salud del cocinero",
+   "espalda del cocinero",
+   "prevención de lesiones en cocina",
+   "autocuidado en cocina"
+  ],
+  "summary": "Hábitos para que espalda, manos, pies, sueño y alimentación aguanten una carrera larga de cocinero.",
+  "what": "La cocina castiga el cuerpo: horas de pie, movimientos repetidos, calor, cortes y quemaduras, horarios que rompen el sueño. Cuidarlo no es un lujo, es la forma de poder cocinar a los 45 como a los 25. La mayoría de lesiones del oficio no vienen de un accidente, sino de repetir mal el mismo gesto durante años. Esta ficha reúne hábitos prácticos; no sustituye a un médico ni a un fisio. Se apoya en [[ergonomia-del-puesto]].",
+  "method": [
+   "Calzado: suela antideslizante, con buena amortiguación y plantilla a tu medida. Cámbialo cuando la suela ceda, aunque se vea bien.",
+   "Espalda: al cargar, flexiona rodillas, pega el peso al cuerpo y pide ayuda con cajas y cubas grandes.",
+   "Manos y muñecas: cuchillo bien afilado, que pide menos fuerza, y pausas breves en tareas largas como cortar o desespinar.",
+   "Estiramientos suaves de pocos minutos antes y después del turno: cuello, hombros, lumbares, muñecas y gemelos.",
+   "Hidratación: bebe agua a menudo, sin esperar a la sed, sobre todo junto al josper y la plancha.",
+   "Comida: una comida real antes del servicio y no picar solo pan o café durante el turno.",
+   "Sueño: procura dormir lo suficiente para despertar descansado (la mayoría de adultos necesita unas 7 horas o más) y mantén un horario de descanso lo más regular posible, también en días libres.",
+   "Revisa cortes, quemaduras, dolor persistente o hormigueo: si dura más de unos días, consulta, no esperes a que mejore solo."
+  ],
+  "ratios": [
+   {
+    "use": "Estiramientos",
+    "ratio": "unos minutos",
+    "note": "Antes y después del turno; suaves, sin forzar."
+   },
+   {
+    "use": "Agua en servicio",
+    "ratio": "a menudo, sin esperar a la sed",
+    "note": "En zona de calor, más a menudo."
+   },
+   {
+    "use": "Sueño",
+    "ratio": "orientativo: 7 horas o más",
+    "note": "Dormir menos de forma continuada baja la atención y sube el riesgo de corte o quemadura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "ergonomia-del-puesto",
+    "name": "Ergonomía del puesto",
+    "note": "Ajustar la estación para cargar menos el cuerpo."
+   },
+   {
+    "id": "mantener-la-calma-en-el-servicio",
+    "name": "Mantener la calma en el servicio",
+    "note": "El cuidado mental que acompaña al físico."
+   }
+  ],
+  "keys": [
+   "Un buen calzado es la inversión que más rinde.",
+   "Cuchillo afilado: menos fuerza, menos lesión, menos corte.",
+   "Hidrátate junto al fuego antes de tener sed.",
+   "Come bien antes de servicio, no durante.",
+   "El dolor que dura días no se aguanta; se consulta."
+  ],
+  "errors": [
+   {
+    "p": "Aguantar el dolor de espalda o muñeca",
+    "fix": "Es una señal temprana. Cambia el gesto o la altura y consulta si no cede en unos días."
+   },
+   {
+    "p": "Vivir de café y pan en el turno",
+    "fix": "Come algo completo antes del servicio y deja fruta o frutos secos a mano para el turno."
+   },
+   {
+    "p": "Calzado gastado",
+    "fix": "Cámbialo con regularidad; la suela cansada se paga en rodillas y espalda."
+   },
+   {
+    "p": "Dormir a trozos durante semanas",
+    "fix": "Protege al menos un descanso largo y un día libre sin alarma."
+   }
+  ],
+  "history": "Durante décadas se asumió que el sufrimiento físico era parte del oficio. Hoy se entiende que cuidar el cuerpo alarga la carrera y mejora la cocina, porque un cocinero cansado cocina peor.",
+  "uses": [
+   "Rutina antes y después del turno",
+   "Elección de calzado y utillaje",
+   "Cuidado en temporada alta",
+   "Planificar una carrera larga"
+  ],
+  "keep": "Mantén hábitos pequeños y constantes: más vale 5 minutos cada día que una sesión larga al mes. Anota molestias recurrentes y habla con un profesional.",
+  "pro": "En temporada alta, con más cubiertos y menos horas de sueño, es cuando más hay que cuidar lo básico: agua, comida real y estiramientos. Protege tus días libres.",
+  "related": [
+   "ergonomia-del-puesto",
+   "mantener-la-calma-en-el-servicio",
+   "plan-de-aprendizaje",
+   "rutina-semanal-de-i-d"
+  ]
+ },
+ {
+  "id": "mantener-la-calma-en-el-servicio",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Mantener la calma en el servicio",
+  "name_en": "Staying calm during service",
+  "aka": [
+   "gestionar el estrés en cocina",
+   "calma en el pase",
+   "no perder los nervios",
+   "estar en el servicio"
+  ],
+  "summary": "Técnicas simples para respirar, priorizar y recuperar el ritmo cuando el servicio se complica.",
+  "what": "Un servicio que se descontrola casi nunca es culpa de una sola cosa: se acumula, se pierde el orden y la cabeza va más rápida que las manos. La calma no es ausencia de presión, es mantener la capacidad de decidir. Se entrena como cualquier otro gesto: con rutinas que se repiten hasta que salen solas. Está ligada a [[cuidar-el-cuerpo-en-la-cocina]] porque el cansancio es el peor aliado del nerviosismo.",
+  "method": [
+   "Antes del servicio, dedica 5 minutos a revisar mise en place y comandas previstas. Lo que no está en su sitio es lo que te hará perder la calma.",
+   "Define tu orden de prioridades: primero lo que sale ya, luego lo que espera, luego lo que se puede adelantar.",
+   "Cuando te veas desbordado, para un segundo, respira hondo por la nariz y suelta despacio dos o tres veces. Baja el pulso y aclara la cabeza.",
+   "Habla en voz baja y clara. Repite la comanda en voz alta y confirma con el pase; el ruido no es sinónimo de control.",
+   "Haz una cosa cada vez: termina el plato que tienes en la mano antes de saltar al siguiente.",
+   "Pide ayuda con una frase concreta: «necesito una mano en la brasa» sirve más que «no llego».",
+   "Si un plato falla, rehazlo sin comentar y sigue. El análisis es para después.",
+   "Al acabar, un repaso breve de 5 minutos: qué se atascó y qué se cambia mañana."
+  ],
+  "ratios": [
+   {
+    "use": "Pausa de reinicio",
+    "ratio": "3 respiraciones, unos 10 a 15 s",
+    "note": "Cabe en cualquier servicio."
+   },
+   {
+    "use": "Tareas a la vez",
+    "ratio": "1 principal y 1 en espera",
+    "note": "Más de eso se pierde el orden."
+   },
+   {
+    "use": "Repaso posterior",
+    "ratio": "5 minutos",
+    "note": "Para aprender sin convertirlo en reproche."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dar-feedback-a-un-cocinero",
+    "name": "Dar feedback a un cocinero",
+    "note": "Cómo corregir sin sumar tensión al servicio."
+   },
+   {
+    "id": "ergonomia-del-puesto",
+    "name": "Ergonomía del puesto",
+    "note": "Un puesto ordenado quita presión."
+   },
+   {
+    "id": "rutina-semanal-de-i-d",
+    "name": "Rutina semanal de I+D",
+    "note": "Tiempo fuera del servicio para pensar con calma."
+   }
+  ],
+  "keys": [
+   "La calma se prepara antes del servicio con una mise en place ordenada.",
+   "Respira hondo y despacio cuando te aceleres; es un gesto, no una teoría.",
+   "Una prioridad clara: lo que sale ya primero.",
+   "Pide ayuda con datos concretos.",
+   "Los reproches, para después del servicio."
+  ],
+  "errors": [
+   {
+    "p": "Gritar para recuperar el control",
+    "fix": "Contagia nervios. Baja la voz y da órdenes cortas y claras."
+   },
+   {
+    "p": "Hacer tres cosas a la vez",
+    "fix": "Termina una y pasa a la siguiente; a la larga es más rápido."
+   },
+   {
+    "p": "No pedir ayuda por orgullo",
+    "fix": "Una petición a tiempo evita el atasco entero."
+   },
+   {
+    "p": "Arrastrar un fallo al plato siguiente",
+    "fix": "Rehaz, olvida y sigue. Lo analizas al cerrar."
+   }
+  ],
+  "history": "La cocina de servicio siempre ha trabajado bajo presión, y la tradición dio mucha importancia a la disciplina. Hoy se habla más de gestionar la presión con hábitos concretos y no solo con carácter.",
+  "uses": [
+   "Servicios con mucha carga",
+   "Turnos de temporada alta",
+   "Primeras semanas al mando de una partida",
+   "Eventos y demostraciones"
+  ],
+  "keep": "Convierte tus rutinas en hábito y repásalas tras cada servicio duro. La calma se entrena con repetición, como el corte.",
+  "pro": "En una cocina de brasa, el fuego marca el ritmo: no cargues la parrilla más de lo que puedes atender y mantén una zona fría para esperar. Una mise en place completa antes de abrir es la mejor medida contra los nervios.",
+  "related": [
+   "cuidar-el-cuerpo-en-la-cocina",
+   "ergonomia-del-puesto",
+   "dar-feedback-a-un-cocinero",
+   "de-segundo-a-jefe-de-cocina",
+   "recibir-una-critica"
+  ]
+ },
+ {
+  "id": "ergonomia-del-puesto",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Ergonomía del puesto",
+  "name_en": "Workstation ergonomics",
+  "aka": [
+   "ergonomía en cocina",
+   "altura de trabajo",
+   "organizar el puesto",
+   "postura al trabajar"
+  ],
+  "summary": "Cómo ajustar altura, distancia y orden del puesto de trabajo para cocinar más cómodo, más rápido y con menos lesiones.",
+  "what": "Ergonomía es adaptar el puesto a la persona y no al revés. En cocina significa que lo que más usas esté a un movimiento, que la superficie esté a tu altura y que no trabajes con la espalda doblada ni los brazos en alto. Un puesto bien montado ahorra pasos, tiempo y dolor, y es la base de [[cuidar-el-cuerpo-en-la-cocina]]. Se ajusta una vez y se mantiene cada día en la mise en place.",
+  "method": [
+   "Mide tu altura de trabajo: para cortar, la tabla debe quedar algo por debajo del codo con el brazo doblado a 90 grados (unos 5 a 10 cm para cortar fino; más baja si haces fuerza). Es orientativo: ajusta a tu cuerpo.",
+   "Si la mesa es baja, eleva la tabla con una base estable; si es alta, pasa la tabla a una superficie más baja o súbete a una tarima estable. La alfombra antifatiga alivia el cansancio, pero apenas te sube.",
+   "Coloca lo de uso continuo (cuchillo, sal, trapos, cuba de desperdicios) a un brazo de distancia, sin girar el tronco más de lo necesario.",
+   "Lo de uso ocasional, en la zona alta o baja, y lo pesado, entre cintura y pecho.",
+   "Mantén la tabla y la bandeja cerca del cuerpo: si trabajas con los brazos muy extendidos, acerca el material.",
+   "Pon un trapo húmedo o una base antideslizante debajo de la tabla.",
+   "Luz directa sobre la zona de corte y sin sombras de tu propio cuerpo.",
+   "Termina cada turno devolviendo todo a su sitio; el orden de mañana es la ergonomía de hoy."
+  ],
+  "ratios": [
+   {
+    "use": "Altura de tabla",
+    "ratio": "algo por debajo del codo (orientativo, 5 a 10 cm)",
+    "note": "Con el brazo flexionado a 90 grados; más baja si haces fuerza."
+   },
+   {
+    "use": "Alcance de uso continuo",
+    "ratio": "a un brazo, unos 40 a 50 cm (orientativo)",
+    "note": "Sin inclinar el tronco ni dar pasos."
+   },
+   {
+    "use": "Cambio de postura",
+    "ratio": "cada media hora aprox.",
+    "note": "Estira o cambia de tarea en trabajos largos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cuidar-el-cuerpo-en-la-cocina",
+    "name": "Cuidar el cuerpo en la cocina",
+    "note": "Hábitos de salud más allá del puesto."
+   },
+   {
+    "id": "mantener-la-calma-en-el-servicio",
+    "name": "Mantener la calma en el servicio",
+    "note": "Un puesto ordenado reduce la tensión."
+   }
+  ],
+  "keys": [
+   "La tabla, algo por debajo del codo.",
+   "Lo que más usas, a un movimiento y sin girar.",
+   "Lo pesado, entre cintura y pecho; lo ligero, arriba o abajo.",
+   "Tabla firme y luz sobre el corte.",
+   "El puesto se repone al final de cada turno."
+  ],
+  "errors": [
+   {
+    "p": "Cortar con los hombros subidos",
+    "fix": "La superficie está alta para ti. Pasa la tabla a una superficie más baja o súbete a una tarima estable."
+   },
+   {
+    "p": "Girar el tronco para alcanzar",
+    "fix": "Acerca el material o mueve los pies; no gires solo la cintura."
+   },
+   {
+    "p": "Tabla que resbala",
+    "fix": "Un trapo húmedo debajo la fija y evita un accidente."
+   },
+   {
+    "p": "Material pesado en el suelo",
+    "fix": "Guárdalo a media altura o usa un carro; agacharse con peso daña la espalda."
+   }
+  ],
+  "history": "La ergonomía como disciplina nació en la industria y se ha ido aplicando a muchos oficios, también al de cocina. En el oficio se llevaba siempre el orden del puesto por tradición; ahora se afina con criterio corporal.",
+  "uses": [
+   "Montar la partida cada día",
+   "Pedir cambios sencillos en la estación",
+   "Distribuir un obrador o una cocina nueva",
+   "Evitar fatiga en tareas repetitivas"
+  ],
+  "keep": "Revisa tu puesto cada pocas semanas: cambian el menú y el reparto de tareas, y con ellos lo que necesitas a mano.",
+  "pro": "En la brasa, ten a mano el aceite, la sal, las pinzas y las bandejas de reposo sin tener que girar; es donde más pasos se pierden. Si trabajas con otra persona, repartan la mesa para no cruzar brazos.",
+  "related": [
+   "cuidar-el-cuerpo-en-la-cocina",
+   "mantener-la-calma-en-el-servicio",
+   "fuego-como-lenguaje",
+   "rutina-semanal-de-i-d"
+  ]
+ },
+ {
+  "id": "biblioteca-personal-de-cocina",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Biblioteca personal de cocina",
+  "name_en": "Personal cookbook library",
+  "aka": [
+   "libros de cocina que tener",
+   "colección de libros de cocina",
+   "libros para cocineros",
+   "estudiar con libros"
+  ],
+  "summary": "Qué tipos de libros reunir y cómo estudiarlos para que la biblioteca te sirva de verdad en la cocina.",
+  "what": "Una biblioteca personal no es una colección de cubiertas bonitas: es tu herramienta de consulta y de formación. Conviene que cubra varios tipos de libro, porque cada uno enseña algo distinto: técnica, producto, cocina regional, historia y creación. Tener veinte libros bien usados vale más que doscientos cerrados. Se trabaja en la línea de [[leer-un-libro-de-cocina]] y de [[plan-de-aprendizaje]].",
+  "method": [
+   "Cubre cinco familias: técnica y fundamentos, producto, cocina regional y tradicional, repostería y panadería, creación y cocina de autor.",
+   "Empieza por una obra de fundamentos de cocina profesional y otra de producto: son las que más consultarás.",
+   "Añade libros de tu cocina: mediterránea, de brasa y de fermentos, según tu estilo.",
+   "Incluye libros de ciencia culinaria para entender el porqué, no solo el cómo.",
+   "Suma libros de otras cocinas y de historia de la alimentación para ampliar la mirada.",
+   "Para cada libro, apunta en el cuaderno tres cosas: qué te enseña, una receta que probar y una idea que te sugiere.",
+   "Cocina al menos una receta de cada libro nuevo y deja una nota en el margen o en tu cuaderno.",
+   "Cada año, repasa lo que tienes: da salida a lo que no usas y compra con un propósito."
+  ],
+  "ratios": [
+   {
+    "use": "Reparto de la biblioteca",
+    "ratio": "aprox. 40 % técnica y producto, 30 % cocinas regionales, 30 % creación y ciencia",
+    "note": "Orientativo; ajusta a lo que necesites."
+   },
+   {
+    "use": "Recetas probadas por libro",
+    "ratio": "1 a 3",
+    "note": "Basta para saber si te sirve."
+   },
+   {
+    "use": "Compra de libros",
+    "ratio": "1 libro con propósito",
+    "note": "Mejor pocos y estudiados."
+   }
+  ],
+  "variants": [
+   {
+    "id": "leer-un-libro-de-cocina",
+    "name": "Leer un libro de cocina",
+    "note": "Método para sacarle partido a cada uno."
+   },
+   {
+    "id": "formacion-continua",
+    "name": "Formación continua",
+    "note": "Dónde encaja la lectura entre cursos y estancias."
+   },
+   {
+    "id": "escribir-un-libro-de-cocina",
+    "name": "Escribir un libro de cocina",
+    "note": "La biblioteca vista desde el lado del autor."
+   }
+  ],
+  "keys": [
+   "Pocos libros, bien usados.",
+   "Cinco familias: técnica, producto, regional, repostería y creación.",
+   "Cocina al menos una receta de cada libro nuevo.",
+   "Un cuaderno de lecturas con tus notas.",
+   "Compra con propósito y revisa cada año."
+  ],
+  "errors": [
+   {
+    "p": "Comprar solo libros de autor y fotos",
+    "fix": "Equilíbralos con técnica, producto y cocina regional; son los que más enseñan."
+   },
+   {
+    "p": "Leer sin cocinar",
+    "fix": "Haz una receta de cada libro; lo no cocinado se olvida."
+   },
+   {
+    "p": "No anotar nada",
+    "fix": "Un resumen de tres líneas por libro sirve más que subrayar."
+   },
+   {
+    "p": "Acumular por impulso",
+    "fix": "Pregunta qué te falta y busca un libro que lo cubra."
+   }
+  ],
+  "history": "Los libros de cocina tienen una larga tradición escrita, desde recetarios antiguos hasta los manuales profesionales y los libros de autor actuales. La mejor fuente de formación del cocinero sigue siendo combinar lectura y práctica.",
+  "uses": [
+   "Formación personal",
+   "Consulta rápida de técnica y producto",
+   "Inspiración para platos nuevos",
+   "Preparación de un curso o de una colaboración"
+  ],
+  "keep": "Guárdalos lejos del vapor y la grasa, en un estante en casa y no en la cocina. Si consultas en servicio, usa fotocopias o una libreta propia.",
+  "pro": "Lleva al restaurante tu cuaderno de lecturas y no los libros originales. Puedes montar un pequeño estante común en el office y comentar una receta a la semana.",
+  "related": [
+   "leer-un-libro-de-cocina",
+   "plan-de-aprendizaje",
+   "cuaderno-de-cocina",
+   "formacion-continua",
+   "escribir-un-libro-de-cocina"
+  ]
+ },
+ {
+  "id": "estudiar-un-producto-a-fondo",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Estudiar un producto a fondo",
+  "name_en": "Studying an ingredient in depth",
+  "aka": [
+   "conocer un ingrediente",
+   "ficha de producto",
+   "monografía de producto",
+   "estudio de producto"
+  ],
+  "summary": "Método para conocer un ingrediente de arriba abajo: origen, temporada, cortes, cocciones, defectos y usos.",
+  "what": "Conocer un producto a fondo significa saber cómo es crudo, cómo cambia con cada cocción y dónde falla. Se hace con un trabajo concentrado de una o dos semanas con un solo ingrediente, repitiendo pruebas y anotándolo todo. De ahí salen ideas y también criterio para elegir y comprar. Es el trabajo de fondo que sostiene [[un-solo-producto]] y [[trabajar-con-un-productor]].",
+  "method": [
+   "Elige un producto y consigue una cantidad suficiente de buena calidad, con su origen y fecha.",
+   "Descríbelo crudo: aspecto, olor, textura, sabor, jugosidad, y anota defectos habituales.",
+   "Infórmate sobre origen, variedades, temporada y diferencias entre partidas; habla con quien lo produce o lo vende.",
+   "Despiézalo o límpialo y pesa mermas y rendimiento de cada parte.",
+   "Cocínalo de al menos cinco formas distintas, por ejemplo crudo, brasa, vapor, confitado y fermentado, anotando temperatura y tiempo.",
+   "Cata cada resultado, solo y con un par de acompañantes, y apunta qué mejora y qué estropea.",
+   "Prueba el aprovechamiento de recortes, pieles y huesos.",
+   "Cierra con una ficha: mejor punto, errores más comunes, tres combinaciones ganadoras y tres ideas de plato."
+  ],
+  "ratios": [
+   {
+    "use": "Duración del estudio",
+    "ratio": "1 a 2 semanas",
+    "note": "Suficiente para repetir pruebas con constancia."
+   },
+   {
+    "use": "Cocciones a probar",
+    "ratio": "5 como mínimo",
+    "note": "Mezcla crudo, calor seco, calor húmedo y conservación."
+   },
+   {
+    "use": "Ideas finales",
+    "ratio": "3 platos",
+    "note": "Una ficha con pocas ideas fuertes sirve más que una lista larga."
+   }
+  ],
+  "variants": [
+   {
+    "id": "un-solo-producto",
+    "name": "Un solo producto",
+    "note": "Plantear un menú o plato en torno a ese estudio."
+   },
+   {
+    "id": "trabajar-con-un-productor",
+    "name": "Trabajar con un productor",
+    "note": "Complemento natural: ver el origen del producto."
+   },
+   {
+    "id": "catas-comparadas",
+    "name": "Catas comparadas",
+    "note": "Para comparar partidas y variedades del mismo producto."
+   }
+  ],
+  "keys": [
+   "Un producto, una o dos semanas, muchas pruebas.",
+   "Pesa mermas y rendimientos desde el primer día.",
+   "Cocina de cinco formas como mínimo.",
+   "Habla con quien lo produce: lo que no se ve en la mesa.",
+   "Termina con una ficha propia, corta y útil."
+  ],
+  "errors": [
+   {
+    "p": "Quedarse en la primera cocción buena",
+    "fix": "Sigue probando; el mejor punto suele aparecer tras varias pruebas."
+   },
+   {
+    "p": "No anotar temperaturas y tiempos",
+    "fix": "Sin datos no se repite. Apunta todo en el cuaderno."
+   },
+   {
+    "p": "Usar producto de distinta calidad cada día",
+    "fix": "Compra la misma partida y guárdala igual para comparar."
+   },
+   {
+    "p": "Olvidar el aprovechamiento",
+    "fix": "Prueba recortes y huesos; ahí suelen salir caldos, aceites y salsas de valor."
+   }
+  ],
+  "history": "Los cocineros siempre han aprendido el producto con el uso, pero el estudio sistemático de un ingrediente, con pruebas comparadas, es una práctica extendida en la cocina creativa actual.",
+  "uses": [
+   "Preparar un plato nuevo",
+   "Elegir proveedor o productor",
+   "Formar al equipo sobre un producto",
+   "Base para un menú de temporada"
+  ],
+  "keep": "Archiva la ficha en el cuaderno y compártela con el equipo. Revísala cada temporada, porque el producto cambia.",
+  "pro": "Para la cocina de brasa, estudia sobre todo cómo se comporta el producto al fuego directo: distancia, reposo y qué le hace la leña o el carbón. Hazlo en un turno de pruebas, con un ayudante que cate.",
+  "related": [
+   "un-solo-producto",
+   "trabajar-con-un-productor",
+   "catas-comparadas",
+   "cocina-de-aprovechamiento",
+   "producto-de-la-isla",
+   "catas-y-notas"
+  ]
+ },
+ {
+  "id": "congresos-y-ferias",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Congresos y ferias",
+  "name_en": "Conferences and trade fairs",
+  "aka": [
+   "congresos gastronómicos",
+   "ferias del sector",
+   "eventos gastronómicos",
+   "encuentros de cocina"
+  ],
+  "summary": "Cómo sacar partido a congresos, ferias y encuentros del sector sin perderte entre el ruido.",
+  "what": "Los congresos y las ferias reúnen en pocos días a cocineros, productores y proveedores. Pueden aportar ideas, contactos y producto nuevo, pero también agotar y no dejar nada si vas sin plan. La clave es ir con una pregunta que quieres resolver, elegir pocas charlas y convertir lo que ves en notas y acciones al volver. Encaja con [[formacion-continua]] y con [[colaborar-con-otros-creadores]].",
+  "method": [
+   "Antes de ir, decide qué buscas: una técnica, un producto, un contacto, un proveedor o inspiración. Con una sola pregunta clara te organizas mejor.",
+   "Revisa el programa y marca 3 o 4 charlas o demostraciones en vez de intentar verlo todo.",
+   "Haz una lista de productores y de personas con las que quieres hablar y apunta una pregunta concreta para cada uno.",
+   "Lleva tarjetas o un contacto fácil, una libreta, el móvil con batería y calzado cómodo.",
+   "En las demostraciones, anota técnica, tiempos y fallos, no solo el resultado final.",
+   "Prueba el producto en el stand y pide muestra o referencia; anota quién, cuándo y qué.",
+   "Intercambia contactos y, esa misma noche, escribe en la libreta con quién hablaste y de qué.",
+   "A la vuelta, en los 3 días siguientes, haz un resumen con 3 ideas para probar y 2 contactos a seguir."
+  ],
+  "ratios": [
+   {
+    "use": "Charlas por día",
+    "ratio": "3 o 4",
+    "note": "Más agota y se olvida."
+   },
+   {
+    "use": "Contactos útiles",
+    "ratio": "unos 5 por evento",
+    "note": "Mejor pocos con seguimiento que muchos sin respuesta."
+   },
+   {
+    "use": "Resumen al volver",
+    "ratio": "3 días",
+    "note": "Después se enfría y se pierde."
+   }
+  ],
+  "variants": [
+   {
+    "id": "formacion-continua",
+    "name": "Formación continua",
+    "note": "Dónde encajan los congresos en tu plan anual."
+   },
+   {
+    "id": "cocinar-en-una-demostracion",
+    "name": "Cocinar en una demostración",
+    "note": "Cuando eres tú quien sube al escenario."
+   },
+   {
+    "id": "marca-personal",
+    "name": "Marca personal del cocinero",
+    "note": "Los eventos como escaparate."
+   }
+  ],
+  "keys": [
+   "Ve con una pregunta, no con la intención de verlo todo.",
+   "Elige pocas charlas y anota técnica y fallos.",
+   "Habla con productores y apunta quién y qué.",
+   "Escribe esa misma noche con quién hablaste.",
+   "Un resumen en 3 días con ideas para probar."
+  ],
+  "errors": [
+   {
+    "p": "Ir sin plan",
+    "fix": "Marca qué quieres resolver y qué charlas ver; el resto es ruido."
+   },
+   {
+    "p": "Recoger tarjetas y no seguir",
+    "fix": "Escribe en 48 horas un mensaje breve a los 3 o 4 contactos clave."
+   },
+   {
+    "p": "Pasar el día en las demos famosas",
+    "fix": "Reserva tiempo para stands y productores, donde está lo nuevo."
+   },
+   {
+    "p": "No aplicar nada al volver",
+    "fix": "Elige una idea y pruébala en el siguiente turno de I+D."
+   }
+  ],
+  "history": "Los encuentros de cocineros y las ferias de producto se han multiplicado en las últimas décadas. Son un escaparate para ideas, producto y relaciones dentro del sector.",
+  "uses": [
+   "Descubrir producto y proveedores",
+   "Ver técnicas nuevas",
+   "Conocer a otros cocineros",
+   "Presentar tu trabajo"
+  ],
+  "keep": "Guarda las notas y los contactos en un solo sitio, con fecha y evento, para consultarlos cuando los necesites.",
+  "pro": "Si vas en nombre de la cocina, ve con una pregunta concreta y a la vuelta cuéntaselo a los demás en 10 minutos. Aprovecha para probar producto de la isla y de otras costas con el mismo ojo crítico.",
+  "related": [
+   "formacion-continua",
+   "colaborar-con-otros-creadores",
+   "cocinar-en-una-demostracion",
+   "marca-personal",
+   "trabajar-con-un-productor"
+  ]
+ },
+ {
+  "id": "formacion-continua",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Formación continua",
+  "name_en": "Continuing education",
+  "aka": [
+   "seguir aprendiendo",
+   "cursos de cocina",
+   "estancias y cursos",
+   "reciclaje profesional"
+  ],
+  "summary": "Cómo montar un plan de aprendizaje con cursos, estancias y lecturas que de verdad cambie tu cocina.",
+  "what": "En cocina se aprende trabajando, pero el trabajo diario repite lo que ya sabes. La formación continua es el tiempo que reservas para aprender lo que tu puesto no te enseña: técnicas, producto, otras cocinas, comunicación. Tres vías se combinan bien: cursos cortos, estancias en otras cocinas y lectura. Es la versión sostenida de [[plan-de-aprendizaje]] y de [[aprender-de-un-stage]].",
+  "method": [
+   "Haz un diagnóstico: qué dominas, qué te falta y qué necesitará tu próximo puesto.",
+   "Fija una o dos metas por año, por ejemplo fermentación, pastelería de restaurante, panadería o inglés.",
+   "Elige la vía según la meta: un curso corto para una técnica concreta, una estancia para ver otra forma de trabajar, un libro para fundamentos.",
+   "Reserva tiempo en el calendario: una semana de estancia o curso al año y una hora de lectura a la semana.",
+   "Antes de cada formación, escribe qué quieres llevarte; después, qué te llevas realmente.",
+   "Aplica algo en el siguiente servicio o prueba. Lo que no se usa en un mes se olvida.",
+   "Comparte lo aprendido con tu equipo en 10 minutos: es la mejor forma de fijarlo.",
+   "Revisa el plan cada año y ajusta las metas."
+  ],
+  "ratios": [
+   {
+    "use": "Metas por año",
+    "ratio": "1 o 2",
+    "note": "Más de eso se dispersa."
+   },
+   {
+    "use": "Estancia o curso",
+    "ratio": "1 semana al año como mínimo",
+    "note": "Según horarios y temporada."
+   },
+   {
+    "use": "Lectura",
+    "ratio": "1 hora a la semana",
+    "note": "Constante, mejor que sesiones largas ocasionales."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aprender-de-un-stage",
+    "name": "Aprender de un stage",
+    "note": "Sacar partido a una estancia."
+   },
+   {
+    "id": "biblioteca-personal-de-cocina",
+    "name": "Biblioteca personal de cocina",
+    "note": "La parte de lectura."
+   },
+   {
+    "id": "congresos-y-ferias",
+    "name": "Congresos y ferias",
+    "note": "Formación en formato evento."
+   },
+   {
+    "id": "idiomas-para-cocineros",
+    "name": "Idiomas para cocineros",
+    "note": "Una meta que abre puertas."
+   }
+  ],
+  "keys": [
+   "Una o dos metas al año, claras.",
+   "Combina curso, estancia y lectura según la meta.",
+   "Escribe qué quieres llevarte antes de ir.",
+   "Aplica algo en el primer mes.",
+   "Comparte lo aprendido con el equipo."
+  ],
+  "errors": [
+   {
+    "p": "Hacer cursos sin meta",
+    "fix": "Define primero qué te falta; así eliges lo que de verdad te sirve."
+   },
+   {
+    "p": "No aplicar lo aprendido",
+    "fix": "Elige una idea y pruébala en el siguiente turno de I+D."
+   },
+   {
+    "p": "Formarte solo en técnica",
+    "fix": "Incluye producto, trato con personas y comunicación; son lo que sostiene una carrera."
+   },
+   {
+    "p": "Esperar a tener tiempo",
+    "fix": "Bloquea las fechas con antelación; el tiempo no aparece solo."
+   }
+  ],
+  "history": "Antes la formación se hacía de casa en casa, cambiando de cocina. Hoy se suman cursos, congresos y recursos escritos, pero la estancia en otra cocina sigue siendo una vía clave.",
+  "uses": [
+   "Plan anual de aprendizaje",
+   "Preparar un cambio de puesto",
+   "Abrir camino a un proyecto propio",
+   "Actualizar técnica y producto"
+  ],
+  "keep": "Guarda certificados, notas y contactos de cada formación en una carpeta, con fecha y lo que aprendiste.",
+  "pro": "En temporada de cierre, aprovecha para hacer estancias o cursos más largos; en temporada alta, limítate a lectura y pequeñas pruebas. Si lo que aprendes revierte en la carta, propón a tu jefe un tiempo anual para formarte.",
+  "related": [
+   "plan-de-aprendizaje",
+   "aprender-de-un-stage",
+   "biblioteca-personal-de-cocina",
+   "congresos-y-ferias",
+   "idiomas-para-cocineros",
+   "tener-un-mentor"
+  ]
+ },
+ {
+  "id": "idiomas-para-cocineros",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Idiomas para cocineros",
+  "name_en": "Languages for cooks",
+  "aka": [
+   "inglés de cocina",
+   "vocabulario de cocina en otros idiomas",
+   "hablar idiomas en la cocina",
+   "vocabulario para trabajar fuera"
+  ],
+  "summary": "Qué idiomas y qué vocabulario te sirven para viajar, formarte y trabajar fuera, y cómo estudiarlos.",
+  "what": "En una cocina internacional, y más en una isla con turismo, los idiomas abren puertas: puedes leer libros y recetas en origen, hacer estancias en otros países y entenderte con productores y compañeros. No necesitas hablar perfecto: necesitas un vocabulario de oficio y la seguridad de pedir, preguntar y confirmar. El inglés es la base común; el francés es útil por su peso en la técnica clásica, y el italiano y otros según tu ruta.",
+  "method": [
+   "Empieza por el inglés de cocina: cortes, cocciones, utensilios, temperaturas, cantidades, alérgenos y órdenes cortas del servicio.",
+   "Aprende los verbos de oficio: cut, chop, dice, sear, grill, roast, simmer, rest, season, taste, plate, pick up.",
+   "Memoriza las frases de servicio: «hands», «behind», «hot», «corner», «yes chef», «fire», «all day».",
+   "Aprende los términos franceses que se usan en la técnica profesional, como mise en place, brunoise, julienne, chinois.",
+   "Añade vocabulario de producto en los idiomas de tus destinos: pescado, carne, verduras, hierbas y especias.",
+   "Estudia 15 minutos al día con tarjetas de memoria o una aplicación, y repasa el vocabulario de tu partida en el idioma en que quieras trabajar.",
+   "Lee recetas y mira vídeos técnicos en el idioma objetivo con subtítulos.",
+   "Practica de verdad: habla con compañeros, productores o clientes de ese idioma, sin miedo a equivocarte."
+  ],
+  "ratios": [
+   {
+    "use": "Estudio diario",
+    "ratio": "15 min",
+    "note": "Más constante que sesiones largas."
+   },
+   {
+    "use": "Vocabulario inicial",
+    "ratio": "unos cientos de palabras de oficio",
+    "note": "Cubre lo esencial de una partida."
+   },
+   {
+    "use": "Meta para trabajar fuera",
+    "ratio": "nivel intermedio",
+    "note": "Suficiente para entender instrucciones y hacer preguntas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aprender-una-cocina-extranjera",
+    "name": "Aprender una cocina extranjera",
+    "note": "Idioma y cocina de un mismo país."
+   },
+   {
+    "id": "formacion-continua",
+    "name": "Formación continua",
+    "note": "Dónde incluir el idioma en tu plan."
+   },
+   {
+    "id": "aprender-de-un-stage",
+    "name": "Aprender de un stage",
+    "note": "Los idiomas hacen más útil la estancia."
+   }
+  ],
+  "keys": [
+   "El inglés de cocina es la base común.",
+   "Domina las frases cortas de servicio antes que la gramática.",
+   "El vocabulario de producto abre las conversaciones con productores.",
+   "15 minutos al día mejor que dos horas al mes.",
+   "Habla desde el principio; el error forma parte."
+  ],
+  "errors": [
+   {
+    "p": "Esperar a hablar perfecto",
+    "fix": "Habla con lo que tengas; en cocina se valora que te entiendan y que confirmes."
+   },
+   {
+    "p": "Estudiar solo gramática",
+    "fix": "Aprende vocabulario de tu puesto y practica frases reales del servicio."
+   },
+   {
+    "p": "Confundir nombres de pescados y cortes",
+    "fix": "Hazte un glosario propio con fotos y el nombre en cada idioma."
+   },
+   {
+    "p": "Exagerar tu nivel",
+    "fix": "Di el real: en la cocina se descubre enseguida, y una orden mal entendida sale cara."
+   }
+  ],
+  "history": "La técnica clásica de cocina profesional heredó mucho vocabulario francés, que sigue en uso. Hoy el inglés cumple el papel de lengua común en estancias, congresos y cocinas con personal de varios países.",
+  "uses": [
+   "Estancias en el extranjero",
+   "Cocinas con equipo internacional",
+   "Lectura de libros y vídeos técnicos",
+   "Trato con productores y proveedores"
+  ],
+  "keep": "Repasa tu glosario cada semana y añade palabras nuevas tras cada conversación. Lo que se usa se mantiene; lo que no, se pierde.",
+  "pro": "En una cocina de brasa con plantilla internacional, deja un glosario plastificado con los términos básicos, los alérgenos y las órdenes. Sirve para todo el equipo y evita confusiones.",
+  "related": [
+   "formacion-continua",
+   "aprender-una-cocina-extranjera",
+   "aprender-de-un-stage",
+   "preparar-una-entrevista",
+   "congresos-y-ferias"
+  ]
+ },
+ {
+  "id": "hablar-en-publico",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Hablar en público",
+  "name_en": "Public speaking",
+  "aka": [
+   "presentar tu cocina",
+   "hablar ante un público",
+   "charla de cocina",
+   "presentaciones"
+  ],
+  "summary": "Cómo preparar y dar una charla o presentación clara sobre tu cocina, aunque no seas de hablar mucho.",
+  "what": "Un cocinero acaba hablando en público más de lo que cree: presentando un menú, en una demostración, en un congreso, ante prensa o ante su equipo. No hace falta ser orador, hace falta tener algo claro que contar y prepararlo bien. Una charla sale bien cuando se centra en una idea, se ensaya en voz alta y se apoya en el producto y no en el papel. Va de la mano de [[contar-un-plato]] y [[cocinar-en-una-demostracion]].",
+  "method": [
+   "Define una sola idea que quieras que el público recuerde y escríbela en una frase.",
+   "Organiza la charla en tres partes: de dónde vienes, qué haces y por qué, y qué se llevan.",
+   "Usa ejemplos concretos y un producto o plato real; un bocado a mano vale más que diez diapositivas.",
+   "Prepara apoyos mínimos: pocas imágenes, sin párrafos largos, y un guion de puntos, no un texto para leer.",
+   "Ensaya en voz alta, con cronómetro, ante una persona de confianza o grabándote.",
+   "El día de la charla, llega pronto, prueba el sonido y el material y bebe agua.",
+   "Habla despacio, mira a distintas personas y haz pausas; si te trabas, para y respira.",
+   "Deja tiempo para preguntas y, si no sabes algo, dilo con naturalidad."
+  ],
+  "ratios": [
+   {
+    "use": "Ideas por charla",
+    "ratio": "1 principal y 2 o 3 de apoyo",
+    "note": "Más se diluyen."
+   },
+   {
+    "use": "Ensayos",
+    "ratio": "al menos 3",
+    "note": "Dos a solas y uno con público."
+   },
+   {
+    "use": "Diapositivas",
+    "ratio": "1 por minuto como máximo",
+    "note": "Mejor menos y con imagen."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocinar-en-una-demostracion",
+    "name": "Cocinar en una demostración",
+    "note": "Hablar mientras cocinas."
+   },
+   {
+    "id": "contar-un-plato",
+    "name": "Contar un plato",
+    "note": "La versión corta, para sala y prensa."
+   },
+   {
+    "id": "marca-personal",
+    "name": "Marca personal del cocinero",
+    "note": "Hablar en público como parte de tu imagen."
+   }
+  ],
+  "keys": [
+   "Una idea clara en una frase.",
+   "Tres partes: origen, propuesta, qué se llevan.",
+   "Un producto o plato real vale más que muchas diapositivas.",
+   "Ensaya en voz alta y con cronómetro.",
+   "Despacio, con pausas, y reconoce lo que no sabes."
+  ],
+  "errors": [
+   {
+    "p": "Leer el papel",
+    "fix": "Lleva puntos clave, no un texto. Si lo lees, el público desconecta."
+   },
+   {
+    "p": "Querer contarlo todo",
+    "fix": "Elige una idea y tres ejemplos. Lo demás, en las preguntas."
+   },
+   {
+    "p": "Hablar deprisa por nervios",
+    "fix": "Haz una pausa tras cada idea y respira. El público necesita tiempo para entender."
+   },
+   {
+    "p": "No probar el material",
+    "fix": "Comprueba micro, proyector y utensilios antes; 10 minutos evitan casi todos los fallos técnicos."
+   }
+  ],
+  "history": "Los cocineros siempre han explicado su trabajo a su equipo, pero el formato de charla o presentación pública se ha vuelto habitual con los congresos, las demostraciones y los medios de comunicación.",
+  "uses": [
+   "Presentaciones en congresos",
+   "Explicar el menú a prensa o invitados",
+   "Demostraciones y clases",
+   "Reuniones con el equipo"
+  ],
+  "keep": "Guarda el guion y las notas de cada charla y anota qué funcionó y qué se preguntó, para la siguiente.",
+  "pro": "Si presentas un plato en la sala, resúmelo en 20 o 30 segundos: producto, técnica y una cosa que lo hace especial. Para eventos, lleva siempre una versión de 3 minutos y otra de 15.",
+  "related": [
+   "contar-un-plato",
+   "cocinar-en-una-demostracion",
+   "marca-personal",
+   "congresos-y-ferias",
+   "ensenar-una-tecnica"
+  ]
+ },
+ {
+  "id": "marca-personal",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Marca personal del cocinero",
+  "name_en": "Cook's personal brand",
+  "aka": [
+   "imagen profesional del cocinero",
+   "redes sociales del cocinero",
+   "presencia pública",
+   "reputación profesional"
+  ],
+  "summary": "Qué enseñar de tu trabajo, cómo hacerlo y qué límites poner para construir una reputación sólida.",
+  "what": "La marca personal es lo que otros dicen de ti cuando no estás: tu forma de cocinar, de tratar al equipo y de hablar del oficio. No se trata de ser famoso, sino de que quien te busque encuentre algo coherente y verdadero. En cocina, la base sigue siendo hacer buen trabajo; las redes y las apariciones solo lo amplifican. Se apoya en [[estilo-propio]] y en [[escribir-tu-idea-de-cocina]].",
+  "method": [
+   "Define en una frase qué cocinas y qué te importa, por ejemplo brasa, producto de la isla o aprovechamiento.",
+   "Elige uno o dos canales que puedas mantener, como un perfil con fotos o una web sencilla.",
+   "Publica trabajo real: platos, producto, procesos, fallos y aprendizajes. Cuida la luz y la limpieza de la imagen, como en [[fotografiar-platos]].",
+   "Atribuye siempre: cita a productores, compañeros y casas donde aprendiste, con su permiso.",
+   "Respeta la intimidad del equipo y de los clientes: pide permiso antes de publicar caras o mesas.",
+   "No publiques recetas ni procesos de la casa sin acuerdo con el jefe o el propietario.",
+   "Mantén un ritmo sostenible, por ejemplo una o dos publicaciones a la semana.",
+   "Revisa cada pocos meses qué dice tu perfil de ti y si coincide con lo que quieres que se vea."
+  ],
+  "ratios": [
+   {
+    "use": "Canales",
+    "ratio": "1 o 2",
+    "note": "Mejor pocos y cuidados."
+   },
+   {
+    "use": "Ritmo",
+    "ratio": "1 o 2 publicaciones por semana",
+    "note": "Constante, sin agotarte."
+   },
+   {
+    "use": "Trabajo frente a opinión",
+    "ratio": "80 % cocina real, 20 % opinión",
+    "note": "Orientativo; lo que enseñas debe sostenerse con el plato."
+   }
+  ],
+  "variants": [
+   {
+    "id": "hablar-en-publico",
+    "name": "Hablar en público",
+    "note": "Tu voz en eventos y charlas."
+   },
+   {
+    "id": "documentar-tu-obra",
+    "name": "Documentar tu obra",
+    "note": "El archivo que alimenta tu perfil."
+   },
+   {
+    "id": "redactar-el-cv-de-cocinero",
+    "name": "Redactar el currículum",
+    "note": "La versión formal de tu presentación."
+   }
+  ],
+  "keys": [
+   "Primero el trabajo; la marca lo amplifica.",
+   "Pocos canales, constantes y coherentes.",
+   "Cita siempre de dónde vienen las ideas y el producto.",
+   "Pide permiso para publicar personas y mesas.",
+   "Separa lo que es de la casa de lo que es tuyo."
+  ],
+  "errors": [
+   {
+    "p": "Publicar recetas o procesos de la casa sin permiso",
+    "fix": "Habla antes con el jefe o el propietario y acuerda qué se puede mostrar."
+   },
+   {
+    "p": "Mostrar solo el plato perfecto",
+    "fix": "Enseña también el proceso y el producto; es lo que da credibilidad."
+   },
+   {
+    "p": "Criticar a otros cocineros en público",
+    "fix": "La crítica pública retrata a quien la hace. Guárdala para conversaciones privadas."
+   },
+   {
+    "p": "Cambiar de estilo cada mes",
+    "fix": "Mantén una línea reconocible; la coherencia construye reputación."
+   }
+  ],
+  "history": "Antes la reputación de un cocinero se transmitía de boca en boca y por la prensa. Las redes han acelerado esa difusión, pero la base sigue siendo el trabajo bien hecho y la palabra cumplida.",
+  "uses": [
+   "Candidaturas y colaboraciones",
+   "Eventos y demostraciones",
+   "Proyecto propio",
+   "Relación con productores y prensa"
+  ],
+  "keep": "Archiva fotos y textos con fecha y permisos. Revisa de vez en cuando lo publicado y retira lo que ya no te representa.",
+  "pro": "Acuerda con tu casa unas normas claras: qué se puede grabar en cocina, quién lo autoriza y cómo se cita al equipo. Si cocinas fuera, que tu perfil sea coherente con lo que sirves.",
+  "related": [
+   "estilo-propio",
+   "escribir-tu-idea-de-cocina",
+   "fotografiar-platos",
+   "documentar-tu-obra",
+   "hablar-en-publico",
+   "redactar-el-cv-de-cocinero"
+  ]
+ },
+ {
+  "id": "escribir-un-libro-de-cocina",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Escribir un libro de cocina",
+  "name_en": "Writing a cookbook",
+  "aka": [
+   "libro de recetas propio",
+   "publicar un libro de cocina",
+   "recetario",
+   "libro de autor"
+  ],
+  "summary": "Cómo estructurar, escribir y probar las recetas de un libro de cocina para que se pueda cocinar de verdad.",
+  "what": "Un libro de cocina es una promesa: quien lo abre debe poder repetir tus platos en su cocina. Eso exige un hilo conductor claro, recetas probadas fuera de tu entorno y un texto limpio. Escribirlo es un proyecto de meses, no de semanas, y se parece más a organizar una carta que a recopilar fichas. Parte de [[escribir-una-receta]], [[documentar-tu-obra]] y [[escribir-tu-idea-de-cocina]].",
+  "method": [
+   "Define el tema y el lector: qué cuenta el libro y para quién (cocineros, aficionados, ambos). De eso depende el nivel técnico.",
+   "Escribe un índice provisional con capítulos y un número aproximado de recetas por capítulo.",
+   "Selecciona recetas que representen tu cocina y que se puedan repetir; descarta las que dependen de un equipo o producto imposible de encontrar.",
+   "Redacta cada receta con cantidades exactas en gramos, tiempos y temperaturas, y pasos numerados.",
+   "Prueba cada receta fuera de tu cocina: pide a otra persona que la haga siguiendo solo el texto y anota dónde duda.",
+   "Ajusta el texto según esas pruebas: unidades, nombres de producto, alternativas y avisos.",
+   "Haz fotos con criterio, o pide a un fotógrafo, y escribe pies de foto útiles; mira [[fotografiar-platos]].",
+   "Revisa todo con calma: cantidades, ortografía, coherencia de nombres y alérgenos, y deja que alguien externo lo lea."
+  ],
+  "ratios": [
+   {
+    "use": "Pruebas por receta",
+    "ratio": "2 mínimo, una de ellas por otra persona",
+    "note": "La segunda prueba descubre los errores del texto."
+   },
+   {
+    "use": "Margen de calendario",
+    "ratio": "varios meses según el tamaño",
+    "note": "Las pruebas y las fotos son lo que más tiempo se lleva."
+   },
+   {
+    "use": "Cantidades",
+    "ratio": "en gramos, con ml para líquidos",
+    "note": "Evita medidas imprecisas como «un puñado»."
+   }
+  ],
+  "variants": [
+   {
+    "id": "escribir-una-receta",
+    "name": "Escribir una receta",
+    "note": "La unidad básica del libro."
+   },
+   {
+    "id": "documentar-tu-obra",
+    "name": "Documentar tu obra",
+    "note": "El archivo previo que alimenta el libro."
+   },
+   {
+    "id": "biblioteca-personal-de-cocina",
+    "name": "Biblioteca personal de cocina",
+    "note": "El libro visto desde el lector."
+   }
+  ],
+  "keys": [
+   "Un tema y un lector claros.",
+   "Recetas que se puedan repetir fuera de tu cocina.",
+   "Prueba cada receta con otra persona siguiendo solo el texto.",
+   "Cantidades exactas en gramos y temperaturas reales.",
+   "Calendario realista: pruebas y fotos llevan más tiempo que el texto."
+  ],
+  "errors": [
+   {
+    "p": "Recetas pensadas solo para tu equipo",
+    "fix": "Adáptalas a un fogón normal o dilo con claridad y da alternativa."
+   },
+   {
+    "p": "Cantidades de memoria sin pesar",
+    "fix": "Cocina cada receta pesando y apunta. Una cantidad errónea echa por tierra la receta."
+   },
+   {
+    "p": "Libro sin hilo conductor",
+    "fix": "Si no puedes explicar el libro en una frase, aún no tiene tema."
+   },
+   {
+    "p": "Revisar solo tú",
+    "fix": "Un lector externo y otro cocinero encuentran lo que tú ya no ves."
+   }
+  ],
+  "history": "Los libros de cocina existen desde hace siglos, primero como recetarios y manuales de oficio. Hoy conviven el libro técnico, el libro de autor y el libro regional, cada uno con su lector.",
+  "uses": [
+   "Dejar constancia de tu cocina",
+   "Dar a conocer tu estilo",
+   "Formar a otros cocineros",
+   "Proyecto propio de largo plazo"
+  ],
+  "keep": "Guarda cada versión del texto y de las fichas con fecha, y las pruebas con sus notas. Haz copia de seguridad de fotos y archivos fuente.",
+  "pro": "Aprovecha el turno de prueba del equipo para testar recetas: es un ensayo real. Si trabajas para una casa, aclara por escrito de quién son las recetas y los derechos antes de empezar.",
+  "related": [
+   "escribir-una-receta",
+   "documentar-tu-obra",
+   "escribir-tu-idea-de-cocina",
+   "fotografiar-platos",
+   "biblioteca-personal-de-cocina",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "pop-up-y-cenas-puntuales",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Pop-up y cenas puntuales",
+  "name_en": "Pop-up and one-off dinners",
+  "aka": [
+   "pop up",
+   "cena de autor",
+   "cena puntual",
+   "cocinar fuera de casa",
+   "evento gastronómico puntual"
+  ],
+  "summary": "Cómo preparar un menú cerrado para una cocina que no es la tuya: producto, logística, ensayo y plan B.",
+  "what": "Una cena puntual o pop-up es una noche, o unas pocas, en un sitio que no es tu cocina: otro restaurante, una finca, una terraza. Tienes un menú cerrado, un número de comensales fijo y recursos limitados. Lo difícil no es la creatividad, sino la logística: llegar con todo, con un fuego que no conoces y sin margen para improvisar. Se prepara como un [[ritmo-de-un-menu|menú]] corto y se ensaya como un [[menu-a-cuatro-manos|cuatro manos]].",
+  "method": [
+   "Define el menú cerrado: 4 a 6 pases, con platos que aguanten el traslado y se acaben en poco tiempo.",
+   "Visita el lugar con antelación: fuegos, neveras, horno, agua, espacio de pase, iluminación y acceso de mercancía.",
+   "Haz un inventario de equipo: qué hay y qué llevas tú (cuchillos, tablas, sifones, gastros, termómetro, utensilios de emplatado).",
+   "Planifica la producción: qué haces en tu cocina con antelación y qué se termina in situ. Cada elemento, con su cadena de frío durante el traslado.",
+   "Haz una hoja de pase con minutos de cada plato, personas por tarea y orden de salida.",
+   "Ensaya el menú completo con el equipo en tu cocina y haz una prueba de tiempos con la cantidad real de comensales.",
+   "Lleva repuestos de lo crítico: salsas base, guarniciones y un plato de reserva si falla uno.",
+   "Después, haz un repaso con el equipo: qué tiempos fallaron, qué sobró, qué cambiarías."
+  ],
+  "ratios": [
+   {
+    "use": "Pases del menú",
+    "ratio": "4 a 6",
+    "note": "Más pasos complican la logística."
+   },
+   {
+    "use": "Margen de producto",
+    "ratio": "5 a 10 % extra en elementos críticos",
+    "note": "Para cubrir pruebas, mermas y fallos."
+   },
+   {
+    "use": "Llegada al lugar",
+    "ratio": "3 a 4 horas antes del servicio",
+    "note": "Según tamaño y complejidad."
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-a-cuatro-manos",
+    "name": "Menú a cuatro manos",
+    "note": "Cuando compartes cocina con otro cocinero."
+   },
+   {
+    "id": "colaborar-con-otros-creadores",
+    "name": "Colaborar con otros creadores",
+    "note": "Para sumar productor, sala o artista."
+   },
+   {
+    "id": "cocinar-en-una-demostracion",
+    "name": "Cocinar en una demostración",
+    "note": "Formato corto, con público y sin servicio."
+   }
+  ],
+  "keys": [
+   "Menú cerrado y corto, pensado para el traslado.",
+   "Visita el lugar y haz inventario de lo que hay.",
+   "Hoja de pase con tiempos y responsables.",
+   "Ensaya el menú completo con la cantidad real de comensales.",
+   "Lleva repuestos de lo crítico y un plan B."
+  ],
+  "errors": [
+   {
+    "p": "Confiar en el fuego del sitio sin probarlo",
+    "fix": "Haz una prueba de cocción antes o lleva tu fuego portátil. Cada equipo se comporta distinto."
+   },
+   {
+    "p": "Menú demasiado ambicioso",
+    "fix": "Recorta a lo que el equipo puede ejecutar con un solo pase y poco espacio."
+   },
+   {
+    "p": "Olvidar el frío durante el traslado",
+    "fix": "Neveras portátiles con acumuladores y un termómetro; la comida fría se mantiene a 4 °C o menos."
+   },
+   {
+    "p": "No repartir tareas",
+    "fix": "Cada persona sabe qué elabora y qué plato monta, en la hoja de pase."
+   }
+  ],
+  "history": "Las cenas puntuales y los pop-up se han hecho habituales en los últimos años como forma de que los cocineros prueben ideas, se den a conocer o colaboren con otros espacios.",
+  "uses": [
+   "Probar un concepto antes de proyecto propio",
+   "Cena con productor",
+   "Colaboración con otro restaurante",
+   "Evento privado"
+  ],
+  "keep": "Guarda la hoja de pase y el listado de equipo: es la base para repetir el evento. Anota tiempos reales y mermas.",
+  "pro": "En producción previa, abate lo que se pueda y transporta a 0-4 °C; recalienta in situ solo lo necesario. Si usas brasa, lleva tu carbón o leña y comprueba antes que el sitio permite fuego vivo y que el local está habilitado.",
+  "related": [
+   "menu-a-cuatro-manos",
+   "colaborar-con-otros-creadores",
+   "ritmo-de-un-menu",
+   "cocinar-en-una-demostracion",
+   "preparar-un-concurso",
+   "dar-el-salto-a-un-proyecto-propio"
+  ]
+ },
+ {
+  "id": "de-segundo-a-jefe-de-cocina",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "De segundo a jefe de cocina",
+  "name_en": "From sous chef to head chef",
+  "aka": [
+   "pasar a jefe de cocina",
+   "ascenso a jefe de cocina",
+   "primer puesto de mando",
+   "dar el paso a jefe"
+  ],
+  "summary": "Qué cambia al pasar de segundo a jefe y qué conviene aprender antes de dar el paso.",
+  "what": "El segundo ejecuta y sostiene el servicio; el jefe decide, guía y responde del resultado. El cambio no es solo de responsabilidad: se pasa de ser quien resuelve a ser quien enseña a resolver. Muchos buenos cocineros tropiezan porque siguen cocinando todo ellos mismos. Prepararte antes te ahorra errores. Se apoya en [[dar-feedback-a-un-cocinero]], [[tener-un-mentor]] y [[estilo-propio]].",
+  "method": [
+   "Pide al jefe actual que te dé responsabilidad por partes: carta, preparación, formación de nuevos o un servicio completo.",
+   "Aprende a delegar de verdad: explica el estándar, deja hacer, revisa y corrige sin quitar el plato de las manos.",
+   "Practica la comunicación clara en el pase: órdenes cortas, confirmación y tono estable.",
+   "Desarrolla tu criterio de sabor: cata y decide sin esperar aprobación, y sé capaz de explicar por qué.",
+   "Entiende la relación con la sala y con la dirección: qué necesitan de ti y qué puedes pedirles.",
+   "Forma a tu relevo: quien ocupe tu puesto de segundo debe poder sostener el servicio sin ti.",
+   "Define tu estilo: qué platos defiendes, qué producto, qué valores del equipo.",
+   "Pide a un mentor o a otro jefe que te acompañe en los primeros meses; los errores del primer año se corrigen mejor con alguien al lado."
+  ],
+  "ratios": [
+   {
+    "use": "Tiempo dedicado a cocinar vs. guiar",
+    "ratio": "cada vez más guiar y menos cocinar",
+    "note": "El jefe cocina menos y supervisa más."
+   },
+   {
+    "use": "Primeros 90 días",
+    "ratio": "observar, ordenar, cambiar poco",
+    "note": "Cambios grandes se hacen después, con el equipo ya asentado."
+   },
+   {
+    "use": "Reuniones con el equipo",
+    "ratio": "1 corta a la semana",
+    "note": "Para alinear carta y calidad."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dar-feedback-a-un-cocinero",
+    "name": "Dar feedback a un cocinero",
+    "note": "Una de las habilidades centrales del jefe."
+   },
+   {
+    "id": "tener-un-mentor",
+    "name": "Tener un mentor",
+    "note": "Apoyo en los primeros meses."
+   },
+   {
+    "id": "dar-el-salto-a-un-proyecto-propio",
+    "name": "Dar el salto a un proyecto propio",
+    "note": "Otro camino: mando en casa propia."
+   }
+  ],
+  "keys": [
+   "Delegar es enseñar, no soltar.",
+   "Comunicación clara y estable en el pase.",
+   "Tu criterio de sabor, explicable.",
+   "Forma a tu relevo antes de irte de la partida.",
+   "Los primeros 90 días: observar y ordenar, no revolucionar."
+  ],
+  "errors": [
+   {
+    "p": "Seguir cocinándolo todo",
+    "fix": "Delega y revisa. Si no sueltas, el equipo no crece y tú no llegas."
+   },
+   {
+    "p": "Cambiar la carta el primer mes",
+    "fix": "Primero ordena y gana confianza; los cambios llegan con el equipo asentado."
+   },
+   {
+    "p": "Evitar las conversaciones difíciles",
+    "fix": "Corrige pronto y con claridad; el problema que se calla crece."
+   },
+   {
+    "p": "Aislarse en el puesto",
+    "fix": "Busca mentor, otros jefes y espacios donde compartir dudas."
+   }
+  ],
+  "history": "La brigada de cocina organizó la jerarquía en niveles bien definidos. Dentro de ella, el paso de segundo a jefe sigue siendo la transición más delicada: se deja de ser el mejor cocinero y se pasa a hacer mejor al equipo.",
+  "uses": [
+   "Preparar una promoción",
+   "Entrevista para puesto de jefe",
+   "Primeros meses al mando",
+   "Formar a tu segundo"
+  ],
+  "keep": "Lleva un cuaderno de decisiones: qué cambias, por qué y qué resultado tuvo. Te ayuda a revisar y a explicarte.",
+  "pro": "En una cocina de brasa, el fuego es tuyo: define quién lo enciende, lo controla y lo apaga. Deja el pase, la carta de brasa y la calidad del producto por escrito para que el equipo no dependa de ti para cada decisión.",
+  "related": [
+   "dar-feedback-a-un-cocinero",
+   "tener-un-mentor",
+   "preparar-una-entrevista",
+   "dar-el-salto-a-un-proyecto-propio",
+   "mantener-la-calma-en-el-servicio",
+   "estilo-propio"
+  ]
+ },
+ {
+  "id": "dar-el-salto-a-un-proyecto-propio",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Dar el salto a un proyecto propio",
+  "name_en": "Launching your own project",
+  "aka": [
+   "abrir mi propio restaurante",
+   "proyecto propio",
+   "emprender en cocina",
+   "montar un restaurante propio"
+  ],
+  "summary": "Cómo preparar la idea, el producto y el estilo antes de lanzarte con un proyecto propio, desde la mirada del cocinero.",
+  "what": "Dar el salto significa pasar de cocinar la idea de otro a sostener la tuya. Antes de pensar en local, hay que tener claro qué cocinas, con qué producto, para quién y con qué estilo. Esta ficha se centra en la parte creativa y de oficio: preparar la cocina, probar el concepto y aprender lo que aún no sabes. Los aspectos legales, financieros y de gestión se trabajan con asesores y fuera de esta ficha.",
+  "method": [
+   "Escribe tu idea de cocina en una página: qué cocinas, con qué producto, qué técnicas y qué sensación; revisa [[escribir-tu-idea-de-cocina]].",
+   "Construye una carta corta de 8 a 10 platos que puedas defender, probados con el equipo y con comensales de confianza.",
+   "Define tu producto: proveedores y productores con los que trabajarías, y su temporada. Visítalos y mira [[trabajar-con-un-productor]].",
+   "Pon a prueba el concepto en pequeño: una cena puntual, un pop-up o una colaboración, como en [[pop-up-y-cenas-puntuales]].",
+   "Detecta lo que no sabes: gestión, sala, trato con proveedores. Busca formación o a alguien que complemente.",
+   "Prepara tu presentación: un dosier con idea, platos, fotos y trayectoria, como en [[marca-personal]].",
+   "Habla con otros cocineros que hayan abierto: aprende de sus errores y de sus tiempos.",
+   "Decide con calma si es el momento, qué estás dispuesto a asumir y cuál es tu plan alternativo."
+  ],
+  "ratios": [
+   {
+    "use": "Carta de prueba",
+    "ratio": "8 a 10 platos",
+    "note": "Pocos platos, bien hechos y repetibles."
+   },
+   {
+    "use": "Pruebas del concepto",
+    "ratio": "2 a 3 eventos previos",
+    "note": "Un solo evento no basta para ver qué funciona."
+   },
+   {
+    "use": "Tiempo de preparación",
+    "ratio": "meses, no semanas",
+    "note": "Idea, producto, pruebas y formación necesitan tiempo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pop-up-y-cenas-puntuales",
+    "name": "Pop-up y cenas puntuales",
+    "note": "Probar el concepto sin local propio."
+   },
+   {
+    "id": "de-segundo-a-jefe-de-cocina",
+    "name": "De segundo a jefe de cocina",
+    "note": "El paso intermedio."
+   },
+   {
+    "id": "estilo-propio",
+    "name": "Estilo propio",
+    "note": "Qué te distingue y cómo se consolida."
+   }
+  ],
+  "keys": [
+   "La idea de cocina, en una página.",
+   "Carta corta y repetible antes que carta larga.",
+   "Producto y productores definidos antes del local.",
+   "Prueba el concepto en pequeño antes de apostar.",
+   "Reconoce lo que no sabes y rodéate de quien lo sabe."
+  ],
+  "errors": [
+   {
+    "p": "Empezar por el local",
+    "fix": "Primero idea, producto y platos; el local es la consecuencia."
+   },
+   {
+    "p": "Carta enorme para gustar a todos",
+    "fix": "Reduce a lo que sabes y quieres defender. La carta corta se ejecuta mejor."
+   },
+   {
+    "p": "Ir solo en todo",
+    "fix": "Busca un mentor y asesores en lo que no domines."
+   },
+   {
+    "p": "No probar con público real",
+    "fix": "Un pop-up o una cena con desconocidos da información que los amigos no dan."
+   }
+  ],
+  "history": "Muchos cocineros han abierto casa propia tras años en otras cocinas, y las rutas varían: del restaurante pequeño al pop-up o al obrador. Lo común es que la idea y el producto estaban claros antes de abrir.",
+  "uses": [
+   "Decidir si es el momento",
+   "Preparar un pop-up de prueba",
+   "Construir un dosier de presentación",
+   "Definir estilo y carta inicial"
+  ],
+  "keep": "Guarda las pruebas, los platos y las notas de comensales: son el material que te ayudará a decidir y a presentar tu proyecto.",
+  "pro": "Trabaja la brasa y el producto de la isla como diferencial: es lo que ya sabes hacer y lo que otros no pueden copiar fácilmente. Antes de comprometerte, cocina tu carta completa varias veces en servicio real, aunque sea en cenas puntuales.",
+  "related": [
+   "escribir-tu-idea-de-cocina",
+   "estilo-propio",
+   "pop-up-y-cenas-puntuales",
+   "trabajar-con-un-productor",
+   "marca-personal",
+   "de-segundo-a-jefe-de-cocina"
+  ]
+ },
+ {
+  "id": "aprender-de-otros-oficios",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Aprender de otros oficios",
+  "name_en": "Learning from other trades",
+  "aka": [
+   "pescadero carnicero panadero",
+   "visitar a productores",
+   "aprender del pescadero",
+   "aprender del carnicero",
+   "aprender del panadero",
+   "aprender del agricultor"
+  ],
+  "summary": "Qué puede enseñarte un pescadero, un carnicero, un panadero o un agricultor, y cómo organizar una jornada con ellos.",
+  "what": "Los oficios que están antes y al lado de la cocina conocen su producto de una forma que el cocinero no alcanza desde el pase. El pescadero ve la frescura y el corte; el carnicero, la maduración y el despiece; el panadero, la fermentación y el horno; el agricultor, la tierra y el momento de recolección. Pasar unas horas con ellos mejora tu criterio de compra, tu rendimiento y tus platos. Complementa [[trabajar-con-un-productor]] y [[estudiar-un-producto-a-fondo]].",
+  "method": [
+   "Pide una jornada o una mañana con cada oficio. Ofrece algo a cambio: cocinar para ellos, comprar con regularidad o dar visibilidad.",
+   "Con el pescadero, aprende a mirar ojo, agallas, piel y textura, y a distinguir pesca del día; practica limpiar, escamar y sacar filetes.",
+   "Con el carnicero, entiende despiece, grasas, maduración y cortes menos nobles; mira cómo atan, limpian y trabajan la carne.",
+   "Con el panadero, mira cómo se maneja una masa madre, tiempos de fermentación y el horno; entiende por qué el pan es tan sensible al ambiente.",
+   "Con el agricultor, visita el campo en temporada: cuándo se recoge, qué se descarta y qué variedades hay.",
+   "Haz preguntas concretas: qué es producto bueno, qué fallos son frecuentes y qué no debería hacer yo.",
+   "Prueba lo que te enseñan en tu cocina y devuelve el resultado a quien te lo enseñó.",
+   "Anota todo en el cuaderno: gestos, tiempos y vocabulario de oficio."
+  ],
+  "ratios": [
+   {
+    "use": "Duración de la jornada",
+    "ratio": "3 a 5 horas",
+    "note": "Suficiente para ver el proceso y preguntar."
+   },
+   {
+    "use": "Oficios por año",
+    "ratio": "1 o 2",
+    "note": "Mejor profundizar en pocos."
+   },
+   {
+    "use": "Preguntas preparadas",
+    "ratio": "8 a 10",
+    "note": "Para aprovechar el rato y no molestar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "trabajar-con-un-productor",
+    "name": "Trabajar con un productor",
+    "note": "La relación continuada con quien te vende."
+   },
+   {
+    "id": "estudiar-un-producto-a-fondo",
+    "name": "Estudiar un producto a fondo",
+    "note": "El estudio sistemático del producto."
+   },
+   {
+    "id": "producto-de-la-isla",
+    "name": "Producto de la isla",
+    "note": "Donde empezar a visitar."
+   }
+  ],
+  "keys": [
+   "Aprende en su terreno, no en el tuyo.",
+   "Ofrece algo a cambio: tu tiempo, tu cocina o tu compra.",
+   "Lleva preguntas concretas y anota.",
+   "Prueba lo aprendido y devuélvelo a quien te enseñó.",
+   "Respeta su ritmo: no estorbes en horas de máxima actividad."
+  ],
+  "errors": [
+   {
+    "p": "Ir con prisa o a la hora punta",
+    "fix": "Pregunta cuándo les viene bien; la madrugada o la tarde suelen ser más tranquilas."
+   },
+   {
+    "p": "Llegar solo a pedir",
+    "fix": "Ofrece trabajo, compra o difusión. Una relación de ida y vuelta dura."
+   },
+   {
+    "p": "Quedarte con la teoría",
+    "fix": "Practica el gesto con ellos; el pulso se aprende con las manos."
+   },
+   {
+    "p": "Despreciar lo que ya hacen",
+    "fix": "Cada oficio tiene su razón; pregunta por qué lo hacen así antes de proponer cambios."
+   }
+  ],
+  "history": "La cocina siempre se ha apoyado en los oficios de los que recibe el producto. Muchos cocineros mantienen un vínculo directo con sus proveedores, y esa relación es parte del aprendizaje.",
+  "uses": [
+   "Mejorar criterio de compra",
+   "Entender rendimientos y mermas",
+   "Inspirar platos de producto",
+   "Crear alianzas con productores locales"
+  ],
+  "keep": "Guarda tu cuaderno de visitas con fecha, nombre y lo aprendido. Es una referencia para preguntar a esa misma persona la próxima temporada.",
+  "pro": "Lleva a tu equipo a una de estas visitas al menos una vez al año: cambia la mirada de todos sobre el producto y mejora la forma de trabajarlo. En la isla, aprovecha la proximidad con pescadores, hortelanos y panaderías locales.",
+  "related": [
+   "trabajar-con-un-productor",
+   "estudiar-un-producto-a-fondo",
+   "producto-de-la-isla",
+   "cocina-de-aprovechamiento",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "colaborar-con-cientificos",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "name": "Colaborar con científicos",
+  "name_en": "Collaborating with scientists",
+  "aka": [
+   "cocina y ciencia",
+   "laboratorio y cocina",
+   "cocina e investigación",
+   "trabajar con universidades"
+  ],
+  "summary": "Cómo plantear una colaboración con laboratorios y universidades para investigar un problema de cocina.",
+  "what": "Hay preguntas de cocina que se pueden responder con método: por qué una masa fermenta distinto, cómo envejece un aceite o qué pasa a escala molecular al madurar una carne. Un científico aporta instrumentos y rigor; el cocinero aporta la pregunta, el producto y el sentido práctico. Una buena colaboración parte de una pregunta concreta, tiene un reparto claro y devuelve algo útil al servicio. Sigue la lógica de [[preguntas-que-abren-platos]] y de [[estudiar-un-producto-a-fondo]].",
+  "method": [
+   "Parte de una pregunta concreta y que se pueda medir: por ejemplo cómo cambia la textura de un pescado con distinto tiempo de salmuera.",
+   "Busca interlocutor: departamentos universitarios, centros de investigación o laboratorios de alimentos. Escribe un mensaje breve con la pregunta y qué ofreces.",
+   "Acuerda por escrito qué se hará, qué se medirá, cuánto durará y quién aporta qué (producto, equipo, tiempo).",
+   "Define el diseño con el científico: muestras, repeticiones y variables a controlar, para que el resultado sea fiable.",
+   "Documenta tu parte con rigor: pesos, tiempos, temperaturas y procedencia del producto, como en [[cuaderno-de-cocina]].",
+   "Revisa juntos los resultados y distingue lo que es dato de lo que es interpretación.",
+   "Traduce el resultado a cocina: una receta ajustada, una temperatura mejor o un procedimiento nuevo, y pruébalo en servicio.",
+   "Acuerda cómo se citarán y publicarán los resultados, y si algo es confidencial, antes de empezar."
+  ],
+  "ratios": [
+   {
+    "use": "Repeticiones por muestra",
+    "ratio": "3 como mínimo",
+    "note": "Una sola prueba no distingue resultado de casualidad."
+   },
+   {
+    "use": "Variables por ensayo",
+    "ratio": "1 cada vez",
+    "note": "Como en cualquier prueba de cocina, cambia solo una."
+   },
+   {
+    "use": "Duración del proyecto",
+    "ratio": "semanas a meses",
+    "note": "Depende del equipo y de la pregunta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "estudiar-un-producto-a-fondo",
+    "name": "Estudiar un producto a fondo",
+    "note": "Versión de cocina del método."
+   },
+   {
+    "id": "colaborar-con-otros-creadores",
+    "name": "Colaborar con otros creadores",
+    "note": "Otras colaboraciones creativas."
+   },
+   {
+    "id": "preguntas-que-abren-platos",
+    "name": "Preguntas que abren platos",
+    "note": "De dónde sacar preguntas."
+   }
+  ],
+  "keys": [
+   "Una pregunta concreta y medible.",
+   "Acuerdos por escrito: qué, quién y cómo.",
+   "Rigor en tus datos: pesos, tiempos, temperaturas y origen.",
+   "Distingue dato de interpretación.",
+   "Lo que aprendes tiene que volver a la cocina."
+  ],
+  "errors": [
+   {
+    "p": "Empezar sin pregunta clara",
+    "fix": "Escribe en una frase qué quieres saber y cómo se medirá."
+   },
+   {
+    "p": "Pruebas sin control",
+    "fix": "Cambia una variable cada vez y repite; si no, no se puede concluir."
+   },
+   {
+    "p": "No acordar derechos ni citas",
+    "fix": "Habla de autoría, publicación y confidencialidad desde el principio."
+   },
+   {
+    "p": "Esperar un plato listo",
+    "fix": "La ciencia da datos; el plato lo construyes tú en cocina."
+   }
+  ],
+  "history": "En las últimas décadas ha crecido la relación entre cocina y ciencia, con laboratorios y universidades interesados en la gastronomía. La cocina se ha servido de ello para entender mejor sus técnicas.",
+  "uses": [
+   "Entender un fallo recurrente",
+   "Optimizar una cocción o fermentación",
+   "Estudiar conservación y calidad",
+   "Preparar una charla o publicación"
+  ],
+  "keep": "Archiva los datos y los acuerdos en una carpeta con fecha, y guarda las muestras mientras el proyecto lo requiera, en frío y bien etiquetadas.",
+  "pro": "Empieza con algo pequeño: una pregunta que afecte a un plato de tu carta, con producto de tu cocina. Si el resultado mejora el plato, es un buen caso para mostrar a otros jefes y al equipo.",
+  "related": [
+   "preguntas-que-abren-platos",
+   "estudiar-un-producto-a-fondo",
+   "cuaderno-de-cocina",
+   "colaborar-con-otros-creadores",
+   "catas-comparadas"
+  ]
  }
 ]
