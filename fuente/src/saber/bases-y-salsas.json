@@ -26073,5 +26073,2575 @@
    "pasta-fresca",
    "patata-y-boniato"
   ]
+ },
+ {
+  "id": "piel-de-pescado-crujiente",
+  "name": "Piel de pescado crujiente",
+  "name_en": "Crispy fish skin",
+  "aka": [
+   "chicharrón de pescado",
+   "piel frita de pescado",
+   "fish skin chips",
+   "crujiente de piel de pescado"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Piel de pescado deshidratada o prensada y dorada hasta quedar como un cristal salado, para dar contraste a cremas, tartares y pescados blandos.",
+  "what": "Es la piel de lubina, dorada, salmón o merluza, sin escamas ni carne, seca y cocinada hasta perder el agua. Queda como un chicharrón fino y ligero. Se hace con las pieles que sobran al [[fileteado-de-pescado]].",
+  "base": {
+   "for": "500 g de piel limpia",
+   "items": [
+    [
+     "Piel de lubina, dorada o salmón, sin escamas",
+     "500 g"
+    ],
+    [
+     "Sal fina para el agua de escaldar (2 %, con 1 l de agua)",
+     "20 g"
+    ],
+    [
+     "Aceite de girasol refinado o alto oleico, para freír a pedido",
+     "1,5 l"
+    ],
+    [
+     "Sal en escamas y pimentón o polvo de lima para acabar",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Escamar si hace falta, raspando contra la escama con el dorso del cuchillo, y aclarar. Raspar después la piel por el lado de la carne hasta que no quede grasa ni carne: es el paso que decide el resultado.",
+    "Escaldar 30 segundos en agua a 90 °C con 2 % de sal y escurrir. Esto fija la piel y facilita el secado.",
+    "Extender sobre papel de horno, lado de la carne hacia arriba, bien plana y sin pliegues.",
+    "Deshidratar a 65 °C durante 4-6 horas, o en horno a 90 °C durante 2 horas, hasta que esté dura y translúcida.",
+    "Cortar en trozos de 4-5 cm. Esta fase aguanta 1-2 semanas en frío, en recipiente cerrado con gel de sílice.",
+    "Para servir, freír en aceite a 180-190 °C, sin pasar nunca de 190 °C, durante 5-10 segundos: se hincha y se llena de burbujas. Sacar sobre papel, salar y sazonar al instante. Peligro: cazo hondo lleno solo a un tercio y piel bien seca: salpica."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pérdida de peso al secar",
+    "ratio": "500 g de piel dan unos 130-180 g de piel seca (orientativo)",
+    "note": "Según especie y grasa. Seca es la que se rompe al doblarla."
+   },
+   {
+    "use": "Aceite de fritura",
+    "ratio": "1,5 l por tanda de 100-150 g de piel seca",
+    "note": "Con poco aceite la temperatura cae y sale dura."
+   },
+   {
+    "use": "Sal del escaldado",
+    "ratio": "20 g por litro",
+    "note": "Sazona sin curar la piel."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Al horno, sin freír",
+    "note": "Piel prensada entre dos bandejas con papel, 160-180 °C durante 12-15 minutos. Más densa, menos hinchada."
+   },
+   {
+    "id": null,
+    "name": "Piel de pescado azul",
+    "note": "Más grasa y sabor; raspar con más cuidado, se oxida antes."
+   }
+  ],
+  "keys": [
+   "La piel debe quedar sin carne ni grasa: lo que se queda se pone rancio y la piel no se hincha.",
+   "Secar del todo antes de freír: la humedad hace saltar el aceite y deja zonas gomosas.",
+   "Freír a 180-190 °C solo unos segundos, sin pasar de 190 °C: más calor o más tiempo amarga, oscurece y se acerca al punto de humo del aceite.",
+   "Salar y sazonar recién salida de la freidora.",
+   "Guardar la piel seca, no la frita. La piel viene de pescado crudo: se cocina siempre del todo, frita o al horno; la piel seca sin cocinar no se sirve."
+  ],
+  "errors": [
+   {
+    "p": "La piel se enrosca y no se hincha",
+    "fix": "Quedó carne o grasa. Raspar de nuevo y secar plana."
+   },
+   {
+    "p": "Sale blanda a los pocos minutos",
+    "fix": "Humedad residual. Secar más y servir en el momento."
+   },
+   {
+    "p": "Sabe a pescado rancio",
+    "fix": "Piel poco fresca o de azul oxidado. Usar piel del día y quitar la grasa."
+   }
+  ],
+  "history": "Aprovechar la piel frita es costumbre de muchas cocinas de costa. En la cocina de autor reciente es crujiente de aperitivo y guarnición.",
+  "uses": [
+   "Sobre tartar o ceviche",
+   "Con crema de coliflor o de patata",
+   "Aperitivo con alioli ahumado"
+  ],
+  "keep": "Piel seca sin freír: 1-2 semanas en frío, en recipiente hermético con gel de sílice (la grasa del pescado se enrancia, la de azul antes); congelable. Frita: servir en menos de 2 horas. No refrigerar nunca la frita; absorbe agua.",
+  "pro": "Congela las pieles de cada servicio, sin escamas, y deshidrata una tanda semanal. En el pase se fríe a pedido, 6 segundos. Alérgeno: pescado; fríe aparte de lo que no lo lleve.",
+  "related": [
+   "fileteado-de-pescado",
+   "fritura",
+   "aceite-de-fritura",
+   "deshidratados-y-crujientes",
+   "pescado-entero",
+   "cabezas-y-colas-de-pescado"
+  ]
+ },
+ {
+  "id": "tejas-de-queso",
+  "name": "Tejas de queso",
+  "name_en": "Cheese crisps",
+  "aka": [
+   "crujiente de parmesano",
+   "tuile de queso",
+   "teja de parmesano",
+   "frico",
+   "galleta de queso",
+   "cheese tuile"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Montoncitos de queso curado rallado horneados hasta formar una lámina dorada y quebradiza, sin harina, para decorar y dar contraste.",
+  "what": "Es queso duro rallado fino y fundido en horno sobre un papel hasta que pierde agua y grasa y se vuelve una puntilla crujiente. No lleva más ingredientes. Se pueden moldear calientes sobre un rodillo, un vaso o un molde para hacer cestas. Funcionan con quesos curados y secos; los jugosos sueltan agua y no cuajan.",
+  "base": {
+   "for": "25 tejas de 6 cm",
+   "items": [
+    [
+     "Parmesano o queso de oveja curado, rallado fino",
+     "200 g"
+    ],
+    [
+     "Harina de trigo (opcional, para dar cuerpo)",
+     "10 g"
+    ],
+    [
+     "Pimienta negra, tomillo o pimentón (opcional)",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Rallar el queso fino y mezclar con la harina si se quiere más rigidez.",
+    "Preparar bandeja con papel de horno o esterilla de silicona; no engrasar.",
+    "Poner montoncitos de 8 g (una cucharada colmada) separados 4 cm y aplanar con el dorso de la cuchara en círculos finos, con huecos en el centro.",
+    "Hornear a 180 °C durante 5-7 minutos, hasta que los bordes tomen color dorado y el centro deje de burbujear.",
+    "Dejar reposar 10-15 segundos en la bandeja hasta que se sostengan.",
+    "Moldear en caliente sobre un rodillo o vaso, o dejar planas, y enfriar sobre rejilla."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Teja plana de guarnición",
+    "ratio": "6-8 g por pieza",
+    "note": "Fina y casi transparente en los bordes."
+   },
+   {
+    "use": "Cestita o cuenco",
+    "ratio": "15-20 g por pieza",
+    "note": "Se moldea en los primeros 30 segundos tras sacar del horno."
+   },
+   {
+    "use": "Harina para dar cuerpo",
+    "ratio": "5 % del peso del queso",
+    "note": "Más cantidad la hace dura como una galleta."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Frico a la sartén",
+    "note": "Queso rallado en sartén antiadherente a fuego medio; se da la vuelta cuando se sostiene."
+   },
+   {
+    "id": null,
+    "name": "Tejas de queso de oveja",
+    "note": "Con un queso de oveja curado de la península: más sabor y más grasa."
+   },
+   {
+    "id": "alino-de-parmesano",
+    "name": "Con alino de parmesano",
+    "note": "La teja sirve de soporte crujiente para el alino."
+   },
+   {
+    "id": "quesos-en-cocina",
+    "name": "Elegir el queso",
+    "note": "Curado, seco y con poca humedad: parmesano, manchego, mahón muy curado, pecorino."
+   }
+  ],
+  "keys": [
+   "Queso muy curado y rallado fino: si es graso o fresco se corta y suelta aceite.",
+   "Sin grasa en la bandeja: el queso ya aporta la suya.",
+   "Dejar espacio entre montoncitos, que se expanden al fundirse.",
+   "Mirar el color: cuando está dorado claro está en su punto, oscuro amarga.",
+   "Moldear en caliente; en frío se rompe."
+  ],
+  "errors": [
+   {
+    "p": "Se rompe al despegarla",
+    "fix": "Está poco hecha o fría del todo. Dejar 10-15 segundos de reposo y despegar con espátula fina."
+   },
+   {
+    "p": "Queda grasienta",
+    "fix": "Queso demasiado graso o horno flojo. Comprobar con termómetro que marca 180 °C y secar sobre papel."
+   },
+   {
+    "p": "Se vuelve blanda en pocas horas",
+    "fix": "Absorbe humedad. Guardar hermético con gel de sílice o regenerar 2 minutos a 150 °C."
+   },
+   {
+    "p": "Sabe amarga",
+    "fix": "Se pasó de color. Retirar en cuanto salga dorado claro."
+   }
+  ],
+  "history": "Las láminas de queso fundido y dorado forman parte de la cocina italiana tradicional, con el frico del Friuli, en el noreste, como ejemplo conocido. En la cocina de restaurante se han popularizado como guarnición ligera y como cesta para ensaladas.",
+  "uses": [
+   "Sobre ensaladas de hoja",
+   "Con cremas de verdura",
+   "Cesta para tartar o ensaladilla",
+   "Con carpaccio",
+   "Aperitivo con vino"
+  ],
+  "keep": "Hermético con gel de sílice, 5-7 días. Si ablandan, 2 minutos en horno a 150 °C y enfriar sobre rejilla.",
+  "pro": "Hornea 200-300 piezas en dos bandejas con esterilla; el rallado sale mejor a la robot con cuchilla fina. Ralla también los recortes de queso duro: no se tira nada. Alérgenos: leche, y gluten si lleva harina. Se pueden hacer a primera hora y guardar sin refrigerar en la mise en place seca.",
+  "related": [
+   "quesos-en-cocina",
+   "alino-de-parmesano",
+   "crujientes-salados",
+   "deshidratados-y-crujientes",
+   "caldo-de-cortezas-de-queso"
+  ]
+ },
+ {
+  "id": "chips-de-kale",
+  "name": "Chips de kale",
+  "name_en": "Kale chips",
+  "aka": [
+   "col rizada crujiente",
+   "chips de col kale",
+   "col kale al horno",
+   "berza rizada crujiente",
+   "kale crujiente"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Hojas de col rizada secadas en horno bajo con aceite y sal hasta quedar quebradizas, como un crujiente verde y ligero.",
+  "what": "Se hacen con las hojas de kale sin el nervio central, secas, aliñadas con muy poco aceite y horneadas despacio. Tienen sabor a verdura tostada y un crujido ligero que se deshace. Sirven de guarnición o de aperitivo. Funcionan igual con otras coles de hoja rizada o con berza, ver [[coles-y-brasicas]].",
+  "base": {
+   "for": "200 g de hojas limpias",
+   "items": [
+    [
+     "Hojas de kale sin nervio",
+     "200 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "12 g"
+    ],
+    [
+     "Sal fina",
+     "2 g"
+    ],
+    [
+     "Pimentón ahumado, levadura nutricional o polvo de limón",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Lavar las hojas y secarlas muy bien, primero en centrifugadora y luego con paño.",
+    "Quitar el nervio central y rasgar en trozos de 5-6 cm.",
+    "Mezclar con el aceite y la sal, masajeando con las manos para que cada trozo quede apenas brillante.",
+    "Extender en una sola capa sobre papel de horno, sin que se solapen.",
+    "Hornear a 140 °C durante 18-25 minutos, con la puerta entreabierta, hasta que estén secas y se rompan; no deben tomar color marrón.",
+    "Enfriar sobre rejilla y sazonar con el pimentón o el polvo de limón al final."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "6 % del peso de la hoja",
+    "note": "Más aceite las deja pesadas y grasientas."
+   },
+   {
+    "use": "Sal",
+    "ratio": "1 % del peso de la hoja",
+    "note": "La verdura reduce volumen al secar; sala poco al principio."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "200 g de hoja dan unos 35-45 g de chips (orientativo)",
+    "note": "Pierden casi todo el agua; el aceite y la sal suman peso."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Deshidratador",
+    "note": "55 °C durante 6-8 horas; quedan verdes y muy ligeras."
+   },
+   {
+    "id": null,
+    "name": "Fritas",
+    "note": "Hojas secas fritas 10 segundos a 170 °C; salpican mucho si queda agua."
+   },
+   {
+    "id": null,
+    "name": "Con brasa",
+    "note": "Una pasada breve por la brasa al final aporta un toque ahumado."
+   },
+   {
+    "id": "hierbas-fritas",
+    "name": "Hierbas fritas",
+    "note": "Técnica cercana para hojas más pequeñas, en aceite."
+   }
+  ],
+  "keys": [
+   "Hoja muy seca antes de aliñar: el agua cuece en lugar de secar.",
+   "Aceite justo y repartido con las manos.",
+   "Horno bajo y puerta entreabierta para que escape el vapor.",
+   "Una sola capa, sin solapar.",
+   "Sazonar al final; las especias se queman en el horno."
+  ],
+  "errors": [
+   {
+    "p": "Quedan blandas y cuero",
+    "fix": "Falta tiempo o hay hojas apiladas. Alargar 5 minutos y separar mejor."
+   },
+   {
+    "p": "Amargas y marrones",
+    "fix": "Temperatura alta. Bajar a 140 °C y vigilar a los 15 minutos."
+   },
+   {
+    "p": "Grasientas",
+    "fix": "Demasiado aceite. Reducir y masajear con las manos."
+   },
+   {
+    "p": "Saben a hierba cruda",
+    "fix": "No se han secado lo bastante. Volver al horno unos minutos más."
+   }
+  ],
+  "history": "El kale es una col de hoja rizada de tradición europea, con parientes locales como la berza. Hacerlo crujiente al horno es una técnica reciente, ligada a la cocina vegetal de las últimas décadas.",
+  "uses": [
+   "Guarnición de platos de legumbres",
+   "Sobre cremas de verdura",
+   "Con pescado a la brasa",
+   "Aperitivo salado",
+   "Contraste en ensaladas"
+  ],
+  "keep": "Recipiente hermético con gel de sílice, 3-5 días. Si ablandan, 5 minutos a 120 °C y enfriar.",
+  "pro": "En producción, centrifugar las hojas por tandas y secarlas en bandejas perforadas; se pueden hacer chips de los tallos tiernos del kale que se usa para otros platos. Se consumen mejor el mismo día y son frágiles: guárdalos sin apilar y sin aplastar, en hermético con gel de sílice.",
+  "related": [
+   "coles-y-brasicas",
+   "deshidratados-y-crujientes",
+   "crujientes-salados",
+   "verduras-de-hoja-salteadas",
+   "hierbas-fritas"
+  ]
+ },
+ {
+  "id": "papel-de-arroz-frito",
+  "name": "Papel de arroz frito",
+  "name_en": "Fried rice paper",
+  "aka": [
+   "galleta de arroz frita",
+   "oblea de arroz frita",
+   "rice paper crisps",
+   "bánh tráng frito",
+   "crujiente de papel de arroz"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Láminas de papel de arroz secas que se hinchan y quedan crujientes al caer en aceite caliente; sirven de crujiente, de soporte o de adorno.",
+  "what": "El papel de arroz es una oblea fina y seca de harina de arroz y almidón. Sin hidratar, frito en aceite a 180-190 °C, se infla en segundos y queda ligerísimo y crujiente. Hidratado y relleno, se fríe como un rollito. Se trabaja distinto según el uso, ver [[rollitos-de-papel-de-arroz]] para el rollo fresco.",
+  "base": {
+   "for": "20 piezas",
+   "items": [
+    [
+     "Papel de arroz seco, redondo de 22 cm",
+     "5 hojas"
+    ],
+    [
+     "Aceite de girasol refinado o alto oleico, para freír",
+     "1,5 l"
+    ],
+    [
+     "Sal en escamas o mezcla de especias",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cortar las hojas secas, sin hidratar, con tijera afilada en triángulos, tiras o círculos pequeños.",
+    "Calentar el aceite a 180-190 °C, sin pasar de 190 °C, en freidora o en cazo hondo lleno solo hasta un tercio.",
+    "Echar pocas piezas a la vez: se hinchan al instante, 2-3 segundos, y se vuelven blancas y opacas.",
+    "Sacar con espumadera y escurrir sobre papel.",
+    "Salar y sazonar enseguida: pimentón, sésamo, alga molida o polvo de lima.",
+    "Para formas, hidratar un segundo, moldear sobre un rodillo o un cuenco y secar en horno a 80 °C durante 20 minutos antes de freír."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "1,5 l por cada 5-6 hojas",
+    "note": "Con aceite suficiente la temperatura no baja y el papel se infla de golpe."
+   },
+   {
+    "use": "Hidratar para formar",
+    "ratio": "1-2 segundos en agua templada",
+    "note": "Más tiempo pega y se rompe al secar."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "1 hoja de 22 cm da 4 triángulos",
+    "note": "Cada pieza hinchada duplica su tamaño."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Sin hidratar, frito directo",
+    "note": "Pieza hinchada y muy aireada, típica de aperitivo y de adorno."
+   },
+   {
+    "id": null,
+    "name": "Hidratado y relleno",
+    "note": "Rollito frito de verdura o gambas; la piel queda burbujeante."
+   },
+   {
+    "id": null,
+    "name": "Horno",
+    "note": "Papel con un hilo de aceite, 180 °C, 3-5 minutos vigilando; más denso y menos hinchado."
+   },
+   {
+    "id": "fritura",
+    "name": "Técnica de fritura",
+    "note": "Aceite limpio y temperatura estable."
+   }
+  ],
+  "keys": [
+   "Papel completamente seco para hinchar: la humedad lo vuelve cuero.",
+   "Aceite a 180-190 °C, nunca más: aceite refinado o alto oleico, no virgen, que humea antes. Pocas piezas por tanda y papel y utensilios secos.",
+   "Dos o tres segundos bastan; más tiempo dora y amarga.",
+   "Sazonar en caliente.",
+   "Cortar antes de freír: hinchado se rompe en mil pedazos."
+  ],
+  "errors": [
+   {
+    "p": "No se hincha",
+    "fix": "Aceite frío o papel húmedo. Calentar a 180-190 °C y guardar el papel en lugar seco."
+   },
+   {
+    "p": "Sale tostado y oscuro",
+    "fix": "Demasiado tiempo en el aceite. Sacar al segundo 3."
+   },
+   {
+    "p": "Se rompe al servir",
+    "fix": "Es muy frágil; servir en vaso o plato hondo sin apilar."
+   },
+   {
+    "p": "Absorbe humedad pronto",
+    "fix": "Guardar con gel de sílice o rehacer 2 minutos en horno a 100 °C."
+   }
+  ],
+  "history": "El papel de arroz es un producto básico de la cocina del sudeste asiático, sobre todo vietnamita, para rollos frescos y fritos. Freírlo seco para que se hinche es una técnica de restaurante occidental reciente.",
+  "uses": [
+   "Crujiente de tartar",
+   "Con ceviche",
+   "Cobertura de arroces secos",
+   "Aperitivo con salsa",
+   "Cuchara comestible"
+  ],
+  "keep": "Seco, sin freír: meses en lugar seco. Frito, hermético con gel de sílice, 1-2 días; sin protección pierde el crujiente en horas.",
+  "pro": "Fríe en tandas de 20 piezas justo antes del pase; el aceite de esta tarea sirve después para otras frituras suaves. Con la plancha o la brasa, la hoja seca tostada da una galleta plana, útil si falta freidora. Alérgenos: el sésamo de los aderezos; revisa la etiqueta del papel, que alguno lleva trigo.",
+  "related": [
+   "rollitos-de-papel-de-arroz",
+   "fritura",
+   "aceite-de-fritura",
+   "tempura",
+   "crujientes-salados"
+  ]
+ },
+ {
+  "id": "hierbas-fritas",
+  "name": "Hierbas fritas",
+  "name_en": "Fried herbs",
+  "aka": [
+   "hojas fritas",
+   "salvia frita",
+   "perejil frito",
+   "albahaca frita",
+   "hierbas crujientes",
+   "fried sage"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Hojas de hierbas secas y fritas en aceite caliente unos segundos, que quedan crujientes, verdes y con aroma concentrado.",
+  "what": "Se fríen hojas enteras de salvia, perejil, albahaca, romero o tomillo durante 5-15 segundos, según su grosor. Pierden el agua, se vuelven quebradizas y conservan el aroma en forma intensa. Son un acabado sobre pescados, carnes, cremas y verduras. Son distintas de las [[hierbas-secas-y-secado-casero]], que se secan sin aceite.",
+  "base": {
+   "for": "40 g de hojas",
+   "items": [
+    [
+     "Hojas de salvia, perejil de hoja plana, albahaca o romero, enteras y sin tallo",
+     "40 g"
+    ],
+    [
+     "Aceite de oliva suave o girasol",
+     "600 ml"
+    ],
+    [
+     "Sal en escamas",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Lavar las hojas con cuidado y secarlas por completo con paño y, si se puede, una hora al aire. Una hoja con agua salpica al aceite.",
+    "Calentar el aceite a 160-170 °C en un cazo hondo; con aceite de oliva, nunca por encima de 175 °C.",
+    "Añadir las hojas en tandas de 10-15, sin tapar, y freír 3-5 segundos las finas (perejil, albahaca) o 10-15 segundos las gruesas (salvia, romero).",
+    "Sacar con espumadera en cuanto el burbujeo baje; el color es verde oscuro y no marrón.",
+    "Escurrir sobre papel y salar al instante con escamas.",
+    "Usar en 1-2 horas, antes de que se humedezcan."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "600 ml por 40 g de hojas",
+    "note": "Con poco aceite la temperatura baja y las hojas se empapan."
+   },
+   {
+    "use": "Hojas finas",
+    "ratio": "3-5 segundos a 160 °C",
+    "note": "Perejil, albahaca y menta."
+   },
+   {
+    "use": "Hojas gruesas",
+    "ratio": "10-15 segundos a 170 °C",
+    "note": "Salvia y romero."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Salvia frita",
+    "note": "Clásico italiano con mantequilla a fuego suave (sin pasar de 150 °C) o con aceite; sobre pasta rellena. Con mantequilla lleva leche."
+   },
+   {
+    "id": null,
+    "name": "Perejil frito",
+    "note": "Frito 3 segundos, queda verde esmeralda; sobre pescado y huevos."
+   },
+   {
+    "id": null,
+    "name": "Hierbas al horno",
+    "note": "130 °C durante 15 minutos con un hilo de aceite; más suave y menos graso."
+   },
+   {
+    "id": "chips-de-kale",
+    "name": "Hojas de col",
+    "note": "Misma idea con hoja grande en horno."
+   }
+  ],
+  "keys": [
+   "Hojas completamente secas: es el 90 % del resultado.",
+   "Aceite limpio, no usado para pescado ni carne.",
+   "Retirar cuando el burbujeo cede, no por el color.",
+   "Sal en escamas al instante.",
+   "Tandas pequeñas para no bajar temperatura."
+  ],
+  "errors": [
+   {
+    "p": "Saltan y salpican",
+    "fix": "Hojas húmedas. Secar más y bajar la tanda."
+   },
+   {
+    "p": "Hojas marrones y amargas",
+    "fix": "Aceite demasiado caliente o demasiado tiempo. Controlar a 160-170 °C."
+   },
+   {
+    "p": "Quedan blandas y grasas",
+    "fix": "Aceite frío o poca temperatura. Calentar de nuevo y tandas más pequeñas."
+   },
+   {
+    "p": "Pierden el aroma",
+    "fix": "Fritas hace demasiado tiempo. Servir en 1-2 horas."
+   }
+  ],
+  "history": "Freír hojas de salvia es una costumbre de la cocina italiana de casa. El perejil frito aparece en tradiciones europeas junto al pescado. En restaurante se aprovecha el recurso para dar aroma y textura de forma barata.",
+  "uses": [
+   "Sobre pescado a la brasa",
+   "Con cremas de calabaza o de coliflor",
+   "Huevos fritos y patatas",
+   "Carnes asadas",
+   "Pasta rellena"
+  ],
+  "keep": "Mejor en el día. Si hay que guardar, hermético con papel absorbente y gel de sílice, 24 horas; no refrigerar.",
+  "pro": "Fríe las hierbas que han perdido frescura de la mise en place, sin tallos, antes de tirarlas. Una cantidad pequeña basta para 20 platos. El aceite cargado de hierba se filtra y se usa en el día para aliñar; no se guarda a temperatura ambiente (aceite con hierba fresca: frío y pocos días).",
+  "related": [
+   "fritura",
+   "aceite-de-fritura",
+   "hierbas-frescas",
+   "laurel-oregano-y-hierbas-secas",
+   "hierbas-secas-y-secado-casero",
+   "crujientes-salados"
+  ]
+ },
+ {
+  "id": "alcaparras-fritas",
+  "name": "Alcaparras fritas",
+  "name_en": "Fried capers",
+  "aka": [
+   "alcaparras crujientes",
+   "alcaparrones fritos",
+   "fried capers",
+   "câpres frites"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Alcaparras bien secas fritas en aceite caliente hasta que se abren como una flor y quedan crujientes, con un acento salino y ácido más suave.",
+  "what": "Son alcaparras en sal o en vinagre, desaladas y secadas, que se fríen unos segundos. Se abren, se vuelven quebradizas y pierden la acidez agresiva para dejar un sabor tostado y floral. Sirven de acabado y de contraste. Para elegir producto, ver [[aceitunas-y-alcaparras]].",
+  "base": {
+   "for": "100 g de alcaparras",
+   "items": [
+    [
+     "Alcaparras pequeñas en sal",
+     "100 g"
+    ],
+    [
+     "Agua fría para desalar",
+     "1 l"
+    ],
+    [
+     "Aceite de oliva suave o girasol",
+     "400 ml"
+    ],
+    [
+     "Pimienta o pimentón (opcional)",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Desalar las alcaparras en sal 30 minutos en agua fría, cambiando el agua una vez; las de vinagre, solo aclarar.",
+    "Escurrir y secar sobre un paño o papel; dejar 2 horas al aire o 30 minutos en horno a 60 °C para eliminar el agua de la superficie.",
+    "Calentar el aceite a 170 °C en cazo pequeño y hondo.",
+    "Añadir las alcaparras con cuidado; salpican. Freír 45-60 segundos las pequeñas y hasta 90 las grandes, hasta que se abran y el burbujeo baje.",
+    "Retirar con espumadera, escurrir sobre papel y dejar enfriar.",
+    "Sazonar con pimienta; casi no necesitan sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "4 partes de aceite por 1 de alcaparra",
+    "note": "Para que la temperatura se mantenga."
+   },
+   {
+    "use": "Desalado",
+    "ratio": "30 minutos para las pequeñas, 60 para las grandes",
+    "note": "Prueba y deja un punto salino."
+   },
+   {
+    "use": "Tiempo de fritura",
+    "ratio": "45-60 s las pequeñas, 90 s las grandes",
+    "note": "Hasta que se abran como flor."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Alcaparrones fritos",
+    "note": "Los frutos de la alcaparra, con rabillo, fritos 2 minutos."
+   },
+   {
+    "id": null,
+    "name": "Al horno",
+    "note": "150 °C durante 25 minutos, con un hilo de aceite; menos grasa y color más pálido."
+   },
+   {
+    "id": "alcaparras-caseras",
+    "name": "Alcaparras caseras",
+    "note": "Se pueden hacer con las propias; mejor secarlas bien."
+   },
+   {
+    "id": "aceitunas-y-alcaparras",
+    "name": "Sobre el producto",
+    "note": "Tamaño y origen influyen en el tiempo."
+   }
+  ],
+  "keys": [
+   "Secarlas muy bien; son lo que más salpica de la cocina.",
+   "Desalar lo justo: la sal residual da sabor y no hace falta añadir más.",
+   "Tapar el cazo con una tapa de rejilla o con una espumadera por seguridad.",
+   "Retirar cuando se abren y ceden las burbujas.",
+   "Servirlas el mismo día; 1-2 días como máximo."
+  ],
+  "errors": [
+   {
+    "p": "Salpican y queman",
+    "fix": "Humedad en la superficie. Secar más y echar con cucharón o espumadera."
+   },
+   {
+    "p": "Quedan duras y amargas",
+    "fix": "Demasiado tiempo o aceite caliente. Probar a 170 °C y 45 segundos."
+   },
+   {
+    "p": "Demasiado saladas",
+    "fix": "Desalado corto. Alargar y probar antes de freír."
+   },
+   {
+    "p": "Blandas a las pocas horas",
+    "fix": "Hay humedad residual. Servir enseguida o refrescar 5 minutos en horno suave."
+   }
+  ],
+  "history": "La alcaparra es una planta del Mediterráneo que se conserva en sal o en vinagre desde hace siglos. Freírla es una técnica de cocina de restaurante actual para convertir un encurtido en un crujiente.",
+  "uses": [
+   "Sobre pescado a la brasa",
+   "Con mantequilla noisette",
+   "Tartar de carne o de atún",
+   "Ensaladas de tomate",
+   "Huevos y patatas"
+  ],
+  "keep": "Hermético con gel de sílice, 1-2 días; después pierden crujido. Sin freír, guarda las alcaparras en su sal y desala solo lo del día; desaladas, 24-48 horas en frío.",
+  "pro": "Mantén el bote en sal y desala cada día lo que vayas a freír; la fritura se hace a pedido, 1 minuto. Las de vinagre pueden llevar sulfitos: revisa la etiqueta. Perfecto para acompañar pescados de brasa: tomate, alcaparra frita y limón.",
+  "related": [
+   "aceitunas-y-alcaparras",
+   "alcaparras-caseras",
+   "fritura",
+   "mantequilla-noisette",
+   "alino-alcaparras-limon",
+   "tartara"
+  ]
+ },
+ {
+  "id": "ajo-y-cebolla-frita",
+  "name": "Ajo y cebolla frita crujiente",
+  "name_en": "Crispy fried garlic and onion",
+  "aka": [
+   "cebolla frita crujiente",
+   "ajo frito crujiente",
+   "chips de ajo",
+   "chips de cebolla",
+   "fried shallots",
+   "crispy onions",
+   "bawang goreng"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Láminas finas de ajo, cebolla o chalota fritas despacio hasta quedar doradas y quebradizas, para dar sabor y textura al final del plato.",
+  "what": "Son láminas o aros muy finos, secados en parte y fritos en aceite que empieza templado. La clave es dorar sin quemar: el azúcar de la cebolla y del ajo pasa de dorado a amargo en segundos. Se distinguen del [[sofreir-ajos-sin-quemar]], que es un sofrito para sazonar, y de los [[ajo-y-cebolla-deshidratados]], que se hacen sin aceite.",
+  "base": {
+   "for": "200 g de cebolla o chalota, o 100 g de ajo",
+   "items": [
+    [
+     "Cebolla, chalota o ajo en láminas de 1-1,5 mm",
+     "200 g (ajo: 100 g)"
+    ],
+    [
+     "Sal fina para pre-secar",
+     "4 g"
+    ],
+    [
+     "Harina o almidón de maíz (opcional)",
+     "20 g"
+    ],
+    [
+     "Aceite de girasol u oliva suave",
+     "700 ml"
+    ],
+    [
+     "Sal en escamas para acabar",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cortar a mandolina en láminas de 1-1,5 mm de grosor.",
+    "Mezclar con la sal y dejar reposar 15 minutos; apretar en un paño para sacar el agua.",
+    "Pasar por harina o almidón si se quiere más cuerpo y color; sacudir el exceso.",
+    "Poner las láminas en aceite templado a 120 °C y subir despacio, removiendo con espumadera: la cebolla hasta 150-160 °C; el ajo, sin pasar de 140 °C.",
+    "Para ajo: freír de 1 a 2 minutos desde 120 °C; para cebolla: de 6 a 10 minutos, hasta color dorado claro.",
+    "Sacar antes del color final porque sigue dorándose fuera, escurrir sobre papel y salar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "3-4 l por kg de producto",
+    "note": "Poco aceite impide freír de forma pareja."
+   },
+   {
+    "use": "Cebolla frita",
+    "ratio": "6-10 min desde 120 °C",
+    "note": "Cuanto más fina, menos tiempo."
+   },
+   {
+    "use": "Ajo frito",
+    "ratio": "1-2 min desde 120 °C",
+    "note": "El ajo se quema el doble de rápido."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Chalota frita a la asiática",
+    "note": "Chalota fina frita desde frío, sin harina, para arroces y caldos."
+   },
+   {
+    "id": null,
+    "name": "Aros de cebolla finos",
+    "note": "Con tempura o leche y harina, más gruesos y para plato principal."
+   },
+   {
+    "id": "cebolla-y-ajo",
+    "name": "Sobre el producto",
+    "note": "Cebollas dulces dan más color; las de guarda, más sabor."
+   },
+   {
+    "id": "tempura",
+    "name": "Rebozado ligero",
+    "note": "Con masa de tempura para aros más grandes."
+   }
+  ],
+  "keys": [
+   "Mandolina y grosor parejo; si no, se quema lo fino y queda crudo lo grueso.",
+   "Empezar en aceite templado y subir despacio.",
+   "Sacar antes de alcanzar el color final.",
+   "Escurrir y salar en caliente.",
+   "El aceite con ajo o cebolla se filtra, se enfría y va a la nevera (0-4 °C), tapado y con vida corta de 3-4 días; nunca a temperatura ambiente, por el riesgo de botulismo."
+  ],
+  "errors": [
+   {
+    "p": "Amargor",
+    "fix": "Se pasó de color. Retirar en dorado claro, no en marrón."
+   },
+   {
+    "p": "Quedan blandas",
+    "fix": "Poca temperatura o humedad. Pre-secar con sal y subir a 160 °C al final."
+   },
+   {
+    "p": "Se queman los bordes",
+    "fix": "Grosor irregular. Cortar con mandolina y remover siempre."
+   },
+   {
+    "p": "Pierden crujido a las horas",
+    "fix": "Humedad ambiental. Guardar con gel de sílice."
+   }
+  ],
+  "history": "La cebolla frita crujiente es un acabado muy extendido en la cocina del sudeste asiático, de Oriente Medio y de la cocina europea del norte. En el Mediterráneo, el ajo laminado frito aparece en platos de caldo y en pescados.",
+  "uses": [
+   "Sobre arroces",
+   "Con cremas de legumbre",
+   "Hamburguesas y carnes a la brasa",
+   "Sopas y caldos",
+   "Ensaladas templadas"
+  ],
+  "keep": "Hermético con gel de sílice: cebolla y chalota, 3-5 días; el ajo, mejor del día y 1-2 días como máximo. Si ablandan, 5 minutos en horno a 130 °C y enfriar en rejilla.",
+  "pro": "Haz la tanda de cebolla cada 3-4 días y el ajo a diario. El aceite filtrado sirve de base para sofritos en esos pocos días, siempre en frío. Alérgeno: gluten si se pasa por harina. En la plancha de brasa, las láminas finas se tuestan sin aceite como alternativa más ligera.",
+  "related": [
+   "sofreir-ajos-sin-quemar",
+   "ajo-y-cebolla-deshidratados",
+   "cebolla-y-ajo",
+   "fritura",
+   "aceite-de-fritura",
+   "crujientes-salados"
+  ]
+ },
+ {
+  "id": "polvo-de-setas",
+  "name": "Polvo de setas",
+  "name_en": "Mushroom powder",
+  "aka": [
+   "setas en polvo",
+   "polvo de boletus",
+   "polvo de hongos",
+   "porcini powder",
+   "polvo de shiitake",
+   "condimento de setas"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Setas secas y molidas hasta polvo fino, un condimento de umami profundo para espolvorear, mezclar en rebozados y reforzar salsas y fondos.",
+  "what": "Es seta seca, tostada si se quiere, molida fino. Concentra el sabor y el glutamato natural, y se usa como sal aromática o como potenciador de caldos y salsas. Se hace con boletus, shiitake, níscalos o champiñón, y también con los recortes. Para producto y variedades, ver [[setas]].",
+  "base": {
+   "for": "100 g de polvo",
+   "items": [
+    [
+     "Setas frescas limpias, laminadas",
+     "1,2 kg"
+    ],
+    [
+     "Sal fina (opcional)",
+     "5 g"
+    ]
+   ],
+   "steps": [
+    "Limpiar las setas con paño o cepillo, sin lavar; cortar en láminas de 3 mm.",
+    "Extender en bandejas perforadas, en una capa, sin tocarse.",
+    "Deshidratar a 55 °C durante 8-10 horas, hasta que se rompan como una galleta.",
+    "Para más aroma, tostar 10 minutos a 130 °C hasta que huela a fruto seco; no deben oscurecer.",
+    "Moler en robot o molinillo hasta polvo, pasar por tamiz fino y volver a moler el resto.",
+    "Mezclar con sal si se quiere y envasar en tarro limpio y seco."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "1,2 kg de seta fresca dan 100-120 g de polvo (orientativo)",
+    "note": "Pierden cerca del 90 % de su peso, según la seta."
+   },
+   {
+    "use": "Condimento de salsas",
+    "ratio": "3-5 g por litro",
+    "note": "Redondea la salsa sin saber a seta."
+   },
+   {
+    "use": "Rebozado o costra",
+    "ratio": "5-10 % del peso de harina o miga",
+    "note": "Da color y sabor."
+   },
+   {
+    "use": "Sal de setas",
+    "ratio": "1 parte de polvo por 2 de sal",
+    "note": "Para condimentar al final."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Polvo de boletus",
+    "note": "El más aromático; para salsas de carne y arroces."
+   },
+   {
+    "id": null,
+    "name": "Polvo de shiitake",
+    "note": "Sabor más ahumado; sirve para platos de inspiración asiática."
+   },
+   {
+    "id": "glasa-de-setas",
+    "name": "Glasa de setas",
+    "note": "Versión líquida concentrada, para brillo y sabor."
+   },
+   {
+    "id": "caldo-de-setas",
+    "name": "Caldo de setas",
+    "note": "Mismo recurso en forma de caldo."
+   }
+  ],
+  "keys": [
+   "Seta muy seca antes de moler; si queda blanda, forma pasta.",
+   "Tamizar para un polvo fino y regular.",
+   "Tostar poco para ganar aroma sin amargar.",
+   "Dosis pequeñas: el umami se nota más de lo que parece.",
+   "Guardar protegido de luz y humedad. Setas silvestres solo de proveedor fiable o identificadas por un experto: el polvo no corrige una seta dudosa."
+  ],
+  "errors": [
+   {
+    "p": "Se apelmaza",
+    "fix": "Humedad residual. Secar 1-2 horas más a 55 °C y moler en frío."
+   },
+   {
+    "p": "Sabe amargo",
+    "fix": "Tostado demasiado fuerte. Bajar a 130 °C y retirar al primer aroma."
+   },
+   {
+    "p": "No tiene aroma",
+    "fix": "Seta pobre. Mezclar con boletus seco o usar setas más aromáticas."
+   },
+   {
+    "p": "Granuloso",
+    "fix": "Tamizar y volver a moler lo que quede arriba."
+   }
+  ],
+  "history": "Las setas se secan desde hace siglos para conservarlas en invierno. Molerlas como condimento es una práctica de cocina contemporánea de restaurante, ligada al interés por el umami.",
+  "uses": [
+   "Rebozado de carnes",
+   "Espolvoreado sobre cremas",
+   "Mantequilla de setas",
+   "Arroces y risottos",
+   "Costras para pescado y ternera"
+  ],
+  "keep": "Tarro hermético, en lugar oscuro y seco, 3-6 meses. Tapar con gel de sílice en ambientes húmedos.",
+  "pro": "Tira los recortes y aprovecha los pies de las setas para secar y moler. En la brasa, una pizca sobre la carne antes de salir da profundidad sin competir con el humo.",
+  "related": [
+   "setas",
+   "caldo-de-setas",
+   "glasa-de-setas",
+   "umami-glutamato-y-sinergia",
+   "guarniciones-de-setas",
+   "hierbas-secas-y-secado-casero"
+  ]
+ },
+ {
+  "id": "arroz-y-cereales-inflados",
+  "name": "Arroz y cereales inflados",
+  "name_en": "Puffed rice and grains",
+  "aka": [
+   "arroz inflado",
+   "arroz soplado",
+   "cereales fritos",
+   "quinoa inflada",
+   "arroz frito crujiente",
+   "puffed rice",
+   "puffed grains"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Arroz cocido y deshidratado que se hincha al freírlo en aceite caliente, para dar un crujiente ligero y neutro a platos salados y dulces.",
+  "what": "Se cuece el grano pasado de punto, se extiende fino y se seca del todo. Al caer en aceite caliente, el vapor interior lo hincha y queda como un cereal de desayuno aireado. Funciona con arroz, quinoa, trigo, cebada o arroz salvaje. Es un crujiente discreto que aporta textura sin competir. Ver [[arroz-por-variedades]] y [[cereales-y-pseudocereales]].",
+  "base": {
+   "for": "300 g de grano inflado",
+   "items": [
+    [
+     "Arroz de grano corto",
+     "250 g"
+    ],
+    [
+     "Agua para cocer",
+     "1 l"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Aceite de girasol refinado o alto oleico, para freír",
+     "1,5 l"
+    ],
+    [
+     "Sal fina o polvo de especias para acabar",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cocer el arroz en agua con sal 5 minutos más de lo normal, hasta que esté bien blando.",
+    "Escurrir, lavar con agua fría para quitar el almidón y extender enseguida en capa fina de 3 mm sobre papel o placa; el arroz cocido no se deja húmedo a temperatura ambiente.",
+    "Deshidratar a 60 °C durante 6-8 horas, o en horno a 90 °C durante 2 horas, hasta que esté duro y vidrioso.",
+    "Romper las placas en trozos o desgranar a mano.",
+    "Calentar el aceite a 190 °C, sin pasar de ahí, en cazo hondo lleno solo hasta un tercio; añadir una cucharada de grano seco por vez, que se hincha en 2-3 segundos. Peligro: el grano húmedo hace salpicar y espumar.",
+    "Sacar con espumadera, escurrir sobre papel y sazonar al instante."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "250 g de arroz crudo dan unos 600-650 g cocido y 250-270 g seco (orientativo)",
+    "note": "Al freír, el volumen se multiplica por 2-3; el peso casi no cambia."
+   },
+   {
+    "use": "Temperatura de fritura",
+    "ratio": "180-190 °C",
+    "note": "Por debajo de 180 °C no se infla bien y chupa aceite; por encima de 190 °C oscurece y el aceite se acerca a su punto de humo."
+   },
+   {
+    "use": "Tiempo",
+    "ratio": "2-3 segundos por tanda",
+    "note": "Después se pasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Quinoa inflada",
+    "note": "Cocer 12 minutos, secar y freír 3 segundos; más pequeña y con sabor a fruto seco."
+   },
+   {
+    "id": null,
+    "name": "Arroz salvaje",
+    "note": "Más largo de cocción; infla mucho y se rompe en tiras."
+   },
+   {
+    "id": null,
+    "name": "Con la sartén",
+    "note": "Arroz seco tostado en sartén seca; no se infla igual, pero queda crujiente."
+   },
+   {
+    "id": "crujientes-de-cereal-y-semillas",
+    "name": "Crujientes de cereal y semillas",
+    "note": "Otros recursos con grano y semillas."
+   }
+  ],
+  "keys": [
+   "Cocer pasado y lavar para quitar el almidón superficial.",
+   "Secar completamente: grano duro y vidrioso.",
+   "Aceite muy caliente, tandas pequeñas.",
+   "Retirar al instante.",
+   "Salar o sazonar en caliente."
+  ],
+  "errors": [
+   {
+    "p": "No se infla",
+    "fix": "Grano húmedo o aceite frío. Secar más y subir a 190 °C."
+   },
+   {
+    "p": "Se pega en grumos",
+    "fix": "Almidón superficial. Lavar bien tras cocer y desgranar antes de secar."
+   },
+   {
+    "p": "Sabe a aceite",
+    "fix": "Poca temperatura. Aceite a 190 °C y escurrir enseguida."
+   },
+   {
+    "p": "Se ablanda pronto",
+    "fix": "Humedad. Guardar con gel de sílice."
+   }
+  ],
+  "history": "El arroz inflado es una técnica antigua de varias cocinas asiáticas y se ha usado en dulces tradicionales. En cocina profesional occidental, el inflado por fritura de grano seco se aplica desde hace unas décadas como crujiente neutro.",
+  "uses": [
+   "Sobre ceviche o tartar",
+   "Con cremas de legumbre",
+   "Postres con chocolate",
+   "Aperitivos con especias",
+   "Topping de arroces secos"
+  ],
+  "keep": "El grano seco sin inflar se guarda meses en recipiente hermético. Inflado, 2-3 días con gel de sílice.",
+  "pro": "Prepara el grano seco para toda la semana y haz el inflado a pedido en la freidora. El arroz que sobra del servicio no se aprovecha: cuece arroz expresamente para esto. Alérgenos: ninguno con arroz o quinoa; gluten con trigo o cebada, y ojo con el aceite compartido con pescado o rebozados.",
+  "related": [
+   "arroz-por-variedades",
+   "cereales-y-pseudocereales",
+   "fritura",
+   "crujientes-de-cereal-y-semillas",
+   "deshidratados-y-crujientes",
+   "guarniciones-de-arroz-y-cereal"
+  ]
+ },
+ {
+  "id": "laminas-deshidratadas-de-verdura",
+  "name": "Láminas deshidratadas de verdura",
+  "name_en": "Dehydrated vegetable slices",
+  "aka": [
+   "chips de verdura al horno",
+   "láminas de verdura secas",
+   "chips de remolacha",
+   "chips de calabacín",
+   "vegetable crisps",
+   "chips deshidratados"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Verdura cortada en láminas finas con mandolina y secada despacio hasta quedar quebradiza, un crujiente de color y sabor concentrado.",
+  "what": "Se cortan raíces, tubérculos y verduras firmes a 1-1,5 mm y se secan en horno bajo o deshidratador. No se fríen, así que son ligeras y conservan el color. Sirven para decorar y dar contraste. Funcionan mejor con remolacha, zanahoria, chirivía, boniato, calabacín o patata. Ver [[deshidratados-y-crujientes]] para la familia.",
+  "base": {
+   "for": "100-150 g de láminas secas",
+   "items": [
+    [
+     "Verdura firme (remolacha, chirivía, boniato, calabacín)",
+     "1 kg"
+    ],
+    [
+     "Aceite de oliva",
+     "20 g"
+    ],
+    [
+     "Sal fina",
+     "8 g"
+    ],
+    [
+     "Zumo de limón para evitar oscurecimiento (chirivía, boniato)",
+     "20 ml"
+    ]
+   ],
+   "steps": [
+    "Pelar o lavar y cortar con mandolina en láminas de 1-1,5 mm, siempre del mismo grosor.",
+    "Escaldar 20 segundos las verduras que oscurecen (chirivía, boniato) y enfriar en agua con hielo; secar con paño.",
+    "Mezclar con aceite y sal, o pincelar en una sola capa sin amontonar.",
+    "Extender sobre esterillas de silicona, sin solapar.",
+    "Secar a 90-100 °C en horno con la puerta entreabierta durante 60-90 minutos, o en deshidratador a 55 °C durante 6-8 horas.",
+    "Rotar la bandeja a la mitad; sacar en cuanto estén secas y dejar enfriar en rejilla."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg de verdura da unos 100-150 g de láminas secas (orientativo)",
+    "note": "Pierde 85-90 % del peso; el calabacín, aún más."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "2 % del peso de verdura",
+    "note": "Poco, para ayudar al secado sin engrasar."
+   },
+   {
+    "use": "Grosor",
+    "ratio": "1-1,5 mm",
+    "note": "Más gruesas quedan correosas en el centro."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Remolacha con sal",
+    "note": "Cuidado con el sangrado; secar bien y no apilar."
+   },
+   {
+    "id": null,
+    "name": "Chirivía y boniato",
+    "note": "Escaldar antes para evitar el oscurecimiento."
+   },
+   {
+    "id": null,
+    "name": "Fritas",
+    "note": "Mismo corte, 160 °C, 1-2 minutos; más grasa y más sabor tostado."
+   },
+   {
+    "id": "frutas-deshidratadas",
+    "name": "Fruta deshidratada",
+    "note": "Mismo principio con manzana, pera o naranja."
+   }
+  ],
+  "keys": [
+   "Mandolina, no cuchillo: el grosor regular es la base.",
+   "Una sola capa, sin solapar.",
+   "Temperatura baja y larga para mantener el color.",
+   "Humedad fuera: puerta entreabierta o deshidratador.",
+   "Cuando estén crujientes al enfriar, no antes."
+  ],
+  "errors": [
+   {
+    "p": "Quedan correosas",
+    "fix": "Poco tiempo o láminas gruesas. Alargar y comprobar al enfriar."
+   },
+   {
+    "p": "Se queman en los bordes",
+    "fix": "Temperatura alta o mal reparto. Bajar y girar la bandeja."
+   },
+   {
+    "p": "Oscurecen",
+    "fix": "Escaldado o limón antes de secar."
+   },
+   {
+    "p": "Se ablandan al guardar",
+    "fix": "Hermético con gel de sílice y sin mezclar con otros productos húmedos."
+   }
+  ],
+  "history": "Secar verdura al sol o al calor para conservarla es muy antiguo en el Mediterráneo. Las láminas finas y crujientes de mandolina, como decoración de platos, son una práctica de restaurante moderna.",
+  "uses": [
+   "Decoración de cremas",
+   "Con tartares de pescado",
+   "Ensaladas",
+   "Sobre carnes a la brasa",
+   "Aperitivos"
+  ],
+  "keep": "Hermético con gel de sílice, 1-2 semanas. Regenerar 5 minutos en horno a 100 °C.",
+  "pro": "Aprovecha las pieles de las verduras para el mismo recurso, más finas. Con un deshidratador de 10 bandejas se produce para varios días, según tu equipo. Para servicio, coloca con pinzas y no apiles encima de salsas húmedas.",
+  "related": [
+   "deshidratados-y-crujientes",
+   "frutas-deshidratadas",
+   "tallos-y-pencas-de-verdura",
+   "zanahorias-de-colores",
+   "hierbas-secas-y-secado-casero",
+   "actividad-de-agua"
+  ]
+ },
+ {
+  "id": "waffles-salados",
+  "name": "Waffles salados",
+  "name_en": "Savoury waffles",
+  "aka": [
+   "gofres salados",
+   "gofre salado",
+   "waffle de patata",
+   "waffles de queso",
+   "savory waffles"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Masa de gofre sin azúcar, con queso, hierbas o patata, hecha en plancha de waffle, que sirve de base crujiente para platos de pescado, carne o huevo.",
+  "what": "Es una masa líquida de harina, huevo, leche y mantequilla sin azúcar, cocinada en plancha de gofres hasta dorar. Por fuera queda crujiente y por dentro esponjosa. Se pueden añadir queso, hierbas, maíz o patata rallada. En el plato hace de soporte o de guarnición, en lugar de pan. Para la versión dulce, ver [[crepes-y-gofres]].",
+  "base": {
+   "for": "8 waffles",
+   "items": [
+    [
+     "Harina de trigo",
+     "250 g"
+    ],
+    [
+     "Levadura química",
+     "10 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Huevos",
+     "2 (110 g)"
+    ],
+    [
+     "Leche entera",
+     "300 ml"
+    ],
+    [
+     "Mantequilla derretida",
+     "80 g"
+    ],
+    [
+     "Queso rallado curado",
+     "80 g"
+    ],
+    [
+     "Hierbas picadas (cebollino, tomillo)",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Mezclar harina, levadura y sal en un bol.",
+    "Batir huevos, leche y mantequilla templada; verter sobre los secos y mezclar solo hasta que no queden grumos grandes.",
+    "Añadir el queso rallado y las hierbas; dejar reposar 10 minutos.",
+    "Calentar la plancha de waffle a 190-200 °C y pincelar con un poco de aceite o mantequilla.",
+    "Verter unos 105 g de masa (algo más de 100 ml) por waffle y cerrar; cocer 3-4 minutos, hasta dorar y que deje de salir vapor.",
+    "Sacar y dejar sobre rejilla para que no se ablande; mantener en horno a 100 °C hasta servir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa base",
+    "ratio": "250 g de harina por unos 410 g de leche y huevo (1:1,6)",
+    "note": "Con la mantequilla, 1:1,9. Masa espesa que cae a cinta; más harina da pan."
+   },
+   {
+    "use": "Levadura química",
+    "ratio": "4 % del peso de harina",
+    "note": "Aireada pero con estructura."
+   },
+   {
+    "use": "Queso",
+    "ratio": "unos 30 % del peso de harina (80 g sobre 250 g)",
+    "note": "Más queso funde y pega los waffles a la plancha."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "De patata",
+    "note": "Puré de patata o patata rallada con huevo; sin harina o con muy poca."
+   },
+   {
+    "id": null,
+    "name": "De maíz",
+    "note": "Mitad de harina de maíz; más sabor y color."
+   },
+   {
+    "id": null,
+    "name": "Sin gluten",
+    "note": "Con harina de arroz y almidón; se pega más, necesita más grasa."
+   },
+   {
+    "id": "panes-planos",
+    "name": "Masa de pan plano",
+    "note": "Alternativa para el mismo uso de soporte."
+   }
+  ],
+  "keys": [
+   "Sin azúcar, o casi, para que no se queme y sepa a salado.",
+   "No batir en exceso: se endurece.",
+   "Plancha bien caliente y engrasada.",
+   "Rejilla, no plato, al salir: el vapor ablanda.",
+   "Reposo breve de la masa para hidratar la harina."
+  ],
+  "errors": [
+   {
+    "p": "Se pega",
+    "fix": "Plancha poco caliente o poca grasa. Engrasar y esperar al aviso de temperatura."
+   },
+   {
+    "p": "Quedan pesados",
+    "fix": "Masa muy batida. Mezclar a mano y poco."
+   },
+   {
+    "p": "Blandos",
+    "fix": "Vapor atrapado. Rejilla y horno a 100 °C; recalentar 3 minutos a 180 °C."
+   },
+   {
+    "p": "Demasiado secos",
+    "fix": "Poca grasa o mucho tiempo. Añadir mantequilla o leche."
+   }
+  ],
+  "history": "Los gofres son una masa de origen europeo, hecha en plancha con relieve, y su versión salada es de cocina actual. En restaurante se usa como base de platos con huevo, jamón o carne guisada.",
+  "uses": [
+   "Con huevo y panceta",
+   "Con pollo frito",
+   "Con carne de brasa desmenuzada",
+   "Base de tartar",
+   "Brunch"
+  ],
+  "keep": "Masa: 24 horas en frío (0-4 °C), mejor del día porque la levadura química pierde fuerza. Waffles hechos: 3 días en nevera, 1 mes congelados; regenerar en tostadora u horno a 180 °C.",
+  "pro": "Plancha de dos o cuatro piezas para servicio; cocina por tandas y mantén en horno a 100 °C sobre rejilla. Alérgenos: gluten, huevo y leche (también el queso). Los waffles refrigerados se pueden recalentar crujientes en el horno con convección en 4 minutos.",
+  "related": [
+   "crepes-y-gofres",
+   "panes-planos",
+   "pan-y-masas-a-la-brasa",
+   "huevos-y-queso-a-la-brasa",
+   "pollo-frito-americano",
+   "rebozados-y-empanados"
+  ]
+ },
+ {
+  "id": "papel-de-fruta-y-verdura",
+  "name": "Papel de fruta y verdura",
+  "name_en": "Fruit and vegetable leather",
+  "aka": [
+   "láminas de fruta",
+   "fruit leather",
+   "papel de remolacha",
+   "papel de tomate",
+   "papel de verdura",
+   "láminas de puré deshidratado"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Puré de fruta o verdura extendido muy fino y deshidratado hasta formar una lámina flexible o crujiente, para envolver, decorar o dar sabor intenso.",
+  "what": "Se trabaja un puré muy fino, se estabiliza si hace falta con un poco de pectina o de almidón, se extiende en capa de 1-2 mm y se seca. Según el secado queda flexible, como un papel maleable, o quebradizo, como una teja. Concentra color y sabor. Para otras purés, ver [[pures-de-verdura]] y [[pures-de-fruta-salados]].",
+  "base": {
+   "for": "1 bandeja de 40 x 60 cm",
+   "items": [
+    [
+     "Puré de remolacha cocida, tomate o fruta",
+     "500 g"
+    ],
+    [
+     "Sal",
+     "5 g"
+    ],
+    [
+     "Azúcar o miel (en versiones dulces)",
+     "20 g"
+    ],
+    [
+     "Pectina NH o almidón de maíz",
+     "6 g"
+    ],
+    [
+     "Zumo de limón",
+     "10 ml"
+    ]
+   ],
+   "steps": [
+    "Triturar el producto cocido o asado hasta puré muy fino; pasar por tamiz si tiene fibra.",
+    "Reducir en cazo 5-10 minutos, hasta quitar un 20 % del agua y obtener textura de mermelada suelta.",
+    "Añadir sal, azúcar si procede, limón y la pectina o el almidón disueltos en un poco de puré frío; hervir 1 minuto.",
+    "Extender en capa de 1-2 mm sobre esterilla de silicona con paleta acodada.",
+    "Secar a 60 °C durante 6-8 horas en deshidratador, o a 80 °C en horno con la puerta entreabierta durante 3-4 horas.",
+    "Dejar enfriar, despegar y cortar con tijera en tiras o cuadrados."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "500 g de puré dan unos 60-120 g de lámina (orientativo)",
+    "note": "Depende del producto: el tomate rinde menos que la remolacha."
+   },
+   {
+    "use": "Flexible para envolver",
+    "ratio": "Secar hasta que pierda el brillo, pero siga doblando",
+    "note": "Si se rompe al doblar, está seca de más."
+   },
+   {
+    "use": "Crujiente",
+    "ratio": "Capa de 1 mm y secar 1-2 horas más",
+    "note": "Se rompe en láminas como cristal."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Papel de tomate",
+    "note": "Puré de tomate asado; muy usado como cobertura de pescado."
+   },
+   {
+    "id": null,
+    "name": "Papel de remolacha",
+    "note": "Remolacha asada, vinagre y miel; color intenso."
+   },
+   {
+    "id": null,
+    "name": "Papel de mango o de fruta",
+    "note": "Fruta con poco azúcar; con textura de mermelada seca."
+   },
+   {
+    "id": "frutas-deshidratadas",
+    "name": "Frutas deshidratadas",
+    "note": "Versión sin triturar."
+   }
+  ],
+  "keys": [
+   "Puré sin fibra, bien fino, y concentrado: demasiada agua tarda en secar.",
+   "Capa muy fina y pareja; las diferencias de grosor se rompen.",
+   "Secar a baja temperatura para conservar el color.",
+   "Esterilla antiadherente.",
+   "Probar de sazón: el secado concentra la sal."
+  ],
+  "errors": [
+   {
+    "p": "Se pega a la esterilla",
+    "fix": "Falta secar o la capa es muy gruesa. Seguir secando y despegar con espátula."
+   },
+   {
+    "p": "Se rompe al doblar",
+    "fix": "Demasiado seca. Dejar reposar en ambiente húmedo 10 minutos."
+   },
+   {
+    "p": "Demasiado dulce o salado",
+    "fix": "El secado concentra; ajustar sazón al hacer el puré."
+   },
+   {
+    "p": "Color apagado",
+    "fix": "Temperatura alta. Bajar a 55-60 °C."
+   }
+  ],
+  "history": "Secar puré de fruta en láminas es un recurso doméstico antiguo para conservar fruta. En alta cocina se aplica también a verduras y hortalizas, como envoltorio y decoración.",
+  "uses": [
+   "Envolver pescado crudo",
+   "Decorar platos de verduras",
+   "Cobertura de carpaccio",
+   "Snack con fruta",
+   "Rollos con queso fresco"
+  ],
+  "keep": "Crujiente: 2-3 semanas hermético, con gel de sílice. Flexible, con más agua, entre papel sulfurizado y en frío, 5-7 días.",
+  "pro": "Aprovecha purés de sobra y recortes de verdura asada. Con la abatidora y el deshidratador se mantiene una producción semanal; corta con cortador de precisión para servicio rápido.",
+  "related": [
+   "pures-de-verdura",
+   "pures-de-fruta-salados",
+   "deshidratados-y-crujientes",
+   "frutas-deshidratadas",
+   "pectina-y-textura-vegetal",
+   "actividad-de-agua"
+  ]
+ },
+ {
+  "id": "frutos-secos-especiados",
+  "name": "Frutos secos especiados",
+  "name_en": "Spiced nuts",
+  "aka": [
+   "frutos secos al horno",
+   "almendras especiadas",
+   "nueces caramelizadas saladas",
+   "spiced nuts",
+   "frutos secos con clara"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Frutos secos recubiertos con una capa fina de clara y especias, horneados a baja temperatura hasta quedar crujientes y sazonados.",
+  "what": "Se envuelven almendras, avellanas, nueces o cacahuetes en clara de huevo batida con sal y especias, y se hornean despacio para secar la capa. La clara forma una costra fina que fija la especia. Sirven de aperitivo, de topping de ensaladas y de crujiente en platos de queso y de carne. Para tostado previo, ver [[tostado-de-frutos-secos]].",
+  "base": {
+   "for": "500 g de frutos secos",
+   "items": [
+    [
+     "Almendras, avellanas o nueces, enteras",
+     "500 g"
+    ],
+    [
+     "Clara de huevo",
+     "40 g (1 clara)"
+    ],
+    [
+     "Sal fina",
+     "8 g"
+    ],
+    [
+     "Pimentón ahumado",
+     "6 g"
+    ],
+    [
+     "Comino molido",
+     "3 g"
+    ],
+    [
+     "Azúcar moreno",
+     "15 g"
+    ],
+    [
+     "Aceite de oliva",
+     "10 g"
+    ],
+    [
+     "Romero picado",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Tostar los frutos secos 8 minutos a 150 °C para despertar el aroma y secarlos.",
+    "Batir la clara con una cucharadita de agua hasta espuma ligera; no montar.",
+    "Mezclar con sal, especias, azúcar y aceite.",
+    "Verter sobre los frutos secos templados y mezclar hasta que queden bien cubiertos.",
+    "Extender en una capa sobre bandeja con papel de horno.",
+    "Hornear a 140-150 °C durante 20-25 minutos (nueces y avellanas, algo menos), removiendo a mitad, hasta que la capa esté seca. Enfriar sin tocar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Clara",
+    "ratio": "8 % del peso de los frutos secos",
+    "note": "Más clara da una capa gruesa que se desprende."
+   },
+   {
+    "use": "Sal",
+    "ratio": "1,6 % del peso",
+    "note": "Los frutos secos aceptan bastante sal."
+   },
+   {
+    "use": "Especias",
+    "ratio": "2-3 % del peso",
+    "note": "Pimentón, comino, canela o ras el hanout."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Dulce y salado",
+    "note": "Azúcar 5 % y canela; para queso azul."
+   },
+   {
+    "id": null,
+    "name": "Con hierbas y ajo en polvo",
+    "note": "Tomillo, romero y ajo; para aperitivo."
+   },
+   {
+    "id": null,
+    "name": "Con sal ahumada",
+    "note": "Solo sal ahumada y pimienta; acabado simple."
+   },
+   {
+    "id": "pelar-y-tostar-frutos-secos",
+    "name": "Pelar y tostar",
+    "note": "Preparación previa del producto."
+   }
+  ],
+  "keys": [
+   "Tostar antes: da aroma y los seca, para que la clara agarre.",
+   "Clara sin montar, solo espumosa.",
+   "Horno suave: la costra seca sin quemar.",
+   "Remover a mitad para que no se peguen.",
+   "No tocar hasta que enfríen; ahí se endurecen."
+  ],
+  "errors": [
+   {
+    "p": "Quedan pegajosos",
+    "fix": "Falta secar. Otros 10 minutos a 140 °C y dejar enfriar."
+   },
+   {
+    "p": "Se queman las especias",
+    "fix": "Horno demasiado fuerte. 150 °C máximo."
+   },
+   {
+    "p": "La costra se cae",
+    "fix": "Demasiada clara. Reducir y mezclar bien."
+   },
+   {
+    "p": "Rancios a los pocos días",
+    "fix": "Grasa oxidada. Comprar fruto seco fresco y guardar hermético."
+   }
+  ],
+  "history": "Los frutos secos tostados con sal y especias son un aperitivo extendido en el Mediterráneo y en Oriente Medio. El uso de clara para fijar la especia es una técnica de pastelería y cocina actual.",
+  "uses": [
+   "Aperitivo",
+   "Ensaladas",
+   "Tabla de quesos",
+   "Cobertura de cremas",
+   "Con carnes de brasa"
+  ],
+  "keep": "Recipiente hermético, 2 semanas en lugar fresco, seco y oscuro (las nueces, 1 semana: la grasa se enrancia). Congelables.",
+  "pro": "Prepara 2-3 kg en una tanda y reparte en cajas de 500 g. Tritura una parte en robot para costras de carne. Alérgenos: frutos de cáscara, huevo y cacahuete si lo lleva; marca bien.",
+  "related": [
+   "frutos-secos",
+   "tostado-de-frutos-secos",
+   "pelar-y-tostar-frutos-secos",
+   "tostado-de-especias-y-semillas",
+   "almendra",
+   "sabor-de-frutos-secos-tostados"
+  ]
+ },
+ {
+  "id": "crujiente-de-bacon",
+  "name": "Crujiente de bacon",
+  "name_en": "Crispy bacon",
+  "aka": [
+   "bacon crujiente",
+   "panceta crujiente",
+   "tejas de bacon",
+   "bacon al horno",
+   "panceta prensada",
+   "crispy bacon"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Panceta ahumada o curada cocinada al horno entre papeles hasta quedar plana, seca y crujiente, para usar entera, en tiras o en migas.",
+  "what": "El bacon se cocina plano y prensado, con la grasa fundida, hasta que pierde casi toda el agua. El horno da un resultado más regular que la sartén y permite hacer mucha cantidad. Se corta en piezas, se deja entera o se pica como miga. Es un crujiente salado y graso muy intenso. Para el producto curado, ver [[chorizo-y-embutidos-curados]].",
+  "base": {
+   "for": "500 g de bacon",
+   "items": [
+    [
+     "Bacon ahumado en lonchas finas (2 mm)",
+     "500 g"
+    ],
+    [
+     "Azúcar moreno (opcional)",
+     "15 g"
+    ],
+    [
+     "Pimienta negra (opcional)",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Calentar el horno a 180 °C. Cubrir bandeja con papel de horno.",
+    "Colocar las lonchas planas, sin solapar. Si se quiere un acabado dulce, espolvorear azúcar y pimienta.",
+    "Cubrir con otro papel y otra bandeja encima para prensar.",
+    "Hornear 15-20 minutos, hasta color dorado oscuro; sacar la bandeja superior.",
+    "Retirar con pinzas sobre papel absorbente: la grasa queda en la bandeja.",
+    "Dejar enfriar 2 minutos y se endurece. Cortar o romper con la mano."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "500 g dan unos 180-220 g de bacon crujiente (orientativo)",
+    "note": "Pierde más de la mitad por grasa y agua."
+   },
+   {
+    "use": "Miga de bacon",
+    "ratio": "Picar con cuchillo o robot a trozos de 2-3 mm",
+    "note": "Cuando esté frío del todo; templado se aplasta."
+   },
+   {
+    "use": "Grasa recuperada",
+    "ratio": "100-130 g por 500 g de bacon",
+    "note": "Filtrar y guardar en frío."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Panceta curada laminada",
+    "note": "Panceta casera en lonchas; más tiempo y menos humo."
+   },
+   {
+    "id": null,
+    "name": "Con sirope o miel",
+    "note": "Pincelar al sacar de la bandeja prensada; 5 minutos más."
+   },
+   {
+    "id": null,
+    "name": "Migas de bacon",
+    "note": "Bacon crujiente picado, para espolvorear sobre cremas."
+   },
+   {
+    "id": "migas-crujientes-de-chorizo",
+    "name": "Migas crujientes de chorizo",
+    "note": "Misma idea con chorizo seco."
+   }
+  ],
+  "keys": [
+   "Prensar con otra bandeja: queda plano y de color uniforme.",
+   "Lonchas finas y de igual grosor.",
+   "Sacar con pinzas y escurrir sobre papel.",
+   "Dejar enfriar antes de cortar.",
+   "Guardar la grasa para sofritos."
+  ],
+  "errors": [
+   {
+    "p": "Queda curvado",
+    "fix": "No se prensó. Usar peso o bandeja superior."
+   },
+   {
+    "p": "Amargo",
+    "fix": "Se quemó el azúcar o la pimienta. Bajar a 170 °C."
+   },
+   {
+    "p": "Blando por dentro",
+    "fix": "Poca cocción o lonchas gruesas. Hornear 3-5 minutos más."
+   },
+   {
+    "p": "Gomoso al enfriar",
+    "fix": "Humedad en bandeja. Escurrir bien y servir seco."
+   }
+  ],
+  "history": "La panceta curada y ahumada es un producto de tradición europea. Cocinarla plana y crujiente para su uso como guarnición es práctica común de cocina de hoy.",
+  "uses": [
+   "Sobre cremas de legumbre",
+   "Ensaladas templadas",
+   "Con vieiras",
+   "Hamburguesas",
+   "Platos de huevo"
+  ],
+  "keep": "Hermético, 3-4 días en frío, con papel absorbente. Regenerar 3 minutos a 160 °C.",
+  "pro": "Cocina por bandejas de 2 kg y corta cuando esté frío. El bacon hecho se guarda en frío porque su grasa se enrancia; la grasa filtrada, también en frío, para sofritos. Avisa de que es cerdo y revisa la etiqueta del curado (sulfitos, leche).",
+  "related": [
+   "chorizo-y-embutidos-curados",
+   "migas-crujientes-de-chorizo",
+   "crujientes-salados",
+   "punto-de-fusion-de-las-grasas",
+   "reaccion-de-maillard"
+  ]
+ },
+ {
+  "id": "grisines-caseros",
+  "name": "Grisines caseros",
+  "name_en": "Homemade grissini",
+  "aka": [
+   "palitos de pan",
+   "grissini",
+   "picos",
+   "palitos crujientes",
+   "breadsticks",
+   "grisines"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Palitos finos de masa de pan con aceite, hechos a mano y horneados hasta quedar secos y quebradizos, para acompañar quesos, cremas y embutidos.",
+  "what": "Son tiras estrechas de masa de pan enriquecida con aceite de oliva, alargadas a mano y horneadas hasta secarse. Se rompen con un crujido seco. Se pueden aromatizar con semillas, hierbas, queso o pimentón. Se hacen con sobras de masa de pan; ver [[pan-y-focaccia]] y [[formado-y-corte-del-pan]].",
+  "base": {
+   "for": "40 grisines de 25 cm",
+   "items": [
+    [
+     "Harina de trigo de fuerza",
+     "500 g"
+    ],
+    [
+     "Agua templada",
+     "270 ml"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "50 g"
+    ],
+    [
+     "Sal",
+     "10 g"
+    ],
+    [
+     "Levadura fresca",
+     "10 g"
+    ],
+    [
+     "Malta o miel",
+     "5 g"
+    ],
+    [
+     "Sémola fina para espolvorear",
+     "30 g"
+    ]
+   ],
+   "steps": [
+    "Mezclar agua, levadura y malta; añadir harina, aceite y sal.",
+    "Amasar 8 minutos hasta masa lisa y elástica; fermentar 45 minutos tapada hasta que doble.",
+    "Estirar en rectángulo de 1 cm de grosor, sobre sémola.",
+    "Cortar tiras de 1 cm de ancho con cortapizzas y alargar con las manos hasta 25 cm (unos 20 g por grisín), retorciendo si se quiere.",
+    "Colocar sobre bandeja con papel, reposar 15 minutos.",
+    "Hornear a 200 °C durante 10 minutos, bajar a 150-160 °C y secar 15-20 minutos más hasta que estén dorados y duros."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidratación",
+    "ratio": "54 % (270 ml por 500 g de harina)",
+    "note": "Masa firme que se estira sin pegarse."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "10 % del peso de harina",
+    "note": "Da fragilidad y sabor."
+   },
+   {
+    "use": "Cobertura de semillas",
+    "ratio": "5-8 g por 100 g de masa",
+    "note": "Pincelar con agua antes de rodar."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con queso y pimienta",
+    "note": "60 g de parmesano rallado por 500 g de harina."
+   },
+   {
+    "id": null,
+    "name": "Con semillas",
+    "note": "Sésamo, amapola, lino; rodar sobre las semillas."
+   },
+   {
+    "id": null,
+    "name": "Con romero y sal",
+    "note": "Romero picado en la masa y escamas por encima."
+   },
+   {
+    "id": "tostadas-finas",
+    "name": "Tostadas finas",
+    "note": "Otra manera de secar pan al horno."
+   }
+  ],
+  "keys": [
+   "Masa firme, poco hidratada, para que no se hinche.",
+   "Estirar con las manos humedecidas y con sémola.",
+   "Secar al final a baja temperatura para que sean crujientes por dentro.",
+   "Reposar 15 minutos antes de hornear.",
+   "Dejar enfriar sobre rejilla."
+  ],
+  "errors": [
+   {
+    "p": "Blandos por dentro",
+    "fix": "Falta secado final. Otros 10 minutos a 150 °C."
+   },
+   {
+    "p": "Se deforman",
+    "fix": "Masa muy hidratada. Usar 54 % y sémola."
+   },
+   {
+    "p": "Se rompen al estirar",
+    "fix": "Masa seca. Humedecer las manos y reposar 5 minutos."
+   },
+   {
+    "p": "Se queman las semillas",
+    "fix": "Cubrir con papel de aluminio los últimos 5 minutos."
+   }
+  ],
+  "history": "Los grisines son un pan seco en forma de palito, originario del norte de Italia (se asocia al Piamonte), y se han extendido por toda la cocina de mesa. Hoy se hacen en casa con la misma masa de pan de cada día.",
+  "uses": [
+   "Con jamón",
+   "Con quesos",
+   "Con cremas frías",
+   "Con patés",
+   "Aperitivo"
+  ],
+  "keep": "Recipiente hermético, 7-10 días. Si ablandan, 5 minutos a 150 °C.",
+  "pro": "Usa la masa sobrante del día en tiras y hornea en bandeja con la inercia del horno al apagar. Envuelve en jamón o en panceta para canapés. Alérgenos: gluten; sésamo con semillas y leche con queso.",
+  "related": [
+   "pan-y-focaccia",
+   "formado-y-corte-del-pan",
+   "el-servicio-de-pan",
+   "gluten-y-reposo-de-masas",
+   "pan-del-dia-y-pan-viejo",
+   "tostadas-finas"
+  ]
+ },
+ {
+  "id": "tostadas-finas",
+  "name": "Tostadas finas",
+  "name_en": "Thin toasts",
+  "aka": [
+   "pan laminado seco",
+   "crostini finos",
+   "láminas de pan crujiente",
+   "melba toast",
+   "tostada melba"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Pan cortado en láminas de 1-2 mm y secado al horno hasta quedar fino y quebradizo, base de canapés, cremas y patés.",
+  "what": "Se hacen con pan de miga densa, congelado o bien frío, laminado en máquina y horneado despacio. Quedan finas como una galleta y se arquean levemente al hornear. Sirven de soporte para untables y para acompañar tablas. Aprovechan el pan del día anterior; ver [[pan-del-dia-y-pan-viejo]] y [[tostar-pan-y-picatostes-en-sarten]].",
+  "base": {
+   "for": "unas 100 tostadas de 5 x 12 cm",
+   "items": [
+    [
+     "Pan de molde sin corteza o pan de miga cerrada",
+     "500 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "40 g"
+    ],
+    [
+     "Sal en escamas",
+     "6 g"
+    ],
+    [
+     "Romero o tomillo (opcional)",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Enfriar el pan en barra en la nevera o congelarlo 1 hora, hasta que esté firme sin llegar a duro.",
+    "Laminar con cortadora a 1-2 mm, en tiras de 5 x 12 cm.",
+    "Colocar las láminas sobre papel de horno, sin solaparlas.",
+    "Pincelar apenas con aceite y espolvorear la sal y las hierbas.",
+    "Cubrir con otro papel y otra bandeja para que no se arqueen.",
+    "Hornear a 150 °C durante 10-14 minutos, retirando la bandeja superior los últimos 3 minutos para dorar. Enfriar en rejilla."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grosor",
+    "ratio": "1-2 mm",
+    "note": "Más grueso queda pan tostado, no crujiente fino."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "8 % del peso del pan",
+    "note": "Con poco aceite queda más ligera."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "500 g de pan dan unas 100 tostadas (orientativo)",
+    "note": "Pierde un tercio por secado, más las mermas del corte."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Tostada melba",
+    "note": "Pan de molde tostado, abierto en dos láminas finas y vuelto a tostar."
+   },
+   {
+    "id": null,
+    "name": "Con queso",
+    "note": "Parmesano rallado en la superficie antes de hornear."
+   },
+   {
+    "id": null,
+    "name": "Con semillas",
+    "note": "Sésamo o amapola presionadas sobre el pan."
+   },
+   {
+    "id": "grisines-caseros",
+    "name": "Grisines caseros",
+    "note": "Otra opción crujiente y salada."
+   }
+  ],
+  "keys": [
+   "Pan firme y frío para laminar fino.",
+   "Prensar con segunda bandeja para evitar que se arqueen.",
+   "Temperatura media, tiempo suficiente.",
+   "Enfriar en rejilla.",
+   "Poco aceite, justo para dorar."
+  ],
+  "errors": [
+   {
+    "p": "Quedan blandas",
+    "fix": "Falta secado. Alargar 3-4 minutos o bajar la temperatura."
+   },
+   {
+    "p": "Se arquean",
+    "fix": "Sin prensar. Cubrir con segunda bandeja o papel."
+   },
+   {
+    "p": "Se queman en los bordes",
+    "fix": "Demasiada temperatura. 150 °C y rotar."
+   },
+   {
+    "p": "Rancias",
+    "fix": "El pan era viejo o la grasa se oxidó. Usar pan fresco-seco y guardar hermético."
+   }
+  ],
+  "history": "Secar el pan en láminas finas es un recurso de muchas cocinas para aprovechar el pan duro. El pan carasau sardo, fino y crujiente, horneado dos veces, es un ejemplo tradicional, aunque es otro pan. La tostada fina de restaurante es una versión actual.",
+  "uses": [
+   "Con paté",
+   "Con tartar de pescado",
+   "Con cremas de queso",
+   "Con anchoas",
+   "Con jamón y tomate"
+  ],
+  "keep": "Hermético, 7-10 días en lugar seco. Regenerar 4 minutos a 140 °C.",
+  "pro": "Lamina el pan del día en la cortadora, congelado, y hornea con la inercia del horno entre servicios. Con 1 kg de pan salen unas 200 tostadas. Sirven de soporte para untables fríos del pase sin ablandarse. Alérgenos: gluten; sésamo con semillas y leche con queso.",
+  "related": [
+   "pan-del-dia-y-pan-viejo",
+   "tostar-pan-y-picatostes-en-sarten",
+   "tostadas-y-montaditos",
+   "grisines-caseros",
+   "formado-y-corte-del-pan",
+   "crujientes-salados"
+  ]
+ },
+ {
+  "id": "crumble-de-aceituna",
+  "name": "Crumble de aceituna",
+  "name_en": "Olive crumble",
+  "aka": [
+   "tierra de aceituna",
+   "migas de aceituna",
+   "polvo de aceituna",
+   "olive soil",
+   "olive crumb",
+   "tierra de oliva negra"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Aceituna negra deshidratada y mezclada con migas o harina de almendra hasta formar una tierra salada que se espolvorea.",
+  "what": "Se secan aceitunas negras hasta perder el agua y se trituran con otro seco como pan, almendra o harina. El resultado es una tierra oscura, salada y aromática, que aporta sal y amargor suave. Es un acabado visual y de sabor para platos de pescado, queso fresco y verduras. Para el producto, ver [[aceitunas-y-alcaparras]].",
+  "base": {
+   "for": "unos 165 g de crumble",
+   "items": [
+    [
+     "Aceitunas negras sin hueso, escurridas",
+     "250 g"
+    ],
+    [
+     "Almendra molida o pan rallado fino",
+     "60 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "15 g"
+    ],
+    [
+     "Tomillo seco",
+     "1 g"
+    ],
+    [
+     "Ralladura de naranja",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Escurrir las aceitunas y secar con papel; picar grueso.",
+    "Extender en bandeja sobre papel de horno en capa fina.",
+    "Deshidratar a 90 °C durante 2 horas, o a 60 °C durante 8-10 horas, hasta que estén secas y quebradizas, sin dureza de piedra.",
+    "Triturar en robot con la almendra molida y el tomillo, a golpes cortos.",
+    "Añadir el aceite y la ralladura y mezclar hasta textura de arena.",
+    "Tamizar por rejilla gruesa para quitar trozos grandes y guardar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "250 g de aceituna dan unos 90 g secos",
+    "note": "Pierden dos tercios de su peso."
+   },
+   {
+    "use": "Proporción de la tierra",
+    "ratio": "60 % aceituna seca y 40 % almendra",
+    "note": "Más almendra suaviza el sabor."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "10 % del peso total",
+    "note": "Une sin dejar pasta."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con pan seco",
+    "note": "Sustituye la almendra por miga de pan seco; más ligero."
+   },
+   {
+    "id": null,
+    "name": "Con aceituna verde",
+    "note": "Más ácida y verde, para pescados de roca."
+   },
+   {
+    "id": null,
+    "name": "Con aceituna de la isla",
+    "note": "Una aceituna local aromática da carácter propio."
+   },
+   {
+    "id": "alino-de-aceitunas-y-citricos",
+    "name": "Alino de aceitunas y cítricos",
+    "note": "Versión líquida de la misma idea."
+   }
+  ],
+  "keys": [
+   "Aceituna seca de verdad, o el polvo se apelmaza.",
+   "Triturar a golpes para controlar el grano.",
+   "Aceituna salada: no añadir sal.",
+   "Añadir ralladura al final para no perder aroma.",
+   "Tamizar para un grano regular."
+  ],
+  "errors": [
+   {
+    "p": "Pasta pegajosa",
+    "fix": "Aceituna con humedad. Secar más y añadir más almendra."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Aceituna en salmuera. Aclarar y secar antes de usar."
+   },
+   {
+    "p": "Amargo",
+    "fix": "Se pasó de horno. Bajar a 80 °C."
+   },
+   {
+    "p": "Se humedece",
+    "fix": "Guardar con gel de sílice y servir en el momento."
+   }
+  ],
+  "history": "La aceituna negra seca es un producto tradicional en el Mediterráneo, como las aceitunas arrugadas. Triturarla como tierra de restaurante es un recurso de cocina contemporánea.",
+  "uses": [
+   "Sobre pescado blanco",
+   "Con queso fresco",
+   "Con tomate",
+   "Bajo cremas frías",
+   "Con pulpo"
+  ],
+  "keep": "Hermético con gel de sílice, 1-2 semanas en frío (la grasa de la almendra se enrancia); congelable.",
+  "pro": "Aprovecha aceitunas pasadas o deshuesadas de otros usos. Prepara 500 g de una vez y reparte. Alérgenos: frutos de cáscara si lleva almendra; con pan, gluten.",
+  "related": [
+   "aceitunas-y-alcaparras",
+   "tierras-y-polvos-dulces",
+   "alino-de-aceitunas-y-citricos",
+   "frutos-secos",
+   "deshidratados-y-crujientes"
+  ]
+ },
+ {
+  "id": "migas-crujientes-de-chorizo",
+  "name": "Migas crujientes de chorizo",
+  "name_en": "Crispy chorizo crumbs",
+  "aka": [
+   "chorizo crujiente",
+   "tierra de chorizo",
+   "chorizo deshidratado",
+   "polvo de chorizo",
+   "chorizo crumble"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Chorizo curado en láminas o dados pequeños, horneado hasta secarse y picado en migas rojas, intensas y grasas.",
+  "what": "El chorizo curado suelta su grasa roja y pierde el agua en el horno hasta quedar quebradizo. Picado, forma unas migas de sabor concentrado, ahumado y pimentonado. Aportan sal y grasa aromática en un acabado. Sirven con pescados blandos, huevos, cremas y patatas. Para el producto, ver [[chorizo-y-embutidos-curados]].",
+  "base": {
+   "for": "unos 150 g de migas",
+   "items": [
+    [
+     "Chorizo curado picante o dulce, sin piel",
+     "250 g"
+    ],
+    [
+     "Pan rallado o miga seca (opcional)",
+     "20 g"
+    ],
+    [
+     "Pimentón ahumado (opcional)",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Quitar la piel del chorizo y cortar en dados de 3-4 mm o en láminas de 2 mm.",
+    "Extender sobre papel de horno en una capa; no se solapan.",
+    "Hornear a 150 °C durante 15-20 minutos, removiendo a mitad, hasta que esté seco y quebradizo.",
+    "Sacar a papel absorbente y escurrir la grasa; guardar la grasa roja.",
+    "Dejar enfriar y picar con cuchillo o en robot a golpes hasta migas de 2 mm.",
+    "Mezclar con pan rallado si se quiere más volumen y con pimentón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "250 g de chorizo dan unos 120-140 g de migas (orientativo)",
+    "note": "La grasa fundida es cerca de un tercio del peso."
+   },
+   {
+    "use": "Grasa recuperada",
+    "ratio": "60-80 g por 250 g de chorizo",
+    "note": "Aceite rojo para aliñar o sofreír."
+   },
+   {
+    "use": "Con pan",
+    "ratio": "15 % del peso de las migas en pan rallado",
+    "note": "Rebaja la grasa y alarga el crujido."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con sobrasada",
+    "note": "Se extiende y se seca más despacio; queda mantecosa."
+   },
+   {
+    "id": null,
+    "name": "Chorizo de la isla",
+    "note": "Con otro embutido curado de la zona; ajustar el tiempo a su grasa."
+   },
+   {
+    "id": null,
+    "name": "Fritas en sartén",
+    "note": "En sartén seca a fuego medio, 6-8 minutos; más rápido pero menos parejo."
+   },
+   {
+    "id": "crujiente-de-bacon",
+    "name": "Crujiente de bacon",
+    "note": "Mismo recurso con panceta."
+   }
+  ],
+  "keys": [
+   "Chorizo curado, no fresco: el fresco no seca igual.",
+   "Dados pequeños y parejos.",
+   "Horno suave para que la grasa salga sin quemar.",
+   "Recuperar la grasa roja.",
+   "Picar en frío."
+  ],
+  "errors": [
+   {
+    "p": "Quedan blandas",
+    "fix": "Poco tiempo. Alargar 5 minutos."
+   },
+   {
+    "p": "Se queman y amargan",
+    "fix": "Horno fuerte. Bajar a 150 °C."
+   },
+   {
+    "p": "Se apelmazan al picar",
+    "fix": "Aún templadas. Esperar a que enfríen del todo."
+   },
+   {
+    "p": "Demasiado grasas",
+    "fix": "No se escurrieron. Secar sobre papel y añadir pan rallado."
+   }
+  ],
+  "history": "El chorizo es un embutido curado de la cocina española hecho con carne de cerdo y pimentón. Secarlo como crujiente es una práctica reciente de cocina de restaurante.",
+  "uses": [
+   "Sobre huevos",
+   "Con vieiras o calamar",
+   "Sobre cremas de legumbre",
+   "Con patatas",
+   "Con pescado blanco"
+  ],
+  "keep": "Hermético con papel absorbente, 5-7 días en frío. Congelable.",
+  "pro": "Prepara con las puntas y los recortes del chorizo del servicio. El aceite rojo sirve para sofreír, para aliñar y para terminar. Alérgenos: gluten si lleva pan rallado; indica que es cerdo y revisa la etiqueta del chorizo (algunos llevan lactosa).",
+  "related": [
+   "chorizo-y-embutidos-curados",
+   "crujiente-de-bacon",
+   "manteca-colorada",
+   "crujientes-salados",
+   "deshidratados-y-crujientes"
+  ]
+ },
+ {
+  "id": "panko-casero",
+  "name": "Panko casero",
+  "name_en": "Homemade panko",
+  "aka": [
+   "pan rallado japonés",
+   "miga gruesa",
+   "pan rallado grueso",
+   "panko",
+   "pan rallado de miga",
+   "japanese breadcrumbs"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Pan blanco sin corteza, rallado grueso y secado sin dorar, que da un empanado ligero, aireado y muy crujiente.",
+  "what": "El panko es pan rallado en copos grandes e irregulares, a partir de pan blanco sin corteza. Absorbe poco aceite y queda más ligero y crujiente que el pan rallado fino. En casa se hace con pan de molde o pan blanco de miga cerrada, rallado y secado en horno bajo. Para empanados, ver [[rebozados-y-empanados]].",
+  "base": {
+   "for": "300 g de panko",
+   "items": [
+    [
+     "Pan de molde blanco o pan blanco sin corteza",
+     "500 g"
+    ],
+    [
+     "Sal fina (opcional)",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Quitar la corteza del pan y cortar en trozos de 3 cm.",
+    "Rallar con el rallador grueso o triturar en robot a pulsos hasta copos de 3-5 mm; no hacer polvo.",
+    "Extender en bandeja en capa de 1 cm.",
+    "Secar en horno a 110-120 °C durante 25-30 minutos, removiendo cada 10, hasta que esté seco pero sin color.",
+    "Dejar enfriar sobre la bandeja; seguirá secándose.",
+    "Tamizar para quitar polvo fino y guardar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Rendimiento",
+    "ratio": "500 g de pan dan unos 300 g de panko seco",
+    "note": "Pierde un tercio o más de su peso en agua y en polvo tamizado."
+   },
+   {
+    "use": "Empanado clásico",
+    "ratio": "harina, huevo batido y panko, en ese orden",
+    "note": "Unos 25-30 g de panko por filete de 150 g."
+   },
+   {
+    "use": "Panko tostado para costra",
+    "ratio": "mezclar con 5 % de aceite y dorar en sartén",
+    "note": "Da color previo al horno."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Panko tostado",
+    "note": "Tostado en sartén con aceite y ajo; para espolvorear sobre gratinados."
+   },
+   {
+    "id": null,
+    "name": "Con hierbas",
+    "note": "Perejil y limón al final, sin dorar."
+   },
+   {
+    "id": null,
+    "name": "Con pan de maíz",
+    "note": "Más sabor y color."
+   },
+   {
+    "id": "costras-de-hierbas-y-frutos-secos",
+    "name": "Costras de hierbas y frutos secos",
+    "note": "Otro uso del pan seco como cobertura."
+   }
+  ],
+  "keys": [
+   "Pan blanco sin corteza para que el color sea uniforme.",
+   "Copos grandes, no polvo.",
+   "Secar sin dorar; el color llega al freír o al hornear.",
+   "Dejar secar del todo en frío antes de guardar.",
+   "Empanar en el momento."
+  ],
+  "errors": [
+   {
+    "p": "Queda polvo",
+    "fix": "Triturado en exceso. Usar pulsos o rallador grueso."
+   },
+   {
+    "p": "Absorbe aceite",
+    "fix": "Húmedo. Secar mejor o dejar reposar 24 horas."
+   },
+   {
+    "p": "Se vuelve duro",
+    "fix": "Pan seco al horno demasiado fuerte. Usar 110 °C."
+   },
+   {
+    "p": "No se pega",
+    "fix": "Falta huevo o harina. Respetar el orden y apretar con la mano."
+   }
+  ],
+  "history": "El panko es de origen japonés y se hace con pan blanco sin corteza. Se ha extendido en la cocina occidental por la ligereza de su empanado.",
+  "uses": [
+   "Pescado frito",
+   "Escalopes",
+   "Croquetas",
+   "Gratinados",
+   "Costra de pescado"
+  ],
+  "keep": "Hermético y seco, 1 mes. Congelable 3 meses.",
+  "pro": "Aprovecha los restos de pan de molde y de pan blanco sin corteza de la mise en place de canapés. Prepara 2-3 kg por semana. Para empanados, mantén en bandeja con papel y sin apilar. Alérgeno: gluten.",
+  "related": [
+   "rebozados-y-empanados",
+   "pan-del-dia-y-pan-viejo",
+   "fritura",
+   "tempura",
+   "costras-de-hierbas-y-frutos-secos"
+  ]
+ },
+ {
+  "id": "costras-de-hierbas-y-frutos-secos",
+  "name": "Costras de hierbas y frutos secos",
+  "name_en": "Herb and nut crusts",
+  "aka": [
+   "costra de pan y hierbas",
+   "costra de pistachos",
+   "costra de almendra",
+   "costra para pescado",
+   "herb crust",
+   "nut crust"
+  ],
+  "cat": "bases",
+  "group": "Crujientes y acabados",
+  "summary": "Mezcla de pan rallado, hierbas, frutos secos y grasa que se prensa sobre carnes o pescados antes de hornear para dar un acabado dorado y crujiente.",
+  "what": "Es una pasta o miga de pan con hierbas picadas, frutos secos molidos, mantequilla y a veces mostaza que se coloca sobre la pieza ya sellada y se gratina o se hornea. Protege el producto del calor directo y añade sabor. Se usa en cordero, ternera, pescados gruesos y verduras. Para el pan, ver [[panko-casero]].",
+  "base": {
+   "for": "unos 530 g, para 8 piezas",
+   "items": [
+    [
+     "Pan rallado o panko",
+     "200 g"
+    ],
+    [
+     "Mantequilla pomada",
+     "150 g"
+    ],
+    [
+     "Pistachos o almendras tostadas, molidos",
+     "100 g"
+    ],
+    [
+     "Perejil, tomillo y ralladura de limón picados",
+     "40 g"
+    ],
+    [
+     "Mostaza de Dijon (30 g en la pasta y 10 g para pincelar)",
+     "40 g"
+    ],
+    [
+     "Ajo rallado",
+     "6 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ]
+   ],
+   "steps": [
+    "Batir la mantequilla pomada con la mostaza, el ajo y la sal hasta crema.",
+    "Mezclar con el pan, los frutos secos molidos, las hierbas y la ralladura hasta tener una pasta desmenuzable.",
+    "Extender entre dos papeles a 4-5 mm y enfriar en nevera 30 minutos.",
+    "Sellar la pieza (cordero, merluza, ternera) en sartén o brasa y salar.",
+    "Pincelar con una película de mostaza y colocar encima la costra cortada a medida.",
+    "Hornear a 200 °C: 6-8 minutos el pescado, hasta 58-60 °C en el núcleo; 10-12 minutos el cordero rosado, retirándolo a 52-54 °C en el núcleo para que suba a 56-58 °C en el reposo de 5 minutos. Gratinar 2 minutos al final."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Costra para cordero",
+    "ratio": "50-60 g por pieza de 200 g",
+    "note": "Capa de unos 5 mm sobre la cara superior."
+   },
+   {
+    "use": "Costra para pescado",
+    "ratio": "30-40 g por 150-180 g de pescado",
+    "note": "Más fina; el pescado se hace antes."
+   },
+   {
+    "use": "Proporción de mantequilla",
+    "ratio": "75 % del peso del pan",
+    "note": "Pegajosa lo justo para formar una capa."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "De pistacho y hierbas",
+    "note": "Clásica para cordero; con menta y perejil."
+   },
+   {
+    "id": null,
+    "name": "De almendra y pimentón",
+    "note": "Más ligera, para pescado blanco y verdura asada."
+   },
+   {
+    "id": null,
+    "name": "De setas",
+    "note": "Con polvo de setas, para ternera y cerdo."
+   },
+   {
+    "id": "polvo-de-setas",
+    "name": "Polvo de setas",
+    "note": "Potenciador para la mezcla."
+   }
+  ],
+  "keys": [
+   "Sellar antes: la costra solo da acabado, no cocina. Cordero bien hecho, 65 °C o más en el núcleo, si lo pide el comensal.",
+   "Mantequilla pomada, no fundida.",
+   "Enfriar la lámina para cortarla limpia.",
+   "Capa fina: gruesa queda cruda por dentro.",
+   "Gratinar al final, con vigilancia."
+  ],
+  "errors": [
+   {
+    "p": "Se desprende",
+    "fix": "Sin mostaza o con pieza húmeda. Secar y pincelar con mostaza."
+   },
+   {
+    "p": "Se quema antes de cocinar la pieza",
+    "fix": "Cocinar antes la pieza casi hecha y gratinar solo al final."
+   },
+   {
+    "p": "Grasienta",
+    "fix": "Poca miga y mucha mantequilla. Ajustar proporciones."
+   },
+   {
+    "p": "Hierbas oscuras",
+    "fix": "Picar justo antes; el perejil se oxida."
+   }
+  ],
+  "history": "Cubrir una pieza de carne con pan, hierbas y grasa es una técnica clásica de la cocina europea. Los frutos secos molidos sustituyen o suman al pan en versiones actuales.",
+  "uses": [
+   "Rack de cordero",
+   "Merluza",
+   "Ternera",
+   "Verduras asadas",
+   "Pescados gruesos"
+  ],
+  "keep": "Masa: 4-5 días en nevera o 2 meses congelada, en láminas ya cortadas.",
+  "pro": "Prepara láminas ya cortadas al tamaño de la pieza y congela entre papeles; se colocan frías y se gratinan en el pase con el salamandra o el horno. Alérgenos: gluten, lácteos, frutos de cáscara y mostaza.",
+  "related": [
+   "panko-casero",
+   "frutos-secos",
+   "tostado-de-frutos-secos",
+   "rebozados-y-empanados",
+   "mantequillas-compuestas",
+   "polvo-de-setas"
+  ]
  }
 ]

@@ -54571,5 +54571,1980 @@
    "pollo-jerk",
    "pimenton-y-noras"
   ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "despiece-de-cerdo",
+  "name": "Despiece de cerdo",
+  "name_en": "Pork butchery",
+  "aka": [
+   "despiezar cerdo",
+   "partir un cerdo",
+   "medio cerdo",
+   "pork breakdown",
+   "cuartos de cerdo"
+  ],
+  "summary": "Cómo se parte media canal de cerdo en piezas grandes y cuál es el mejor uso de cada una, sin tirar nada.",
+  "what": "Una canal de cerdo se divide en dos mitades y cada mitad en cuatro zonas: paleta, lomo con costillar, panceta y jamón. Cada zona da cortes distintos: magros para brasa, grasos para confitar, con colágeno para guiso. En una cocina que compra medias canales o piezas grandes, saber despiezar da rendimiento y permite aprovechar recortes en embutido casero, fondos y rellenos. Los cortes concretos de cada raza están en [[cerdo-iberico]] y [[cerdo-de-capa-blanca]].",
+  "method": [
+   "Sobre mesa limpia y con cuchillos afilados, separa la cabeza y las manos si vienen. Con la media canal con la piel hacia abajo, corta entre costillas y jamón para soltar el jamón por la articulación de la cadera.",
+   "Separa la paleta cortando por detrás de la quinta o sexta costilla, siguiendo la línea natural entre costillas y omoplato.",
+   "Antes de tocar el costillar, saca el solomillo (interior, bajo la columna, en la zona lumbar) entero y sin dañarlo.",
+   "Saca el lomo junto al espinazo pasando el cuchillo pegado al hueso, y deja la panceta con el costillar.",
+   "Separa el costillar de la panceta con un corte por debajo de los huesos. De la panceta, quita las costillas con cuchillo y mano, tirando del hueso.",
+   "Del jamón y la paleta, separa los músculos siguiendo las capas de grasa de unión: así salen cortes limpios en vez de un trozo informe.",
+   "Clasifica ya: magro limpio, grasa dura para chicharrones, recortes para picar, huesos para fondo."
+  ],
+  "ratios": [
+   {
+    "use": "Rendimiento orientativo de media canal",
+    "ratio": "55-65 % de carne y grasa utilizable",
+    "note": "El resto es hueso, piel, cabeza y merma; varía según raza y engorde."
+   },
+   {
+    "use": "Salado de piezas para curar",
+    "ratio": "3-4 % de sal sobre el peso",
+    "note": "Orientativo para piezas pequeñas (menos de 3 kg); en piezas grandes y para el tiempo de curado, sigue la ficha de curados."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cochinillo",
+    "name": "Cochinillo",
+    "note": "Se asa entero o en cuartos, no se despieza igual."
+   },
+   {
+    "id": "jamon-fresco-y-paletilla-de-cerdo",
+    "name": "Jamón y paleta frescos",
+    "note": "Se trabajan por músculos, no como pieza entera."
+   },
+   {
+    "id": null,
+    "name": "Cerdo en canal pequeña",
+    "note": "Con menos peso, los cortes son más cortos y el costillar se vende entero."
+   }
+  ],
+  "keys": [
+   "Sigue siempre las membranas y las capas de grasa entre músculos: el cuchillo corta limpio, sin desgarrar.",
+   "Trabaja la carne fría, entre 0 y 4 °C, y sobre tabla de crudo (roja), aparte de lo cocinado.",
+   "Reserva la grasa dorsal (tocino) y la papada para curar o para chicharrones.",
+   "Marca cada pieza con su corte y la fecha antes de guardarla.",
+   "Un cuchillo de despiece corto y una chaira a mano ahorran más tiempo que cualquier atajo."
+  ],
+  "errors": [
+   {
+    "p": "Cortes con huellas de desgarro",
+    "fix": "Cuchillo sin filo o corte en sierra. Afila y corta con pasada larga, a favor de la grasa de unión."
+   },
+   {
+    "p": "Solomillo dañado o perdido",
+    "fix": "Se saca antes del lomo y del costillar, y se retira con la mano guiada, sin pincharlo."
+   },
+   {
+    "p": "Mezclar carne y recortes",
+    "fix": "Separa en el momento: el recorte con tendón va al picado, el limpio a la plancha."
+   }
+  ],
+  "history": "El despiece del cerdo va ligado a la matanza tradicional, que aprovechaba cada parte para consumir al momento y para curar.",
+  "uses": [
+   "Lomo y chuletas para brasa",
+   "Panceta confitada o a baja temperatura",
+   "Paletilla asada",
+   "Carrilleras guisadas",
+   "Recortes para chorizo o relleno"
+  ],
+  "keep": "La carne despiezada se guarda tapada a 0-4 °C, abajo en la cámara y lejos de lo cocinado, y se usa en 3 días; envasada al vacío, 5-6 días. Para más tiempo, congela cada pieza por separado.",
+  "pro": "En una cocina de brasa se despieza una vez por semana y se deja todo porcionado y etiquetado: chuletas listas para la parrilla, panceta preparada, huesos tostados para fondo. Un despiece de media canal lleva 40-60 minutos a un oficial con práctica.",
+  "related": [
+   "cerdo-iberico",
+   "costillas-de-cerdo",
+   "jamon-fresco-y-paletilla-de-cerdo",
+   "chuletas-y-cinta-de-lomo-de-cerdo",
+   "carrillada-de-cerdo",
+   "cortes-de-cuchillo"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "despiece-de-vacuno",
+  "name": "Despiece de vacuno",
+  "name_en": "Beef butchery",
+  "aka": [
+   "despiezar ternera",
+   "cuartos de vacuno",
+   "despiece de ternera",
+   "beef breakdown",
+   "partir un cuarto de vaca"
+  ],
+  "summary": "Cómo se divide un cuarto de vacuno en piezas y qué corte sale de cada zona para plancha, brasa o guiso.",
+  "what": "El vacuno se vende en cuartos, delanteros y traseros. Cada zona trabaja de forma distinta, por eso da cortes distintos: el lomo y la cadera, poco movidos, son tiernos y van a brasa; el cuello, la aguja y la falda, muy trabajados, son duros y con colágeno, y piden guiso largo. Entender el mapa evita cocinar un corte con la técnica equivocada. El detalle de cada corte está en [[cortes-de-vacuno]] y en [[cortes-de-guiso-de-vacuno]].",
+  "method": [
+   "Empieza por el cuarto trasero: separa la pierna (contra, tapa, babilla, redondo) del lomo con un corte entre la última vértebra lumbar y la cadera.",
+   "Saca el solomillo, que va pegado a la columna en la zona lumbar, tirando de la cabeza (extremo ancho) hacia la cola.",
+   "Deshuesa el lomo alto (entrecot) y el lomo bajo, pegando el cuchillo al hueso; deja la costilla si vas a servir chuletón.",
+   "En el delantero, separa la paletilla (espaldilla y brazuelo) del costillar por la articulación; saca la falda y las costillas.",
+   "Cada pieza se desglosa por músculos siguiendo las membranas: así sale redondo, tapa y babilla de la pierna, o espaldilla y morcillo del delantero.",
+   "Limpia el exceso de grasa dura y la plata (membrana nacarada) antes de porcionar; el nervio bruto va a fondo, el recorte magro a picar.",
+   "Porciona por corte y uso: plancha, brasa, guiso, picado."
+  ],
+  "ratios": [
+   {
+    "use": "Rendimiento de un cuarto trasero deshuesado",
+    "ratio": "65-75 % de carne limpia",
+    "note": "Depende de edad, raza y engrasado; el resto es hueso, grasa y merma."
+   },
+   {
+    "use": "Grosor de corte para brasa",
+    "ratio": "3-5 cm en lomo y entrecot",
+    "note": "Menos de 2,5 cm se pasa antes de dorar bien."
+   }
+  ],
+  "variants": [
+   {
+    "id": "ternera-lechal",
+    "name": "Ternera lechal",
+    "note": "Piezas pequeñas, carne pálida, se despieza con corte más fino."
+   },
+   {
+    "id": "vacuno-por-razas-y-edades",
+    "name": "Vacuno por razas y edades",
+    "note": "Cambia el peso de las piezas y la grasa de cobertura."
+   },
+   {
+    "id": "maduracion-de-carne",
+    "name": "Maduración en pieza",
+    "note": "Se madura entero, con hueso, antes de despiezar."
+   }
+  ],
+  "keys": [
+   "Divide por membranas, no por la mitad del músculo: las piezas salen limpias y de textura uniforme.",
+   "El solomillo se retira al principio, nunca al final: lleva poca grasa y se daña fácil.",
+   "La grasa y plata se quitan siempre antes de porcionar, no después.",
+   "Los recortes con nervio son la base de un buen fondo oscuro.",
+   "Marca cada pieza con el corte y la fecha de despiece.",
+   "Crudo siempre en tabla y cuchillos propios (tabla roja) y en la parte baja de la cámara, a 0-2 °C."
+  ],
+  "errors": [
+   {
+    "p": "Cortes con fibra rota",
+    "fix": "Cuchillo sin filo o cortes sin seguir la membrana. Pasada larga y firme."
+   },
+   {
+    "p": "Tapa y contra mezcladas",
+    "fix": "Son cortes con textura distinta; sepáralos antes de porcionar."
+   },
+   {
+    "p": "Carne con exceso de grasa dura",
+    "fix": "Pulir con cuchillo flexible antes de porcionar; esa grasa no se funde en brasa."
+   }
+  ],
+  "history": "El despiece en cuartos y piezas es la base del oficio de carnicero. Los nombres de los cortes cambian de región, por eso conviene fijar siempre el nombre y el uso que le da la propia cocina.",
+  "uses": [
+   "Chuletón y entrecot a la brasa",
+   "Solomillo para plancha",
+   "Guisos con morcillo y carrillera",
+   "Carne picada para hamburguesa",
+   "Carpaccio con redondo"
+  ],
+  "keep": "Carne despiezada al vacío, 0-2 °C, hasta 10-14 días según la pieza y la fecha de envasado que marque el proveedor. Una vez abierta, usa en 2-3 días. Para congelar, porciona y envasa al vacío.",
+  "pro": "Una cocina de brasa recibe piezas ya despiezadas en grandes cortes; el trabajo es pulir, madurar y porcionar a diario. Mantén cada corte con su peso en etiqueta y cuenta los rendimientos para ajustar la compra. Trabaja en tandas, sin dejar la carne fuera de frío más de lo necesario.",
+  "related": [
+   "cortes-de-vacuno",
+   "cortes-de-guiso-de-vacuno",
+   "solomillo-de-vacuno",
+   "entrecot-y-ojo-de-bife",
+   "pulir-y-limpiar-carnes",
+   "maduracion-de-carne"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "laminar-pescado-crudo",
+  "name": "Laminar pescado crudo",
+  "name_en": "Slicing raw fish",
+  "aka": [
+   "cortar sashimi",
+   "cortar pescado para crudo",
+   "laminar para carpaccio",
+   "yanagiba",
+   "corte de sashimi"
+  ],
+  "summary": "Cómo cortar lonchas de pescado crudo con un solo gesto de cuchillo, ángulo y grosor según la especie, para sashimi y platos fríos.",
+  "what": "Laminar pescado crudo es cortar a favor de la fibra o contra ella, en un movimiento largo de cuchillo, sin aserrar, para que la superficie quede lisa y brillante. Se hace sobre lomos sin piel ni espinas, muy fríos y bien secos. Como el pescado se come sin cocer, la limpieza, la frescura y la seguridad mandan antes que el corte. La técnica complementa [[sushi-y-sashimi]] y [[fileteado-de-pescado]].",
+  "method": [
+   "Parte de pescado fresco (ver [[senales-de-frescura-del-pescado]]). Para comer crudo, congélalo antes a -20 °C o menos durante al menos 24 horas en toda la pieza (o -35 °C durante 15 horas), por el riesgo de anisakis; el de acuicultura puede estar exento según la norma, pero confirma con el proveedor y pide el certificado. Salar, marinar o limón no matan el parásito.",
+   "Descongela en cámara a 0-4 °C, sécalo con papel y mantenlo entre 0 y 2 °C hasta cortar: frío firme, corte limpio. Cadena de frío sin cortes desde la recepción.",
+   "Coloca el lomo con la parte ancha hacia ti. Con el cuchillo largo y muy afilado, apoya el talón y tira hacia ti en un solo trazo, usando toda la hoja.",
+   "Corta a 90° (hira-zukuri) para lonchas rectas y gruesas de atún, salmón o pez limón. Para pescado blanco firme (lubina, dorada, rodaballo) inclina la hoja unos 30-45° y corta fino, casi translúcido (sogi o usu-zukuri).",
+   "Retira cada loncha con la mano o con la hoja, sin amontonarlas.",
+   "Limpia la hoja con paño húmedo entre cortes para que no arrastre, y lava tabla y cuchillo antes de pasar a otro producto."
+  ],
+  "ratios": [
+   {
+    "use": "Pescado blanco firme (lubina, dorada, rodaballo)",
+    "ratio": "1-2 mm, en ángulo",
+    "note": "Finas, casi translúcidas, se comen de a dos o tres."
+   },
+   {
+    "use": "Atún, salmón, pez limón",
+    "ratio": "5-8 mm",
+    "note": "Más gruesas: la grasa pide bocado."
+   },
+   {
+    "use": "Pulpo cocido y calamar ya cocinado",
+    "ratio": "2-3 mm, en bies",
+    "note": "Cortes cruzados para que no resulte duro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "atun-de-aleta-azul-cortes-de-sushi",
+    "name": "Atún para sushi",
+    "note": "Se corta según la zona del lomo: el toro fino, el akami más grueso."
+   },
+   {
+    "id": "curado-de-pescado",
+    "name": "Pescado curado",
+    "note": "Tras el curado se lamina más fino."
+   },
+   {
+    "id": null,
+    "name": "Tataki",
+    "note": "Se sella por fuera antes de laminar, corte algo más grueso."
+   }
+  ],
+  "keys": [
+   "Cuchillo largo y muy afilado; si sierra, el corte queda desgarrado.",
+   "Un solo trazo por loncha: tirar hacia ti con toda la hoja.",
+   "Pescado frío (0-2 °C) y superficie seca.",
+   "Corta el pescado magro más fino y el graso más grueso.",
+   "Sirve en seguida; la loncha laminada se seca en pocos minutos.",
+   "Seguridad: pescado congelado según norma antes de servir crudo; tabla y cuchillo exclusivos de crudo y lavados entre piezas."
+  ],
+  "errors": [
+   {
+    "p": "Lonchas rotas o con pelos",
+    "fix": "Cuchillo sin filo o pescado demasiado blando. Enfría y afila."
+   },
+   {
+    "p": "Aserrar con el cuchillo",
+    "fix": "Un solo trazo largo; si necesitas ir y venir, el cuchillo es corto o está romo."
+   },
+   {
+    "p": "Loncha con espina pequeña",
+    "fix": "Revisa con el dedo por la línea central antes de cortar y retira con pinzas."
+   }
+  ],
+  "history": "El corte en un solo trazo es propio de la cocina japonesa del pescado crudo, y ha pasado a la cocina mediterránea de crudos, carpaccios y ceviches.",
+  "uses": [
+   "Sashimi",
+   "Carpaccio de pescado",
+   "Tiradito",
+   "Crudos con cítricos",
+   "Ceviche"
+  ],
+  "keep": "El pescado laminado no se guarda: se corta justo antes de servir. El lomo entero listo, en paños secos y recipiente tapado, 0-2 °C, máximo 24 horas.",
+  "pro": "En servicio se tiene el lomo limpio y frío en cámara o en cubeta con hielo (sin contacto directo del pescado con el agua), tapado con paño húmedo, y se corta a la comanda. Mantén un cuchillo de laminar y una tabla exclusivos para crudo (tabla azul en el código de colores).",
+  "related": [
+   "sushi-y-sashimi",
+   "fileteado-de-pescado",
+   "senales-de-frescura-del-pescado",
+   "curado-de-pescado",
+   "afilar-y-cuidar-cuchillos",
+   "cortes-de-cuchillo"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "desespinar-pescado",
+  "name": "Desespinar pescado",
+  "name_en": "Pin-boning fish",
+  "aka": [
+   "quitar espinas",
+   "sacar espinas",
+   "pin bone",
+   "espinas intramusculares",
+   "pinzas de pescado"
+  ],
+  "summary": "Cómo localizar y sacar las espinas finas que quedan en el filete después de filetear, sin romper la carne.",
+  "what": "Una vez fileteado, el lomo todavía lleva una hilera de espinas pequeñas, las intramusculares, que no se cortan con cuchillo: se arrancan con pinzas, una por una. Cada especie las lleva en un sitio distinto, y en algunas son muy finas y numerosas. Desespinar bien es lo que separa un filete de restaurante de uno problemático. Filetear ([[fileteado-de-pescado]]) es separar el lomo del esqueleto con cuchillo; desespinar es el repaso posterior, con pinzas, del filete ya suelto.",
+  "method": [
+   "Coloca el filete con la piel hacia abajo sobre una tabla fría y seca, apoyado en el borde para que se arquee un poco.",
+   "Pasa la yema de los dedos por la línea central del filete, desde la cabeza hacia la cola y al revés: las espinas se notan como pequeñas puntas.",
+   "Con pinzas de punta ancha, agarra la espina por la base, cerca de la carne, y tira a favor de su ángulo, no hacia arriba.",
+   "Sujeta la carne con la otra mano para que no se levante, y saca la espina despacio si es larga.",
+   "Repite por toda la línea, hasta que el dedo no encuentre nada.",
+   "En pescados como merluza, bacalao o salmón se puede cortar una tira en V alrededor de la línea de espinas para retirarlas en bloque.",
+   "Lava con agua fría, seca y sigue con la porción."
+  ],
+  "ratios": [
+   {
+    "use": "Salmón y pescados de carne firme",
+    "ratio": "unas 20-30 espinas por filete",
+    "note": "Hilera central, largas y fáciles de agarrar; el número varía con el tamaño."
+   },
+   {
+    "use": "Merluza y bacalao",
+    "ratio": "hilera corta, unas 8-12 espinas",
+    "note": "En el centro del lomo; orientativo, depende de la pieza."
+   },
+   {
+    "use": "Pescados con muchas espinas (sardina, boquerón)",
+    "ratio": "Se abre y se quita la espina central",
+    "note": "No se usan pinzas: se desespina entero, en libro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-entero",
+    "name": "Limpiar y racionar pescado",
+    "note": "Antes de desespinar, el pescado se limpia y se saca en lomos."
+   },
+   {
+    "id": "pescado-a-la-espalda",
+    "name": "Pescado a la espalda",
+    "note": "Se abre por el lomo y se retira la espina central."
+   },
+   {
+    "id": "despiece-de-pescados-grandes",
+    "name": "Pescados grandes",
+    "note": "Se cortan en tranchas antes de desespinar."
+   }
+  ],
+  "keys": [
+   "Pinzas de punta plana y limpias, que agarren sin romper.",
+   "Tira de la espina en el sentido en que está clavada, no hacia arriba.",
+   "Pasa el dedo para comprobar: una espina que queda es un problema en la mesa.",
+   "El pescado frío se desespina mejor que el pescado a temperatura ambiente.",
+   "Tirar de golpe rompe la carne: tira despacio y con firmeza.",
+   "Pinzas y tabla de pescado limpias y desinfectadas; el pescado vuelve a la cámara en cuanto lo acabas."
+  ],
+  "errors": [
+   {
+    "p": "Carne rota al tirar",
+    "fix": "Estás tirando hacia arriba o con pinzas gastadas. Tira a favor del ángulo de la espina."
+   },
+   {
+    "p": "Se parte la espina y queda la punta",
+    "fix": "Agarra más abajo, cerca de la carne; si queda, localiza con el dedo y vuelve a agarrar."
+   },
+   {
+    "p": "Pescado templado y blando",
+    "fix": "Enfría 10 minutos en cámara antes de desespinar."
+   }
+  ],
+  "history": "El desespinado a pinzas es un oficio de cocina y pescadería: dar el filete limpio de espinas es parte del trato al cliente en la cocina de pescado.",
+  "uses": [
+   "Filetes para plancha y brasa",
+   "Lomos para crudo",
+   "Porciones de pescado de menú",
+   "Rellenos y rollitos"
+  ],
+  "keep": "Una vez desespinado, el filete se guarda seco, sobre papel, tapado, a 0-2 °C, hasta 24 horas. Para congelar, envasa al vacío por porciones.",
+  "pro": "En la mise en place del pescado se desespina todo lo del día en una sesión; guarda las espinas y recortes para fumet. Anota cada especie y sus espinas en la cabeza: se aprende pronto.",
+  "related": [
+   "fileteado-de-pescado",
+   "pescado-entero",
+   "despiece-de-pescados-grandes",
+   "pescado-a-la-espalda",
+   "cabezas-y-colas-de-pescado",
+   "punto-del-pescado"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "supremas-de-citricos",
+  "name": "Supremas de cítricos",
+  "name_en": "Citrus supremes",
+  "aka": [
+   "gajos pelados",
+   "gajos sin piel",
+   "segmentos de naranja",
+   "pelar a vivo",
+   "naranja a vivo"
+  ],
+  "summary": "Cómo sacar los gajos de naranja, pomelo, lima o limón sin nada de piel blanca, y aprovechar el zumo que queda.",
+  "what": "Una suprema es un gajo de cítrico sin cáscara, sin la parte blanca y sin la membrana que lo envuelve, solo la pulpa. Se usa en ensaladas, pescados, postres y como guarnición ácida y limpia. Es una técnica de cuchillo y paciencia: con cítricos de buena piel y bien afilado el cuchillo, el gajo sale entero. Complementa [[citricos]] y [[sabor-citrico]].",
+  "method": [
+   "Corta una rodaja fina arriba y abajo para dar estabilidad y dejar ver la pulpa.",
+   "Apoya la fruta sobre una de las bases y, con el cuchillo curvo de oficio, baja siguiendo la curva, quitando piel y parte blanca en tiras, hasta ver pulpa limpia en toda la superficie.",
+   "Repasa y quita cualquier resto de blanco que quede.",
+   "Sujeta la fruta en la mano sobre un cuenco. Pasa el cuchillo pegado a la membrana, desde el borde hacia el centro, a un lado de cada gajo; gira la hoja y sal por el otro lado: el gajo cae.",
+   "Repite con todos los gajos, dejando las membranas «de libro» en la mano.",
+   "Exprime lo que queda de la fruta sobre el cuenco para aprovechar el zumo.",
+   "Guarda las supremas en su propio jugo."
+  ],
+  "ratios": [
+   {
+    "use": "Naranja de zumo o de mesa",
+    "ratio": "8-10 supremas por naranja",
+    "note": "Según el tamaño; las navel salen mejor por pocas semillas."
+   },
+   {
+    "use": "Rendimiento de supremas",
+    "ratio": "45-55 % del peso de la fruta",
+    "note": "El resto es piel, blanco y membranas; el zumo del exprimido se suma aparte."
+   },
+   {
+    "use": "Zumo residual al exprimir las membranas",
+    "ratio": "20-40 ml por naranja",
+    "note": "Para vinagretas o salsa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "ensaladas-de-citricos",
+    "name": "Ensaladas de cítricos",
+    "note": "Mezcla de supremas de varios cítricos con hierbas y aceite."
+   },
+   {
+    "id": "salsas-citricas-para-pescado",
+    "name": "Salsas de cítricos",
+    "note": "Las supremas pueden ir a la salsa troceadas."
+   },
+   {
+    "id": "citricos-confitados",
+    "name": "Cítricos confitados",
+    "note": "Para dulce, con la piel en lugar de supremas."
+   }
+  ],
+  "keys": [
+   "Cuchillo pequeño y muy afilado: si hace falta fuerza, no corta.",
+   "Fruta bien firme y fría, más fácil de manejar.",
+   "Quita todo el blanco: amarga.",
+   "Trabaja sobre un cuenco para recoger el zumo.",
+   "Sirve en seguida o guarda en el jugo: se secan al aire.",
+   "Lava y seca la fruta por fuera antes de pelarla; y atención al cuchillo: la fruta mojada resbala."
+  ],
+  "errors": [
+   {
+    "p": "Gajos rotos",
+    "fix": "Cuchillo sin filo o cortes sin seguir la membrana. Pasa pegado a la membrana, sin presionar."
+   },
+   {
+    "p": "Sabor amargo",
+    "fix": "Queda parte blanca. Repasa y pela otra vez."
+   },
+   {
+    "p": "Supremas secas o aguadas",
+    "fix": "Se han dejado al aire demasiado o en exceso de agua. Guardar en su zumo, tapadas."
+   }
+  ],
+  "history": "El gajo pelado a vivo es una técnica clásica de la cocina europea de postres y ensaladas, y se ha extendido por toda la cocina de producto.",
+  "uses": [
+   "Ensaladas de cítricos",
+   "Pescado a la plancha con suprema",
+   "Postres fríos",
+   "Guarnición de ceviche",
+   "Segundos de ave o pato"
+  ],
+  "keep": "En su zumo, en recipiente tapado, 0-4 °C, hasta 24-36 horas. Después pierden textura y se vuelven blandas.",
+  "pro": "Prepara las supremas del día en la mise en place y guarda el zumo aparte para vinagretas. Una cocina de brasa las usa para refrescar pescado graso, cerdo y pulpo.",
+  "related": [
+   "citricos",
+   "ensaladas-de-citricos",
+   "salsas-citricas-para-pescado",
+   "sabor-citrico",
+   "cortes-de-cuchillo",
+   "citricos-confitados"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "desangrar-pescado",
+  "name": "Desangrar pescado (ikejime)",
+  "name_en": "Ikejime, bleeding fish",
+  "aka": [
+   "ikejime",
+   "sacrificio de pescado",
+   "matar el pescado",
+   "pescado desangrado",
+   "sangrado de pescado"
+  ],
+  "summary": "Sacrificar el pescado de forma rápida, destruyendo el cerebro y desangrándolo, para conservar frescura y textura.",
+  "what": "El ikejime es una técnica japonesa que mata al pescado en segundos con un pinchazo en el cerebro, seguido de un corte para desangrarlo y, a veces, de la destrucción de la médula. Un pescado que muere con estrés, golpeado o asfixiado gasta rápido sus reservas de energía, entra en rigor antes y su carne se vuelve blanda y con sabor más fuerte. Con ikejime la carne queda tensa, limpia y se mantiene mejor. Es una técnica para pescado vivo de tamaño medio o grande (dorada, lubina, seriola, pargo, atún, etc.); en pescado pequeño no compensa. El punto exacto y la profundidad dependen de la especie. Se complementa con [[rigor-mortis]] y [[maduracion-de-pescado]].",
+  "method": [
+   "Ten el pescado vivo en agua fría y tranquila: cuanto menos estrés, mejor.",
+   "Sácalo, sujétalo con un paño húmedo y localiza el punto del cerebro: en general, justo por encima y algo por detrás del ojo; la posición exacta varía con la especie.",
+   "Con una punta fina (pico de ikejime, punzón o cuchillo corto) clava de un golpe seco y firme: el pescado deja de moverse de inmediato y los ojos y las aletas se relajan.",
+   "Corta para desangrar: en el arco branquial (o en la base de la cola en piezas grandes, según la especie), sin tocar el estómago. Mételo enseguida en agua de mar fría con hielo, o con hielo y sal si no hay agua de mar, y deja sangrar entre 5 y 15 minutos según el tamaño, hasta que el agua deje de salir roja.",
+   "Si quieres, introduce un alambre fino por el canal de la médula (shinkei-jime) para destruirla: evita espasmos y retrasa el rigor. Se hace tras el sangrado y requiere práctica.",
+   "Seca, eviscera y guarda sobre hielo, sin contacto directo con el pescado ni con el agua de deshielo, tapado."
+  ],
+  "ratios": [
+   {
+    "use": "Tiempo de sangrado en agua con hielo",
+    "ratio": "5-15 minutos",
+    "note": "Menos en piezas pequeñas, más en grandes; hasta que el agua deje de salir roja."
+   },
+   {
+    "use": "Temperatura de conservación",
+    "ratio": "0-2 °C, sin agua dulce",
+    "note": "Con hielo en escamas y rejilla para que escurra el deshielo."
+   },
+   {
+    "use": "Maduración útil",
+    "ratio": "1-5 días según especie",
+    "note": "Orientativo: depende de la especie, el tamaño y el uso; en piezas grandes se controla con cuidado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "maduracion-de-pescado",
+    "name": "Maduración del pescado",
+    "note": "Tras ikejime, algunos pescados mejoran en cámara."
+   },
+   {
+    "id": "senales-de-frescura-del-pescado",
+    "name": "Señales de frescura",
+    "note": "Un pescado con ikejime se reconoce por el ojo claro y la carne firme."
+   },
+   {
+    "id": null,
+    "name": "Matar con golpe y sangrado",
+    "note": "Versión sencilla: golpe seco en la cabeza y corte de branquias."
+   }
+  ],
+  "keys": [
+   "Rapidez y calma: el pescado no puede sufrir estrés antes del golpe.",
+   "Punto exacto en el cerebro: se aprende con práctica sobre especies concretas.",
+   "Desangra en agua fría con hielo (mejor de mar), no en agua dulce sola.",
+   "El pescado desangrado se conserva y madura mejor, no solo se come mejor.",
+   "Los útiles se mantienen limpios y desinfectados entre pescados.",
+   "Ikejime no sustituye a la congelación: el pescado que se sirve crudo sigue necesitando el tratamiento contra anisakis según la norma."
+  ],
+  "errors": [
+   {
+    "p": "El pescado aún se mueve",
+    "fix": "No se ha dañado el cerebro. Repite el golpe con más precisión."
+   },
+   {
+    "p": "Carne con sangre residual",
+    "fix": "Se ha sangrado poco tiempo. Deja unos minutos más en agua con hielo."
+   },
+   {
+    "p": "Rigor demasiado rápido",
+    "fix": "El pescado ha pasado estrés. Trabaja con calma desde la pesca."
+   }
+  ],
+  "history": "Es una técnica de la pesca y cocina japonesas, extendida hoy por pescadores y cocinas de todo el mundo que trabajan pescado vivo o recién capturado.",
+  "uses": [
+   "Sashimi y crudos",
+   "Pescado a la brasa",
+   "Pescado madurado",
+   "Pescado para servir entero"
+  ],
+  "keep": "El pescado desangrado y eviscerado, en hielo escamado, 0-2 °C, aguanta con calidad unos días; la maduración se controla por especie.",
+  "pro": "Si recibes pescado vivo o de pesca local, el cocinero puede desangrar al llegar. Para compras de pescadería, pide que lo hayan trabajado así, y revisa ojo, branquias y carne.",
+  "related": [
+   "rigor-mortis",
+   "maduracion-de-pescado",
+   "senales-de-frescura-del-pescado",
+   "pescado-entero",
+   "sushi-y-sashimi",
+   "punto-del-pescado"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "sacrificar-crustaceos",
+  "name": "Sacrificar crustáceos vivos",
+  "name_en": "Killing live crustaceans",
+  "aka": [
+   "matar bogavante",
+   "matar langosta",
+   "sacrificar bogavante",
+   "partir bogavante vivo",
+   "matar cangrejo"
+  ],
+  "summary": "Cómo sacrificar bogavante, langosta o cangrejo con el menor sufrimiento posible: enfriar primero y cortar el sistema nervioso.",
+  "what": "Los crustáceos se sacrifican justo antes de cocinarlos, porque su carne se degrada en cuanto mueren. La forma más rápida y menos cruel es enfriarlos para aletargarlos y destruir enseguida los centros nerviosos con un corte de cuchillo en la cabeza. No se hierven vivos ni se dejan agonizar. Después se cocina como en [[coccion-de-marisco]] o se prepara para la brasa ([[marisco-a-la-brasa]]).",
+  "method": [
+   "Enfría el crustáceo antes: 20-30 minutos en el congelador o en cámara muy fría, o cubierto de hielo, sin llegar a congelarlo y sin agua dulce. Se aletarga y queda más manejable.",
+   "Colócalo boca abajo sobre la tabla, con la cabeza hacia ti y las pinzas sujetas con gomas o la mano protegida con guante.",
+   "Bogavante: localiza la cruz de la cabeza, detrás de los ojos. Con un cuchillo muy afilado, clava la punta de un golpe firme hasta tocar la tabla y baja la hoja hacia delante, entre los ojos: el animal deja de moverse en segundos.",
+   "Para partirlo en dos, sigue la línea media de la cabeza a la cola en un solo gesto. Para cocer entero, basta el corte de la cabeza.",
+   "Langosta y cangrejo: el punto nervioso varía con la especie; enfría bien y pide a tu proveedor que te enseñe dónde pinchar (en el cangrejo, por abajo, en el centro del cuerpo). Comprueba que no hay reflejo antes de cocinar.",
+   "Quita el intestino (hilo oscuro de la cola) y la bolsa de la cabeza.",
+   "Cocina de inmediato. Si debes esperar, refrigera tapado a 0-2 °C solo unas horas."
+  ],
+  "ratios": [
+   {
+    "use": "Bogavante de 500-600 g, hervido",
+    "ratio": "8-10 minutos desde que el agua vuelve a hervir",
+    "note": "Orientativo: en [[coccion-de-marisco]] son 7-9 minutos; el centro de la cola, a 55-60 °C. Enfría en hielo con sal."
+   },
+   {
+    "use": "Bogavante a la brasa, partido",
+    "ratio": "3-4 minutos por la carne y 3-4 por el caparazón",
+    "note": "Orientativo, 6-8 minutos en total como en [[marisco-a-la-brasa]]; con aceite y sal, sin pasarse."
+   },
+   {
+    "use": "Cangrejo grande, hervido",
+    "ratio": "15-20 minutos por kilo en agua hirviendo",
+    "note": "Según tamaño, desde que vuelve a hervir; orientativo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cigala-y-langosta",
+    "name": "Cigala y langosta",
+    "note": "Se sacrifican igual, con tamaño distinto."
+   },
+   {
+    "id": "buey-de-mar-y-centollo",
+    "name": "Buey de mar y centollo",
+    "note": "Se enfrían y se cortan por el centro del caparazón."
+   },
+   {
+    "id": null,
+    "name": "Enfriado previo",
+    "note": "Enfriar antes es práctica recomendada para reducir el estrés y manejar mejor al animal; no sustituye al corte, que es lo que mata."
+   }
+  ],
+  "keys": [
+   "Cuchillo muy afilado y gesto seguro: dudar alarga el sufrimiento.",
+   "Enfriar antes facilita el manejo y reduce el estrés del animal.",
+   "Nunca hiervas ni asas un crustáceo vivo, ni lo dejes agonizar.",
+   "No guardes crustáceos muertos crudos más de unas horas, a 0-2 °C.",
+   "El sacrificio y la cocción van seguidos, sin intervalos.",
+   "Respeta la normativa de bienestar animal y usa guante anticorte: pinzas y cuchillo hieren."
+  ],
+  "errors": [
+   {
+    "p": "El animal sigue moviéndose",
+    "fix": "No se ha cortado el punto correcto. Repite el corte de inmediato en la cabeza; no lo cocines hasta que no haya reflejo."
+   },
+   {
+    "p": "Carne blanda y pastosa",
+    "fix": "Se ha dejado muerto demasiado tiempo crudo. Cocina en el momento."
+   },
+   {
+    "p": "Cuchillo que patina",
+    "fix": "Caparazón húmedo. Seca con paño, apoya bien en la tabla y afila el cuchillo."
+   }
+  ],
+  "history": "Cocinar crustáceos vivos es costumbre de las cocinas de costa; la discusión sobre la forma más humana de hacerlo ha llevado a normas y métodos nuevos en los últimos años.",
+  "uses": [
+   "Bogavante a la brasa",
+   "Arroces de bogavante",
+   "Cigalas a la plancha",
+   "Crustáceos hervidos",
+   "Bisque y fondos"
+  ],
+  "keep": "Crustáceos vivos: 4-8 °C, en cámara húmeda, cubiertos de paño húmedo, sin agua dulce. Tras sacrificarlos, cocínalos en el momento.",
+  "pro": "En servicio, se prepara el crustáceo a la comanda o en la prep inmediata, nunca horas antes. Cabezas y cáscaras van a [[fondo-de-marisco]] o [[bisque]].",
+  "related": [
+   "coccion-de-marisco",
+   "marisco-a-la-brasa",
+   "cigala-y-langosta",
+   "buey-de-mar-y-centollo",
+   "fondo-de-marisco",
+   "extraer-carne-de-crustaceos"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "extraer-carne-de-crustaceos",
+  "name": "Extraer carne de crustáceos",
+  "name_en": "Picking shellfish meat",
+  "aka": [
+   "abrir bogavante",
+   "sacar carne de bogavante",
+   "desmenuzar cangrejo",
+   "pelar cangrejo",
+   "sacar carne de cangrejo"
+  ],
+  "summary": "Cómo sacar la carne de bogavante, cangrejo y gambas cocidas sin romperla, y qué hacer con cáscaras y corales.",
+  "what": "Una vez cocido y frío, el crustáceo se abre con cuchillo y tijeras para sacar la carne entera: cola y pinzas del bogavante, patas y cuerpo del cangrejo. Es trabajo de paciencia y limpieza. Lo que sobra, cáscaras, cabeza y coral, no se tira: da sabor a [[fondo-de-marisco]], [[bisque]] y [[glace-de-marisco]]. Antes se habrá cocido bien, siguiendo [[coccion-de-marisco]].",
+  "method": [
+   "Cuece el crustáceo y enfría en agua con hielo hasta que se pueda tocar.",
+   "Bogavante: gira cola y cabeza para separarlas; con tijeras corta el caparazón de la cola por el lado ventral y saca la carne entera.",
+   "Pinzas: separa en las articulaciones, con el dorso de un cuchillo golpea la parte gruesa para romper y saca la carne en una pieza; retira el cartílago interior.",
+   "Cabeza y cuerpo: abre el cuerpo, separa el coral (la parte cremosa verde de la cabeza) y la hueva si la hay, y quita las branquias.",
+   "Cangrejo: abre el caparazón por debajo, retira las agallas (barbas), saca la carne blanca del cuerpo con una cuchara o pincho y reserva la parda por separado.",
+   "Gambas cocidas: aprieta la cola, retira el caparazón y la tripa (ver [[pelar-gambas-y-langostinos]]).",
+   "Guarda carne, coral y cáscaras por separado."
+  ],
+  "ratios": [
+   {
+    "use": "Bogavante de 500 g cocido",
+    "ratio": "120-150 g de carne útil",
+    "note": "Algo más de cola y pinzas; el resto, cáscara y cabeza."
+   },
+   {
+    "use": "Cangrejo de 800 g",
+    "ratio": "150-200 g de carne blanca y parda",
+    "note": "Muy variable según la muda."
+   },
+   {
+    "use": "Gamba o langostino cocido",
+    "ratio": "35-45 % de carne sobre el peso con cabeza",
+    "note": "Con cabeza, la carne es poca; aprovecha cabezas para el fondo. Orientativo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "buey-de-mar-y-centollo",
+    "name": "Centollo y buey de mar",
+    "note": "Se trabaja con cuchara y pincho para sacar carne de las patas."
+   },
+   {
+    "id": "necora-y-cangrejos",
+    "name": "Nécora y cangrejos pequeños",
+    "note": "Se rompen para sopas y salsas."
+   },
+   {
+    "id": "cangrejo-real-y-de-las-nieves",
+    "name": "Cangrejo real y de las nieves",
+    "note": "Se compran en patas ya cocidas, listas para abrir."
+   }
+  ],
+  "keys": [
+   "Trabaja con el marisco frío pero no helado, para que la carne se suelte.",
+   "Tijeras de cocina fuertes ahorran tiempo y cortes.",
+   "Quita siempre el cartílago de las pinzas y la tripa de la cola.",
+   "Guarda el coral y la hueva: valen en salsas, mantequillas y arroces.",
+   "Haz una limpieza final con la punta del cuchillo para sacar trocitos de cáscara.",
+   "Tijeras y cuchillo con cuidado: las cáscaras cortan; usa guante de malla o anticorte para romper pinzas."
+  ],
+  "errors": [
+   {
+    "p": "Carne rota en trozos",
+    "fix": "Se ha forzado la cáscara. Usa tijeras y abre por donde cede."
+   },
+   {
+    "p": "Trozos de cáscara en la carne",
+    "fix": "Repasa con la punta del dedo y con pinzas antes de servir."
+   },
+   {
+    "p": "Carne seca y gomosa",
+    "fix": "Estaba pasada de cocción. Ajusta el tiempo."
+   }
+  ],
+  "history": "El trabajo de abrir y limpiar marisco es oficio de cocinas de costa y de restaurantes de marisco desde hace siglos, a mano y con utensilios sencillos.",
+  "uses": [
+   "Ensaladas y cócteles",
+   "Rellenos y croquetas",
+   "Arroces secos",
+   "Rilletes y patés",
+   "Platos fríos de marisco"
+  ],
+  "keep": "La carne extraída se guarda tapada sobre hielo, a 0-2 °C, y se usa el mismo día o a las 24 horas, en utensilios limpios. Cáscaras y cabezas, al fondo en el día o congeladas.",
+  "pro": "Prepara la carne de marisco de la jornada por la mañana y guarda cáscaras para el fondo del día siguiente. Reserva corales y huevas en recipientes aparte.",
+  "related": [
+   "coccion-de-marisco",
+   "fondo-de-marisco",
+   "bisque",
+   "glace-de-marisco",
+   "cigala-y-langosta",
+   "pelar-gambas-y-langostinos"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "limpiar-cefalopodos",
+  "name": "Limpiar cefalópodos",
+  "name_en": "Cleaning squid, cuttlefish and octopus",
+  "aka": [
+   "limpiar calamar",
+   "limpiar sepia",
+   "limpiar pulpo",
+   "limpiar chipirones",
+   "limpiar choco"
+  ],
+  "summary": "Cómo limpiar calamar, sepia y pulpo: sacar plumas, tinta, ojos y pico, y cortarlos según el uso.",
+  "what": "Los cefalópodos se limpian de forma parecida, con detalles distintos. El calamar tiene una pluma cartilaginosa transparente; la sepia, un hueso blanco y calcáreo; el pulpo, solo el pico, los ojos y la bolsa de vísceras. Todos tienen bolsa de tinta, ojos y vísceras que hay que quitar sin romper. Limpios, se cortan en anillas, tiras o rodajas según el plato. Ver también [[cefalopodos]] y [[tinta-de-cefalopodos]].",
+  "method": [
+   "Calamar: sujeta el cuerpo con una mano y tira de la cabeza con las patas para sacar las vísceras. Corta los tentáculos por delante de los ojos y quita el pico (bola dura en el centro). Saca la pluma y lava el interior.",
+   "Piel del calamar: se pela bajo el agua, empezando por la punta. Se deja con piel para brasa y plancha, y sin piel para fritura blanca.",
+   "Sepia: abre el manto por el lomo con el cuchillo, saca el hueso, las vísceras y la bolsa de tinta (guárdala si la vas a usar), quita ojos y pico, y retira la piel del manto.",
+   "Pulpo: abre la cabeza, retira la bolsa, los ojos y el pico central. Lava en agua fría para quitar restos.",
+   "Corta: anillas de 1-1,5 cm, tiras para guiso, rodajas finas en bies para plancha. Un corte en rombos (cuadriculado) por el interior evita que se enrollen.",
+   "Seca bien antes de cocinar para que dore y no hierva."
+  ],
+  "ratios": [
+   {
+    "use": "Calamar limpio",
+    "ratio": "55-65 % del peso en bruto",
+    "note": "El resto son vísceras, pluma y cabeza."
+   },
+   {
+    "use": "Sepia limpia",
+    "ratio": "45-55 % del peso en bruto",
+    "note": "El hueso y las vísceras pesan más."
+   },
+   {
+    "use": "Pulpo limpio crudo",
+    "ratio": "80-85 % del peso",
+    "note": "Tras cocer, pierde otro 30-40 % por el agua."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pulpo-comun",
+    "name": "Pulpo común",
+    "note": "Se limpia crudo y se congela antes de cocer para romper fibra."
+   },
+   {
+    "id": "pulpitos-y-pulpo-baby",
+    "name": "Pulpitos",
+    "note": "Se limpian enteros, sin cortar."
+   },
+   {
+    "id": "cefalopodos-a-la-brasa",
+    "name": "Cefalópodos a la brasa",
+    "note": "Se limpian y se abren en libro."
+   }
+  ],
+  "keys": [
+   "Quita siempre el pico (calamar, sepia y pulpo): es lo único realmente duro.",
+   "Guarda la tinta en un recipiente aparte si vas a usarla.",
+   "Cuerpos secos antes de cocinar: la humedad impide dorar.",
+   "Anillas del mismo grosor para que cuezan igual.",
+   "Congelar el pulpo antes de cocer lo ablanda.",
+   "Si vas a servirlos crudos o poco hechos, congela antes a -20 °C al menos 24 h por el anisakis; tabla y cuchillo propios de pescado."
+  ],
+  "errors": [
+   {
+    "p": "Bolsa de tinta rota",
+    "fix": "Mancha y amarga. Saca la bolsa entera con cuidado, o aclara y desecha."
+   },
+   {
+    "p": "Calamar duro",
+    "fix": "Cocción larga o corta, nunca media. Plancha muy fuerte 1-2 minutos, o guiso de 40 minutos."
+   },
+   {
+    "p": "Anillas desiguales",
+    "fix": "Corta con cuchillo afilado, en el mismo grosor."
+   }
+  ],
+  "history": "El calamar, la sepia y el pulpo son básicos de la cocina mediterránea desde tiempos antiguos, con recetas locales muy variadas.",
+  "uses": [
+   "Calamares a la plancha o brasa",
+   "Fritura de anillas",
+   "Sepia con guisantes",
+   "Arroces negros",
+   "Guisos con tinta"
+  ],
+  "keep": "Limpios, secos y tapados, a 0-2 °C, 24 horas. En congelado, bien envasados, hasta 3 meses.",
+  "pro": "Limpia a primera hora, en una tabla exclusiva de pescado, y guarda tintas y recortes para fondo ([[caldo-de-pulpo-y-cefalopodos]]).",
+  "related": [
+   "cefalopodos",
+   "tinta-de-cefalopodos",
+   "pulpo-comun",
+   "cefalopodos-a-la-brasa",
+   "caldo-de-pulpo-y-cefalopodos",
+   "cortes-de-cuchillo"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "limpiar-alcachofas-y-cardos",
+  "name": "Limpiar alcachofas y cardos",
+  "name_en": "Preparing artichokes and cardoon",
+  "aka": [
+   "tornear alcachofas",
+   "limpiar alcachofas",
+   "limpiar cardo",
+   "pelar cardo",
+   "alcachofa torneada"
+  ],
+  "summary": "Cómo pelar y tornear alcachofas y limpiar cardos sin que se oscurezcan ni amarguen.",
+  "what": "La alcachofa tiene hojas duras por fuera y un corazón tierno. Se limpia quitando hojas hasta llegar a las más claras, torneando el fondo y cortando la parte alta. El cardo se limpia de hilos y de la parte exterior fibrosa. Para tornear en general (patata, zanahoria), ver [[tornear-verduras]]. Ambos se oxidan rápido en cuanto se cortan, por eso van al agua acidulada ([[oxidacion-y-pardeamiento]]). Ver también [[alcachofas]] y [[cardo-y-borraja]].",
+  "method": [
+   "Alcachofa: prepara un recipiente con agua fría, zumo de limón (unos 50 ml por litro) y, si quieres, perejil.",
+   "Quita las hojas exteriores duras hasta llegar a las claras y blandas, arrancándolas hacia abajo.",
+   "Corta la parte alta de la alcachofa, unos 2-3 cm, y recorta las puntas de las hojas.",
+   "Pela el tallo con pelapatatas y deja unos 3-4 cm si lo vas a usar; el tallo pelado es comestible y dulce.",
+   "Tornea el fondo: con un cuchillo pequeño, recorta alrededor en círculo hasta dejar el fondo limpio, sin hojas verdes duras.",
+   "Si es para fondo o corazón, raspa el heno interior con cuchara o cuchillo.",
+   "Sumerge en agua con limón cada alcachofa en cuanto la acabes.",
+   "Cardo: separa las pencas, quita las hojas, pela los hilos con pelapatatas o cuchillo y corta en trozos de 8-10 cm; al agua con limón."
+  ],
+  "ratios": [
+   {
+    "use": "Agua acidulada",
+    "ratio": "40-50 ml de limón por litro",
+    "note": "Para evitar que se oscurezcan."
+   },
+   {
+    "use": "Rendimiento de alcachofa",
+    "ratio": "25-35 % del peso bruto",
+    "note": "Si es de hoja grande y se aprovecha el tallo."
+   },
+   {
+    "use": "Rendimiento de cardo",
+    "ratio": "40-50 % del peso bruto",
+    "note": "Según los hilos y la parte dura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "alcachofas-a-la-brasa",
+    "name": "Alcachofas a la brasa",
+    "note": "Se pueden asar con casi toda la hoja."
+   },
+   {
+    "id": "caldo-de-alcachofas",
+    "name": "Caldo de alcachofas",
+    "note": "Hojas y recortes dan un caldo amargo y aromático."
+   },
+   {
+    "id": "cardo-rojo-y-pencas",
+    "name": "Cardo rojo",
+    "note": "Se limpia igual, con más hilos."
+   }
+  ],
+  "keys": [
+   "Agua acidulada preparada antes de empezar, no después.",
+   "Quita hojas hasta ver el verde claro sin fibra.",
+   "Pela también el tallo: es lo más dulce.",
+   "Usa guantes si no quieres manos oscuras.",
+   "Aprovecha hojas y recortes para un caldo."
+  ],
+  "errors": [
+   {
+    "p": "Alcachofas oscurecidas",
+    "fix": "Se han dejado al aire. Al agua con limón de inmediato."
+   },
+   {
+    "p": "Fibrosas al comer",
+    "fix": "Quedan hojas duras. Quita más hasta el verde claro."
+   },
+   {
+    "p": "Amargor excesivo",
+    "fix": "Heno interior sin quitar o variedad amarga. Raspa y cuece con limón."
+   }
+  ],
+  "history": "La alcachofa y el cardo son verduras de la cocina mediterránea de siempre, y su limpieza es una de las tareas más reconocibles de las cocinas de temporada.",
+  "uses": [
+   "Alcachofas a la brasa",
+   "Alcachofas fritas",
+   "Cardos con almendras",
+   "Arroz de alcachofas",
+   "Crudités en láminas"
+  ],
+  "keep": "Limpias, sumergidas en agua con limón, en frío, hasta 24 horas. Cocidas, 3-4 días en nevera en su caldo.",
+  "pro": "Limpia en grandes cantidades a primera hora, tapadas con agua acidulada; ten un trapo húmedo encima para que no se oxiden por arriba. Hojas y recortes, a caldo.",
+  "related": [
+   "alcachofas",
+   "cardo-y-borraja",
+   "alcachofas-a-la-brasa",
+   "caldo-de-alcachofas",
+   "oxidacion-y-pardeamiento",
+   "cardo-rojo-y-pencas"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "tornear-verduras",
+  "name": "Tornear verduras",
+  "name_en": "Turning vegetables",
+  "aka": [
+   "torneado",
+   "tornear patatas",
+   "patata torneada",
+   "verduras torneadas",
+   "tourner"
+  ],
+  "summary": "Dar forma regular de barrilete o huevo a patatas, zanahorias y otras verduras con un cuchillo pequeño, y qué hacer con los recortes.",
+  "what": "Tornear es recortar una verdura a una forma uniforme, ovalada y con siete caras, para que se cueza igual y se vea cuidada en el plato. Se hace con un cuchillo corto y curvo, girando la verdura en la mano. Es técnica de cocina clásica; en servicio moderno se usa menos, pero sigue siendo útil para guarniciones de plato fino. Ver también [[cortes-de-cuchillo]]. No es lo mismo que los cortes regulares de [[cortes-de-cuchillo]] (juliana, brunoise, dados): allí se corta recto; aquí se redondea cada pieza.",
+  "method": [
+   "Pela la verdura y córtala en trozos de unos 5-6 cm de largo.",
+   "Sujeta el trozo entre pulgar e índice de una mano. Con el cuchillo en la otra, corta de arriba abajo en un solo trazo curvo, girando el trozo hacia el cuchillo.",
+   "Procura que cada corte sea del mismo tamaño y de forma ligeramente curva, hasta que tenga 7 caras y dos extremos romos.",
+   "Para patata o zanahoria, el resultado ha de parecer un huevo alargado, de 4-5 cm.",
+   "Guarda cada pieza en agua fría para que no se oscurezca.",
+   "Los recortes, a puré, sopa o fondo; la piel, a caldo."
+  ],
+  "ratios": [
+   {
+    "use": "Patata torneada",
+    "ratio": "unas 45-60 % de rendimiento",
+    "note": "El resto son recortes aprovechables en puré."
+   },
+   {
+    "use": "Zanahoria o nabo",
+    "ratio": "55-65 % de rendimiento",
+    "note": "Algo más que la patata por tener forma más recta."
+   },
+   {
+    "use": "Tiempo de cocción en agua",
+    "ratio": "15-18 minutos para patata de 4-5 cm",
+    "note": "Desde agua fría salada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cortes-de-cuchillo",
+    "name": "Cortes básicos",
+    "note": "Juliana, brunoise y macedonia, que cubren la mayoría de las guarniciones."
+   },
+   {
+    "id": "alcachofas",
+    "name": "Alcachofa torneada",
+    "note": "Se tornea el fondo para quitar hojas duras."
+   },
+   {
+    "id": null,
+    "name": "Parisina y noisette",
+    "note": "Bolitas hechas con una cucharilla de bola sobre patata, melón o nabo."
+   }
+  ],
+  "keys": [
+   "Cuchillo pequeño y muy afilado; con filo dudoso, resbala.",
+   "Una forma, un tamaño: así todo cuece a la vez.",
+   "Las verduras de piel firme y carne densa se tornean mejor.",
+   "Corta siempre en agua o con paño húmedo si tarda.",
+   "No tires los recortes: puré, sopa o fondo.",
+   "Corta siempre apartando la hoja del pulgar que sujeta, con la pieza bien apoyada: el cuchillo pequeño y afilado corta sin avisar."
+  ],
+  "errors": [
+   {
+    "p": "Piezas desiguales",
+    "fix": "Practica con siete caras iguales; mide con el ojo el primer corte y repite."
+   },
+   {
+    "p": "Patata que se parte al cocer",
+    "fix": "Piezas de distinto tamaño. Igualar y cocer desde agua fría."
+   },
+   {
+    "p": "Oscurecimiento",
+    "fix": "Sin agua fría tras tornear. Sumerge en cuanto acabes."
+   }
+  ],
+  "history": "El torneado viene de la cocina clásica francesa, donde la forma de la guarnición era parte del plato. Hoy se reserva para platos de aire clásico o servicio fino.",
+  "uses": [
+   "Guarniciones clásicas de carne",
+   "Patatas cocidas con mantequilla",
+   "Verduras glaseadas",
+   "Platos de aire clásico",
+   "Verdura al vapor de guarnición"
+  ],
+  "keep": "Torneadas, en agua fría, 24 horas en nevera. Cocidas y enfriadas, 3 días tapadas.",
+  "pro": "En una cocina de producción se tornea solo lo necesario: lo que se ve. El resto va a corte rústico. Reutiliza recortes para puré o fondo y avisa a la brigada.",
+  "related": [
+   "cortes-de-cuchillo",
+   "escaldado-de-verduras",
+   "afilar-y-cuidar-cuchillos",
+   "crudites-y-cortes",
+   "limpiar-alcachofas-y-cardos"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "cortar-a-contrafibra",
+  "name": "Cortar a contrafibra",
+  "name_en": "Cutting against the grain",
+  "aka": [
+   "cortar contra la fibra",
+   "a contrafibra",
+   "slicing against the grain",
+   "cortar a través de la fibra",
+   "trinchar carne"
+  ],
+  "summary": "Cortar la carne cocinada cruzando la dirección de las fibras para que cada loncha sea tierna y fácil de masticar.",
+  "what": "Las fibras de la carne son haces de músculo en una dirección. Si se corta a lo largo de ellas, quedan tiras largas y duras de masticar; si se corta cruzándolas, las fibras quedan cortas y la loncha se deshace en boca. Es lo que más cambia entre un corte tierno y uno correoso, sobre todo en piezas de fibra larga como la entraña. Va unido a [[sellado-y-reposo]] y a [[punto-de-la-carne]].",
+  "method": [
+   "Deja reposar la pieza tras cocinarla (ver [[sellado-y-reposo]]) para que los jugos se asienten.",
+   "Observa la dirección de las fibras: se ven como líneas finas paralelas sobre la superficie.",
+   "Gira la pieza para que el cuchillo cruce las fibras en perpendicular, no a lo largo.",
+   "Corta con un cuchillo largo de hoja fina y afilada, en pasada larga, sin presionar.",
+   "En piezas finas y largas (entraña, falda), inclina el cuchillo a unos 45° para dar lonchas más anchas y suaves.",
+   "Sirve las lonchas en seguida o tapadas con papel."
+  ],
+  "ratios": [
+   {
+    "use": "Entraña y falda a la brasa",
+    "ratio": "lonchas de 3-5 mm",
+    "note": "Muy finas, y en bies."
+   },
+   {
+    "use": "Solomillo y lomo",
+    "ratio": "1-1,5 cm",
+    "note": "Lonchas más gruesas, fibra corta."
+   },
+   {
+    "use": "Asado largo (paletilla, costilla)",
+    "ratio": "1-1,5 cm",
+    "note": "Fibra larga pero muy tierna tras cocción prolongada."
+   },
+   {
+    "use": "Reposo previo a cortar",
+    "ratio": "5-10 minutos por pieza fina, 15-20 por grande",
+    "note": "Si no, pierde jugo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "entrana-y-cortes-de-fibra-larga",
+    "name": "Entraña y cortes de fibra larga",
+    "note": "Los que más piden contrafibra."
+   },
+   {
+    "id": "despiece-de-aves",
+    "name": "Aves",
+    "note": "Pechuga cortada en lonchas cruzando la fibra."
+   },
+   {
+    "id": null,
+    "name": "Corte en bies",
+    "note": "Cuchillo inclinado para lonchas más anchas y suaves."
+   }
+  ],
+  "keys": [
+   "Mira la fibra antes de cortar, no después.",
+   "Cuchillo largo y afilado: si sierras, desgarras.",
+   "Cuanto más larga y marcada la fibra, más fina la loncha.",
+   "Reposa antes de cortar.",
+   "Corta lo que vas a servir, no toda la pieza.",
+   "Tabla limpia y estable; el cuchillo largo se maneja sin prisa y siempre lejos de la mano que sujeta."
+  ],
+  "errors": [
+   {
+    "p": "Loncha dura aunque esté en su punto",
+    "fix": "Cortada a favor de la fibra. Gira la pieza 90° y corta de nuevo."
+   },
+   {
+    "p": "Jugo por la tabla",
+    "fix": "Cortada sin reposo. Espera unos minutos."
+   },
+   {
+    "p": "Lonchas rotas",
+    "fix": "Cuchillo sin filo o corte con sierra."
+   }
+  ],
+  "history": "El corte a contrafibra es conocimiento básico de carniceros y asadores, y es la clave de cortes como la entraña o la falda.",
+  "uses": [
+   "Entraña a la brasa",
+   "Solomillo y entrecot",
+   "Pechuga de pato",
+   "Asado frío para bocadillo",
+   "Carne para tacos y bao"
+  ],
+  "keep": "La pieza entera se guarda mejor que loncheada: corta lo necesario. Lonchas cocinadas tapadas con su jugo, 0-4 °C, hasta 2 días.",
+  "pro": "En el pase, trincha delante del cliente o en tabla caliente. Enseña al cocinero nuevo a mirar la fibra antes de cortar.",
+  "related": [
+   "sellado-y-reposo",
+   "punto-de-la-carne",
+   "entrana-y-cortes-de-fibra-larga",
+   "cortes-de-vacuno",
+   "trinchar-aves-asadas",
+   "pulir-y-limpiar-carnes"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "preparar-cochinillo-para-asar",
+  "name": "Preparar cochinillo para asar",
+  "name_en": "Preparing suckling pig for roasting",
+  "aka": [
+   "asar cochinillo",
+   "cochinillo al horno",
+   "cochinillo crujiente",
+   "preparar lechón",
+   "cochinillo entero"
+  ],
+  "summary": "Cómo limpiar, salar, atar y asar un cochinillo para conseguir piel crujiente y carne jugosa.",
+  "what": "El cochinillo es una cría de cerdo lactante, de unos 4-6 kg, de carne muy tierna y piel fina. Se asa entero o en mitades, con una piel que ha de quedar seca, tostada y crujiente, y una carne que se deshace. El secreto es secar la piel, salar bien y controlar el calor en dos fases. Esta ficha es el trabajo de preparación y asado; el producto, sus calidades y la versión a baja temperatura están en [[cochinillo]]; el despiece del cerdo adulto, en [[despiece-de-cerdo]]. Los tiempos son orientativos: manda la temperatura del muslo.",
+  "method": [
+   "Pide el cochinillo limpio, sin pelos ni vísceras. Compruébalo: sin restos de pelo, ojos y orejas limpios, olor fresco y carne firme.",
+   "Lávalo por dentro y por fuera con agua fría y sécalo muy bien con papel por dentro y por fuera.",
+   "Sala el interior con 1,5-2 % de sal sobre el peso (unos 75-100 g para 5 kg) con ajo, tomillo y laurel; frota la piel con una capa fina de sal gorda.",
+   "Deja 12-24 horas en cámara a 0-4 °C, sin tapar, sobre rejilla y bandeja, con la piel hacia arriba, para que se seque; en el nivel bajo de la cámara, aparte de lo cocinado. Antes de hornear, sacude el exceso de sal de la piel.",
+   "Átalo con bramante: patas traseras estiradas hacia atrás y delanteras plegadas; envuelve las orejas y la cola con papel de aluminio para que no se quemen.",
+   "Colócalo sobre rejilla en una bandeja con un dedo de agua o caldo debajo, con la piel hacia arriba.",
+   "Hornea 1 h 45 min a 150 °C, y después 30-45 minutos a 200-220 °C hasta que la piel tueste y burbujee. Comprueba con sonda en el muslo, sin tocar el hueso.",
+   "Reposa 15-20 minutos antes de trinchar."
+  ],
+  "ratios": [
+   {
+    "use": "Sal interior",
+    "ratio": "1,5-2 % del peso del cochinillo",
+    "note": "En piel, solo una capa fina de sal gorda."
+   },
+   {
+    "use": "Cochinillo de 5 kg al horno",
+    "ratio": "2 h 15 min a 2 h 30 min en total",
+    "note": "Orientativo: 1 h 45 min a 150 °C y remate de 30-45 min a 200-220 °C; varía con el horno y la pieza."
+   },
+   {
+    "use": "Temperatura interior de la carne",
+    "ratio": "90-93 °C en el muslo",
+    "note": "Hasta que se separe del hueso; muy por encima del mínimo seguro de 70 °C, necesaria para que la carne esté melosa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cochinillo",
+    "name": "Cochinillo (producto)",
+    "note": "Calidades, pesos y cortes."
+   },
+   {
+    "id": "chicharrones-y-cortezas",
+    "name": "Cortezas y chicharrones",
+    "note": "La piel sobrante se aprovecha seca y frita."
+   },
+   {
+    "id": null,
+    "name": "Cochinillo a baja temperatura",
+    "note": "Cocinado en bolsa y rematado en horno fuerte."
+   }
+  ],
+  "keys": [
+   "Piel muy seca antes del horno: es el secreto del crujiente.",
+   "Sal por dentro; fuera, solo una capa fina.",
+   "Dos fases: primero cocción suave, después calor fuerte.",
+   "Protege orejas y cola con aluminio.",
+   "Reposa antes de trinchar y corta con el borde de un plato o con cuchillo afilado."
+  ],
+  "errors": [
+   {
+    "p": "Piel blanda",
+    "fix": "Humedad o poco calor final. Seca bien y remata a 220 °C."
+   },
+   {
+    "p": "Piel quemada y carne cruda",
+    "fix": "Calor excesivo desde el principio. Hornea en dos fases."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Horno demasiado fuerte o falta de humedad. Un poco de caldo en bandeja."
+   }
+  ],
+  "history": "El cochinillo asado es plato festivo en muchas regiones de España y el Mediterráneo, tradicionalmente cocinado en horno de leña.",
+  "uses": [
+   "Cochinillo entero para mesa",
+   "Mitades para servicio",
+   "Carne deshilachada para tacos y bao",
+   "Rellenos"
+  ],
+  "keep": "Asado y frío, desmontado, en recipiente con su jugo, 3 días a 0-4 °C (enfríalo rápido, en menos de 2 horas). Regenera en horno a 180 °C hasta 75 °C en el centro, para recuperar la piel.",
+  "pro": "Prepara el cochinillo el día anterior (limpio, salado y secándose en cámara). En servicio, porción y piel crujiente se mantienen en horno a 70-80 °C hasta 30 minutos.",
+  "related": [
+   "cochinillo",
+   "chicharrones-y-cortezas",
+   "despiece-de-cerdo",
+   "sellado-y-reposo",
+   "reposos-y-regeneracion"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "trinchar-aves-asadas",
+  "name": "Trinchar aves asadas",
+  "name_en": "Carving roast poultry",
+  "aka": [
+   "trinchar pollo",
+   "cortar pollo asado",
+   "trinchar pavo",
+   "trinchar pato",
+   "carving"
+  ],
+  "summary": "Orden de cortes para trinchar pollo, pato o pavo asados con limpieza, tras un buen reposo, aprovechando todo.",
+  "what": "Trinchar un ave asada es separarla en piezas servibles: muslos, contramuslos, pechugas y alas. El orden va de lo más fácil de soltar a lo más pegado al hueso, y se hace después de un reposo que deja la carne jugosa. Un corte limpio se nota en el plato. Los huesos y la piel sobrante van a [[fondo-oscuro-de-ave]] o [[jugo-de-pollo-asado]]. Esto es trinchar el ave ya cocinada, en el servicio; el despiece del ave cruda para cocinarla por partes está en [[despiece-de-aves]].",
+  "method": [
+   "Reposa el ave 15-20 minutos sobre tabla, tapada sin apretar, para que los jugos se asienten.",
+   "Con un cuchillo largo y un tenedor, corta la piel entre muslo y cuerpo y dobla la pata hacia fuera hasta que salga la articulación.",
+   "Corta por la articulación: contramuslo y muslo juntos. Separa muslo y contramuslo si quieres.",
+   "Retira el ala cortando en la articulación del hombro.",
+   "Corta la pechuga: a ambos lados del esternón, con el cuchillo pegado al hueso, baja siguiendo la curva hasta soltar el filete entero.",
+   "Corta la pechuga en lonchas de 1 cm en bies, cruzando la fibra, y sirve con la piel.",
+   "Recupera las ostras (carne bajo el lomo, junto al hueso de la cadera) y la carne de la carcasa: es de lo mejor.",
+   "Guarda la carcasa y los jugos de la tabla para el fondo."
+  ],
+  "ratios": [
+   {
+    "use": "Pollo de 1,8 kg asado",
+    "ratio": "unas 4 raciones de 200-250 g",
+    "note": "Con hueso, a 1/4 de pollo por persona."
+   },
+   {
+    "use": "Reposo del ave",
+    "ratio": "10 % del tiempo de horno, mínimo 15 minutos",
+    "note": "Más si el ave es de más de 3 kg."
+   },
+   {
+    "use": "Temperatura interior segura",
+    "ratio": "74 °C en la parte más gruesa",
+    "note": "Mínimo de seguridad; en el muslo, 80-85 °C para que se ablande."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pollo-y-aves",
+    "name": "Pollo y aves de corral",
+    "note": "Cada ave tiene su estructura."
+   },
+   {
+    "id": "pollo-a-la-brasa-y-al-ast",
+    "name": "Pollo a la brasa y al ast",
+    "note": "Se trincha igual, con piel más tostada."
+   },
+   {
+    "id": "cortar-a-contrafibra",
+    "name": "Cortar a contrafibra",
+    "note": "Aplica a la pechuga."
+   }
+  ],
+  "keys": [
+   "Reposo antes de trinchar, siempre.",
+   "Cuchillo largo y afilado y un tenedor firme.",
+   "Sigue las articulaciones, no cortes hueso.",
+   "Trincha la pechuga en bies y cruzando fibra.",
+   "Reserva las ostras, la carne de la carcasa y los jugos."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca",
+    "fix": "Poco reposo o sobrecocción. Reposa y retira antes."
+   },
+   {
+    "p": "Piel rota o rasgada",
+    "fix": "Cuchillo sin filo. Corta con un solo gesto firme."
+   },
+   {
+    "p": "Hueso en la loncha",
+    "fix": "Sigue la curva del esternón con la hoja pegada al hueso."
+   }
+  ],
+  "history": "Trinchar a la vista del comensal fue arte de las cocinas de mesa clásicas, y todavía hoy es gesto de servicio en asadores.",
+  "uses": [
+   "Pollo asado en mesa",
+   "Pato asado",
+   "Pavo de celebración",
+   "Ave deshilachada para croquetas y rellenos"
+  ],
+  "keep": "Trinchada, la carne se guarda con su jugo, tapada, 3 días a 0-4 °C, enfriada rápido. Regenera tapada en horno a 150 °C hasta 74 °C interior.",
+  "pro": "En asador, trincha el ave en tabla caliente y sirve con su jugo; en brigada, enseña a cortar sin romper la piel. Los huesos se tuestan para fondo del día siguiente.",
+  "related": [
+   "despiece-de-aves",
+   "pollo-y-aves",
+   "pollo-a-la-brasa-y-al-ast",
+   "fondo-oscuro-de-ave",
+   "jugo-de-pollo-asado",
+   "cortar-a-contrafibra"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "mandolina-y-rallador",
+  "name": "Mandolina y rallador",
+  "name_en": "Mandoline and grater",
+  "aka": [
+   "mandolina",
+   "rallador",
+   "cortar con mandolina",
+   "microplane",
+   "rallar"
+  ],
+  "summary": "Cómo usar mandolina y rallador para cortes finos y rallados, con seguridad y sin dejarse un dedo.",
+  "what": "La mandolina corta láminas y bastones de grosor exacto, mucho más regular que a cuchillo. El rallador saca virutas, polvos o cintas de queso, cítricos, ajo, jengibre, nuez moscada o trufa. Ambos son útiles y peligrosos: las cuchillas están muy afiladas y es de los útiles que más cortes graves causan en la cocina. Ver también [[crudites-y-cortes]] y [[cortes-de-cuchillo]].",
+  "method": [
+   "Monta la mandolina sobre tabla antideslizante o con paño húmedo debajo; ajusta el grosor con la rueda antes de cortar.",
+   "Usa siempre el protector de mano o un guante anticorte en la mano que sujeta.",
+   "Corta en un movimiento firme y continuo de arriba abajo, sin apretar con los dedos.",
+   "Cuando queda un trozo corto, déjalo: no hay verdura que valga un corte.",
+   "Rallador de caja: para quesos duros, verduras y chocolate, de arriba abajo, con la pieza fija.",
+   "Rallador fino tipo microplane: para cítricos, ajo, jengibre, nuez moscada y parmesano; solo la parte de color de la piel, sin la blanca.",
+   "Limpia con un cepillo, de la parte plana hacia fuera, bajo el grifo, nunca con la mano abierta."
+  ],
+  "ratios": [
+   {
+    "use": "Patata chips fritas",
+    "ratio": "1,5-2 mm",
+    "note": "Se lavan y se secan para que no se peguen."
+   },
+   {
+    "use": "Láminas para gratinado",
+    "ratio": "2-3 mm",
+    "note": "Unos 45-60 minutos al horno, según equipo y grosor."
+   },
+   {
+    "use": "Crudités, hinojo, rábano",
+    "ratio": "0,5-1 mm",
+    "note": "Muy finas; a agua con hielo 5 minutos."
+   },
+   {
+    "use": "Bastones de patata para freír",
+    "ratio": "8-10 mm",
+    "note": "Con cuchilla de bastones."
+   }
+  ],
+  "variants": [
+   {
+    "id": "crudites-y-cortes",
+    "name": "Crudités y cortes",
+    "note": "Verduras crudas en láminas finas para entrantes."
+   },
+   {
+    "id": "cortes-de-cuchillo",
+    "name": "Cortes de cuchillo",
+    "note": "La alternativa sin mandolina, más lenta."
+   },
+   {
+    "id": null,
+    "name": "Cortador de espiral",
+    "note": "Fideos de verdura."
+   }
+  ],
+  "keys": [
+   "Protector o guante anticorte, sin excepciones.",
+   "Tabla fija y antideslizante.",
+   "Ajusta el grosor antes de cortar y comprueba con una pieza.",
+   "Rallador de cítricos: solo la parte coloreada.",
+   "Seca la pieza antes: una pieza mojada resbala."
+  ],
+  "errors": [
+   {
+    "p": "Corte en el dedo",
+    "fix": "Se ha cortado sin protector. Usa siempre guante o protector y para antes del final."
+   },
+   {
+    "p": "Láminas irregulares",
+    "fix": "Cuchilla sin filo o presión desigual. Cambia la cuchilla y corta con gesto continuo."
+   },
+   {
+    "p": "Rallado amargo",
+    "fix": "Se ha rallado la parte blanca del cítrico. Solo la parte coloreada."
+   }
+  ],
+  "history": "La mandolina es un útil de cocina de origen europeo que hoy es herramienta común en cualquier cocina profesional, con versiones de cuchillas intercambiables.",
+  "uses": [
+   "Patata para chips y gratinado",
+   "Rábano y hinojo laminados",
+   "Parmesano y quesos rallados",
+   "Piel de cítricos para acabados",
+   "Trufa laminada"
+  ],
+  "keep": "Las láminas cortadas se guardan en agua fría o en paño húmedo, tapadas, hasta 4-6 horas; las de patata, con agua y sin dejarlas al aire.",
+  "pro": "Dedica una mandolina de uso exclusivo para crudo y otra para cocidos, y límpiala y desinféctala tras cada turno. En servicio, ralla sobre el plato.",
+  "related": [
+   "crudites-y-cortes",
+   "cortes-de-cuchillo",
+   "afilar-y-cuidar-cuchillos",
+   "oxidacion-y-pardeamiento",
+   "tornear-verduras"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "tipos-de-cuchillos",
+  "name": "Tipos de cuchillos",
+  "name_en": "Types of kitchen knives",
+  "aka": [
+   "cuchillos de cocina",
+   "cuchillo cebollero",
+   "cuchillo de chef",
+   "cuchillo mondador",
+   "cuchillo deshuesador",
+   "tipos de cuchillo"
+  ],
+  "summary": "Los cuchillos que usa un cocinero profesional, para qué sirve cada uno y de qué material se hacen.",
+  "what": "Con cuatro o cinco cuchillos bien elegidos se cubre casi todo el trabajo de una cocina. El cebollero o de chef hace la mayor parte; el mondador, los detalles; el deshuesador y el fileteador, carne y pescado; el de sierra, pan y tomate. El material y el filo importan tanto como la forma. Cómo mantenerlos está en [[afilar-y-cuidar-cuchillos]] y los cortes, en [[cortes-de-cuchillo]].",
+  "method": [
+   "Cebollero (20-25 cm): el cuchillo principal, para picar, cortar y laminar casi todo. Hoja ancha, punta firme.",
+   "Mondador (8-10 cm): para pelar, tornear, recortar y trabajos de precisión.",
+   "Deshuesador (13-15 cm): hoja corta y rígida, para carne y aves; con punta fina y robusta.",
+   "Fileteador (18-20 cm): hoja larga y flexible, para pescado.",
+   "Cuchillo de sierra o panero (20-25 cm): para pan, bollería, tomate y piel fina.",
+   "Cuchillo de jamón o trinchante (25-30 cm): hoja larga, estrecha y flexible, para cortar lonchas finas.",
+   "Machete o hachuela: para huesos y piezas duras, no para uso fino.",
+   "Elige el material: acero inoxidable (fácil de mantener), acero al carbono (afila mejor, se oxida y mancha) y aceros de alta dureza (mejor filo, más frágiles).",
+   "Guarda en soporte magnético, taco o funda; nunca sueltos en un cajón."
+  ],
+  "ratios": [
+   {
+    "use": "Dureza del acero (escala Rockwell)",
+    "ratio": "54-58 HRC: acero europeo; 60-63 HRC: japonés",
+    "note": "Más duro, más filo y más tiempo; pero se desportilla si se abusa."
+   },
+   {
+    "use": "Ángulo de filo",
+    "ratio": "15-20° por lado en cuchillo europeo; 10-15° en japonés",
+    "note": "Más agudo para pescado y crudo; más abierto y resistente para hueso y carne."
+   },
+   {
+    "use": "Equipo mínimo de un cocinero",
+    "ratio": "5 cuchillos",
+    "note": "Cebollero, mondador, deshuesador, fileteador, sierra."
+   }
+  ],
+  "variants": [
+   {
+    "id": "afilar-y-cuidar-cuchillos",
+    "name": "Cuidado y afilado",
+    "note": "Piedras, chaira y cómo guardar."
+   },
+   {
+    "id": "cortes-de-cuchillo",
+    "name": "Cortes básicos",
+    "note": "Qué hacer con cada cuchillo."
+   },
+   {
+    "id": null,
+    "name": "Cuchillos japoneses",
+    "note": "Yanagiba para crudo, deba para pescado, usuba para verdura."
+   }
+  ],
+  "keys": [
+   "El cebollero es el cuchillo de cada día: invierte en uno bueno.",
+   "Filo, no fuerza: un cuchillo sin filo es el que más corta a quien lo usa.",
+   "Elige el peso y el mango por comodidad, no por marca.",
+   "Cada cuchillo con su uso: no se corta hueso con un mondador.",
+   "Lavar a mano y secar al instante; nunca al lavavajillas.",
+   "Seguridad e higiene: tabla estable, punta abajo al llevarlo, no intentes coger uno que cae; cuchillos y tablas por colores (crudo, cocinado, pescado, verdura)."
+  ],
+  "errors": [
+   {
+    "p": "Un solo cuchillo para todo",
+    "fix": "Compra un mondador y un fileteador como mínimo."
+   },
+   {
+    "p": "Hoja con melladuras",
+    "fix": "Se ha usado en hueso o en tabla de vidrio. Afila y usa madera o goma."
+   },
+   {
+    "p": "Mango resbaladizo",
+    "fix": "Sécalo siempre y usa trapo antideslizante bajo la tabla."
+   }
+  ],
+  "history": "Los cuchillos de cocina han evolucionado con los aceros: de los de carbono tradicionales a los inoxidables y a los japoneses de alta dureza, hoy muy usados en cocina profesional.",
+  "uses": [
+   "Cortes diarios de verdura",
+   "Despiece de carne",
+   "Fileteado de pescado",
+   "Corte de pan",
+   "Laminado de jamón"
+  ],
+  "keep": "Limpios y secos, en taco o imán, con el filo protegido. Los de carbono se secan al instante y se engrasan con una gota de aceite.",
+  "pro": "Cada cocinero lleva su juego y se responsabiliza de él. En brigada, marca cada cuchillo y no los prestes. Afila una vez por semana (ver [[afilar-y-cuidar-cuchillos]]) y repasa con chaira a diario; afila con la piedra firme sobre un paño húmedo, apartando la hoja del cuerpo.",
+  "related": [
+   "afilar-y-cuidar-cuchillos",
+   "cortes-de-cuchillo",
+   "fileteado-de-pescado",
+   "despiece-de-aves",
+   "pulir-y-limpiar-carnes"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "pelar-y-cortar-fruta-exotica",
+  "name": "Pelar y cortar fruta exótica",
+  "name_en": "Preparing tropical fruit",
+  "aka": [
+   "abrir coco",
+   "pelar piña",
+   "cortar mango",
+   "abrir papaya",
+   "abrir granada",
+   "desgranar granada"
+  ],
+  "summary": "Cómo abrir un coco, pelar una piña, deshuesar un mango, limpiar una papaya y desgranar una granada con rendimiento y limpieza.",
+  "what": "Las frutas tropicales llevan cáscara dura, hueso grande o semillas incómodas, y cada una tiene su método. Hacerlo bien da más rendimiento y piezas limpias para ensaladas, postres, salsas y platos salados. Ver [[aguacate-y-frutas-tropicales]], [[coco]] y [[granada-y-membrillo]].",
+  "method": [
+   "Lava y seca la fruta por fuera antes de abrirla: el cuchillo arrastra la suciedad de la cáscara a la pulpa.",
+   "Coco: perfora los ojos con un punzón y vacía el agua; golpea con el dorso de un cuchillo pesado (o un mazo) por el ecuador, girando el coco sobre un paño, hasta que se parta; saca la pulpa con un cuchillo romo y pela la piel marrón con pelapatatas.",
+   "Piña: corta la corona y la base; apoya y pela de arriba abajo en tiras, siguiendo la curva; saca los ojos con la punta del cuchillo o corta en espiral. Corta en cuartos y retira el corazón duro.",
+   "Mango: la pulpa rodea un hueso plano. Corta dos mejillas paralelas al hueso; cuadricula la carne sin atravesar la piel y vuelve la mejilla del revés para sacar cubos.",
+   "Papaya: parte en dos, saca las semillas negras con cuchara, pela y corta.",
+   "Granada: corta la corona, marca los gajos con cuatro cortes y abre bajo un cuenco con agua; separa los granos con los dedos, que se hunden, y quita la piel blanca que flota.",
+   "Cada fruta, al cuenco o a la bandeja con jugo para aprovechar."
+  ],
+  "ratios": [
+   {
+    "use": "Piña",
+    "ratio": "50-55 % de rendimiento",
+    "note": "Más baja si es pequeña."
+   },
+   {
+    "use": "Mango",
+    "ratio": "60-65 % de pulpa",
+    "note": "El hueso es grande y la piel pesa."
+   },
+   {
+    "use": "Granada",
+    "ratio": "40-45 % en granos",
+    "note": "Un fruto de 300 g da unos 120-130 g de granos."
+   },
+   {
+    "use": "Coco",
+    "ratio": "200-300 g de pulpa por coco mediano",
+    "note": "Más 100-250 ml de agua; orientativo, según madurez."
+   }
+  ],
+  "variants": [
+   {
+    "id": "frutas-exoticas",
+    "name": "Lichi, pitahaya y otras",
+    "note": "Más delicadas, se pelan con cuchillo pequeño."
+   },
+   {
+    "id": "frutas-verdes-y-acidas",
+    "name": "Frutas verdes",
+    "note": "Mango y papaya verdes para ensaladas saladas."
+   },
+   {
+    "id": "enzimas-en-cocina",
+    "name": "Enzimas en fruta",
+    "note": "Piña y papaya ablandan carne y estropean gelatinas."
+   }
+  ],
+  "keys": [
+   "Fruta en su punto, con aroma y firmeza ligera.",
+   "Usa tabla con canal o paño húmedo para que no resbale.",
+   "Aprovecha el zumo: en vinagretas y salsas.",
+   "La granada se desgrana bajo el agua para no manchar.",
+   "La piña cruda impide que cuaje la gelatina.",
+   "Tabla firme y cuchillo afilado; el coco nunca se parte sujetándolo con la mano sin paño."
+  ],
+  "errors": [
+   {
+    "p": "Fruta verde",
+    "fix": "Sin aroma ni cesión ligera. Madura a temperatura ambiente."
+   },
+   {
+    "p": "Granada que mancha",
+    "fix": "Desgrana bajo el agua y con delantal."
+   },
+   {
+    "p": "Mango con hilos",
+    "fix": "Variedad fibrosa. Mejor para triturar."
+   }
+  ],
+  "history": "Estas frutas llegaron a la cocina mediterránea con el comercio y hoy son habituales en postres, ceviches y platos salados.",
+  "uses": [
+   "Postres y helados",
+   "Ceviche y tartar con mango",
+   "Salsa de piña a la brasa",
+   "Ensaladas",
+   "Cócteles"
+  ],
+  "keep": "Troceada, tapada y en frío, 24-48 horas. Granos de granada, 5-7 días en frío. Pulpa de coco, 3-4 días tapada.",
+  "pro": "Prepara la fruta de la jornada y reserva recortes para purés y coulis. La piña a la brasa se hace con rodajas gruesas, pasadas por azúcar.",
+  "related": [
+   "aguacate-y-frutas-tropicales",
+   "coco",
+   "granada-y-membrillo",
+   "frutas-exoticas",
+   "fruta-asada",
+   "oxidacion-y-pardeamiento"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "limpiar-hierbas-y-hojas",
+  "name": "Limpiar hierbas y hojas",
+  "name_en": "Washing and preparing herbs and leaves",
+  "aka": [
+   "lavar hierbas",
+   "lavar lechugas",
+   "deshojar hierbas",
+   "cortar hierbas",
+   "picar perejil",
+   "chiffonade"
+  ],
+  "summary": "Cómo lavar, secar, deshojar y cortar hierbas y hojas tiernas para que lleguen limpias, secas y sin oscurecerse.",
+  "what": "Las hierbas y las hojas se estropean con facilidad: si se lavan mal, se magullan; si se dejan húmedas, se pudren; si se cortan con un cuchillo romo, se oxidan y amargan. Una buena limpieza y secado es la base de ensaladas, aliños y acabados. Ver [[hierbas-frescas]], [[hojas-y-brotes]] y [[oxidacion-y-pardeamiento]].",
+  "method": [
+   "Llena un recipiente grande con agua fría y sumerge las hojas, agitando con suavidad; deja 1-2 minutos para que la tierra caiga al fondo.",
+   "Saca con las manos, no viertas el agua sobre las hojas; repite si hace falta hasta que el fondo salga limpio.",
+   "Seca en centrifugadora de ensalada, o sobre paños limpios y papel; la humedad es lo que estropea.",
+   "Deshoja las hierbas de tallo duro (romero, tomillo, orégano) pasando los dedos a contrapelo; las blandas (perejil, cilantro, eneldo) se usan con tallos finos.",
+   "Corta con cuchillo muy afilado y en pasadas limpias, sin machacar; para albahaca y menta, haz chiffonade (rollo y tiras finas) justo antes de servir.",
+   "Guarda en recipiente con papel absorbente, tapadas pero no apretadas.",
+   "Si van crudas a una colectividad o a un cliente de riesgo, desinfecta con un producto autorizado para uso alimentario, a la dosis del fabricante, y aclara con agua potable."
+  ],
+  "ratios": [
+   {
+    "use": "Tiempo en agua fría",
+    "ratio": "1-2 minutos por lavado",
+    "note": "Más tiempo las ablanda."
+   },
+   {
+    "use": "Perejil picado",
+    "ratio": "1 manojo de 100 g da unos 60 g picados",
+    "note": "Sin los tallos gruesos."
+   },
+   {
+    "use": "Conservación en nevera",
+    "ratio": "2-4 días en hojas de ensalada, 3-5 en hierbas blandas, 7-10 en duras",
+    "note": "En papel y recipiente."
+   }
+  ],
+  "variants": [
+   {
+    "id": "hierbas-frescas",
+    "name": "Hierbas frescas",
+    "note": "Características y usos de cada una."
+   },
+   {
+    "id": "congelacion-de-hierbas-y-pesto",
+    "name": "Congelar hierbas",
+    "note": "Para conservar el sabor sin lavar a diario."
+   },
+   {
+    "id": "ensalada-de-hierbas",
+    "name": "Ensalada de hierbas",
+    "note": "Hierbas enteras como hoja de ensalada."
+   }
+  ],
+  "keys": [
+   "Lava en agua abundante y fría, sin remover de más.",
+   "Seca siempre: humedad es enemigo.",
+   "Cuchillo afilado para que las hierbas no se oscurezcan.",
+   "Corta justo antes de usar la albahaca y la menta.",
+   "No mezcles hierbas de tallo duro con las blandas en un mismo recipiente."
+  ],
+  "errors": [
+   {
+    "p": "Hierbas negras en el corte",
+    "fix": "Cuchillo romo o corte con mucha antelación. Afila y corta al momento."
+   },
+   {
+    "p": "Hojas pochas",
+    "fix": "Agua tibia o mucho tiempo en agua. Agua fría, 1-2 minutos."
+   },
+   {
+    "p": "Se pudren en la nevera",
+    "fix": "Humedad. Seca y guarda con papel absorbente."
+   }
+  ],
+  "history": "Lavar y limpiar hierbas es labor básica de cualquier cocina; la centrifugadora de ensalada facilitó mucho este trabajo.",
+  "uses": [
+   "Ensaladas de hierbas",
+   "Aliños y salsas verdes",
+   "Acabados de pescado y carne",
+   "Pesto y emulsiones",
+   "Guarniciones"
+  ],
+  "keep": "Hierbas blandas, en vaso de agua como flores o en papel húmedo, en frío, 3-5 días; la albahaca, fuera de frío (por debajo de 10 °C se ennegrece), en vaso con agua. Hierbas duras, en papel, hasta 7-10 días.",
+  "pro": "Lava y seca por la mañana toda la hierba del día; deja las blandas picar solo antes del pase. En brasa, las hierbas de tallo duro van para marinados y ramas aromáticas.",
+  "related": [
+   "hierbas-frescas",
+   "hojas-y-brotes",
+   "ensalada-de-hierbas",
+   "congelacion-de-hierbas-y-pesto",
+   "oxidacion-y-pardeamiento",
+   "emulsiones-de-hierbas"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "pelar-tomates-y-pimientos",
+  "name": "Pelar tomates y pimientos",
+  "name_en": "Peeling tomatoes and peppers",
+  "aka": [
+   "escaldar tomate",
+   "pelar tomate",
+   "pelar pimientos asados",
+   "concassé",
+   "tomate concassé",
+   "pimientos asados pelados"
+  ],
+  "summary": "Cómo pelar tomates por escaldado y pimientos por asado y vaho, para salsas, conservas y platos finos.",
+  "what": "La piel del tomate y del pimiento es dura y se queda en la boca. Se quitan con calor: el tomate se escalda unos segundos y se pasa a agua helada; el pimiento se asa hasta ennegrecer la piel y se deja sudar bajo tapa. Es la base del tomate concassé y de los pimientos asados. Ver [[tomate]], [[pimientos]] y [[escaldado-de-verduras]]. El escaldado como técnica general, con otras verduras, se explica en [[escaldado-de-verduras]]; aquí se trata lo específico de tomate y pimiento.",
+  "method": [
+   "Tomate: haz una cruz superficial en la base y quita el pedúnculo con la punta del cuchillo.",
+   "Pon agua a hervir y sumerge los tomates de 10 a 20 segundos, hasta que la piel se abra en la cruz.",
+   "Pasa de inmediato a un cuenco con agua y hielo para cortar la cocción.",
+   "Tira de la piel con los dedos: sale entera. Para concassé, corta en cuartos, retira semillas y corta en dados.",
+   "Pimiento: pásalo por la brasa, el josper o el horno a 250 °C, dándole vueltas, hasta que la piel esté negra y ampollada, unos 15-25 minutos según el tamaño.",
+   "Mete en una bolsa o recipiente tapado y deja sudar 15-20 minutos.",
+   "Pela con los dedos y retira semillas y pedúnculo; no laves con agua, que quita sabor: limpia con las manos o con un paño.",
+   "Guarda con aceite o con su jugo, tapado."
+  ],
+  "ratios": [
+   {
+    "use": "Escaldado de tomate",
+    "ratio": "10-20 segundos en agua a 100 °C",
+    "note": "Más tiempo cocina la pulpa."
+   },
+   {
+    "use": "Rendimiento de tomate pelado y sin semillas",
+    "ratio": "60-70 %",
+    "note": "Pelado solo, sin quitar semillas, sube al 90-95 %."
+   },
+   {
+    "use": "Rendimiento de pimiento asado y pelado",
+    "ratio": "55-65 %",
+    "note": "Tras perder agua y piel."
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-vierge",
+    "name": "Salsa vierge",
+    "note": "Con tomate concassé crudo y aceite."
+   },
+   {
+    "id": "tomates-a-la-brasa",
+    "name": "Tomates a la brasa",
+    "note": "Se pelan tras asarlos."
+   },
+   {
+    "id": "pimientos-asados-alinados",
+    "name": "Pimientos asados aliñados",
+    "note": "El destino clásico del pimiento pelado."
+   }
+  ],
+  "keys": [
+   "Tomate maduro pero firme, pelado en 10-20 segundos.",
+   "Agua con hielo siempre lista para frenar la cocción.",
+   "Pimiento bien asado: la piel debe quedar negra, no solo marcada.",
+   "No laves el pimiento asado bajo el grifo.",
+   "Aprovecha pieles y semillas del tomate para caldo."
+  ],
+  "errors": [
+   {
+    "p": "Tomate cocido",
+    "fix": "Demasiado tiempo en agua. 10-20 segundos y al hielo."
+   },
+   {
+    "p": "Piel que no sale",
+    "fix": "Poca cocción o tomate verde. Un poco más de escaldado."
+   },
+   {
+    "p": "Pimiento amargo",
+    "fix": "Quemado por dentro. Asa por fuera, sin que se queme la pulpa."
+   }
+  ],
+  "history": "Asar pimientos y escaldar tomates son técnicas básicas de la cocina mediterránea de siempre, para salsas, ensaladas y conservas.",
+  "uses": [
+   "Salsas de tomate",
+   "Concassé para ensaladas",
+   "Pimientos asados aliñados",
+   "Conservas",
+   "Romesco"
+  ],
+  "keep": "Tomate pelado, tapado, 2-3 días en frío. Pimientos asados, cubiertos de aceite, 3-4 días a 0-4 °C y nunca a temperatura ambiente. Para más tiempo, solo conserva con proceso validado (autoclave o acidificado a pH 4,6 o menos): el pimiento en aceite sin acidificar da riesgo de botulismo.",
+  "pro": "Escalda en grandes tandas con cestilla y agua con hielo. Los pimientos se asan en josper o brasa para dar sabor ahumado; reserva el jugo que sueltan para vinagretas.",
+  "related": [
+   "tomate",
+   "pimientos",
+   "escaldado-de-verduras",
+   "salsa-vierge",
+   "pimientos-asados-alinados",
+   "vinagreta-de-pimiento-asado"
+  ]
+ },
+ {
+  "cat": "tecnicas",
+  "group": "Cortes y oficio",
+  "id": "pelar-gambas-y-langostinos",
+  "name": "Pelar gambas y langostinos",
+  "name_en": "Peeling prawns and shrimp",
+  "aka": [
+   "pelar gambas",
+   "pelar langostinos",
+   "quitar la tripa a la gamba",
+   "limpiar gambas",
+   "desvenar gambas"
+  ],
+  "summary": "Cómo pelar gambas y langostinos crudos o cocidos, quitar la tripa y aprovechar cabezas y cáscaras.",
+  "what": "Pelar gambas y langostinos es quitar cabeza, caparazón y el hilo negro del lomo, que es el intestino. Se hace en crudo para saltear o rebozar, y en cocido para ensaladas y cócteles. Las cabezas y cáscaras llevan mucho sabor y se aprovechan en fondos y aceites. Ver [[langostino-y-gamba-blanca]], [[gamba-roja]] y [[fondo-de-marisco]].",
+  "method": [
+   "Separa la cabeza con un giro firme: tira del cuerpo hacia un lado y de la cabeza hacia el otro. Reserva las cabezas.",
+   "Quita el caparazón empezando por las patas, de la parte ancha hacia la cola; deja la cola si quieres presentarlas así.",
+   "Haz un corte superficial a lo largo del lomo con la punta del cuchillo y saca el hilo negro con la punta o con un palillo.",
+   "Lava con agua fría y seca con papel.",
+   "Para gamba cocida, sigue el mismo orden; la tripa se saca igual, pero la cocción hace que el caparazón se suelte mejor.",
+   "Para gambas de brasa, deja la cáscara: protege la carne y da sabor.",
+   "Guarda cáscaras y cabezas para el fondo."
+  ],
+  "ratios": [
+   {
+    "use": "Gamba o langostino crudo con cabeza",
+    "ratio": "40-50 % de carne limpia",
+    "note": "Si se compra sin cabeza, 65-75 % sobre el cuerpo; orientativo."
+   },
+   {
+    "use": "Cabezas y cáscaras para fondo",
+    "ratio": "1 kg por 1,5-2 l de agua",
+    "note": "Tostadas antes en aceite."
+   },
+   {
+    "use": "Cocción de gamba pelada",
+    "ratio": "1-2 minutos por lado a la plancha",
+    "note": "Hasta que esté opaca y firme."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gamba-roja",
+    "name": "Gamba roja",
+    "note": "Se pela cruda con cuidado; la cabeza da mucho sabor."
+   },
+   {
+    "id": "gambon-y-gamba-rosada",
+    "name": "Gambón y gamba rosada",
+    "note": "Más grandes, con más carne."
+   },
+   {
+    "id": "langostino-congelado-y-calibres",
+    "name": "Langostino congelado",
+    "note": "Se pela sin descongelar del todo, para que no se deshaga."
+   }
+  ],
+  "keys": [
+   "Cabezas en un recipiente aparte, para fondo y salsas.",
+   "Quita siempre la tripa en las grandes; en las pequeñas puede dejarse.",
+   "Pelar en crudo y frío: la carne se mantiene firme.",
+   "Seca bien antes de cocinar: dora y no hierve.",
+   "Cola con cáscara si la presentación lo pide.",
+   "Pela en frío y vuelve a la cámara enseguida: marisco pelado fuera de frío se estropea pronto. Tabla de pescado propia."
+  ],
+  "errors": [
+   {
+    "p": "Carne rota",
+    "fix": "Gamba demasiado blanda. Enfría y pela con calma."
+   },
+   {
+    "p": "Sabor arenoso",
+    "fix": "Tripa sin quitar. Retira siempre en las de más de 20 g."
+   },
+   {
+    "p": "Fondo amargo",
+    "fix": "Cabezas muy tostadas o con restos de hígado. Tuesta con medida."
+   }
+  ],
+  "history": "Aprovechar cabezas y cáscaras para fondos es costumbre de cocinas de costa desde hace siglos.",
+  "uses": [
+   "Gambas al ajillo",
+   "Arroces y caldos",
+   "Ensaladas de marisco",
+   "Rebozados",
+   "Bisque"
+  ],
+  "keep": "Peladas, tapadas y en hielo, 0-2 °C, 24 horas. Cabezas y cáscaras, en bolsa, congeladas hasta 2-3 meses.",
+  "pro": "Pela por la mañana y guarda cabezas en el congelador hasta juntar para un fondo o una [[bisque]]. En brasa, la gamba con cáscara se sirve al momento.",
+  "related": [
+   "langostino-y-gamba-blanca",
+   "gamba-roja",
+   "gambon-y-gamba-rosada",
+   "fondo-de-marisco",
+   "bisque",
+   "extraer-carne-de-crustaceos"
+  ]
  }
 ]
