@@ -51493,5 +51493,3083 @@
    "tomate",
    "pollo-y-aves"
   ]
+ },
+ {
+  "id": "tinga-de-pollo",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "guiso",
+  "name": "Tinga de pollo",
+  "name_en": "Chicken tinga",
+  "aka": [
+   "tinga",
+   "tinga poblana",
+   "tinga de pollo con chipotle",
+   "pollo en chipotle",
+   "tostadas de tinga"
+  ],
+  "summary": "Pollo deshebrado guisado en salsa de tomate, cebolla y chipotle: picante, ahumada y ácida, para tostadas, tacos y bocadillos.",
+  "what": "La tinga es un guiso mexicano de carne deshebrada, muy ligada a Puebla, con tomate, cebolla en pluma y chipotle en adobo. El pollo se cuece aparte y se deshebra; la salsa se reduce en la sartén hasta quedar jugosa, no líquida. El chipotle es jalapeño ahumado, así que el guiso sabe a humo sin pasar por la brasa. Chiles en [[chiles-y-salsas-mexicanas]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Muslos de pollo con hueso y piel",
+     "1,5 kg"
+    ],
+    [
+     "Cebolla (150 g para el caldo y 250 g en pluma)",
+     "400 g"
+    ],
+    [
+     "Tomate maduro",
+     "600 g"
+    ],
+    [
+     "Chipotle en adobo",
+     "40 g (3-4 chiles)"
+    ],
+    [
+     "Ajo",
+     "4 dientes"
+    ],
+    [
+     "Aceite de oliva",
+     "40 ml"
+    ],
+    [
+     "Chorizo fresco (opcional)",
+     "100 g"
+    ],
+    [
+     "Orégano seco, laurel y sal",
+     "3 g, 2 hojas y 12 g"
+    ]
+   ],
+   "steps": [
+    "Cubre el pollo con agua fría con 150 g de cebolla, laurel y sal. Cuece a 85-90 °C, sin hervir fuerte, 35-40 minutos, hasta que el hueso del muslo pase de 74 °C (aguanta hasta 80-85 °C sin secarse). Reserva 300 ml de caldo.",
+    "Deja templar, quita piel y huesos y deshebra en hebras gruesas, no en polvo.",
+    "Tritura el tomate crudo con el ajo, los chipotles y 100 ml de caldo hasta salsa fina.",
+    "Sofríe 250 g de cebolla en pluma en el aceite 8 minutos, hasta que ablande sin dorar mucho. Si usas chorizo, rómpelo antes y fríelo.",
+    "Cuela la salsa sobre la cebolla y cuece 12-15 minutos a fuego medio hasta que cambie de color y suelte aceite. Rectifica sal y orégano.",
+    "Mezcla el pollo, añade caldo si hace falta y cuece 8 minutos más: jugoso, que moje la tostada sin chorrear."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chipotle",
+    "ratio": "40-60 g de chipotle en adobo por kg de carne cocida",
+    "note": "En la receta, 40 g para unos 700 g de carne limpia: picante medio. El adobo también pica y añade sal."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "600 g de tomate por 700 g de carne deshebrada",
+    "note": "De 1,5 kg de muslo con hueso y piel salen unos 700 g de carne limpia. La salsa pierde un tercio al reducir."
+   },
+   {
+    "use": "Ración en tostada",
+    "ratio": "90 g de tinga por ración (unos 45 g por tostada)",
+    "note": "Dos tostadas pequeñas por ración de entrante; 700 g dan 8 raciones."
+   },
+   {
+    "use": "Cocción del pollo",
+    "ratio": "35-40 minutos a 85-90 °C",
+    "note": "Muslos con hueso; para pechuga, 18-20 minutos hasta 74 °C en el centro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pozole",
+    "name": "Pozole",
+    "note": "Otro guiso mexicano de pollo o cerdo, pero en caldo de maíz y no en guiso seco."
+   },
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Tinga de cerdo o de res",
+    "note": "Misma salsa con cerdo o falda deshebrada, cocidas más tiempo hasta que cedan. La salsa se explica en la ficha de chiles."
+   },
+   {
+    "id": null,
+    "name": "Tinga de setas",
+    "note": "Con setas desgarradas asadas, para opción sin carne."
+   }
+  ],
+  "keys": [
+   "Cuece el pollo suave: hervido fuerte lo deja seco y fibroso.",
+   "Deshebra gruesa; la carne se sigue deshaciendo en la salsa.",
+   "La salsa debe reducir hasta soltar aceite: si no, sabe a tomate crudo."
+  ],
+  "errors": [
+   {
+    "p": "Tinga aguada que moja la tostada",
+    "fix": "Falta reducir. Sigue sin tapa hasta que no suelte líquido."
+   },
+   {
+    "p": "Picor que domina todo",
+    "fix": "Quita semillas y limita el adobo; corrige con tomate y una pizca de azúcar."
+   },
+   {
+    "p": "Pollo seco",
+    "fix": "Pasó de cocción o hirvió. Usa muslos y 85-90 °C; la humedad la devuelve el caldo reservado."
+   }
+  ],
+  "history": "La tinga es plato popular mexicano, ligado a Puebla, y hoy se hace de pollo, cerdo o res en todo el país.",
+  "uses": [
+   "Tostadas",
+   "Tacos y quesadillas"
+  ],
+  "keep": "3 días en nevera a 4 °C o menos, tras enfriar rápido en abatidor o en recipiente bajo; congela hasta 3 meses. Recalienta en sartén con un chorro de caldo, hasta 74 °C en el centro.",
+  "pro": "Salsa en tanda grande; pollo en roner a 68 °C 2 horas si quieres máxima jugosidad. Calienta por raciones y sirve sobre tostada recién frita. Alérgenos: el chorizo y algunos adobos llevan gluten o sulfitos; revisa la etiqueta.",
+  "related": [
+   "chiles-y-salsas-mexicanas",
+   "chiles-secos-y-frescos",
+   "salsa-cremosa-de-chipotle",
+   "tortillas-de-maiz-y-nixtamal",
+   "pollo-y-aves",
+   "pozole"
+  ]
+ },
+ {
+  "id": "esquites-y-elotes",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "brasa",
+  "name": "Elotes y esquites",
+  "name_en": "Elote and esquites (Mexican street corn)",
+  "aka": [
+   "elote",
+   "elotes",
+   "esquite",
+   "esquites",
+   "maíz callejero mexicano",
+   "elote asado",
+   "street corn",
+   "maíz en vaso",
+   "esquite en vaso"
+  ],
+  "summary": "Maíz dulce a la brasa o desgranado en sartén, untado de mayonesa y queso, con chile y lima: el elote va en mazorca y el esquite en vaso.",
+  "what": "El elote es la mazorca entera, asada o hervida, que se unta de mayonesa o crema, queso curado rallado, chile en polvo y lima. El esquite es lo mismo desgranado, salteado o cocido con epazote y servido en vaso con caldo o sin él. En México se hacen en puestos callejeros y se comen con la mano o con cucharilla. Para una cocina de brasa es un plato directo: la mazorca va en la [[mazorcas-a-la-brasa|brasa]] y el esquite en sartén fuerte, con el grano caramelizado en puntos.",
+  "base": {
+   "for": "8 raciones (8 elotes u 8 vasos de esquite)",
+   "items": [
+    [
+     "Mazorcas de maíz dulce (1,2 kg de grano)",
+     "8 unidades"
+    ],
+    [
+     "Mayonesa",
+     "120 g"
+    ],
+    [
+     "Crema agria o yogur espeso",
+     "80 g"
+    ],
+    [
+     "Queso curado rallado (tipo cotija o parmesano suave)",
+     "100 g"
+    ],
+    [
+     "Chile en polvo (piquín o guindilla suave)",
+     "8 g"
+    ],
+    [
+     "Lima",
+     "3 unidades"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Epazote o cilantro",
+     "4 ramitas o 20 g de cilantro"
+    ],
+    [
+     "Sal fina",
+     "6 g"
+    ]
+   ],
+   "steps": [
+    "Elote: quita las hojas, deja el rabo y coloca las mazorcas en la brasa a 220-250 °C de superficie, girando cada 2 minutos durante 10-12 minutos hasta marcar y dorar en puntos.",
+    "Mezcla mayonesa y crema agria en proporción 3:2 y extiende una capa fina sobre cada mazorca caliente.",
+    "Rueda por el queso, espolvorea chile, añade sal y exprime lima.",
+    "Esquite: desgrana las mazorcas ya asadas o crudas. En sartén muy caliente derrite la mantequilla y saltea el grano 5-6 minutos, sin remover mucho, para que tueste en puntos.",
+    "Añade epazote y 100 ml de agua o caldo y reduce a casi nada; sazona.",
+    "Sirve en vaso tibio, con la mezcla de mayonesa y crema, el queso, el chile y lima al final."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Elote",
+    "ratio": "15 g de mayonesa, 12 g de queso y 1 g de chile por mazorca",
+    "note": "Capa fina; el exceso se escurre."
+   },
+   {
+    "use": "Esquite",
+    "ratio": "150 g de grano por ración",
+    "note": "Unos 150 g de mayonesa y crema por kg de grano."
+   },
+   {
+    "use": "Brasa",
+    "ratio": "10-12 minutos para elote asado",
+    "note": "Hojas fuera y fuego medio-alto."
+   },
+   {
+    "use": "Mezcla untable",
+    "ratio": "3 mayonesa : 2 crema agria",
+    "note": "Más suave y con acidez."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mazorcas-a-la-brasa",
+    "name": "Elote asado a la brasa",
+    "note": "La versión de mazorca entera, con humo."
+   },
+   {
+    "id": "mayonesa",
+    "name": "Con mayonesa de chipotle",
+    "note": "Mayonesa y chipotle triturado para más picante."
+   },
+   {
+    "id": "caldo-de-mazorcas-de-maiz",
+    "name": "Caldo de las mazorcas",
+    "note": "Con los olotes (las mazorcas peladas) se hace el caldo del esquite."
+   }
+  ],
+  "keys": [
+   "Usa maíz dulce fresco, de hoy: el azúcar se convierte en almidón con los días.",
+   "Unta la mayonesa con la mazorca caliente, para que se funda un poco.",
+   "En el esquite, no remuevas: la sartén fuerte tuesta el grano.",
+   "Termina con lima, que corta lo graso del conjunto.",
+   "Cuece los olotes en el caldo del esquite para dar sabor."
+  ],
+  "errors": [
+   {
+    "p": "Grano duro o harinoso",
+    "fix": "Maíz viejo o pasado de fuego. Compra fresco y no pases de 12 minutos."
+   },
+   {
+    "p": "Esquite aguado",
+    "fix": "Demasiado líquido. Reduce hasta que apenas quede jugo antes de servir."
+   },
+   {
+    "p": "Queso que no se pega",
+    "fix": "La mazorca está fría o la capa seca. Unta y reboza enseguida."
+   }
+  ],
+  "history": "El maíz es base de la cocina mexicana desde hace milenios, y el elote y el esquite son comida callejera tradicional en todo el país, con variaciones regionales en el queso, el chile y el acompañamiento.",
+  "uses": [
+   "Aperitivo de brasa",
+   "Guarnición de carnes",
+   "Entrante para compartir"
+  ],
+  "keep": "Mazorca cruda 3 días en nevera con hojas. El esquite, 3 días a 4 °C o menos; recalienta en sartén hasta que humee. La mezcla de mayonesa y crema, 2 días; si la mayonesa es casera con huevo crudo, usa huevo pasteurizado o no la guardes.",
+  "pro": "Marca las mazorcas en la brasa por adelantado y termina al pase. El esquite sale bien de una tanda en plancha, con la mezcla fría aparte. Alérgenos: huevo (mayonesa) y lácteos (crema, queso, mantequilla); avisa de ambos.",
+  "related": [
+   "mazorcas-a-la-brasa",
+   "maiz",
+   "mayonesa",
+   "crema-agria-casera",
+   "caldo-de-mazorcas-de-maiz",
+   "chiles-y-salsas-mexicanas"
+  ]
+ },
+ {
+  "id": "enchiladas",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "horno",
+  "name": "Enchiladas",
+  "name_en": "Enchiladas",
+  "aka": [
+   "enchilada",
+   "enchiladas rojas",
+   "enchiladas verdes",
+   "enchiladas suizas",
+   "enchiladas de mole",
+   "tortillas rellenas con salsa de chile"
+  ],
+  "summary": "Tortillas de maíz pasadas por salsa de chile, rellenas, enrolladas y bañadas con más salsa, queso, crema y cebolla.",
+  "what": "El nombre viene de «enchilar», cubrir de chile: una tortilla de maíz que se pasa por salsa, se enrolla con relleno y se sirve con más salsa. La salsa puede ser roja de chile seco, verde de tomatillo o un mole. Se rellenan de pollo, queso o frijoles y se acompañan de cebolla cruda, queso fresco y crema. La tortilla es la clave; ver [[tortillas-de-maiz-y-nixtamal]].",
+  "base": {
+   "for": "8 raciones (24 tortillas)",
+   "items": [
+    [
+     "Tortillas de maíz de 14 cm",
+     "24 unidades"
+    ],
+    [
+     "Pollo cocido deshebrado",
+     "700 g"
+    ],
+    [
+     "Chile guajillo",
+     "90 g (10 chiles)"
+    ],
+    [
+     "Chile ancho",
+     "30 g (3 chiles)"
+    ],
+    [
+     "Tomate maduro",
+     "400 g"
+    ],
+    [
+     "Ajo y cebolla (para la salsa)",
+     "3 dientes y 100 g"
+    ],
+    [
+     "Caldo de pollo",
+     "400 ml"
+    ],
+    [
+     "Aceite para pasar las tortillas",
+     "150 ml"
+    ],
+    [
+     "Queso fresco desmenuzado",
+     "200 g"
+    ],
+    [
+     "Crema agria",
+     "150 g"
+    ],
+    [
+     "Cebolla cruda en aros finos",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Quita rabo y semillas a los chiles, tuéstalos 20 segundos por lado en seco y cúbrelos con agua caliente 15 minutos.",
+    "Tritura los chiles escurridos, el tomate asado, el ajo, la cebolla y los 400 ml de caldo. Cuela. Fríe en 20 ml de aceite y reduce 8-10 minutos hasta unos 900 ml; sazona. Debe cubrir la cuchara.",
+    "Calienta el resto del aceite a 170 °C y pasa cada tortilla 5 segundos por lado, hasta que se ablande, sin endurecer.",
+    "Mezcla el pollo con 60 ml de salsa. Pasa cada tortilla por la salsa caliente, rellena con 30 g de pollo y enrolla; coloca en la fuente con la junta abajo.",
+    "Baña con la salsa restante (unos 25 ml por enchilada), reparte el queso y gratina en horno a 200 °C 10-12 minutos, hasta que el relleno pase de 74 °C.",
+    "Sirve con cebolla cruda, crema y queso."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa",
+    "ratio": "900 ml de salsa final para 24 enchiladas",
+    "note": "Unos 35 ml por enchilada (10 al pasarla y 25 al bañar) más 60 ml en el relleno. Algo más espesa que un caldo."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "30 g de pollo por tortilla",
+    "note": "Con 60 ml de salsa mezclados; más pollo y revienta."
+   },
+   {
+    "use": "Pasar por aceite",
+    "ratio": "5 segundos por lado a 170 °C",
+    "note": "Si se queda dura, la enchilada se rompe."
+   },
+   {
+    "use": "Chiles",
+    "ratio": "120 g de chiles secos por 8 raciones",
+    "note": "Guajillo 3 partes y ancho 1."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Enchiladas verdes",
+    "note": "Salsa de tomatillo, serrano y cilantro."
+   },
+   {
+    "id": "mole",
+    "name": "Enchiladas de mole",
+    "note": "Bañadas en mole, con pollo y sésamo."
+   },
+   {
+    "id": "chilaquiles",
+    "name": "Chilaquiles",
+    "note": "La misma salsa sobre tortilla frita en trozos."
+   },
+   {
+    "id": "tinga-de-pollo",
+    "name": "Rellenas de tinga",
+    "note": "Con pollo de tinga."
+   }
+  ],
+  "keys": [
+   "Pasa la tortilla por aceite caliente: sella y evita que se deshaga.",
+   "Salsa espesa, no líquida; si no, la enchilada se empapa.",
+   "Rellena y enrolla con la tortilla tibia: flexible, no se rompe.",
+   "Gratina poco: las enchiladas pasadas se secan y la salsa se pega."
+  ],
+  "errors": [
+   {
+    "p": "Tortillas que se rompen al enrollar",
+    "fix": "Frías o muy fritas. Pásalas 5 segundos y enrolla caliente."
+   },
+   {
+    "p": "Salsa amarga",
+    "fix": "Chiles tostados de más. Tuesta 20 segundos y quita semillas."
+   },
+   {
+    "p": "Plato empapado",
+    "fix": "Salsa floja o demasiada. Reduce y baña justo antes de servir."
+   },
+   {
+    "p": "Relleno seco",
+    "fix": "Falta salsa. Mezcla el pollo con 60 ml de salsa (3-4 cucharadas) antes de rellenar."
+   }
+  ],
+  "history": "La tortilla de maíz y el chile son anteriores a la llegada de los europeos; las enchiladas son hoy un plato tradicional mexicano, también presente en el suroeste de Estados Unidos, con muchas versiones regionales.",
+  "uses": [
+   "Plato principal",
+   "Desayuno y brunch"
+  ],
+  "keep": "Salsa 5 días en nevera a 4 °C o menos; congela hasta 3 meses. Las enchiladas montadas se conservan 1 día en frío, sin gratinar. Recalienta tapadas a 170 °C hasta 74 °C en el centro.",
+  "pro": "Prepara salsa y relleno por tanda. Pasa las tortillas al momento y monta en fuente individual; gratina al pase. Con pollo a la brasa del servicio anterior, el relleno sale ahumado. Alérgenos: lácteos (queso, crema).",
+  "related": [
+   "tortillas-de-maiz-y-nixtamal",
+   "chiles-y-salsas-mexicanas",
+   "chiles-secos-y-frescos",
+   "mole",
+   "tinga-de-pollo",
+   "chilaquiles"
+  ]
+ },
+ {
+  "id": "chilaquiles",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "fritura",
+  "name": "Chilaquiles",
+  "name_en": "Chilaquiles",
+  "aka": [
+   "chilaquil",
+   "chilaquiles rojos",
+   "chilaquiles verdes",
+   "chilaquiles con huevo",
+   "totopos en salsa"
+  ],
+  "summary": "Tortilla frita en triángulos, mezclada con salsa roja o verde caliente, con huevo, queso, crema y cebolla; desayuno mexicano de aprovechamiento.",
+  "what": "Los chilaquiles son tortilla de maíz cortada y frita (o al horno) que se rehoga unos minutos en salsa hasta que se ablanda por fuera y queda con mordida por dentro. Se sirven al momento con crema, queso, cebolla y, a menudo, huevo frito o pollo deshebrado. Tradicionalmente aprovechan las tortillas de ayer. Pueden ser rojos (chile seco o tomate) o verdes (tomatillo), con matiz de la casa. Ver [[tortillas-de-maiz-y-nixtamal]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Tortillas de maíz de 1-2 días",
+     "16 unidades (400 g)"
+    ],
+    [
+     "Aceite para freír",
+     "500 ml"
+    ],
+    [
+     "Salsa roja o verde",
+     "500 ml"
+    ],
+    [
+     "Caldo de pollo o agua para aligerar la salsa",
+     "100 ml"
+    ],
+    [
+     "Huevos",
+     "4 unidades"
+    ],
+    [
+     "Pollo deshebrado (opcional)",
+     "200 g"
+    ],
+    [
+     "Queso fresco",
+     "80 g"
+    ],
+    [
+     "Crema agria",
+     "80 g"
+    ],
+    [
+     "Cebolla en aros finos",
+     "60 g"
+    ],
+    [
+     "Cilantro y sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Corta cada tortilla en 6-8 triángulos y déjalas orear 30 minutos si no son de ayer.",
+    "Fríe a 180 °C en tandas 2-3 minutos hasta dorar y que suenen secas al golpear. Escurre y sala.",
+    "Calienta la salsa hasta hervir suave en sartén ancha y añade 100 ml de caldo para que quede ligera.",
+    "Incorpora los totopos y mezcla 1-2 minutos: han de bañarse, no deshacerse.",
+    "Sirve enseguida, con huevo frito, pollo, queso, crema, cebolla y cilantro. Si sirves el huevo con yema líquida, usa huevos frescos de confianza o pasteurizados para colectivos y personas de riesgo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa por tortilla",
+    "ratio": "125 ml de salsa por 100 g de tortilla frita",
+    "note": "Para un resultado jugoso con mordida."
+   },
+   {
+    "use": "Tiempo en salsa",
+    "ratio": "1-2 minutos",
+    "note": "Más y es una papilla."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "180 °C, 2-3 minutos",
+    "note": "Hasta que quede seca y crujiente."
+   },
+   {
+    "use": "Versión al horno",
+    "ratio": "190 °C, 12-15 minutos",
+    "note": "Menos grasa, algo menos crujiente."
+   }
+  ],
+  "variants": [
+   {
+    "id": "enchiladas",
+    "name": "Enchiladas",
+    "note": "La misma salsa, con la tortilla enrollada."
+   },
+   {
+    "id": "huevos",
+    "name": "Con huevo revuelto",
+    "note": "Huevo cuajado suave mezclado al final."
+   },
+   {
+    "id": "mole",
+    "name": "Con mole",
+    "note": "Sobre tortilla frita con mole, estilo festivo."
+   },
+   {
+    "id": "tinga-de-pollo",
+    "name": "Con tinga",
+    "note": "Con pollo en chipotle encima."
+   }
+  ],
+  "keys": [
+   "Tortilla seca de ayer: absorbe menos aceite y queda más firme.",
+   "Fríe hasta que suene; si no, se deshace en la salsa.",
+   "Salsa hirviendo y cantidad justa, para que no inunde.",
+   "Se sirve al momento: esperar un minuto los vuelve blandos.",
+   "El huevo frito, con yema líquida, es parte de la salsa."
+  ],
+  "errors": [
+   {
+    "p": "Papilla blanda",
+    "fix": "Demasiada salsa o demasiado tiempo. Mezcla 1-2 minutos y sirve."
+   },
+   {
+    "p": "Totopos grasos",
+    "fix": "Aceite frío. Mantén 180 °C y escurre sobre papel."
+   },
+   {
+    "p": "Salsa sosa",
+    "fix": "Falta sal y ácido. Corrige antes de mezclar; los totopos salados la compensan poco."
+   },
+   {
+    "p": "Tortilla dura como piedra",
+    "fix": "Pasó de fritura o es muy gruesa. Corta fino y controla los tiempos."
+   }
+  ],
+  "history": "Los chilaquiles son un plato tradicional mexicano de aprovechamiento de tortillas, presente en desayunos de todo el país. El nombre procede del náhuatl y alude al chile.",
+  "uses": [
+   "Desayuno y brunch",
+   "Comida de aprovechamiento",
+   "Guarnición de huevos"
+  ],
+  "keep": "Mejor al momento. Los totopos fritos, 2 días en recipiente cerrado y seco. La salsa, 5 días en nevera.",
+  "pro": "Prepara totopos y salsa por separado y junta por ración en sartén. Para producción, los totopos al horno en bandeja ahorran freidora. Guarda tortillas de la víspera expresamente para esto. Filtra el aceite de los totopos y renuévalo cuando oscurezca o humee. Alérgenos: huevo y lácteos.",
+  "related": [
+   "tortillas-de-maiz-y-nixtamal",
+   "chiles-y-salsas-mexicanas",
+   "enchiladas",
+   "huevos",
+   "tinga-de-pollo",
+   "crema-agria-casera"
+  ]
+ },
+ {
+  "id": "tamales",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "vapor",
+  "name": "Tamales",
+  "name_en": "Tamales",
+  "aka": [
+   "tamal",
+   "tamal de cerdo",
+   "tamal de rajas",
+   "tamal oaxaqueño",
+   "masa de maíz en hoja"
+  ],
+  "summary": "Masa de maíz nixtamalizado con manteca, rellena y envuelta en hoja de maíz o de plátano, cocida al vapor.",
+  "what": "El tamal es masa de maíz batida con grasa y caldo, rellena de carne con salsa, queso con chile o dulce, y envuelta en hoja de maíz seca (o de plátano en el sur) para cocerse al vapor. La hoja protege, aromatiza y da forma. Es un alimento de México y de buena parte de América, con muchas versiones. La masa debe ser esponjosa, no pesada; todo depende del batido de la grasa. Base en [[tortillas-de-maiz-y-nixtamal]].",
+  "base": {
+   "for": "24 tamales",
+   "items": [
+    [
+     "Masa de maíz nixtamalizado fresca",
+     "1 kg"
+    ],
+    [
+     "Manteca de cerdo",
+     "300 g"
+    ],
+    [
+     "Caldo de la carne, templado",
+     "450 ml"
+    ],
+    [
+     "Sal",
+     "15 g"
+    ],
+    [
+     "Polvo de hornear (opcional)",
+     "8 g"
+    ],
+    [
+     "Relleno: cerdo deshebrado en salsa roja",
+     "700 g"
+    ],
+    [
+     "Hojas de maíz secas",
+     "30 unidades"
+    ]
+   ],
+   "steps": [
+    "Hidrata las hojas en agua caliente 30 minutos y escurre sobre un paño.",
+    "Bate la manteca a temperatura ambiente 8 minutos, hasta que blanquee y esté esponjosa.",
+    "Añade la masa en tandas con la sal y el polvo de hornear, y el caldo poco a poco, batiendo 10 minutos más.",
+    "Prueba orientativa: una bolita de masa del tamaño de una avellana suele flotar en agua fría cuando lleva suficiente aire. No es una garantía: depende de la grasa, la temperatura y la masa. Si se hunde, bate más y juzga también por la textura, esponjosa y no pesada.",
+    "Extiende 70 g de masa en la hoja, deja 3 cm libres, pon 30 g de relleno, cierra y dobla la parte inferior.",
+    "Coloca en vaporera de pie, apretados, sobre agua en ebullición con 2 cm de nivel. Cuece al vapor 75-90 minutos y comprueba que la masa se despega de la hoja y que el relleno pasa de 74 °C.",
+    "Deja reposar 15 minutos antes de abrir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grasa",
+    "ratio": "250-350 g de manteca por kg de masa",
+    "note": "Menos grasa, tamal más seco."
+   },
+   {
+    "use": "Caldo",
+    "ratio": "400-500 ml por kg de masa",
+    "note": "Debe ser untable, no líquida."
+   },
+   {
+    "use": "Tamal individual",
+    "ratio": "70 g de masa y 30 g de relleno",
+    "note": "Unos 100 g por pieza: 1,75 kg de masa batida y 700 g de relleno dan 24 tamales."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "75-90 minutos al vapor",
+    "note": "Más tiempo si son grandes."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tortillas-de-maiz-y-nixtamal",
+    "name": "Masa",
+    "note": "Nixtamal: la base de masa y tortilla."
+   },
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Salsa del relleno",
+    "note": "Rojo de guajillo o verde de tomatillo."
+   },
+   {
+    "id": "humita",
+    "name": "Humita",
+    "note": "Maíz tierno molido en hoja, de la zona andina."
+   },
+   {
+    "id": "mole",
+    "name": "Tamal de mole",
+    "note": "Relleno de pollo con mole."
+   }
+  ],
+  "keys": [
+   "Bate la grasa hasta blanquear: de ahí viene la esponjosidad.",
+   "La bolita que flota en agua es solo un indicador orientativo de la masa batida; mira también la textura.",
+   "Vaporera con agua baja y rellena en cuanto baje.",
+   "Reposa antes de abrir: la masa termina de cuajar.",
+   "No aprietes en exceso al envolver: la masa crece."
+  ],
+  "errors": [
+   {
+    "p": "Tamal pesado y denso",
+    "fix": "Poco batido o poca grasa. Bate más y prueba con el agua."
+   },
+   {
+    "p": "Masa pegada a la hoja",
+    "fix": "Poco cocido. Prolonga 10-15 minutos."
+   },
+   {
+    "p": "Seco",
+    "fix": "Poco caldo o grasa. Aumenta el caldo y no pases de cocción."
+   },
+   {
+    "p": "Hojas que se rompen",
+    "fix": "Poco remojo. Hidrata hasta que flexen."
+   }
+  ],
+  "history": "El tamal es anterior a la llegada de los europeos y fue alimento ceremonial y de viaje; hoy cada región tiene sus tipos, y en el Caribe y Sudamérica existen platos emparentados envueltos en hoja de plátano.",
+  "uses": [
+   "Plato de fiesta",
+   "Desayuno",
+   "Comida de reparto en tanda"
+  ],
+  "keep": "3-4 días en nevera a 4 °C o menos; congelados 3 meses. Enfría rápido antes de guardar. Recalienta al vapor 15-20 minutos sin sacar de la hoja, hasta 74 °C en el centro.",
+  "pro": "Se trabaja en tanda grande: masa, rellenos y envoltura por separado. Congela crudos o cocidos. Para el pase, vapor en cámara y apertura delante del comensal. Alérgenos: la masa de maíz no lleva gluten ni lácteos; revisa el relleno, el caldo y el polvo de hornear.",
+  "related": [
+   "tortillas-de-maiz-y-nixtamal",
+   "maiz",
+   "mantecas-y-grasas-animales",
+   "chiles-y-salsas-mexicanas",
+   "humita",
+   "pozole"
+  ]
+ },
+ {
+  "id": "carnitas",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "confitado",
+  "name": "Carnitas",
+  "name_en": "Carnitas",
+  "aka": [
+   "carnitas michoacanas",
+   "carnitas de cerdo",
+   "cerdo confitado mexicano",
+   "tacos de carnitas",
+   "carnitas estilo Michoacán"
+  ],
+  "summary": "Cerdo cocido lentamente en su propia grasa con naranja y especias, dorado al final: tierno por dentro y crujiente por fuera.",
+  "what": "Las carnitas son trozos de cerdo (paleta, panceta, costilla) cocidos despacio sumergidos en manteca hasta quedar muy tiernos, y dorados al final en la misma grasa. Se asocian a Michoacán y se hacen tradicionalmente en un cazo grande de cobre. Es en la práctica un confitado de cerdo: sal, naranja, laurel y poco más. Se sirven en tacos con cebolla, cilantro y salsa. Técnica hermana de [[confitado]], con grasa de [[mantecas-y-grasas-animales]].",
+  "base": {
+   "for": "10 raciones",
+   "items": [
+    [
+     "Paleta de cerdo en trozos de 5-6 cm",
+     "2 kg"
+    ],
+    [
+     "Panceta fresca en trozos",
+     "500 g"
+    ],
+    [
+     "Manteca de cerdo",
+     "1 kg"
+    ],
+    [
+     "Sal",
+     "40 g"
+    ],
+    [
+     "Naranjas (zumo y cáscara)",
+     "2 unidades"
+    ],
+    [
+     "Laurel",
+     "3 hojas"
+    ],
+    [
+     "Orégano seco y comino",
+     "3 g y 3 g"
+    ],
+    [
+     "Leche entera (opcional)",
+     "100 ml"
+    ]
+   ],
+   "steps": [
+    "Sala la carne 2 horas antes con 40 g de sal (1,6 %).",
+    "Funde la manteca en cazo ancho a 95-100 °C. Añade la carne, la cáscara de naranja, laurel, orégano y comino; debe quedar casi cubierta.",
+    "Mantén un burbujeo suave, sin hervir fuerte, 2,5-3 horas, girando cada 30 minutos, hasta que la carne ceda sin resistencia al pincharla.",
+    "Añade el zumo de naranja y la leche 20 minutos antes del final, con cuidado porque el líquido salpica en la grasa caliente: el azúcar de ambos ayuda a dorar.",
+    "Sube el fuego a 150-160 °C y dora la carne 10-15 minutos hasta que coja color.",
+    "Saca, deja escurrir y sirve en trozos o desmenuzada gruesa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal",
+    "ratio": "16-20 g por kg de carne",
+    "note": "Salmuera en seco previa."
+   },
+   {
+    "use": "Grasa",
+    "ratio": "400 g por kg de carne",
+    "note": "Más grasa si no quieres girar tanto."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "2,5-3 h a 95-100 °C",
+    "note": "Hasta que la carne ceda al pincharla; el centro supera con holgura los 70 °C que exige el cerdo."
+   },
+   {
+    "use": "Horno",
+    "ratio": "120-130 °C, 3-3,5 h cubierto con grasa",
+    "note": "Dorado final a 220 °C, 12 minutos, o en sartén a 150-160 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "confitado",
+    "name": "Confit",
+    "note": "Técnica general de cocinar en grasa a baja temperatura."
+   },
+   {
+    "id": "cochinita-pibil",
+    "name": "Cochinita pibil",
+    "note": "Cerdo yucateco en achiote y hoja, otra tradición de cerdo lento."
+   },
+   {
+    "id": "costillas-de-cerdo",
+    "name": "Con costillar",
+    "note": "Costilla confitada para dorar a la brasa."
+   },
+   {
+    "id": "cerdo-iberico",
+    "name": "Con ibérico",
+    "note": "Cerdo con más grasa infiltrada, más sabor; sala algo menos y vigila el punto, porque cede antes."
+   }
+  ],
+  "keys": [
+   "Burbujeo apenas visible: hervir fuerte seca la carne.",
+   "Sal con antelación para que la carne llegue sazonada al centro.",
+   "Naranja y leche aportan azúcar para el dorado final.",
+   "Dora al final, en la misma grasa, subiendo la temperatura.",
+   "Gira los trozos para que no se peguen al fondo."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca",
+    "fix": "Hirvió fuerte o salió tarde de la grasa. Baja fuego y vigila."
+   },
+   {
+    "p": "Sin dorar",
+    "fix": "Falta temperatura final o azúcar. Sube a 150-160 °C y deja 10-15 minutos."
+   },
+   {
+    "p": "Demasiado salada",
+    "fix": "Sal en exceso. Compensa con naranja, cebolla y salsa fresca."
+   },
+   {
+    "p": "Grasa que sabe a quemado",
+    "fix": "Se pasó de temperatura. Cuela y no reutilices muchas veces."
+   }
+  ],
+  "history": "Las carnitas son un plato tradicional mexicano, asociado a Michoacán, que combina la técnica europea de cocer el cerdo en manteca con el taco y los chiles locales.",
+  "uses": [
+   "Tacos",
+   "Relleno de empanadas",
+   "Bocadillo",
+   "Plato de carne para compartir"
+  ],
+  "keep": "Cubierta con su grasa y enfriada rápido, 7 días en nevera a 4 °C o menos. Congela hasta 3 meses. Recalienta en sartén con parte de la grasa hasta crujiente y 74 °C en el centro.",
+  "pro": "Se prepara el día antes y se reparte en bolsas con grasa. Para servicio, dorar en plancha o josper 3 minutos por lado. La grasa se cuela y se reutiliza como mucho 2 o 3 tandas, guardada en frío. Alérgenos: la leche opcional; revisa el pan o la tortilla del servicio.",
+  "related": [
+   "confitado",
+   "mantecas-y-grasas-animales",
+   "cerdo-de-capa-blanca",
+   "cochinita-pibil",
+   "tortillas-de-maiz-y-nixtamal",
+   "costillas-de-cerdo"
+  ]
+ },
+ {
+  "id": "birria",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "guiso",
+  "name": "Birria",
+  "name_en": "Birria",
+  "aka": [
+   "birria de res",
+   "birria de chivo",
+   "birria tatemada",
+   "quesabirria",
+   "tacos de birria",
+   "consomé de birria"
+  ],
+  "summary": "Guiso mexicano de carne en adobo de chiles secos y especias, cocido hasta deshacerse; se sirve con su consomé.",
+  "what": "La birria es un guiso de Jalisco hecho tradicionalmente con cabrito o borrego, hoy también con res, en un adobo de chiles guajillo y ancho, ajo, especias y vinagre. La carne marina la noche anterior y se cuece tapada hasta que suelta el hueso. El líquido, el consomé, se sirve aparte para beber o mojar. La versión de tacos dorados con queso se ha popularizado mucho. Los chiles se tratan como en [[chiles-secos-y-frescos]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Carne con hueso (pierna de cordero o falda y morcillo de ternera)",
+     "2,5 kg"
+    ],
+    [
+     "Chile guajillo",
+     "100 g"
+    ],
+    [
+     "Chile ancho",
+     "40 g"
+    ],
+    [
+     "Ajo y cebolla",
+     "6 dientes y 1 cebolla"
+    ],
+    [
+     "Vinagre de manzana o de vino",
+     "60 ml"
+    ],
+    [
+     "Comino, orégano y pimienta",
+     "3 g, 4 g y 2 g"
+    ],
+    [
+     "Clavo y canela en rama",
+     "3 y 1 palo"
+    ],
+    [
+     "Laurel y sal",
+     "2 hojas y 30 g"
+    ],
+    [
+     "Agua o caldo",
+     "1,5 l"
+    ]
+   ],
+   "steps": [
+    "Quita rabos y semillas a los chiles, tuéstalos en seco 20 segundos por lado y remójalos 20 minutos en agua caliente.",
+    "Tritura con ajo, cebolla asada, vinagre, especias y 300 ml de líquido de remojo. Cuela.",
+    "Unta la carne con el adobo y la sal y deja marinar 12 horas en nevera, a 4 °C o menos.",
+    "Pon la carne con el adobo y el agua en olla pesada con tapa, a 150 °C en horno o a fuego muy bajo, 3-4 horas, hasta que se separe del hueso y ceda sin resistencia.",
+    "Retira la carne, deshebra y desgrasa el caldo. Rectifica sal y ácido.",
+    "Sirve la carne con el consomé, cebolla, cilantro, lima y tortillas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Adobo",
+    "ratio": "140 g de chiles secos por 2,5 kg de carne",
+    "note": "Guajillo 5 partes, ancho 2."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "600 ml por kg de carne",
+    "note": "Cubre casi la carne."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "3-4 h a 150 °C tapado",
+    "note": "Hasta que la carne se rinda al tenedor."
+   },
+   {
+    "use": "Ración",
+    "ratio": "180 g de carne y 200 ml de consomé",
+    "note": "Para plato o taco."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Salsa de acompañamiento",
+    "note": "Salsa de chile de árbol para mojar."
+   },
+   {
+    "id": "cordero",
+    "name": "De cordero",
+    "note": "Versión de borrego, más cercana a la original."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Otros guisos",
+    "note": "La técnica de cocción larga y suave."
+   },
+   {
+    "id": "tortillas-de-maiz-y-nixtamal",
+    "name": "Tacos de birria",
+    "note": "Tortillas pasadas por la grasa del consomé y rellenas."
+   }
+  ],
+  "keys": [
+   "Tuesta los chiles apenas: quemados amargan todo.",
+   "Marina la noche anterior; es la mitad del sabor.",
+   "Cocción suave y tapada, sin que hierva con fuerza.",
+   "Desgrasa el consomé y reduce para concentrar.",
+   "Sirve el consomé muy caliente y con ácido (lima) para equilibrar."
+  ],
+  "errors": [
+   {
+    "p": "Consomé amargo",
+    "fix": "Chiles quemados o con semillas. Tuesta 20 segundos y limpia."
+   },
+   {
+    "p": "Carne dura",
+    "fix": "Poca cocción. Alarga hasta que deje el hueso."
+   },
+   {
+    "p": "Caldo muy graso",
+    "fix": "No se desgrasó. Enfría y retira la capa o pasa un papel."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Falta vinagre y sal. Corrige al final con vinagre y lima."
+   }
+  ],
+  "history": "La birria es un plato tradicional del occidente de México, sobre todo de Jalisco, ligado a las celebraciones y hecho con cabrito, borrego o, hoy más a menudo, res. Se ha extendido por todo el país y fuera de él.",
+  "uses": [
+   "Plato de fiesta",
+   "Tacos",
+   "Caldo restaurador",
+   "Platos para compartir"
+  ],
+  "keep": "Enfría rápido en abatidor (de 65 °C a menos de 10 °C en 2 horas como máximo). Carne y consomé juntos, 4 días en nevera a 4 °C o menos; congela 3 meses. Recalienta hasta hervir, mínimo 74 °C en el centro.",
+  "pro": "Cocina grande en olla de horno. Reserva consomé aparte para servir en taza. El consomé sale bien de los huesos asados antes en el josper. Alérgenos: el vinagre puede llevar sulfitos; las tortillas de maíz no llevan gluten, las de harina sí.",
+  "related": [
+   "chiles-secos-y-frescos",
+   "chiles-y-salsas-mexicanas",
+   "guisos-largos",
+   "cordero",
+   "tortillas-de-maiz-y-nixtamal",
+   "pozole"
+  ]
+ },
+ {
+  "id": "chiles-en-nogada",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "horno",
+  "name": "Chiles en nogada",
+  "name_en": "Chiles en nogada (stuffed poblano in walnut sauce)",
+  "aka": [
+   "chile en nogada",
+   "chiles poblanos en nogada",
+   "chiles rellenos en salsa de nuez",
+   "nogada"
+  ],
+  "summary": "Chile poblano asado, relleno de picadillo de carne con frutas y cubierto con salsa fría de nuez, granada y perejil.",
+  "what": "Plato de Puebla, de temporada entre agosto y septiembre: chile poblano asado y pelado, relleno de carne guisada con frutas y bañado en la nogada, salsa blanca de nuez de Castilla fresca, queso fresco y crema. Granada y perejil dan los colores de la bandera. Su origen se cuenta de varias formas y no se da por seguro. Combina dulce, salado, picante suave y cremoso. Ver [[chiles-secos-y-frescos]].",
+  "base": {
+   "for": "8 chiles",
+   "items": [
+    [
+     "Chile poblano grande",
+     "8 unidades"
+    ],
+    [
+     "Carne picada de cerdo y ternera",
+     "600 g"
+    ],
+    [
+     "Cebolla, ajo y tomate",
+     "120 g, 2 dientes y 300 g"
+    ],
+    [
+     "Manzana, pera y durazno en dados",
+     "100 g de cada"
+    ],
+    [
+     "Plátano macho en dados",
+     "100 g"
+    ],
+    [
+     "Pasas y almendras",
+     "40 g y 40 g"
+    ],
+    [
+     "Canela, clavo y sal",
+     "1 g, 1 g y 12 g"
+    ],
+    [
+     "Nueces de Castilla frescas, peladas",
+     "150 g (de temporada, peladas)"
+    ],
+    [
+     "Queso fresco o de cabra",
+     "80 g"
+    ],
+    [
+     "Crema agria y leche",
+     "150 g y 100 ml"
+    ],
+    [
+     "Jerez seco y azúcar",
+     "20 ml y 10 g"
+    ],
+    [
+     "Granada y perejil",
+     "1 y 1 manojo"
+    ]
+   ],
+   "steps": [
+    "Asa los chiles en brasa o llama hasta ampollar la piel, tápalos 10 minutos y pélalos. Abre un lado y quita semillas y venas.",
+    "Pica la carne, sofríe con la cebolla y el ajo 8 minutos, añade el tomate triturado y cuece 15 minutos.",
+    "Añade las frutas, las pasas, las almendras y las especias y cuece 15 minutos más hasta casi seco. Enfría.",
+    "Nogada: remoja las nueces frescas en leche fría 1-2 horas en nevera, pela la piel marrón, tritura con queso, crema, jerez, azúcar y sal hasta fino y deja en nevera. Debe cubrir la cuchara. Si las nueces no son frescas, mira el apartado de errores.",
+    "Rellena los chiles con 120 g de picadillo, cierra y colócalos en fuente. Calienta a 160 °C unos 12 minutos, hasta 74 °C en el centro del relleno, y deja templar.",
+    "Baña con 60 g de nogada fría, sacada de nevera, y corona con granada y perejil."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Picadillo",
+    "ratio": "120 g por chile",
+    "note": "Frío o tibio, no caliente."
+   },
+   {
+    "use": "Nogada",
+    "ratio": "60 g por chile",
+    "note": "Unas dos cucharadas soperas."
+   },
+   {
+    "use": "Nueces",
+    "ratio": "150 g por 8 chiles",
+    "note": "Frescas y peladas."
+   },
+   {
+    "use": "Quitar la piel",
+    "ratio": "1-2 horas en leche fría (nuez fresca)",
+    "note": "Facilita pelarlas. Con nuez seca, 12-24 h en agua fría en nevera, cambiándola."
+   }
+  ],
+  "variants": [
+   {
+    "id": "granada-y-membrillo",
+    "name": "Granada",
+    "note": "Los granos dan color y acidez."
+   },
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Chile relleno",
+    "note": "El poblano relleno de queso, capeado."
+   },
+   {
+    "id": "salsa-de-coliflor-y-nuez",
+    "name": "Salsa de nuez",
+    "note": "Otra salsa de base nuez, sin lácteo."
+   },
+   {
+    "id": null,
+    "name": "Capeado",
+    "note": "El chile rebozado en huevo, versión también tradicional."
+   }
+  ],
+  "keys": [
+   "Nuez fresca pelada: la piel aporta amargor. Fuera de temporada, nuez seca remojada, pero de otra calidad.",
+   "Chile asado y pelado sin romperlo.",
+   "Picadillo casi seco, para no empapar el chile.",
+   "Nogada fría y chile templado: contraste."
+  ],
+  "errors": [
+   {
+    "p": "Nogada amarga",
+    "fix": "Nuez sin pelar, seca o rancia. Pela y prueba antes; si sabe a viejo, tírala. Nuez no fresca: remoja 12-24 h en agua fría en nevera, cambiándola, pela y compensa con crema; sale más tánica."
+   },
+   {
+    "p": "Chile roto",
+    "fix": "Asado excesivo. Mantén piel y carne firmes."
+   },
+   {
+    "p": "Relleno acuoso",
+    "fix": "Falta reducir. Cuece hasta que no suelte líquido."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "Poco queso o demasiada leche. Corrige con crema."
+   }
+  ],
+  "history": "Plato de Puebla ligado a agosto y septiembre, cuando hay nuez de Castilla fresca y granada. Hay varias historias sobre su origen; la cocina lo toma como emblema poblano.",
+  "uses": [
+   "Plato de temporada",
+   "Menú de fiesta"
+  ],
+  "keep": "Picadillo 3 días en nevera a 4 °C o menos. La nogada lleva lácteo y nuez: hazla del día, mantenla en nevera y gástala en 24 horas como máximo; no la recalientes ni la dejes fuera más de 2 horas. Montar al momento.",
+  "pro": "Asa los chiles en el josper o en brasa. Prepara el relleno el día antes y la nogada fresca, siempre fría. Se sirve templado el chile y fría la salsa. Alérgenos: frutos secos (nuez y almendra), lácteos, sulfitos (jerez) y huevo y gluten si capeas el chile.",
+  "related": [
+   "chiles-secos-y-frescos",
+   "chiles-y-salsas-mexicanas",
+   "granada-y-membrillo",
+   "salsa-de-coliflor-y-nuez",
+   "mole",
+   "tomate"
+  ]
+ },
+ {
+  "id": "humita",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "vapor",
+  "name": "Humita",
+  "name_en": "Humita",
+  "aka": [
+   "humitas",
+   "humita en chala",
+   "humita salteña",
+   "humitas chilenas",
+   "maíz tierno molido en hoja",
+   "tamal andino de choclo"
+  ],
+  "summary": "Maíz tierno rallado o molido con cebolla, albahaca y queso, envuelto en hoja de maíz y cocido al vapor o en agua: una de las muchas versiones.",
+  "what": "La humita es una familia de masas de choclo, maíz tierno, que se envuelven en la hoja de la propia mazorca y se cuecen. Cambia mucho de un país a otro: en unos sitios es dulce y con anís, en otros salada con cebolla, albahaca o pimentón y queso. Esta ficha da una versión, de estilo chileno y argentino, no «la» humita. El nombre viene del quechua. Se come en Chile, Argentina, Bolivia, Ecuador y Perú, en verano, cuando hay choclo fresco, y se acerca al tamal pero sin nixtamalizar. Ver [[pastel-de-choclo]] y [[maiz]].",
+  "base": {
+   "for": "16 humitas",
+   "items": [
+    [
+     "Maíz tierno (grano de unas 12 mazorcas)",
+     "1,2 kg"
+    ],
+    [
+     "Cebolla fina picada",
+     "250 g"
+    ],
+    [
+     "Mantequilla o manteca",
+     "80 g"
+    ],
+    [
+     "Albahaca fresca",
+     "20 g"
+    ],
+    [
+     "Pimentón dulce",
+     "5 g"
+    ],
+    [
+     "Queso fresco o mozzarella en dados",
+     "150 g"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ],
+    [
+     "Hojas de mazorca",
+     "20-24 unidades"
+    ]
+   ],
+   "steps": [
+    "Desgrana las mazorcas (guarda las hojas más grandes) y tritura el grano a puré grueso en robot, sin colar.",
+    "Sofríe la cebolla en la mantequilla 10 minutos a fuego bajo, sin color. Añade el pimentón.",
+    "Incorpora el maíz y cuece 8-10 minutos removiendo, hasta espesar. Añade sal, albahaca y deja templar.",
+    "Mezcla el queso. Si queda muy suelta, espesa con 20 g de almidón de maíz.",
+    "Pon 90 g de masa en una hoja, dobla y ata con una tira de hoja.",
+    "Cuece en agua hirviendo o al vapor 40-50 minutos, hasta que la masa esté firme. Deja reposar 10 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Masa por humita",
+    "ratio": "90-100 g",
+    "note": "En hoja de unos 20 cm."
+   },
+   {
+    "use": "Cebolla",
+    "ratio": "1 parte por 5 de maíz",
+    "note": "En peso."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "40-50 minutos",
+    "note": "Pieza de 100 g."
+   },
+   {
+    "use": "Espesante",
+    "ratio": "20 g de almidón de maíz por kg",
+    "note": "Solo si el maíz es muy aguado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pastel-de-choclo",
+    "name": "Pastel de choclo",
+    "note": "El mismo maíz en versión de horno con carne."
+   },
+   {
+    "id": "tamales",
+    "name": "Tamales",
+    "note": "Masa nixtamalizada con manteca."
+   },
+   {
+    "id": "locro",
+    "name": "Locro",
+    "note": "Guiso andino con maíz."
+   },
+   {
+    "id": null,
+    "name": "Humita en olla",
+    "note": "Sin hoja: el mismo relleno cocinado en cazuela, para servir con cuchara."
+   }
+  ],
+  "keys": [
+   "Maíz tierno recién cogido: espesa y endulza por sí solo. El maíz dulce de mazorca o de lata suele ser más acuoso y pide almidón.",
+   "Sofrito suave, sin dorar.",
+   "Albahaca al final para que no ennegrezca.",
+   "Ata sin apretar: la masa se hincha.",
+   "Reposa antes de abrir."
+  ],
+  "errors": [
+   {
+    "p": "Masa líquida",
+    "fix": "Maíz muy húmedo. Cuece más el relleno o añade almidón."
+   },
+   {
+    "p": "Humita insípida",
+    "fix": "Maíz poco dulce. Sazona más y añade queso curado."
+   },
+   {
+    "p": "Se abre al cocer",
+    "fix": "Atado flojo. Cierra bien con tira de hoja."
+   },
+   {
+    "p": "Sabe a harina",
+    "fix": "Poco cocinado el espesante. Cuece 2 minutos más."
+   }
+  ],
+  "history": "La humita es un alimento de los Andes anterior a la llegada de los europeos, que hoy se come en varios países sudamericanos con variantes en el queso, el picante y el envoltorio.",
+  "uses": [
+   "Entrante",
+   "Guarnición de carne a la brasa",
+   "Plato de verano"
+  ],
+  "keep": "3 días en nevera a 4 °C o menos; congela 3 meses. Recalienta al vapor 10-15 minutos, hasta 74 °C en el centro.",
+  "pro": "Se hace en tanda en temporada de choclo y se congela. En el pase, calienta en vapor y abre delante del cliente. Combina con carne a la brasa. Alérgenos: lácteos (queso y mantequilla). La masa no lleva gluten salvo que añadas harina.",
+  "related": [
+   "pastel-de-choclo",
+   "maiz",
+   "tamales",
+   "locro",
+   "tortillas-de-maiz-y-nixtamal",
+   "mazorcas-a-la-brasa"
+  ]
+ },
+ {
+  "id": "mofongo",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "fritura",
+  "name": "Mofongo",
+  "name_en": "Mofongo",
+  "aka": [
+   "mofongo relleno",
+   "mofongo de plátano verde",
+   "mofongo puertorriqueño",
+   "plátano machacado con chicharrón",
+   "tostones machacados"
+  ],
+  "summary": "Plátano verde frito y machacado en pilón con ajo, aceite y chicharrón, formado en bola y servido con caldo o relleno.",
+  "what": "El mofongo es un plato de Puerto Rico hecho con plátano macho verde frito, machacado caliente en pilón con ajo, aceite o manteca y trozos de chicharrón o tocino. Se forma en bola o cuenco que puede rellenarse de gambas, pollo o carne. Es seco y compacto, y se come con un caldo para humedecerlo. En el Caribe hay platos parecidos con otros nombres. El plátano verde es almidón, no dulce; ver [[aguacate-y-frutas-tropicales]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Plátano macho verde (700 g pelado)",
+     "4 unidades grandes"
+    ],
+    [
+     "Aceite para freír",
+     "1 l"
+    ],
+    [
+     "Ajo",
+     "6 dientes (30 g)"
+    ],
+    [
+     "Chicharrón crujiente troceado",
+     "120 g"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ],
+    [
+     "Caldo de pollo caliente",
+     "150 ml"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ]
+   ],
+   "steps": [
+    "Pela los plátanos con cuchillo (hacen costra) y corta en rodajas de 2,5 cm. Sumerge en agua con sal 10 minutos y seca.",
+    "Fríe a 160 °C 6-8 minutos hasta que estén tiernos y apenas dorados, sin quedar duros.",
+    "Machaca en el pilón el ajo con sal y aceite de oliva a pasta.",
+    "Añade los plátanos calientes en tandas y machaca con el chicharrón hasta masa gruesa y ligada. Humedece con caldo si hace falta.",
+    "Forma con las manos mojadas o con un cuenco, 200-250 g por ración.",
+    "Sirve enseguida, con caldo aparte o con relleno de gambas en salsa criolla."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ajo",
+    "ratio": "40 g por kg de plátano",
+    "note": "Pilón con sal."
+   },
+   {
+    "use": "Chicharrón",
+    "ratio": "170 g por kg de plátano",
+    "note": "Da grasa y crujiente."
+   },
+   {
+    "use": "Caldo",
+    "ratio": "30-40 ml por ración",
+    "note": "Para ligar."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "160 °C, 6-8 minutos",
+    "note": "Primera fritura tierna."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fritura",
+    "name": "Tostones",
+    "note": "Los plátanos fritos, aplastados y fritos otra vez."
+   },
+   {
+    "id": "yuca-y-tuberculos-tropicales",
+    "name": "Mofongo de yuca",
+    "note": "Con yuca cocida en lugar de plátano."
+   },
+   {
+    "id": "aceite-de-fritura",
+    "name": "Cuidar el aceite",
+    "note": "Plátano suelta mucho almidón."
+   },
+   {
+    "id": null,
+    "name": "Mofongo relleno",
+    "note": "Con gambas, pollo o carne guisada."
+   }
+  ],
+  "keys": [
+   "Plátano verde, no maduro: el almidón da la textura.",
+   "Machaca caliente; frío no se liga.",
+   "Ajo y grasa dan el sabor.",
+   "Caldo aparte para humedecer.",
+   "Sirve al momento: se seca rápido."
+  ],
+  "errors": [
+   {
+    "p": "Mofongo seco y quebradizo",
+    "fix": "Falta grasa o caldo. Añade aceite o 30 ml de caldo."
+   },
+   {
+    "p": "Plátano duro",
+    "fix": "Fritura corta. Prolonga a 160 °C hasta tierno."
+   },
+   {
+    "p": "Sabe a nada",
+    "fix": "Poco ajo y sal. Corrige con más pasta de ajo."
+   },
+   {
+    "p": "Plátano oscuro",
+    "fix": "Muy maduro. Usa verde."
+   }
+  ],
+  "history": "El mofongo es un plato típico de Puerto Rico con raíces en las tradiciones africanas del Caribe, donde el plátano machacado es plato básico; hay variantes en otras islas.",
+  "uses": [
+   "Plato principal con relleno",
+   "Guarnición de carne",
+   "Entrante"
+  ],
+  "keep": "Mejor al momento. El plátano frito y el pilón, 1 día. Recalienta en sartén.",
+  "pro": "Fríe los plátanos por la mañana y machaca al pase por ración. Con pilón o con robot a pulsos. Combina con pollo a la brasa. El plátano suelta almidón: filtra el aceite y cámbialo cuando oscurezca; no pases de 180 °C. Alérgenos: crustáceos si rellenas de gambas; el chicharrón y el caldo, revísalos.",
+  "related": [
+   "fritura",
+   "aceite-de-fritura",
+   "aguacate-y-frutas-tropicales",
+   "yuca-y-tuberculos-tropicales",
+   "mantecas-y-grasas-animales",
+   "pollo-y-aves"
+  ]
+ },
+ {
+  "id": "ajiaco",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "hervido",
+  "name": "Ajiaco",
+  "name_en": "Ajiaco (Colombian chicken and potato soup)",
+  "aka": [
+   "ajiaco santafereño",
+   "ajiaco bogotano",
+   "ajiaco colombiano",
+   "sopa de tres patatas"
+  ],
+  "summary": "Sopa espesa de Bogotá con pollo, tres tipos de patata, mazorca y guascas, servida con crema, alcaparras y aguacate.",
+  "what": "El ajiaco santafereño es el caldo de pollo de Bogotá, espeso gracias a las patatas: la sabanera y la pastusa aguantan, y la criolla, pequeña y amarilla, se deshace y liga la sopa. Lleva mazorca de maíz en trozos y guascas, una hierba típica que da su aroma y que fuera de Colombia casi solo se encuentra seca e importada. Sin ella es otro caldo, aunque bueno, y así debe decirse. Se sirve con arroz blanco aparte, crema de leche, alcaparras y aguacate. Con las patatas de aquí se aproxima, pero ver [[patata-y-boniato]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Pollo (pechuga y muslos con hueso)",
+     "1,5 kg"
+    ],
+    [
+     "Patata tipo harinosa (sabanera)",
+     "600 g"
+    ],
+    [
+     "Patata de cocción firme (pastusa)",
+     "600 g"
+    ],
+    [
+     "Patata criolla pequeña amarilla",
+     "400 g"
+    ],
+    [
+     "Mazorcas de maíz en 4 trozos",
+     "3 unidades"
+    ],
+    [
+     "Guascas secas",
+     "6 g"
+    ],
+    [
+     "Cebolla larga o puerro y ajo",
+     "2 y 3 dientes"
+    ],
+    [
+     "Agua",
+     "3 l"
+    ],
+    [
+     "Sal",
+     "20 g"
+    ],
+    [
+     "Para servir: crema, alcaparras, aguacate, arroz",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Pon el pollo con agua fría, cebolla, ajo y sal. Lleva a ebullición suave y espuma.",
+    "Cuece 20-25 minutos, retira la pechuga cuando llegue a 74 °C en el centro y deshébrala. Deja los muslos en la olla hasta el final, retíralos, quítales hueso y piel y deshébralos.",
+    "Añade la patata firme en rodajas de 1 cm y las mazorcas; cuece 15 minutos.",
+    "Añade la patata harinosa en rodajas finas y la criolla entera; cuece 20 minutos más, hasta que se deshagan y espesen el caldo.",
+    "Pon las guascas los últimos 10 minutos. Si no las tienes, mira el apartado de errores. Rectifica sal.",
+    "Sirve el caldo con pollo deshebrado y los acompañamientos aparte."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Patata",
+    "ratio": "1,6 kg por 3 l de agua",
+    "note": "Criolla un cuarto, sabanera tres octavos y pastusa tres octavos: la harinosa y la criolla espesan."
+   },
+   {
+    "use": "Guascas",
+    "ratio": "2 g secas por litro (6 g en 3 l)",
+    "note": "Hierba seca; si no hay, el plato cambia y no hay sustituto exacto."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "75 minutos en total",
+    "note": "A fuego suave."
+   },
+   {
+    "use": "Ración",
+    "ratio": "400 ml de sopa y 100 g de pollo",
+    "note": "Con arroz y crema aparte."
+   }
+  ],
+  "variants": [
+   {
+    "id": "caldo-de-gallina",
+    "name": "Caldo de gallina",
+    "note": "Caldo de base, sin patata espesante."
+   },
+   {
+    "id": "locro",
+    "name": "Locro",
+    "note": "Otro guiso espeso andino con maíz."
+   },
+   {
+    "id": "patata-y-boniato",
+    "name": "Patatas",
+    "note": "Elegir variedad según espesa o aguanta."
+   },
+   {
+    "id": "crema-agria-casera",
+    "name": "Crema",
+    "note": "Crema agria o nata como sustituto de la crema de leche."
+   }
+  ],
+  "keys": [
+   "Tres patatas, tres funciones: espesar, aguantar y dar sabor.",
+   "Pechuga fuera a tiempo, para que no se seque.",
+   "Las guascas al final, para conservar su aroma.",
+   "Acompañamientos aparte; cada uno los añade.",
+   "Fuego suave: hervido fuerte enturbia el caldo."
+  ],
+  "errors": [
+   {
+    "p": "Caldo aguado",
+    "fix": "Falta patata deshecha. Machaca algunas contra la pared y alarga el cocido."
+   },
+   {
+    "p": "Patata en puré",
+    "fix": "Se mezclaron todas al principio. Añade las que se deshacen al final."
+   },
+   {
+    "p": "Sabor sin carácter",
+    "fix": "Faltan las guascas. No hay sustituto exacto: avisa de que es «al estilo» y, si quieres acercarte, termina con un poco de cilantro y perejil frescos y una pizca de orégano; dará un aroma herbal verde, pero distinto. Sin ellas, también vale un buen caldo de pollo con patata."
+   },
+   {
+    "p": "Pollo seco",
+    "fix": "Pasó de cocción. Retira la pechuga a tiempo."
+   }
+  ],
+  "history": "El ajiaco es un guiso tradicional de la zona de Bogotá, que en otros países de América tiene variantes con raíces y carne; el santafereño se distingue por las tres patatas y las guascas.",
+  "uses": [
+   "Sopa de plato único",
+   "Comida de domingo",
+   "Plato de invierno"
+  ],
+  "keep": "3 días en nevera a 4 °C o menos, tras enfriar rápido en recipientes bajos. Si congelas, que sea sin crema ni aguacate; la patata queda más harinosa. Recalienta con agua para aflojar, hasta hervir. El arroz cocido va aparte y se enfría y guarda a su vez, no más de 2 días.",
+  "pro": "Pollo y caldo la víspera y patatas al día. Acompañamientos en mise en place. Pollo asado en josper deshebrado aporta un toque a la brasa. Alérgenos: lácteos (crema de leche).",
+  "related": [
+   "patata-y-boniato",
+   "locro",
+   "caldo-de-gallina",
+   "maiz",
+   "pollo-y-aves",
+   "crema-agria-casera"
+  ]
+ },
+ {
+  "id": "gumbo",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "guiso",
+  "name": "Gumbo",
+  "name_en": "Gumbo",
+  "aka": [
+   "gumbo de Luisiana",
+   "gumbo criollo",
+   "gumbo cajún",
+   "gumbo de pollo y andouille",
+   "gumbo de marisco"
+  ],
+  "summary": "Guiso de Luisiana espesado con roux oscuro, okra o filé, con cebolla, pimiento y apio, embutido ahumado y pollo o marisco, servido sobre arroz.",
+  "what": "El gumbo es un guiso de Luisiana de mezcla cultural, con un roux tostado hasta color chocolate, la «santísima trinidad» (cebolla, pimiento verde y apio), embutido ahumado, pollo o marisco y un espesante: okra o filé, polvo de hoja de sasafrás. Se sirve sobre arroz cocido aparte. El sabor viene del roux oscuro, que casi no espesa pero sabe a fruto seco. Ver [[roux]] y [[okra]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Aceite neutro",
+     "150 ml"
+    ],
+    [
+     "Harina",
+     "150 g"
+    ],
+    [
+     "Cebolla",
+     "300 g"
+    ],
+    [
+     "Pimiento verde",
+     "200 g"
+    ],
+    [
+     "Apio",
+     "150 g"
+    ],
+    [
+     "Ajo",
+     "4 dientes"
+    ],
+    [
+     "Embutido ahumado (andouille o chorizo ahumado)",
+     "400 g"
+    ],
+    [
+     "Muslos de pollo deshuesados",
+     "800 g"
+    ],
+    [
+     "Okra en rodajas",
+     "300 g"
+    ],
+    [
+     "Caldo de pollo",
+     "2,5 l"
+    ],
+    [
+     "Laurel, tomillo, cayena y sal",
+     "2 hojas, 3 g, 2 g y 15 g"
+    ],
+    [
+     "Gambas peladas (opcional)",
+     "400 g"
+    ],
+    [
+     "Arroz de grano largo, cocido aparte",
+     "640 g crudo"
+    ]
+   ],
+   "steps": [
+    "Haz el roux con aceite y harina a fuego medio-bajo, removiendo sin parar 25-40 minutos hasta color chocolate. Si salen motas negras, tíralo. El roux oscuro está por encima de 180 °C y se pega a la piel: no lo salpiques.",
+    "Añade de golpe cebolla, pimiento y apio picados para frenar el roux y sofríe 10 minutos.",
+    "Añade ajo, embutido en rodajas y pollo en trozos; dora 8 minutos.",
+    "Vierte el caldo caliente poco a poco, removiendo. Añade laurel, tomillo y cayena.",
+    "Cuece a fuego suave 1 hora, espumando la grasa. Añade la okra los últimos 20 minutos.",
+    "Incorpora las gambas 4 minutos antes. Sirve sobre arroz; el filé, si lo usas, va en el plato y no se hierve, porque se vuelve hilosa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Roux",
+    "ratio": "60 g de harina y 60 ml de aceite por litro de caldo",
+    "note": "Para un gumbo con cuerpo."
+   },
+   {
+    "use": "Trinidad",
+    "ratio": "3 cebolla : 2 pimiento : 1,5 apio",
+    "note": "En peso."
+   },
+   {
+    "use": "Arroz",
+    "ratio": "80 g crudo por ración",
+    "note": "640 g para 8 raciones, cocido aparte."
+   },
+   {
+    "use": "Roux oscuro",
+    "ratio": "25-40 minutos",
+    "note": "Cuanto más oscuro, menos espesa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "roux",
+    "name": "Roux",
+    "note": "La base del guiso; aquí se oscurece."
+   },
+   {
+    "id": "okra",
+    "name": "Okra",
+    "note": "Espesante y sabor vegetal."
+   },
+   {
+    "id": "jambalaya",
+    "name": "Jambalaya",
+    "note": "Arroz cocinado con los mismos ingredientes."
+   },
+   {
+    "id": "salsa-de-mantequilla-cajun",
+    "name": "Salsa de mantequilla cajún",
+    "note": "Otra receta de la misma cocina, para acompañar marisco aparte."
+   }
+  ],
+  "keys": [
+   "Roux oscuro, removido sin descanso: si se quema, se tira.",
+   "Verduras de golpe al roux para frenar su cocción.",
+   "Caldo caliente y poco a poco, para evitar grumos.",
+   "Desgrasa la superficie durante la cocción.",
+   "El arroz va aparte.",
+   "El roux oscuro quema y salpica: trabaja con guantes y delantal largo, y no lo dejes sin vigilar."
+  ],
+  "errors": [
+   {
+    "p": "Roux con motas negras",
+    "fix": "Quemado. Empieza otra vez; no se corrige."
+   },
+   {
+    "p": "Gumbo graso",
+    "fix": "Embutido y aceite sueltan grasa. Espuma y desgrasa al final."
+   },
+   {
+    "p": "Gumbo viscoso",
+    "fix": "Mucha okra. Limita y cuece corta."
+   },
+   {
+    "p": "Grumos",
+    "fix": "Caldo frío o de golpe. Usa caliente y remueve."
+   }
+  ],
+  "history": "El gumbo es el plato emblemático de Luisiana, resultado de aportes de cocinas africana, francesa, española y de pueblos nativos. El nombre se asocia a la palabra africana para la okra.",
+  "uses": [
+   "Plato único de cuchara",
+   "Menú de invierno",
+   "Plato para compartir"
+  ],
+  "keep": "4 días en nevera a 4 °C o menos, tras enfriar rápido en abatidor; congela sin gambas. Mejora al día siguiente. Recalienta hasta hervir. El arroz se guarda y enfría aparte, no más de 2 días.",
+  "pro": "El roux puede hacerse en horno a 170-175 °C en bandeja honda, removiendo cada 20 minutos, en 60-90 minutos. Prepara la base y finaliza con marisco al pase. Sirve con arroz en cazuela aparte. Alérgenos: gluten (harina), crustáceos (gambas), apio, y sulfitos o mostaza según el embutido y el condimento.",
+  "related": [
+   "roux",
+   "okra",
+   "jambalaya",
+   "salsa-de-mantequilla-cajun",
+   "pimenton-y-noras",
+   "arroz-por-variedades"
+  ]
+ },
+ {
+  "id": "jambalaya",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "guiso",
+  "name": "Jambalaya",
+  "name_en": "Jambalaya",
+  "aka": [
+   "jambalaya cajún",
+   "jambalaya criolla",
+   "jambalaya de pollo y marisco",
+   "arroz de Luisiana"
+  ],
+  "summary": "Arroz de Luisiana cocido en una sola olla con embutido ahumado, pollo, marisco y la trinidad de verduras.",
+  "what": "La jambalaya es un arroz de olla única de Luisiana. Se doran carne y embutido, se sofríe la trinidad (cebolla, pimiento verde y apio), se añade el arroz de grano largo y se cuece en el caldo. La versión cajún es de color pardo, sin tomate; la criolla, de Nueva Orleans, lleva tomate y sale rojiza. Es primo del gumbo, pero con el arroz dentro. Ver [[gumbo]] y [[arroz-por-variedades]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Arroz de grano largo",
+     "500 g"
+    ],
+    [
+     "Caldo de pollo caliente",
+     "800 ml"
+    ],
+    [
+     "Tomate triturado (versión criolla)",
+     "200 g"
+    ],
+    [
+     "Muslos de pollo deshuesados",
+     "600 g"
+    ],
+    [
+     "Embutido ahumado en rodajas",
+     "300 g"
+    ],
+    [
+     "Cebolla, pimiento verde y apio",
+     "250 g, 150 g y 100 g"
+    ],
+    [
+     "Ajo",
+     "4 dientes"
+    ],
+    [
+     "Gambas peladas",
+     "400 g"
+    ],
+    [
+     "Aceite",
+     "40 ml"
+    ],
+    [
+     "Pimentón ahumado, cayena, tomillo, laurel y sal",
+     "5 g, 2 g, 3 g, 2 hojas y 15 g"
+    ]
+   ],
+   "steps": [
+    "Dora el pollo salado en el aceite 6 minutos, aparta. Dora el embutido 3 minutos.",
+    "Sofríe la trinidad y el ajo en la misma grasa 8 minutos.",
+    "Añade el arroz y nácaralo 2 minutos. Incorpora tomate, especias y 800 ml de caldo hirviendo.",
+    "Devuelve el pollo, hierve 2 minutos, tapa y baja el fuego al mínimo 18 minutos, sin remover.",
+    "Coloca las gambas encima los últimos 5 minutos, con la olla tapada, hasta que estén opacas.",
+    "Reposa 10 minutos tapado, comprueba que el pollo pasa de 74 °C y suelta el arroz con tenedor."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz y líquido",
+    "ratio": "1 parte de arroz por 1,5 de líquido, en volumen",
+    "note": "500 g de arroz son unos 650 ml; con 800 ml de caldo y 200 g de tomate llegan a 1 l. Las verduras sueltan agua."
+   },
+   {
+    "use": "Proteína",
+    "ratio": "1,3 kg en total para 500 g de arroz",
+    "note": "Pollo, embutido y marisco."
+   },
+   {
+    "use": "Cocción tapada",
+    "ratio": "18 minutos",
+    "note": "Más 10 de reposo."
+   },
+   {
+    "use": "Ración",
+    "ratio": "350 g cocinado",
+    "note": "Plato único."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gumbo",
+    "name": "Gumbo",
+    "note": "Guiso con roux, sobre arroz."
+   },
+   {
+    "id": "arroz-por-variedades",
+    "name": "Arroz",
+    "note": "Variedad de grano largo, no redondo."
+   },
+   {
+    "id": "sofrito",
+    "name": "Sofrito",
+    "note": "La base de verduras equivale a un sofrito."
+   },
+   {
+    "id": "paella-valenciana",
+    "name": "Paella",
+    "note": "Otro arroz con proteínas, con otra técnica."
+   }
+  ],
+  "keys": [
+   "Dora bien pollo y embutido: el fondo de la olla da sabor.",
+   "Arroz de grano largo, que no se pasa de almidón.",
+   "No remover tras tapar.",
+   "Marisco al final, para no endurecerlo.",
+   "Reposo con tapa."
+  ],
+  "errors": [
+   {
+    "p": "Arroz pastoso",
+    "fix": "Demasiado líquido o removido. Mide 1:1,5 y no remuevas."
+   },
+   {
+    "p": "Arroz duro",
+    "fix": "Poco líquido. Añade caldo caliente y tapa 5 minutos."
+   },
+   {
+    "p": "Gambas gomosas",
+    "fix": "Mucho tiempo. Solo 5 minutos."
+   },
+   {
+    "p": "Fondo quemado",
+    "fix": "Fuego alto. Mínimo tras tapar."
+   }
+  ],
+  "history": "La jambalaya es un plato de Luisiana. Se suele comparar con la paella española y con los arroces de África occidental, pero su forma actual es local.",
+  "uses": [
+   "Plato único",
+   "Arroz para compartir",
+   "Servicio de grupo"
+  ],
+  "keep": "2 días en nevera a 4 °C o menos. El arroz cocido debe enfriarse rápido: extiéndelo en bandejas bajas y abátelo en menos de 90 minutos, por el Bacillus cereus. Recalienta una sola vez a 74 °C como mínimo, con un chorro de caldo. No congeles las gambas.",
+  "pro": "Se hace en sartén ancha o paellera a la brasa. Prepara el sofrito con pollo y embutido por tanda y finaliza con arroz por pedido. Para el pase, mantén por encima de 63 °C y no más de 2 horas. Alérgenos: crustáceos (gambas), apio, gluten y sulfitos según el embutido y el caldo.",
+  "related": [
+   "gumbo",
+   "arroz-por-variedades",
+   "sofrito",
+   "paella-valenciana",
+   "pimenton-y-noras",
+   "chorizo-y-embutidos-curados"
+  ]
+ },
+ {
+  "id": "pollo-frito-americano",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "fritura",
+  "name": "Pollo frito americano",
+  "name_en": "American fried chicken",
+  "aka": [
+   "fried chicken",
+   "pollo frito estilo sur",
+   "pollo frito al suero",
+   "pollo frito crujiente",
+   "buttermilk fried chicken"
+  ],
+  "summary": "Pollo troceado marinado en suero de mantequilla, pasado por harina especiada y frito a 160 °C hasta una costra dorada y crujiente.",
+  "what": "El pollo frito americano es pollo en piezas, con hueso y piel, marinado en suero de mantequilla (buttermilk) y salado, rebozado con harina sazonada y frito en aceite. El suero ablanda la carne, la sal la sazona por dentro y la harina forma una costra gruesa y áspera. Es típico del sur de Estados Unidos. Ver [[rebozados-y-empanados]] y [[fritura]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Pollo troceado en 8 piezas",
+     "1,6 kg"
+    ],
+    [
+     "Suero de mantequilla",
+     "500 ml"
+    ],
+    [
+     "Sal",
+     "25 g"
+    ],
+    [
+     "Pimienta negra",
+     "4 g"
+    ],
+    [
+     "Harina de trigo",
+     "400 g"
+    ],
+    [
+     "Almidón de maíz",
+     "100 g"
+    ],
+    [
+     "Pimentón dulce",
+     "10 g"
+    ],
+    [
+     "Ajo en polvo",
+     "6 g"
+    ],
+    [
+     "Cayena",
+     "2 g"
+    ],
+    [
+     "Aceite para freír",
+     "3 l"
+    ]
+   ],
+   "steps": [
+    "Mezcla suero, 15 g de sal y la pimienta; marina el pollo 6-12 horas en frío.",
+    "Mezcla la harina, el almidón, el resto de sal y las especias. Saca el pollo, escurre, pasa por harina, prensa para que se pegue.",
+    "Salpica la pieza con unas gotas de suero limpio, reservado antes de marinar, y vuelve a pasar por harina para crear escamas. Reposa 15 minutos en rejilla.",
+    "Calienta el aceite a 165 °C; bajará al meter el pollo, recupéralo sin pasar de 175 °C. Fríe los muslos 14-16 minutos y las pechugas troceadas 10-12 minutos, sin llenar la freidora.",
+    "El centro debe llegar a 74 °C como mínimo; en muslo, 80-85 °C está mejor.",
+    "Escurre en rejilla y sala."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal del marinado",
+    "ratio": "15 g en el suero por 1,6 kg de pollo (0,9 %)",
+    "note": "El resto de sal va en la harina."
+   },
+   {
+    "use": "Harina",
+    "ratio": "4 harina : 1 almidón",
+    "note": "Más almidón, más crujiente."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "160-165 °C",
+    "note": "Piezas con hueso, sin sobrecargar."
+   },
+   {
+    "use": "Sustituto del suero",
+    "ratio": "500 ml de leche con 15 ml de zumo de limón",
+    "note": "Reposar 10 minutos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Empanados",
+    "note": "Otras costras para fritura."
+   },
+   {
+    "id": "aceite-de-fritura",
+    "name": "Aceite de fritura",
+    "note": "Cambio y filtrado."
+   },
+   {
+    "id": "pollo-y-aves",
+    "name": "Pollo",
+    "note": "Cortes y calidad."
+   },
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Técnica general."
+   }
+  ],
+  "keys": [
+   "Marinado largo: sazona y ablanda.",
+   "Costra en dos pasadas para escamas.",
+   "Reposo antes de freír para que la harina se hidrate.",
+   "Aceite a 160-165 °C y controla con termómetro.",
+   "Comprueba la temperatura central.",
+   "El suero de marinado, el que ha tocado pollo crudo, se tira, y la harina de rebozar se renueva cada tanda."
+  ],
+  "errors": [
+   {
+    "p": "Costra que se desprende",
+    "fix": "Pollo húmedo o sin reposo. Escurre y reposa 15 minutos."
+   },
+   {
+    "p": "Crudo por dentro",
+    "fix": "Aceite demasiado caliente o piezas grandes. Baja a 160 °C y comprueba 74 °C."
+   },
+   {
+    "p": "Pollo grasiento",
+    "fix": "Aceite frío. Mantén temperatura y no amontones."
+   },
+   {
+    "p": "Costra quemada",
+    "fix": "Aceite sobrecalentado. Controla 165 °C."
+   }
+  ],
+  "history": "El pollo frito es plato emblemático del sur de Estados Unidos, con influencia de tradiciones europeas y africanas, y hoy un clásico de la comida rápida.",
+  "uses": [
+   "Plato principal",
+   "Bocadillo",
+   "Tapa de barra",
+   "Servicio de comida rápida"
+  ],
+  "keep": "Mejor recién frito. Pollo marinado, 24 horas como máximo en nevera a 4 °C o menos. Recalienta en horno a 180 °C 10 minutos, hasta 74 °C en el centro.",
+  "pro": "Marina por tandas y fríe al pedido. Si usas dos tiempos, fríe la primera vez hasta 74 °C en el centro, enfría rápido en rejilla y abatidor, y termina 3-4 minutos a 175 °C al pase. Mantén caliente en rejilla, no tapado, por encima de 63 °C. Filtra el aceite cada tanda y cámbialo cuando oscurezca o humee. Alérgenos: gluten (harina) y lácteos (suero).",
+  "related": [
+   "rebozados-y-empanados",
+   "fritura",
+   "aceite-de-fritura",
+   "pollo-y-aves",
+   "pollo-de-corral-razas-y-crianza",
+   "pimenton-y-noras"
+  ]
+ },
+ {
+  "id": "fish-and-chips",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "fritura",
+  "name": "Fish and chips",
+  "name_en": "Fish and chips",
+  "aka": [
+   "pescado con patatas fritas británico",
+   "bacalao rebozado en cerveza",
+   "fish n chips",
+   "pescado en cerveza con chips"
+  ],
+  "summary": "Filetes de pescado blanco en un rebozado de cerveza muy frío, fritos a 180 °C, con patatas gruesas fritas dos veces.",
+  "what": "El fish and chips es el plato popular británico de pescado blanco (bacalao, eglefino) rebozado y frito, con patatas gruesas, tradicionalmente con vinagre de malta, guisantes triturados y tártara. El rebozado se hace con harina y cerveza fría; el gas y el frío dan una costra ligera y hueca. Se come desde el siglo XIX. Ver [[rebozados-y-empanados]], [[tempura]] y [[fritura]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Filetes de bacalao fresco (160 g)",
+     "4 unidades"
+    ],
+    [
+     "Harina de trigo (más 60 g para enharinar)",
+     "250 g para la pasta y 60 g para enharinar"
+    ],
+    [
+     "Almidón de maíz",
+     "50 g"
+    ],
+    [
+     "Levadura química",
+     "5 g"
+    ],
+    [
+     "Sal",
+     "5 g"
+    ],
+    [
+     "Cerveza muy fría con gas",
+     "320 ml"
+    ],
+    [
+     "Patatas harinosas",
+     "1,2 kg"
+    ],
+    [
+     "Aceite para freír",
+     "3 l"
+    ],
+    [
+     "Vinagre de malta, tártara y sal gruesa",
+     "al servir"
+    ]
+   ],
+   "steps": [
+    "Corta las patatas en bastones de 1,5 cm, lávalas y sécalas. Fríe a 140 °C 7-8 minutos hasta tiernas, sin color. Enfría.",
+    "Seca los filetes, sazona y enharina ligeramente.",
+    "Mezcla harina, almidón, levadura y sal; añade la cerveza fría justo antes, sin batir en exceso (quedan grumos).",
+    "Pasa el pescado por la pasta y fríe a 180 °C 5-6 minutos, girando una vez, hasta dorado y 63 °C como mínimo en el centro del filete.",
+    "Fríe las patatas a 185 °C 4-5 minutos hasta crujientes.",
+    "Escurre ambos sobre rejilla, sala y sirve con vinagre y salsa tártara."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pasta",
+    "ratio": "5 harina : 1 almidón : 6,5 cerveza",
+    "note": "Aproximado; ha de cubrir la cuchara."
+   },
+   {
+    "use": "Patatas",
+    "ratio": "300 g por ración",
+    "note": "Bastón de 1,5 cm."
+   },
+   {
+    "use": "Fritura de pescado",
+    "ratio": "180 °C, 5-6 minutos",
+    "note": "Filete de 2 cm."
+   },
+   {
+    "use": "Doble fritura",
+    "ratio": "140 °C y luego 185 °C",
+    "note": "La primera cuece, la segunda dora."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tempura",
+    "name": "Tempura",
+    "note": "Pasta japonesa más ligera."
+   },
+   {
+    "id": "mayonesa",
+    "name": "Tártara",
+    "note": "Mayonesa con pepinillo, alcaparra y hierbas."
+   },
+   {
+    "id": "sidra-y-cerveza-en-cocina",
+    "name": "Cerveza",
+    "note": "Tipo y temperatura para el rebozado."
+   },
+   {
+    "id": "guarniciones-de-patata",
+    "name": "Patatas",
+    "note": "Variedades y cortes."
+   }
+  ],
+  "keys": [
+   "Cerveza helada y pasta recién hecha: el gas da la costra aireada.",
+   "Seca el pescado y enharina: la pasta se agarra.",
+   "Aceite a 180 °C, sin sobrecargar.",
+   "Patatas fritas dos veces.",
+   "Sirve al momento y sobre rejilla, no sobre papel.",
+   "El pescado cocinado a 63 °C o más en el centro queda seguro, anisakis incluido."
+  ],
+  "errors": [
+   {
+    "p": "Rebozado blando",
+    "fix": "Aceite frío o pasta batida. Mantén 180 °C y mezcla poco."
+   },
+   {
+    "p": "Rebozado que se cae",
+    "fix": "Pescado húmedo. Seca y enharina."
+   },
+   {
+    "p": "Patatas grasas",
+    "fix": "Aceite frío. Segunda fritura a 185 °C."
+   },
+   {
+    "p": "Pescado seco",
+    "fix": "Exceso de cocción. Filete de 2 cm, 5-6 minutos."
+   }
+  ],
+  "history": "Es un plato popular británico asociado a los puestos de pescado frito para llevar desde el siglo XIX, y símbolo de la cocina del Reino Unido.",
+  "uses": [
+   "Plato principal",
+   "Tapa de barra",
+   "Servicio al aire libre"
+  ],
+  "keep": "Mejor recién hecho. Recalienta en horno a 200 °C, 8 minutos, sobre rejilla. La pasta, nada de reposo.",
+  "pro": "Blanquea las patatas por la mañana. Haz la pasta en tandas pequeñas, en bol sobre hielo, y úsala en 15 minutos: la levadura química y el gas se agotan. Cambia el aceite a menudo: el pescado lo satura de sabor. Alérgenos: gluten (harina y cerveza), pescado, y huevo y mostaza en la tártara.",
+  "related": [
+   "rebozados-y-empanados",
+   "tempura",
+   "fritura",
+   "aceite-de-fritura",
+   "sidra-y-cerveza-en-cocina",
+   "guarniciones-de-patata"
+  ]
+ },
+ {
+  "id": "pastel-de-pastor",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "gratinado",
+  "name": "Pastel de pastor",
+  "name_en": "Shepherd's pie",
+  "aka": [
+   "shepherd's pie",
+   "cottage pie",
+   "hachis parmentier",
+   "pastel de carne con puré",
+   "pastel de cordero con puré"
+  ],
+  "summary": "Carne picada guisada con verduras y fondo, cubierta de puré de patata y gratinada al horno.",
+  "what": "El pastel de pastor es un plato británico de aprovechamiento: un guiso de carne picada con cebolla, zanahoria y fondo, cubierto de puré de patata y gratinado. Con cordero se llama «shepherd's pie»; con ternera, «cottage pie». En Francia, el parmentier es el primo con vacuno. La carne debe quedar jugosa pero espesa, y el puré, firme y con grasa para que dore. Ver [[gratinado]] y [[guarniciones-de-patata]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Cordero picado (paleta)",
+     "1 kg"
+    ],
+    [
+     "Cebolla",
+     "250 g"
+    ],
+    [
+     "Zanahoria",
+     "150 g"
+    ],
+    [
+     "Apio",
+     "80 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Concentrado de tomate",
+     "30 g"
+    ],
+    [
+     "Harina",
+     "20 g"
+    ],
+    [
+     "Vino tinto",
+     "150 ml"
+    ],
+    [
+     "Fondo de cordero o ternera",
+     "400 ml"
+    ],
+    [
+     "Guisantes",
+     "150 g"
+    ],
+    [
+     "Tomillo, laurel y sal",
+     "2 g, 1 hoja y 12 g"
+    ],
+    [
+     "Patata harinosa",
+     "1,2 kg"
+    ],
+    [
+     "Mantequilla",
+     "120 g"
+    ],
+    [
+     "Leche",
+     "150 ml"
+    ],
+    [
+     "Yemas (opcional)",
+     "2"
+    ]
+   ],
+   "steps": [
+    "Dora la carne en sartén caliente en dos tandas, sin amontonar. Aparta.",
+    "Sofríe cebolla, zanahoria, apio y ajo en dados pequeños 10 minutos. Añade el concentrado y la harina y cuece 2 minutos.",
+    "Desglasa con el vino, reduce a la mitad, añade el fondo, las hierbas y la carne. Cuece 40 minutos a fuego bajo hasta espesar.",
+    "Añade los guisantes, rectifica y reparte en fuente. Deja templar.",
+    "Cuece la patata en agua con sal, escurre y deja secar. Machaca con mantequilla templada, leche y yemas; sal al gusto.",
+    "Cubre con el puré, marca con tenedor y hornea a 200 °C 20-25 minutos con el relleno templado, hasta dorar. Si el relleno sale de nevera, 35-40 minutos y comprueba 74 °C en el centro."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Puré",
+    "ratio": "1,2 kg de patata, 120 g de mantequilla y 150 ml de leche",
+    "note": "Firme, que no se hunda en el guiso."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "125 g de carne por ración",
+    "note": "Sin contar verdura."
+   },
+   {
+    "use": "Fondo",
+    "ratio": "400 ml por kg de carne",
+    "note": "El guiso debe quedar casi seco."
+   },
+   {
+    "use": "Horno",
+    "ratio": "200 °C, 20-25 minutos",
+    "note": "Con relleno templado; desde nevera, 35-40 minutos hasta 74 °C en el centro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gratinado",
+    "name": "Gratinado",
+    "note": "Técnica final para dorar el puré."
+   },
+   {
+    "id": "cordero",
+    "name": "De cordero",
+    "note": "El pastel de pastor original."
+   },
+   {
+    "id": "gratin-dauphinois",
+    "name": "Gratin de patata",
+    "note": "Otro gratinado, con patata en láminas."
+   },
+   {
+    "id": "fondo-de-cordero",
+    "name": "Fondo de cordero",
+    "note": "Para dar profundidad al guiso."
+   }
+  ],
+  "keys": [
+   "Guiso espeso: la carne húmeda hunde el puré.",
+   "Puré firme, con mantequilla y poca leche.",
+   "Templa el relleno antes de cubrir.",
+   "Marca la superficie para dorar mejor.",
+   "Dora la carne en tandas."
+  ],
+  "errors": [
+   {
+    "p": "Puré hundido",
+    "fix": "Relleno caliente o aguado. Reduce y templa."
+   },
+   {
+    "p": "Puré gomoso",
+    "fix": "Batido en robot. Machaca a mano o con pasapurés."
+   },
+   {
+    "p": "Relleno seco",
+    "fix": "Poco fondo. Añade 100 ml y cuece 5 minutos más."
+   },
+   {
+    "p": "Sin dorar",
+    "fix": "Horno flojo o puré húmedo. Sube a 220 °C unos minutos o usa grill."
+   }
+  ],
+  "history": "El pastel de pastor es un plato británico de aprovechamiento, de cuando la patata se volvió base de la mesa; con cordero se llama «shepherd's pie» y con ternera, «cottage pie».",
+  "uses": [
+   "Plato principal",
+   "Aprovechamiento de carne",
+   "Menú de otoño"
+  ],
+  "keep": "3 días en nevera a 4 °C o menos; congela montado 3 meses. Recalienta tapado a 170 °C, unos 35-40 minutos, hasta 74 °C en el centro.",
+  "pro": "Se monta en fuentes individuales o gastronorm. Se gratina al pase en josper o salamandra. Prepara con cordero de paletilla cocida el día anterior. Alérgenos: gluten (harina), lácteos, huevo, apio y sulfitos (vino).",
+  "related": [
+   "gratinado",
+   "guarniciones-de-patata",
+   "cordero",
+   "fondo-de-cordero",
+   "patata-y-boniato",
+   "gratin-dauphinois"
+  ]
+ },
+ {
+  "id": "wiener-schnitzel",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "fritura",
+  "name": "Wiener schnitzel",
+  "name_en": "Wiener schnitzel",
+  "aka": [
+   "escalope vienés",
+   "schnitzel vienés",
+   "escalope empanado",
+   "filete empanado vienés",
+   "Wiener Schnitzel",
+   "cotoletta alla viennese"
+  ],
+  "summary": "Escalope de ternera aplastado, empanado fino y frito en grasa abundante hasta una costra dorada que ondula separada de la carne.",
+  "what": "El Wiener schnitzel es el escalope de ternera de Viena: una pieza aplastada a 4 mm, pasada por harina, huevo y pan rallado fino sin apretar, y frita en manteca clarificada o aceite. En Austria el nombre se reserva a la ternera; el de cerdo se vende como «al estilo vienés» (Wiener Art). La costra se hincha y forma ondas separadas de la carne. Se sirve con limón y patata. Ver [[rebozados-y-empanados]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Escalopes de ternera (pierna) de 140 g",
+     "4 unidades"
+    ],
+    [
+     "Harina",
+     "80 g"
+    ],
+    [
+     "Huevos batidos con 20 ml de leche",
+     "3 unidades"
+    ],
+    [
+     "Pan rallado fino",
+     "150 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Mantequilla clarificada o aceite",
+     "800 ml"
+    ],
+    [
+     "Limón",
+     "1 unidad"
+    ],
+    [
+     "Perejil y mantequilla para la patata",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Aplasta cada filete entre plásticos a 4 mm con el mazo. Sala por ambos lados.",
+    "Enharina y sacude. Pasa por huevo escurriendo y reboza en pan rallado sin apretar; sacude.",
+    "Calienta la grasa a 160-170 °C, 1,5 cm de profundidad, en sartén ancha.",
+    "Fríe de uno en uno 1,5-2 minutos por lado, moviendo la sartén para que la grasa bañe la parte superior y se hinche la costra. La ternera debe pasar de 63 °C en el centro.",
+    "Escurre sobre papel o rejilla; sala.",
+    "Sirve al momento con limón y patata con perejil."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grosor",
+    "ratio": "4 mm",
+    "note": "Más grueso y no se cuece a tiempo."
+   },
+   {
+    "use": "Empanado",
+    "ratio": "20 g de harina, 40 g de huevo y 35 g de pan por pieza",
+    "note": "Capa fina."
+   },
+   {
+    "use": "Grasa",
+    "ratio": "1,5 cm de profundidad",
+    "note": "Que el escalope flote."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "160-170 °C, 3-4 minutos en total",
+    "note": "Dorado, no oscuro."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Empanado básico",
+    "note": "Pasos y errores del empanado."
+   },
+   {
+    "id": "mantequilla-clarificada-y-grasas-de-sarten",
+    "name": "Grasa",
+    "note": "Manteca clarificada, tradicional."
+   },
+   {
+    "id": "ternera-lechal",
+    "name": "Ternera lechal",
+    "note": "La más tierna para el escalope."
+   },
+   {
+    "id": "fritura",
+    "name": "Fritura",
+    "note": "Control de temperatura."
+   }
+  ],
+  "keys": [
+   "Aplasta a 4 mm: cuece rápido y sale tierno.",
+   "No aprietes el pan rallado: la costra necesita aire.",
+   "Mueve la sartén para que la costra se ondule.",
+   "Grasa abundante a 160-170 °C.",
+   "Sirve en el momento; el vapor reblandece."
+  ],
+  "errors": [
+   {
+    "p": "Costra pegada y plana",
+    "fix": "Empanado apretado. Reboza suelto y mueve la sartén."
+   },
+   {
+    "p": "Costra grasienta",
+    "fix": "Grasa fría. Mantén temperatura y escurre."
+   },
+   {
+    "p": "Carne dura",
+    "fix": "Poco aplastada o pasada de cocción. 4 mm y 4 minutos."
+   },
+   {
+    "p": "Empanado que se cae",
+    "fix": "Falta harina o filete húmedo. Seca y enharina bien."
+   }
+  ],
+  "history": "Es el plato más conocido de la cocina vienesa. Su origen exacto está discutido, y las historias que se cuentan no son seguras. Hoy el nombre «Wiener Schnitzel» se reserva a la ternera según la norma alimentaria austriaca.",
+  "uses": [
+   "Plato principal",
+   "Menú de cocina centroeuropea",
+   "Bocadillo"
+  ],
+  "keep": "Mejor recién frito. Escalopes empanados crudos, 1 día en frío sobre rejilla o congelados.",
+  "pro": "Empana por la mañana y fríe al pase en sartén. Sirve en plato templado. Usa filetes de pierna sin nervios. Con mantequilla clarificada, no normal: la normal se quema a esa temperatura. Alérgenos: gluten (harina y pan), huevo y lácteos (leche y mantequilla clarificada).",
+  "related": [
+   "rebozados-y-empanados",
+   "mantequilla-clarificada-y-grasas-de-sarten",
+   "ternera-lechal",
+   "fritura",
+   "aceite-de-fritura",
+   "guarniciones-de-patata"
+  ]
+ },
+ {
+  "id": "choucroute",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "guiso",
+  "name": "Choucroute garnie",
+  "name_en": "Choucroute garnie (Alsatian sauerkraut with meats)",
+  "aka": [
+   "choucroute alsaciana",
+   "chucrut con carnes",
+   "chucrut guarnecido",
+   "Sauerkraut mit Fleisch",
+   "plato de chucrut alsaciano"
+  ],
+  "summary": "Chucrut estofado con vino blanco, enebro y grasa, servido con panceta, codillo, salchichas y patatas.",
+  "what": "La choucroute garnie es el plato alsaciano de chucrut cocido lentamente con grasa, vino blanco seco, cebolla y bayas de enebro, acompañado de carnes de cerdo: panceta, codillo salado y varias salchichas. Se sirve con patatas cocidas y mostaza. El chucrut se enjuaga si es muy ácido y se estofa hasta suave. Es un plato de invierno de mucha sustancia. Aquí está el plato; la fermentación de la col está en [[chucrut-casero]] y en [[fermentacion-lactica]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Chucrut crudo",
+     "1,5 kg"
+    ],
+    [
+     "Panceta ahumada",
+     "500 g"
+    ],
+    [
+     "Codillo o paletilla salada (desalada)",
+     "800 g"
+    ],
+    [
+     "Salchichas ahumadas y frescas",
+     "8 unidades"
+    ],
+    [
+     "Cebolla",
+     "200 g"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Enebro, laurel y clavo",
+     "8 bayas, 2 hojas y 2 clavos"
+    ],
+    [
+     "Grasa de cerdo u oca",
+     "60 g"
+    ],
+    [
+     "Vino blanco seco",
+     "300 ml"
+    ],
+    [
+     "Caldo",
+     "300 ml"
+    ],
+    [
+     "Patatas",
+     "1 kg"
+    ],
+    [
+     "Mostaza",
+     "al servir"
+    ]
+   ],
+   "steps": [
+    "Desala el codillo 12 horas en agua fría, en nevera, cambiando el agua. Enjuaga el chucrut y exprímelo.",
+    "Sofríe la cebolla en la grasa 8 minutos. Añade ajo y chucrut y rehoga 5 minutos.",
+    "Moja con el vino y el caldo, añade especias y esconde el codillo y la panceta entre el chucrut.",
+    "Tapa y cuece a 150 °C en horno o a fuego muy bajo, 2 horas y media, hasta que el codillo ceda.",
+    "Añade las salchichas los últimos 25 minutos, hasta 72 °C en el centro, y las patatas aparte en agua con sal.",
+    "Desgrasa, rectifica y sirve con las carnes en rodajas y mostaza."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chucrut",
+    "ratio": "190 g crudo por ración",
+    "note": "Reduce un tercio al cocer."
+   },
+   {
+    "use": "Líquido",
+    "ratio": "400 ml por kg de chucrut",
+    "note": "Vino y caldo a partes iguales."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "2,5 horas a 150 °C",
+    "note": "Tapado; codillo y panceta cedan sin resistencia."
+   },
+   {
+    "use": "Carne",
+    "ratio": "250 g por ración",
+    "note": "Entre panceta, codillo y salchichas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chucrut-casero",
+    "name": "Chucrut casero",
+    "note": "La col fermentada de base."
+   },
+   {
+    "id": "caldo-de-chucrut",
+    "name": "Caldo de chucrut",
+    "note": "Para aprovechar el líquido."
+   },
+   {
+    "id": "cocido",
+    "name": "Cocido",
+    "note": "Otro plato de carnes con caldo."
+   },
+   {
+    "id": "chorizo-y-embutidos-curados",
+    "name": "Embutidos",
+    "note": "Sustituir las salchichas alsacianas."
+   }
+  ],
+  "keys": [
+   "Enjuaga el chucrut si es muy ácido; si es suave, escúrrelo.",
+   "Estofa tapado y lento: el chucrut debe quedar suave.",
+   "Codillo en la olla desde el principio; las salchichas, al final.",
+   "Vino blanco seco, sin dulzor.",
+   "Desgrasa antes de servir."
+  ],
+  "errors": [
+   {
+    "p": "Muy ácido",
+    "fix": "Poco enjuagado. Añade patata rallada o caldo y cuece más."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Carne salada sin desalar. Desala 12 horas."
+   },
+   {
+    "p": "Seco",
+    "fix": "Poco líquido. Añade caldo y tapa."
+   },
+   {
+    "p": "Salchichas rotas",
+    "fix": "Hirvieron fuerte. Calienta a 75 °C."
+   }
+  ],
+  "history": "Es el plato más característico de Alsacia, aunque se come también en regiones vecinas. Deriva de la tradición centroeuropea de la col fermentada, que servía para pasar el invierno.",
+  "uses": [
+   "Plato de invierno",
+   "Comida para compartir",
+   "Menú de cocina del mundo"
+  ],
+  "keep": "4 días en nevera a 4 °C o menos, tras enfriar rápido; mejora al día siguiente. Congela el chucrut cocido. Recalienta hasta 74 °C en el centro.",
+  "pro": "Cocina grande en gastronorm tapado en horno. Carnes tibias y rodajas finas al servir. Puedes dorar las salchichas en la plancha antes. Alérgenos: sulfitos (vino y chucrut) y mostaza; las salchichas pueden llevar gluten.",
+  "related": [
+   "chucrut-casero",
+   "caldo-de-chucrut",
+   "fermentacion-lactica",
+   "chorizo-y-embutidos-curados",
+   "cocido",
+   "mostazas"
+  ]
+ },
+ {
+  "id": "stroganoff",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "salteado",
+  "name": "Stroganoff",
+  "name_en": "Beef stroganoff",
+  "aka": [
+   "beef stroganoff",
+   "strogonoff",
+   "estrogonofe",
+   "ternera stroganoff",
+   "tiras de ternera con nata y setas"
+  ],
+  "summary": "Tiras de solomillo salteadas rápido, con setas y cebolla, en salsa de crema agria y mostaza; se sirve con arroz o patata.",
+  "what": "El stroganoff es un plato ruso de tiras finas de ternera salteadas en sartén muy caliente, con cebolla y setas, en una salsa de crema agria con mostaza, y servido con arroz, patata o pasta. El nombre se asocia a la familia noble rusa Stroganov, pero los detalles del origen varían y no se dan por seguros. Es un salteado: la carne cuece poco y la salsa se hace con el jugo. En Brasil se ha hecho popular con nata y ketchup. Ver [[salteado-y-wok]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Solomillo o lomo de ternera en tiras de 4 x 1 cm",
+     "600 g"
+    ],
+    [
+     "Cebolla en pluma",
+     "100 g"
+    ],
+    [
+     "Champiñones en láminas",
+     "250 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Aceite",
+     "20 ml"
+    ],
+    [
+     "Brandy",
+     "30 ml"
+    ],
+    [
+     "Mostaza",
+     "15 g"
+    ],
+    [
+     "Concentrado de tomate",
+     "15 g"
+    ],
+    [
+     "Caldo de ternera",
+     "200 ml"
+    ],
+    [
+     "Crema agria",
+     "150 g"
+    ],
+    [
+     "Pimentón dulce, sal y perejil",
+     "3 g, 6 g y 10 g"
+    ]
+   ],
+   "steps": [
+    "Seca la carne y sazona justo antes. Calienta la sartén muy fuerte con aceite.",
+    "Dora la carne en 3 tandas, 1 minuto por tanda, sin amontonar. Aparta.",
+    "Con mantequilla, sofríe cebolla 3 minutos y champiñones 5 minutos hasta que pierdan agua y doren.",
+    "Añade concentrado y pimentón, flamea con brandy y reduce.",
+    "Añade caldo y mostaza y reduce a unos 100 ml. Retira del fuego fuerte y deja bajar a unos 70 °C.",
+    "Atempera la crema agria con una cucharada de salsa, incorpórala fuera del hervor y devuelve la carne con sus jugos; calienta a fuego mínimo sin pasar de 75 °C. Perejil y sirve."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Carne",
+    "ratio": "150 g por ración",
+    "note": "En tiras iguales."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "75 ml por ración (300 ml en total)",
+    "note": "100 ml de caldo reducido, 150 g de crema agria, setas y mostaza."
+   },
+   {
+    "use": "Dorado",
+    "ratio": "1 minuto por tanda",
+    "note": "Sartén muy caliente."
+   },
+   {
+    "use": "Crema agria",
+    "ratio": "150 g por 100 ml de caldo reducido",
+    "note": "A temperatura ambiente, y sin hervir después; el límite es unos 75 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "crema-agria-casera",
+    "name": "Crema agria",
+    "note": "La salsa: crema agria casera."
+   },
+   {
+    "id": "setas",
+    "name": "Con otras setas",
+    "note": "Setas de temporada en lugar de champiñón."
+   },
+   {
+    "id": "mostazas",
+    "name": "Mostaza",
+    "note": "Elegir tipo según intensidad."
+   },
+   {
+    "id": "salteado-y-wok",
+    "name": "Salteado",
+    "note": "Técnica de sartén fuerte."
+   }
+  ],
+  "keys": [
+   "Sartén muy caliente y carne en tandas: si no, cuece y se endurece.",
+   "Corta en tiras uniformes y contra la fibra.",
+   "Reduce el caldo antes de la crema agria.",
+   "Sin hervir tras añadir crema agria: se corta.",
+   "La carne vuelve a la salsa solo para calentar."
+  ],
+  "errors": [
+   {
+    "p": "Carne gris y dura",
+    "fix": "Sartén fría o llena. Tandas pequeñas y fuego fuerte."
+   },
+   {
+    "p": "Salsa cortada",
+    "fix": "Hirvió con la crema agria. Úsala a temperatura ambiente, atempérala y no pases de 75 °C."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "Poca reducción. Reduce el caldo antes."
+   },
+   {
+    "p": "Setas acuosas",
+    "fix": "Sartén fría. Fuego fuerte y no remover."
+   }
+  ],
+  "history": "El stroganoff es un clásico de la cocina rusa que se ha extendido por Europa, América y Asia; en cada país cambia la salsa y la guarnición.",
+  "uses": [
+   "Plato principal rápido",
+   "Salteado de ternera",
+   "Menú clásico"
+  ],
+  "keep": "Mejor al momento. La salsa sin carne, 3 días en nevera a 4 °C o menos. Recalienta sin hervir.",
+  "pro": "Carne cortada y setas salteadas de antemano; salsa base lista. Montar por ración en 3 minutos. Si el servicio exige la carne a 63 °C en el centro, deja que la tira llegue a ella en la salsa a 70-75 °C sin hervir. Alérgenos: lácteos, mostaza, sulfitos (brandy) y apio (caldo).",
+  "related": [
+   "crema-agria-casera",
+   "setas",
+   "mostazas",
+   "salteado-y-wok",
+   "arroz-por-variedades",
+   "patata-y-boniato"
+  ]
+ },
+ {
+  "id": "jollof-rice",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "guiso",
+  "name": "Jollof rice",
+  "name_en": "Jollof rice",
+  "aka": [
+   "jollof",
+   "arroz jollof",
+   "arroz wolof",
+   "arroz yolof",
+   "party jollof",
+   "arroz de tomate de África occidental"
+  ],
+  "summary": "Arroz de África occidental cocido en una salsa reducida de tomate, pimiento y cebolla con especias y chile, ligeramente ahumado en el fondo.",
+  "what": "El jollof es el arroz rojo de África occidental, de Nigeria, Ghana, Senegal y otros países. Se basa en una salsa triturada de tomate, pimiento rojo, cebolla y chile, que se fríe y reduce con aceite hasta quedar densa, y en la que se cuece arroz parboiled con caldo, tomillo, curry y laurel. El sabor ahumado de la versión de fiesta viene del fondo tostado de la olla. Su nombre y su base se relacionan con el arroz de una olla de los wolof de Senegambia, y Nigeria y Ghana se disputan con orgullo cuál lo hace mejor. Ver [[arroz-por-variedades]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Arroz parboiled de grano largo",
+     "600 g"
+    ],
+    [
+     "Tomate maduro",
+     "800 g"
+    ],
+    [
+     "Pimiento rojo asado",
+     "400 g"
+    ],
+    [
+     "Cebolla (200 g en puré y 100 g en dados)",
+     "300 g"
+    ],
+    [
+     "Chile habanero o scotch bonnet",
+     "1 unidad"
+    ],
+    [
+     "Concentrado de tomate",
+     "70 g"
+    ],
+    [
+     "Aceite",
+     "100 ml"
+    ],
+    [
+     "Curry en polvo",
+     "6 g"
+    ],
+    [
+     "Tomillo y laurel",
+     "3 g y 2 hojas"
+    ],
+    [
+     "Caldo de pollo",
+     "500 ml"
+    ],
+    [
+     "Sal",
+     "12 g"
+    ]
+   ],
+   "steps": [
+    "Tritura tomate, pimiento, 200 g de cebolla y el chile a salsa fina.",
+    "Calienta el aceite, sofríe la cebolla en dados 5 minutos, añade el concentrado y fríe 3 minutos. Añade curry, tomillo y laurel.",
+    "Vierte la salsa y reduce 30-40 minutos a fuego medio hasta que baje a unos 500 ml y suelte aceite.",
+    "Enjuaga el arroz. Añade el arroz, el caldo hirviendo y la sal; remueve una vez.",
+    "Tapa con papel de horno y tapa. Cuece a fuego mínimo 25-30 minutos sin abrir, hasta que el arroz esté tierno y suelto.",
+    "Reposa 10 minutos tapado y suelta con tenedor."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Líquido total",
+    "ratio": "1 l (500 ml de salsa y 500 ml de caldo) por 600 g de arroz",
+    "note": "El parboiled absorbe más que el redondo."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "1,4 kg de verdura triturada reducida a 500 ml",
+    "note": "800 g de tomate, 400 g de pimiento y 200 g de cebolla; hasta que suelte aceite."
+   },
+   {
+    "use": "Chile",
+    "ratio": "1 por 8 raciones",
+    "note": "Entero para aromatizar, picado para picante."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "25-30 minutos tapado",
+    "note": "Más 10 de reposo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "arroz-por-variedades",
+    "name": "Variedades de arroz",
+    "note": "El parboiled aguanta mejor que el redondo."
+   },
+   {
+    "id": "sofrito",
+    "name": "Sofrito",
+    "note": "La reducción de base es un sofrito."
+   },
+   {
+    "id": "pimientos-asados-alinados",
+    "name": "Pimiento asado",
+    "note": "Para dar humo y dulzor."
+   },
+   {
+    "id": "moros-y-cristianos",
+    "name": "Otros arroces con base",
+    "note": "Arroz con legumbre, otra tradición."
+   }
+  ],
+  "keys": [
+   "Reduce la salsa hasta que suelte aceite: si no, el arroz sabe a crudo.",
+   "Arroz parboiled; no se pasa y queda suelto.",
+   "Tapa con papel para el vapor y no abras.",
+   "Un poco de fondo tostado da el ahumado.",
+   "Chile entero si no quieres picante."
+  ],
+  "errors": [
+   {
+    "p": "Arroz pastoso",
+    "fix": "Demasiado líquido o removido. Mide y no abras."
+   },
+   {
+    "p": "Sabe a tomate crudo",
+    "fix": "Salsa poco reducida. Cuece hasta soltar aceite."
+   },
+   {
+    "p": "Duro",
+    "fix": "Poco líquido. Añade 100 ml de caldo y tapa 5 minutos."
+   },
+   {
+    "p": "Fondo quemado negro",
+    "fix": "Fuego alto. Mínimo y papel."
+   }
+  ],
+  "history": "El jollof se relaciona con los wolof y con el arroz de una olla de Senegambia, y se extendió por toda África occidental. Nigeria y Ghana lo consideran propio y mantienen una rivalidad amistosa sobre cuál es el mejor. Es plato de celebración.",
+  "uses": [
+   "Guarnición de brasa",
+   "Plato de fiesta",
+   "Arroz para compartir"
+  ],
+  "keep": "2 días en nevera a 4 °C o menos. El arroz cocido se enfría rápido: extiéndelo en bandejas bajas y abátelo en menos de 90 minutos, porque el Bacillus cereus sobrevive a la cocción y se multiplica a temperatura ambiente. Recalienta una vez a 74 °C como mínimo, con un chorro de agua y tapado. Congela en raciones solo si lo abates enseguida, hasta 1 mes.",
+  "pro": "La salsa se hace en tanda y se congela. El arroz se termina en cazuela con papel. Combina con pollo o pescado a la brasa. Servido caliente por encima de 63 °C y no más de 2 horas. Alérgenos: revisa el curry y el caldo, que pueden llevar apio, mostaza o gluten. El habanero se manipula con guantes.",
+  "related": [
+   "arroz-por-variedades",
+   "sofrito",
+   "pimientos-asados-alinados",
+   "moros-y-cristianos",
+   "pollo-jerk",
+   "pimenton-y-noras"
+  ]
  }
 ]
