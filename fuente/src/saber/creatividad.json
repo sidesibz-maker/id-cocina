@@ -11910,5 +11910,2101 @@
    "colaborar-con-otros-creadores",
    "catas-comparadas"
   ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-vegetariano-de-autor",
+  "name": "Menú vegetariano de autor",
+  "name_en": "Vegetarian tasting menu",
+  "aka": [
+   "menu vegetariano",
+   "menu degustacion vegetariano",
+   "vegetarian tasting menu",
+   "menu sin carne ni pescado"
+  ],
+  "summary": "Cómo estructurar un menú sin carne ni pescado para que tenga ritmo, saciedad y un clímax, y no parezca la carta normal con huecos.",
+  "what": "Un menú vegetariano de autor no es el menú de siempre al que se le quita el plato de carne. Se diseña desde cero con la verdura, el huevo, el queso, las legumbres y los cereales como protagonistas, y con la misma exigencia de ritmo que cualquier otro menú. El peligro está en la repetición: crema, verdura asada, crema, verdura asada. Hay que variar corte, cocción, temperatura y grasa a lo largo de los pases.",
+  "method": [
+   "Parte de la estructura de [[ritmo-de-un-menu]]: aperitivo, frío, verdura, huevo o cereal, plato fuerte, queso y postre. Escribe cada pase con su técnica (brasa, crudo, fritura, caldo) y comprueba que no se repiten dos seguidas.",
+   "Reparte la saciedad: el almidón (patata, arroz, pasta, pan) y la proteína (huevo, legumbre, queso, frutos secos) van hacia el centro del menú, no al principio.",
+   "Construye el plato fuerte con una verdura grande trabajada como una pieza: coliflor entera a la brasa, calabaza asada con su jugo, berenjena glaseada. Dale salsa, grasa y un crujiente, como a una carne.",
+   "Busca el umami sin carne: setas secas, miso, tomate concentrado, queso curado, algas, cebolla muy dorada. Mira [[umami-y-fondo]].",
+   "Cierra con un queso o un postre que no sea un plato más de nata y huevo. La acidez y lo amargo rebajan después de varios pases grasos.",
+   "Prueba el menú entero en una sola comida con otra persona y apunta dónde bajó la atención."
+  ],
+  "ratios": [
+   {
+    "use": "Pases de un menú degustación vegetariano",
+    "ratio": "7 a 9 pases",
+    "note": "con el almidón y el queso en la segunda mitad"
+   },
+   {
+    "use": "Ración de verdura en pase principal",
+    "ratio": "180-250 g crudos por persona",
+    "note": "la verdura pierde un tercio o más al asarse"
+   },
+   {
+    "use": "Huevo en pase intermedio",
+    "ratio": "1 huevo por persona",
+    "note": "a baja temperatura, 63-64 °C unos 45-60 minutos; no lo sirvas poco cuajado a niños, embarazadas ni mayores"
+   },
+   {
+    "use": "Grasa por pase",
+    "ratio": "Una grasa dominante por plato",
+    "note": "aceite, mantequilla o queso; no las tres"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-vegano-de-autor",
+    "name": "Menú vegano",
+    "note": "Sin huevo ni lácteos; cambia la grasa y la textura."
+   },
+   {
+    "id": "la-verdura-como-protagonista",
+    "name": "La verdura como protagonista",
+    "note": "El método base para cada pase."
+   },
+   {
+    "id": "menu-de-setas",
+    "name": "Menú de setas",
+    "note": "Una temporada entera vegetariana."
+   }
+  ],
+  "keys": [
+   "La verdura grande, tratada como pieza, aguanta el centro del menú.",
+   "Alterna crudo, brasa, fritura y caldo: la técnica es el ritmo.",
+   "El umami sale de setas, miso, queso y cebolla dorada.",
+   "El almidón y la proteína van al medio; si llegan pronto, el comensal se llena.",
+   "Pregunta siempre si es vegetariano estricto: cuajo, gelatina y caldo de ave cuentan."
+  ],
+  "errors": [
+   {
+    "p": "Menú repetitivo",
+    "fix": "Demasiadas cremas o demasiadas verduras asadas. Cambia técnica y temperatura en cada pase."
+   },
+   {
+    "p": "Se queda corto de saciedad",
+    "fix": "Falta almidón o proteína. Sube el huevo, la legumbre o el cereal en el tramo central."
+   },
+   {
+    "p": "Caldo o salsa con producto animal escondido",
+    "fix": "Revisa fondos, anchoa, panceta, gelatina y quesos con cuajo animal. Cocina el caldo vegetal a propósito."
+   },
+   {
+    "p": "El plato fuerte parece un acompañamiento",
+    "fix": "Dale tamaño, salsa y brasa: tiene que verse como el centro del menú."
+   }
+  ],
+  "history": "La cocina vegetariana de restaurante pasó de ser una opción de segunda a un menú propio cuando muchas cocinas empezaron a tratar la verdura con las mismas técnicas que la carne. Las cocinas mediterráneas ya tenían una base enorme de platos sin carne.",
+  "uses": [
+   "Menú degustación alternativo",
+   "Cenas por encargo",
+   "Menú de temporada de verdura",
+   "Propuesta para grupos mixtos"
+  ],
+  "keep": "Los fondos y salsas vegetales se hacen en tanda, se enfrían rápido y duran 3 días refrigerados; las cremas de verdura se congelan en bolsas planas hasta 2 meses.",
+  "pro": "Pasa la brasa por la verdura gorda: la coliflor, la calabaza o el puerro entero se asan de antemano y se rematan al pase. Ten una salsa potente (jugo de setas, miso y mantequilla) lista para dar a la verdura el peso que da el jugo de carne.",
+  "related": [
+   "ritmo-de-un-menu",
+   "la-verdura-como-protagonista",
+   "umami-y-fondo",
+   "menu-vegano-de-autor",
+   "verduras-a-la-brasa",
+   "menu-de-setas"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-vegano-de-autor",
+  "name": "Menú vegano de autor",
+  "name_en": "Vegan tasting menu",
+  "aka": [
+   "menu vegano",
+   "vegan menu",
+   "menu sin lacteos ni huevo",
+   "menu plant based"
+  ],
+  "summary": "Diseñar un menú sin ningún producto animal resolviendo la grasa, la textura y el umami con técnica, no con sustitutos.",
+  "what": "En un menú vegano no basta con quitar. Los lácteos y el huevo hacen tres trabajos a la vez: dan grasa, ligan y aportan textura cremosa o esponjosa. Hay que reemplazar cada función por una técnica concreta: frutos secos para la cremosidad, almidón y aquafaba para ligar, aceite y emulsiones para la grasa, fermentados y setas para el umami. El menú se piensa con esas piezas desde el primer día.",
+  "method": [
+   "Lista las funciones que vas a necesitar: cremosidad, ligazón, grasa, esponjosidad y umami. Asigna a cada una una técnica y no un sucedáneo comprado.",
+   "Para cremosidad: crema de anacardo o almendra, puré de patata o coliflor tostada con aceite de oliva, [[leches-vegetales]] reducidas.",
+   "Para ligar y airear: [[caldo-de-legumbre-y-aquafaba]] montada, almidón de maíz o patata, agar-agar en geles.",
+   "Para el umami: miso, setas deshidratadas, levadura nutricional, tomate seco, algas, salsa de soja. Mira [[umami-y-fondo]].",
+   "Para el postre: [[postres-sin-gluten-y-lacteos]] como base; chocolate negro sin leche, fruta, aceite de oliva y frutos secos.",
+   "Verifica cada compra: pan, vino, azúcar refinado, margarinas, gelatina y miel pueden no ser veganos."
+  ],
+  "ratios": [
+   {
+    "use": "Crema vegetal de anacardo",
+    "ratio": "1 parte de anacardo crudo remojado por 1 de agua",
+    "note": "remojo de 4 horas y triturado largo"
+   },
+   {
+    "use": "Merengue de aquafaba",
+    "ratio": "100 g de aquafaba por 100 g de azúcar",
+    "note": "montar largo y añadir una gota de ácido"
+   },
+   {
+    "use": "Gel con agar-agar",
+    "ratio": "0,8-1,2 g por 100 ml",
+    "note": "hervir 1 minuto para activar y enfriar para cuajar"
+   },
+   {
+    "use": "Aceite en emulsión vegetal",
+    "ratio": "3 de aceite por 1 de líquido",
+    "note": "con lecitina natural de la soja o mostaza"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-vegetariano-de-autor",
+    "name": "Menú vegetariano",
+    "note": "Con huevo y lácteos permitidos."
+   },
+   {
+    "id": "cocinar-con-restricciones",
+    "name": "Cocinar con restricciones",
+    "note": "Cómo convertir el límite en idea."
+   },
+   {
+    "id": "menu-para-alergias-e-intolerancias",
+    "name": "Menú para alergias",
+    "note": "Cuando la exclusión es médica, no de elección."
+   }
+  ],
+  "keys": [
+   "Sustituye la función, no el ingrediente: cremosidad, ligazón, grasa y umami son cuatro problemas distintos.",
+   "El aceite de oliva bueno es la grasa principal; se nota en cada plato.",
+   "Los frutos secos remojados dan cuerpo y se trabajan como un lácteo.",
+   "La acidez y la sal tienen que estar muy ajustadas porque falta la grasa láctea que redondea.",
+   "Revisa todo el producto elaborado: el vino, el pan y el azúcar también pueden no ser veganos."
+  ],
+  "errors": [
+   {
+    "p": "Textura pastosa",
+    "fix": "Demasiado almidón o frutos secos sin colar. Cuela fino y aligera con caldo o aceite."
+   },
+   {
+    "p": "Plano de sabor",
+    "fix": "Falta umami y acidez. Sube miso, setas o tomate y termina con limón o vinagre."
+   },
+   {
+    "p": "Aquafaba que no sube",
+    "fix": "Hay grasa en el bol o la aquafaba está diluida. Reduce a la mitad antes de montar."
+   },
+   {
+    "p": "Contaminación cruzada",
+    "fix": "Planchas, aceites de fritura y espátulas compartidas con huevo o lácteos. Separa utensilios y superficies."
+   }
+  ],
+  "history": "La cocina vegana moderna ha crecido apoyándose en técnicas ya conocidas: emulsiones de frutos secos, fermentados orientales y espesantes de algas, aplicadas ahora con criterio de alta cocina.",
+  "uses": [
+   "Menú degustación vegano",
+   "Cenas privadas",
+   "Bodas y eventos con comensales veganos",
+   "Carta paralela de temporada"
+  ],
+  "keep": "Las cremas de frutos secos duran 3 días refrigeradas; los geles de agar aguantan 4 días tapados; el aquafaba se congela en cubitos.",
+  "pro": "Prepara una despensa vegana dedicada: aceites, miso, algas, anacardos y almidones, aparte de los lácteos. Nada de mantequilla, ni siquiera para el brillo final: usa aceite de oliva.",
+  "related": [
+   "menu-vegetariano-de-autor",
+   "cocinar-con-restricciones",
+   "leches-vegetales",
+   "caldo-de-legumbre-y-aquafaba",
+   "umami-y-fondo",
+   "postres-sin-gluten-y-lacteos"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-para-alergias-e-intolerancias",
+  "name": "Menú para alergias e intolerancias",
+  "name_en": "Allergy and intolerance menu",
+  "aka": [
+   "menu sin gluten",
+   "menu sin alergenos",
+   "adaptar platos a alergias",
+   "celiaquia",
+   "intolerancia a la lactosa",
+   "allergen-free menu"
+  ],
+  "summary": "Cómo adaptar platos de carta a un comensal alérgico o intolerante sin perder identidad y sin riesgos de contaminación cruzada.",
+  "what": "Una alergia puede ser grave y una intolerancia incómoda, pero en los dos casos el comensal confía en la cocina. Adaptar un plato significa conservar su idea (un sabor, una textura, un recuerdo) cambiando solo lo que tiene que cambiar. La regla de oro: ante una duda, se avisa; nunca se supone. Los 14 alérgenos de declaración obligatoria son el mapa de trabajo: cereales con gluten, crustáceos, huevo, pescado, cacahuete, soja, leche, frutos de cáscara, apio, mostaza, sésamo, sulfitos, altramuz y moluscos.",
+  "method": [
+   "Recoge la información antes del servicio: qué alérgeno o intolerancia, si es grave o leve, y si hay trazas que importen.",
+   "Revisa el plato elemento a elemento: base, salsa, guarnición, fritura, decoración y pan. Un caldo de pescado o una picada de almendra se cuelan fácilmente.",
+   "Sustituye con criterio: la sal y la acidez de una salsa se mantienen, la liga cambia (maíz, patata, arroz en lugar de harina de trigo).",
+   "Prepara aparte: utensilios, tabla, sartén y aceite limpios, o fuego propio en la brasa. El aceite de fritura compartido no sirve para un celíaco.",
+   "Etiqueta y marca el plato sin ambigüedad y confirma en el pase quién lo lleva a mesa.",
+   "Prueba el plato adaptado antes en una comida normal para comprobar que sigue siendo bueno."
+  ],
+  "ratios": [
+   {
+    "use": "Harina de trigo por espesante sin gluten",
+    "ratio": "1 parte de harina por 0,5-0,6 de almidón de maíz",
+    "note": "ligas con almidón de maíz o patata, a ojo según la salsa"
+   },
+   {
+    "use": "Leche por bebida vegetal",
+    "ratio": "1:1 en volumen",
+    "note": "soja o avena sin azúcar, ajustando la sal; para un celíaco, avena certificada sin gluten, y almendra solo si no hay alergia a frutos de cáscara"
+   },
+   {
+    "use": "Aviso del comensal",
+    "ratio": "Antes del servicio",
+    "note": "se pregunta antes de empezar el servicio; una alergia nunca se improvisa"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-vegano-de-autor",
+    "name": "Menú vegano",
+    "note": "Exclusión de elección, con técnicas parecidas."
+   },
+   {
+    "id": "postres-sin-gluten-y-lacteos",
+    "name": "Postres sin gluten y lácteos",
+    "note": "Alternativas para el cierre."
+   },
+   {
+    "id": "cocinar-con-restricciones",
+    "name": "Cocinar con restricciones",
+    "note": "El límite como punto de partida."
+   }
+  ],
+  "keys": [
+   "Ante una alergia grave no hay margen: separa utensilios, superficies y aceites.",
+   "La salsa suele ser el problema oculto: harina, frutos secos, mostaza o caldo de pescado.",
+   "Conserva la idea del plato; no entregues un plato triste.",
+   "Tener un par de bases libres de alérgenos (caldo, fondo, ligazón) ahorra mucho.",
+   "Documenta la receta adaptada y su composición para el próximo comensal."
+  ],
+  "errors": [
+   {
+    "p": "Trazas por contaminación cruzada",
+    "fix": "Cambia guantes, paños, tabla y aceite. En plancha y parrilla, limpia y usa una zona exclusiva."
+   },
+   {
+    "p": "Ingrediente oculto en una base",
+    "fix": "Revisa fondos, salsas, pan rallado, caldos y aliños. Lee las etiquetas de todo lo elaborado."
+   },
+   {
+    "p": "El plato adaptado sale soso",
+    "fix": "Al quitar grasa o liga se pierde sabor. Compensa con acidez, hierbas y un buen aceite."
+   },
+   {
+    "p": "Confundir intolerancia y alergia",
+    "fix": "La intolerancia a la lactosa admite a veces cantidades pequeñas; la alergia y la celiaquía no admiten trazas. Pregunta siempre y trata todo con rigor."
+   }
+  ],
+  "history": "En la Unión Europea, informar de los 14 alérgenos es obligatorio también en la restauración desde diciembre de 2014, lo que obliga a las cocinas a conocer con precisión la composición de cada elaboración.",
+  "uses": [
+   "Comensales celíacos",
+   "Alergia a frutos secos o marisco",
+   "Intolerancia a la lactosa",
+   "Menús de bodas y eventos"
+  ],
+  "keep": "Los preparados sin alérgenos se guardan en recipientes separados, rotulados y en la parte alta del frío, nunca bajo un producto con alérgeno.",
+  "pro": "Ten una ficha por plato con los alérgenos presentes. En la brasa, deja una rejilla limpia reservada y usa pinzas propias.",
+  "related": [
+   "cocinar-con-restricciones",
+   "menu-vegano-de-autor",
+   "postres-sin-gluten-y-lacteos",
+   "ligazones",
+   "leches-vegetales"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-infantil",
+  "name": "Menú infantil",
+  "name_en": "Children's menu",
+  "aka": [
+   "menu para ninos",
+   "menu kids",
+   "platos para ninos",
+   "comida infantil"
+  ],
+  "summary": "Platos con sabores reconocibles, raciones pequeñas y presentación divertida, pero con la misma calidad de producto que el resto de la carta.",
+  "what": "Un menú infantil no es una colección de rebozados y salsas azucaradas. Los niños aceptan sabores suaves, texturas claras y platos que puedan comer con la mano, pero también pueden descubrir producto bueno si se les presenta con sencillez. La clave es el tamaño, la temperatura (templado, nunca ardiendo) y la seguridad: sin espinas, sin huesos, sin frutos secos enteros en los más pequeños.",
+  "method": [
+   "Parte de producto reconocible: pollo, pasta, arroz, huevo, patata, pescado blanco sin espinas, verdura sencilla.",
+   "Prepara versiones suaves de platos de la casa: croquetas, arroz con pollo, tortilla, albóndigas, pescado a la plancha, helado de fruta.",
+   "Corta el tamaño: ración de 60-100 g de proteína, 80-120 g de acompañamiento, a la medida de un niño de 4 a 10 años.",
+   "Sirve templado, a 40-50 °C, y revisa espinas, huesos, cartílagos y cáscaras.",
+   "Presenta con juego pero sin artificios: un plato dividido en tres, brochetas de verdura, mini hamburguesas, algo para mojar.",
+   "Deja salsas aparte y evita picantes, vinagres fuertes y exceso de sal."
+  ],
+  "ratios": [
+   {
+    "use": "Ración de proteína",
+    "ratio": "60-100 g",
+    "note": "según edad"
+   },
+   {
+    "use": "Sal",
+    "ratio": "Menos de la mitad que en un plato adulto",
+    "note": "sazonar suave y no dejar salero en la mesa"
+   },
+   {
+    "use": "Temperatura de servicio",
+    "ratio": "40-50 °C",
+    "note": "calentado, sin quemar"
+   },
+   {
+    "use": "Postre",
+    "ratio": "Una porción pequeña de fruta o lácteo",
+    "note": "con poco azúcar añadido"
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocinar-para-compartir",
+    "name": "Cocinar para compartir",
+    "note": "Platos para toda la mesa, incluidos los niños."
+   },
+   {
+    "id": "menu-de-tapas-y-raciones",
+    "name": "Menú de tapas y raciones",
+    "note": "Formato que los niños suelen disfrutar."
+   },
+   {
+    "id": "menu-para-alergias-e-intolerancias",
+    "name": "Menú para alergias",
+    "note": "Frecuente en niños; pregunta siempre."
+   }
+  ],
+  "keys": [
+   "Producto bueno en versión sencilla gana a un plato infantil industrial.",
+   "Sin espinas, sin huesos y sin frutos secos ni uvas enteras en los pequeños: atragantan.",
+   "La temperatura tibia importa más que la presentación.",
+   "Salsas aparte: el niño elige.",
+   "Pregunta por alergias antes de nada: son frecuentes en la infancia."
+  ],
+  "errors": [
+   {
+    "p": "Plato demasiado grande",
+    "fix": "Reduce la ración; un plato rebosante desanima. Ofrece repetir."
+   },
+   {
+    "p": "Todo frito y beige",
+    "fix": "Añade color con verdura cruda cortada, fruta o un puré suave."
+   },
+   {
+    "p": "Espinas o huesos olvidados",
+    "fix": "Revisa cada pieza al tacto antes de servir; usa filetes limpios."
+   },
+   {
+    "p": "Exceso de sal o azúcar",
+    "fix": "Sazona al final y poco; evita salsas de bote cargadas."
+   }
+  ],
+  "history": "Los menús infantiles de restaurante suelen repetir los mismos platos de siempre; hoy muchas cocinas los reescriben con producto de calidad y raciones adaptadas.",
+  "uses": [
+   "Restaurante familiar",
+   "Cenas de celebración con niños",
+   "Hoteles y chiringuitos",
+   "Eventos al aire libre"
+  ],
+  "keep": "Las preparaciones infantiles se hacen al momento o se mantienen calientes por encima de 65 °C; no se recalientan más de una vez. Para pequeños menores de un año, no se usa miel.",
+  "pro": "Ten una base lista (arroz, pasta, croquetas ya moldeadas) y termina al pedido. Sirve primero algo para picar, porque los niños no esperan.",
+  "related": [
+   "cocinar-para-compartir",
+   "menu-de-tapas-y-raciones",
+   "croquetas",
+   "pescaito-frito",
+   "menu-para-alergias-e-intolerancias"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-celebracion",
+  "name": "Menú de celebración",
+  "name_en": "Celebration menu",
+  "aka": [
+   "menu de boda",
+   "menu de fiesta",
+   "menu de bodas",
+   "menu de comunion",
+   "menu para eventos",
+   "wedding menu"
+  ],
+  "summary": "Cómo estructurar un menú de boda o fiesta con platos de impacto que se puedan sacar a la vez para muchos comensales.",
+  "what": "Una celebración pide platos reconocibles, generosos y capaces de salir a la vez para decenas de personas. La creatividad se pone en un par de momentos de impacto (la entrada, el plato central, el corte de un asado a la vista) y el resto se sostiene con técnica sólida y regenerables. La mesa manda: se come con conversación, brindis y tiempos largos, por lo que los platos no pueden depender de una temperatura exacta de pase.",
+  "method": [
+   "Fija el número de comensales, el horario, la duración y las restricciones. Un menú de fiesta se diseña hacia atrás desde la hora de la comida.",
+   "Estructura: aperitivos de pie, entrante a compartir, un plato intermedio ligero, el plato central (asado, arroz, pescado grande) y postre con tarta o dulces.",
+   "Elige platos que aguanten el pase masivo: guisos, asados reposados, arroces a la paellera grande, pescados enteros a la brasa.",
+   "Reserva el impacto para uno o dos momentos: una pieza entera que se corta a la vista, un arroz presentado en la paella.",
+   "Resuelve la salida: cuántas raciones salen a la vez, de cuántos platos se compone cada pase y qué parte llega ya preparada.",
+   "Haz una prueba con un grupo de unas 8 personas y mide el tiempo desde que se empieza el plato hasta que está listo."
+  ],
+  "ratios": [
+   {
+    "use": "Aperitivos de pie",
+    "ratio": "4 a 6 piezas por persona",
+    "note": "si hay comida detrás"
+   },
+   {
+    "use": "Plato central",
+    "ratio": "180-220 g de carne o 150-200 g de pescado limpio",
+    "note": "según el resto del menú"
+   },
+   {
+    "use": "Arroz para grupo",
+    "ratio": "80-100 g de arroz por persona",
+    "note": "unas 20-25 raciones como máximo por paella grande"
+   },
+   {
+    "use": "Margen de extra",
+    "ratio": "+5-10 %",
+    "note": "por si alguien repite o hay que alargar un plato"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-de-gala",
+    "name": "Menú de gala",
+    "note": "Más formal y servido a la mesa."
+   },
+   {
+    "id": "menu-de-navidad",
+    "name": "Menú de Navidad",
+    "note": "Celebración con platos de tradición."
+   },
+   {
+    "id": "pop-up-y-cenas-puntuales",
+    "name": "Pop-up y cenas puntuales",
+    "note": "Cenas únicas con menú cerrado."
+   }
+  ],
+  "keys": [
+   "Elige platos que se regeneren o aguanten en espera sin perder calidad.",
+   "Uno o dos platos de impacto bastan; el resto se ejecuta con oficio.",
+   "Piensa en cuánto tardas en sacar 60 platos a la vez, no en el plato suelto.",
+   "Sirve de menos a más intensidad y deja el postre para el final del brindis.",
+   "Piensa desde el principio en alternativas para vegetarianos, alérgicos y niños."
+  ],
+  "errors": [
+   {
+    "p": "Plato que no sale a la vez",
+    "fix": "Rediseña con elementos preparados y un montaje de tres gestos."
+   },
+   {
+    "p": "Menú demasiado largo",
+    "fix": "Con brindis y discursos, los tiempos se alargan. Reduce pases o junta dos."
+   },
+   {
+    "p": "Impacto sin sabor",
+    "fix": "El efecto visual no sustituye al producto. Prueba el plato por separado."
+   },
+   {
+    "p": "Sin plan B",
+    "fix": "Ten reserva de producto y de un plato alternativo por si falla una cocción."
+   }
+  ],
+  "history": "Los banquetes de boda tienen una larga tradición en todas las cocinas mediterráneas: guisos grandes, asados y dulces de fiesta que se preparaban en comunidad.",
+  "uses": [
+   "Bodas",
+   "Comuniones y bautizos",
+   "Aniversarios",
+   "Cenas de empresa"
+  ],
+  "keep": "Los fondos y guisos se hacen un día antes y se regeneran; el asado se reposa 20-30 minutos; el pescado y el arroz se hacen en el momento, con el fuego y las paelleras preparados.",
+  "pro": "Hazte un cronograma por minutos en la libreta: a qué hora arranca cada cocción, qué se pasa por la brasa y cuándo se emplata cada plato.",
+  "related": [
+   "menu-de-gala",
+   "menu-de-navidad",
+   "pop-up-y-cenas-puntuales",
+   "cocinar-para-compartir",
+   "ritmo-de-un-menu",
+   "arroces"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-navidad",
+  "name": "Menú de Navidad",
+  "name_en": "Christmas menu",
+  "aka": [
+   "menu navideno",
+   "cena de nochebuena",
+   "comida de navidad",
+   "menu de nochevieja",
+   "christmas menu"
+  ],
+  "summary": "Un menú de fiestas que respeta los platos de tradición y deja un par de guiños de autor, con tiempos pensados para la mesa larga.",
+  "what": "En Navidad el comensal busca reconocer algo: el caldo, el asado, los turrones. La creatividad funciona mejor cuando mejora un plato conocido que cuando lo sustituye. Una buena estructura combina un aperitivo ligero, un caldo o una sopa, un entrante de producto de fiesta (marisco, foie, ahumados), un plato fuerte de asado o pescado al horno y un cierre dulce con turrón, fruta y mazapán. En Ibiza son platos de fiesta el [[sofrit-pages]] y la [[salsa-de-nadal]], un dulce de almendra, aunque cada casa tiene su versión.",
+  "method": [
+   "Decide cuántas personas, qué día (Nochebuena, Navidad, Nochevieja) y si es comida o cena. La cena de Nochevieja pide pases más cortos y vivos.",
+   "Estructura: aperitivo frío, caldo o crema caliente, marisco o entrante de producto, plato fuerte de asado y postre con dulces navideños.",
+   "Elige un plato fuerte que se pueda hacer con antelación: cordero o cabrito al horno, capón, pavo trufado, besugo al horno, cochinillo.",
+   "Pon el guiño de autor en un solo punto: un caldo clarificado con una guarnición nueva, una versión ligera del turrón, un helado de mazapán.",
+   "Revisa la temporada: alcachofa, cardo, granada, naranja, castaña y trufa son buen producto de estas fechas.",
+   "Haz la mise en place con un día de margen y deja para el último día solo regeneración y brasa."
+  ],
+  "ratios": [
+   {
+    "use": "Caldo o sopa de inicio",
+    "ratio": "150-200 ml por persona",
+    "note": "caliente y con picadillo pequeño"
+   },
+   {
+    "use": "Marisco de entrada",
+    "ratio": "150-200 g con cabeza",
+    "note": "según el plato siguiente"
+   },
+   {
+    "use": "Asado de plato fuerte",
+    "ratio": "250-350 g de carne con hueso por persona",
+    "note": "más si es cabrito o cordero"
+   },
+   {
+    "use": "Dulces de cierre",
+    "ratio": "3 a 4 tipos en bandeja",
+    "note": "turrón, polvorón, fruta, mazapán"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-de-celebracion",
+    "name": "Menú de celebración",
+    "note": "Estructura de banquete válida para fiestas."
+   },
+   {
+    "id": "menu-de-gala",
+    "name": "Menú de gala",
+    "note": "Versión formal de cena de Nochevieja."
+   },
+   {
+    "id": "menu-de-temporada",
+    "name": "Menú de temporada",
+    "note": "El producto de invierno como guía."
+   }
+  ],
+  "keys": [
+   "Respeta el plato de la casa y mejora lo que se pueda mejorar.",
+   "El caldo bueno abre la comida y se puede hacer días antes.",
+   "Un solo toque de autor, no cinco.",
+   "Lo que va al horno se reposa; lo que va a brasa se acaba al pase.",
+   "Piensa en cuánto se come en estas fechas: raciones algo menores y más pases."
+  ],
+  "errors": [
+   {
+    "p": "Menú demasiado pesado",
+    "fix": "Alterna grasa con acidez: ensalada de cítricos, escabeche, un sorbete antes del asado."
+   },
+   {
+    "p": "Cena a deshora",
+    "fix": "Los comensales se retrasan. Prepara un aperitivo que aguante 30 minutos sin estropearse."
+   },
+   {
+    "p": "Asado seco",
+    "fix": "Reposa la pieza tapada 20-30 minutos y riega con su jugo al cortar."
+   },
+   {
+    "p": "Marisco que llega tibio",
+    "fix": "Cuece y enfría rápido, mantenlo a 0-4 °C hasta el último momento y sírvelo bien frío."
+   }
+  ],
+  "history": "La mesa de Navidad conserva platos de enorme arraigo en España: sopas y caldos con pasta, asados de cordero o cabrito, pescados al horno y dulces de almendra y miel. Cada región tiene los suyos.",
+  "uses": [
+   "Cena de Nochebuena",
+   "Comida de Navidad",
+   "Fin de Año",
+   "Comidas de grupo en diciembre"
+  ],
+  "keep": "Caldos y salsas se hacen 2-3 días antes; los asados se cocinan al punto y se terminan en el horno al servir. El foie fresco se trabaja con tiempo y la trufa se guarda bien envuelta y fría.",
+  "pro": "El horno es el cuello de botella. Reparte cocciones entre horno, brasa y baja temperatura, y planifica el orden en una hoja con horas.",
+  "related": [
+   "menu-de-celebracion",
+   "menu-de-gala",
+   "menu-de-temporada",
+   "cordero-y-cabrito-a-la-brasa",
+   "cocinar-para-compartir",
+   "salsa-de-nadal"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-brasa",
+  "name": "Menú de brasa",
+  "name_en": "Grill tasting menu",
+  "aka": [
+   "menu de parrilla",
+   "menu a la brasa",
+   "menu de fuego",
+   "menu de asador",
+   "fire menu"
+  ],
+  "summary": "Una secuencia de platos cocinados con fuego, de lo más delicado a lo más potente, con variación de zona de calor y de producto.",
+  "what": "El menú de brasa se construye con la brasa como hilo, pero no tiene por qué repetirse. Cada plato puede usar una zona de calor distinta, un humo diferente o un tiempo opuesto: un fuego vivo que sella una gamba, una cocción lenta junto a las brasas, una ceniza que cuece una cebolla. La secuencia va de lo ligero a lo potente: verdura, marisco, pescado, ave, carne roja y un postre con ahumados dulces.",
+  "method": [
+   "Define las zonas de la parrilla: fuego vivo, brasa media, brasa baja y ceniza. Cada pase usa la zona que le corresponde.",
+   "Ordena por intensidad: verdura y marisco primero; pescado y cefalópodo después; carne al final. El humo se acumula en la boca.",
+   "Intercala platos fríos o no ahumados (un crudo, una ensalada, un gazpacho) para limpiar el paladar.",
+   "Combina cocciones: parrilla directa, tapa cerrada, plancha de hierro, cenizas, fuego envuelto en hoja.",
+   "Haz que cada plato tenga su salsa: [[salsa-de-ajo-y-limon-a-la-brasa]], un jugo de brasa o una [[ajada-gallega]] ligera.",
+   "Termina con algo dulce al fuego: fruta a la brasa, pan tostado con aceite, helado con ahumado suave."
+  ],
+  "ratios": [
+   {
+    "use": "Pases de brasa en un menú de 8",
+    "ratio": "5 a 6 con brasa",
+    "note": "el resto crudos, frescos o dulces"
+   },
+   {
+    "use": "Tiempo de brasa por pase",
+    "ratio": "1 a 3 minutos marisco, 6-10 pescado, 8-15 carne en cortes finos",
+    "note": "más reposo"
+   },
+   {
+    "use": "Carbón o leña por servicio",
+    "ratio": "Encender 60 minutos antes",
+    "note": "hasta brasa blanca sin llama"
+   }
+  ],
+  "variants": [
+   {
+    "id": "fuego-como-lenguaje",
+    "name": "El fuego como lenguaje",
+    "note": "La idea creativa detrás del menú."
+   },
+   {
+    "id": "zonas-de-calor-en-la-parrilla",
+    "name": "Zonas de calor",
+    "note": "El recurso técnico de cada pase."
+   },
+   {
+    "id": "encender-y-gobernar-la-brasa",
+    "name": "Encender y gobernar la brasa",
+    "note": "La base de todo el servicio."
+   }
+  ],
+  "keys": [
+   "Cambia de zona y de tiempo en cada pase: el fuego tiene muchas voces.",
+   "Los platos delicados van antes: el humo y la grasa saturan.",
+   "Un plato sin humo en medio limpia y da respiro.",
+   "Brasa blanca, sin llama, para pescado y marisco; llama viva solo para sellar.",
+   "Sal y limón al final: la brasa pide acidez."
+  ],
+  "errors": [
+   {
+    "p": "Todo sabe a humo",
+    "fix": "Varía zonas, maderas y tiempos, e intercala platos sin ahumado."
+   },
+   {
+    "p": "Grasa que prende y amarga",
+    "fix": "Controla llamaradas y deja la grasa gotear fuera de la brasa."
+   },
+   {
+    "p": "Servicio desacompasado",
+    "fix": "El fuego no se acelera: reparte pases entre brasa, horno y plancha."
+   },
+   {
+    "p": "Carne dura tras la brasa",
+    "fix": "Reposa la pieza, tapada con holgura, la mitad del tiempo de cocción antes de cortar."
+   }
+  ],
+  "history": "Cocinar sobre brasa es la forma más antigua de cocina y sigue siendo la base de muchas cocinas mediterráneas y de los asadores del mundo; su protagonismo en la alta cocina ha vuelto con fuerza en las últimas décadas.",
+  "uses": [
+   "Menú degustación de verano",
+   "Cenas en terraza",
+   "Eventos con parrilla a la vista",
+   "Carta de asador"
+  ],
+  "keep": "El producto se prepara y se sala antes; la brasa se mantiene viva durante el servicio con carbón añadido por tandas. Las salsas se hacen en frío o se regeneran.",
+  "pro": "Separa dos zonas de la parrilla: una para pescado y marisco, otra para carnes. Limita cuántos platos de brasa van a la vez y escalona.",
+  "related": [
+   "fuego-como-lenguaje",
+   "encender-y-gobernar-la-brasa",
+   "zonas-de-calor-en-la-parrilla",
+   "marisco-a-la-brasa",
+   "salsa-de-ajo-y-limon-a-la-brasa",
+   "verduras-a-la-brasa"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-mar",
+  "name": "Menú de mar",
+  "name_en": "Seafood menu",
+  "aka": [
+   "menu de pescados y mariscos",
+   "menu marinero",
+   "menu de pescado",
+   "seafood tasting menu"
+  ],
+  "summary": "Un menú de pescados y mariscos en secuencia, del crudo al fuego y del producto fino al guiso potente.",
+  "what": "Un menú de mar vive de la frescura y del orden. Se empieza por lo más delicado (crudos, ostras, gambas) y se avanza hacia lo que tolera más sabor (pescados de roca, cefalópodos, caldos de pescado, arroz). La clave es no repetir técnica: crudo, plancha, brasa, vapor, escabeche y guiso aportan carácter distinto a cada pase. En Ibiza la proximidad del mar da producto de roca, gamba roja, langosta y pescado de la isla, siempre según temporada y vedas.",
+  "method": [
+   "Mira qué ha entrado esa semana y construye el menú sobre el producto, no al revés.",
+   "Orden de intensidad: crudo o marinado, marisco simple, pescado blanco delicado, cefalópodo, pescado graso o de roca, arroz o guiso marinero.",
+   "Alterna técnicas: crudo ([[ceviche-y-crudos]]), brasa ([[marisco-a-la-brasa]]), vapor, frito ligero, escabeche.",
+   "Usa un hilo: un caldo, un aceite de coral o una salsa que reaparezca en dos pases con formas distintas.",
+   "Pon acidez en cada pase (limón, vinagre, cítrico, encurtido) para equilibrar la grasa del pescado.",
+   "Cierra con un arroz o una sopa de pescado y un postre fresco: cítricos, hierbas, sorbete."
+  ],
+  "ratios": [
+   {
+    "use": "Pases de mar en un menú de 8",
+    "ratio": "6 a 7 de mar",
+    "note": "con uno de verdura que limpie"
+   },
+   {
+    "use": "Crudo",
+    "ratio": "50-60 g por persona",
+    "note": "si es pescado crudo, congelado antes a -20 °C o menos en todo el núcleo durante al menos 24 h (anisakis); la acuicultura y los bivalvos se rigen por otras reglas"
+   },
+   {
+    "use": "Marisco entero",
+    "ratio": "1 pieza o 80-120 g con cáscara",
+    "note": "según especie"
+   },
+   {
+    "use": "Pescado en pase principal",
+    "ratio": "120-150 g limpio",
+    "note": "o 300 g entero con espinas"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-de-brasa",
+    "name": "Menú de brasa",
+    "note": "Cuando el mar se cocina con fuego."
+   },
+   {
+    "id": "cocina-ibicenca",
+    "name": "Cocina ibicenca",
+    "note": "Producto de la isla como guía."
+   },
+   {
+    "id": "menu-de-temporada",
+    "name": "Menú de temporada",
+    "note": "Producto y época."
+   }
+  ],
+  "keys": [
+   "Empieza por lo delicado y sube de intensidad.",
+   "La frescura se nota en lo crudo; no tienes sitio donde esconderla.",
+   "Cambia de técnica en cada pase.",
+   "Pescado crudo: congelado a -20 °C en el núcleo al menos 24 h por el anisakis, salvo el de acuicultura que la normativa exceptúa.",
+   "Sal y acidez siempre al final, para no cocer con la sal."
+  ],
+  "errors": [
+   {
+    "p": "Pescado pasado de punto",
+    "fix": "Cocina por temperatura en el centro: 50-55 °C para un punto jugoso según especie, solo con pescado ya congelado o de acuicultura; en pescado fresco salvaje sin congelar, llega a 60 °C. Reposa un minuto."
+   },
+   {
+    "p": "Menú monótono",
+    "fix": "Demasiado frito o demasiado hervido. Cambia técnica, temperatura y textura entre pases."
+   },
+   {
+    "p": "Sabor a pescado fuerte",
+    "fix": "Producto con poca frescura. Compra por ojos, agallas y olor, y sirve el mismo día."
+   },
+   {
+    "p": "Marisco gomoso",
+    "fix": "Cocción corta y enfriado en agua con hielo o servido al punto."
+   }
+  ],
+  "history": "La cocina de mar es el corazón del Mediterráneo, con tradiciones de caldos, arroces, frituras y salazones que han dado una gran variedad de platos desde las costas de la península hasta las islas.",
+  "uses": [
+   "Menú de verano",
+   "Cenas en terraza",
+   "Menú degustación de mar",
+   "Menús de celebración junto a la costa"
+  ],
+  "keep": "Todo el pescado se guarda sobre hielo a 0-2 °C y se usa en 24-48 horas; el marisco vivo se mantiene hasta servir. Los caldos de pescado se hacen en el día.",
+  "pro": "Revisa el producto en cuanto llega y reajusta pases según lo que esté mejor. Ten una opción de reserva que pueda sustituir a otro plato.",
+  "related": [
+   "menu-de-brasa",
+   "marisco-a-la-brasa",
+   "ceviche-y-crudos",
+   "pescado-de-la-isla-por-temporada",
+   "coccion-de-marisco",
+   "zarzuela"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-caza",
+  "name": "Menú de caza",
+  "name_en": "Game menu",
+  "aka": [
+   "menu de otono",
+   "menu de monte",
+   "menu de caza mayor",
+   "game menu"
+  ],
+  "summary": "Un menú de piezas de pelo y pluma con salsas, guarniciones de otoño y un orden que sostenga el sabor fuerte.",
+  "what": "La caza tiene un sabor marcado que pide acompañamientos concretos: fruta, vino, especias, setas, castañas y acidez. Un menú de caza combina piezas de pluma (perdiz, codorniz, paloma) y de pelo (venado, jabalí, conejo, liebre) en una secuencia que sube de intensidad. Las salsas, tradicionales o actuales, hacen mucho trabajo: un buen fondo oscuro, un vino reducido y un toque de acidez o dulzor equilibran la potencia.",
+  "method": [
+   "Elige 2 o 3 piezas distintas y decide qué parte de cada una (pechuga, lomo, paletilla, patas) y con qué cocción.",
+   "Orden: pluma delicada primero (codorniz, perdiz), luego pelo (conejo, liebre), y al final lo más potente (jabalí, venado).",
+   "Cocina cada parte según su dureza: lomos y pechugas rosados, patas y paletillas guisadas o confitadas. El jabalí es la excepción: siempre bien hecho.",
+   "Prepara el fondo base ([[fondo-de-caza]]) y salsas como [[salsa-poivrade-y-grand-veneur]].",
+   "Acompaña con otoño: setas, castañas, membrillo, granada, coles, calabaza y vinagres suaves.",
+   "Cierra con algo fresco o ácido que limpie la grasa: un sorbete de cítrico o fruta ácida."
+  ],
+  "ratios": [
+   {
+    "use": "Pieza de pluma pequeña",
+    "ratio": "1 codorniz por persona o media perdiz",
+    "note": "entera, deshuesada o en cuartos"
+   },
+   {
+    "use": "Carne de pelo",
+    "ratio": "120-160 g por persona",
+    "note": "en lomo; 200 g con hueso en guiso"
+   },
+   {
+    "use": "Salsa de caza",
+    "ratio": "40-60 ml por ración",
+    "note": "ligera y brillante"
+   },
+   {
+    "use": "Maduración de piezas",
+    "ratio": "2 a 7 días según pieza",
+    "note": "a 0-4 °C, solo con procedencia controlada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "caza-de-pluma",
+    "name": "Caza de pluma",
+    "note": "Perdiz, codorniz y paloma."
+   },
+   {
+    "id": "caza-de-pelo",
+    "name": "Caza de pelo",
+    "note": "Venado, jabalí y conejo."
+   },
+   {
+    "id": "guisos-de-caza",
+    "name": "Guisos de caza",
+    "note": "Cocinados con vino y especias."
+   }
+  ],
+  "keys": [
+   "Fruta y ácido para equilibrar la potencia.",
+   "Cocina cada parte de la pieza según su dureza.",
+   "El fondo de caza bien hecho vale por todo el menú.",
+   "Cuida la procedencia: caza de cría controlada o silvestre con trazabilidad.",
+   "El jabalí y el cerdo asilvestrado se cocinan siempre bien hechos, a 71 °C en el centro como mínimo."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca",
+    "fix": "Lomos y pechugas se cocinan rosados (el jabalí, no); patas y paletillas, en guiso."
+   },
+   {
+    "p": "Sabor demasiado fuerte",
+    "fix": "Marina con vino y aromáticos o ajusta con acidez y fruta en la salsa."
+   },
+   {
+    "p": "Perdigón en la carne",
+    "fix": "Revisa y limpia piezas antes de cocinar y avisa al comensal en caza silvestre."
+   },
+   {
+    "p": "Riesgo sanitario",
+    "fix": "Jabalí y otras piezas que pueden llevar triquina se cocinan al menos a 71 °C en el centro y con control veterinario; congelar no es fiable contra la triquina de la caza."
+   }
+  ],
+  "history": "La caza es una de las cocinas más antiguas de la península y el otoño marca su temporada; sus guisos, escabeches y adobos forman una gran familia de platos de monte.",
+  "uses": [
+   "Menús de otoño-invierno",
+   "Cenas de temporada",
+   "Cenas de maridaje con vino tinto",
+   "Eventos de monte"
+  ],
+  "keep": "Las piezas limpias se guardan a 0-4 °C y se usan en 2-3 días, salvo las que se maduran; los fondos de caza se hacen en tanda grande y se congelan reducidos en cubitos.",
+  "pro": "Trabaja solo piezas con documentación sanitaria. Haz fondo y salsa con huesos y recortes cuando llega la pieza, y aprovecha todo.",
+  "related": [
+   "fondo-de-caza",
+   "caza-de-pluma",
+   "caza-de-pelo",
+   "salsa-poivrade-y-grand-veneur",
+   "guisos-de-caza",
+   "cocina-de-verano-e-invierno"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-setas",
+  "name": "Menú de setas",
+  "name_en": "Mushroom menu",
+  "aka": [
+   "menu micologico",
+   "menu de hongos",
+   "menu de otono de setas",
+   "mushroom tasting menu"
+  ],
+  "summary": "Una temporada de setas repartida en varios platos que explotan el aroma, la textura y el umami de especies distintas.",
+  "what": "Cada seta tiene carácter propio: el boletus es carnoso y dulce, el níscalo firme y resinoso, la colmenilla hueca y aromática, la seta de cardo fibrosa, la trompeta de la muerte intensa. Un menú de setas se apoya en esa variedad, alternando especies y técnicas para que no cansen. Es un menú de otoño y primavera, y su forma más lógica es un recorrido que va de la seta cruda o ligera a la cocinada con fuego y finalmente la seca o concentrada.",
+  "method": [
+   "Elige 3 o 4 especies de la temporada y compra solo la que llegue en buen estado y con procedencia identificada.",
+   "Plan de pases: seta cruda (solo especies que se pueden comer así, como champiñón o boletus joven) o encurtida, seta a la brasa, seta en crema o caldo, seta guisada con huevo o arroz, seta como acompañamiento de un plato de carne.",
+   "Cocina cada tipo según su estructura: salteado vivo para las firmes, a la plancha para las carnosas, suave para las delicadas.",
+   "Concentra el sabor: duxelles ([[duxelles]]), [[caldo-de-setas]], deshidratadas en polvo.",
+   "Equilibra con grasa y acidez: mantequilla avellana, yema, vinagre de vino, limón, hierbas.",
+   "Cierra con algo que refresque: manzana ácida, cítrico, helado de frutos secos."
+  ],
+  "ratios": [
+   {
+    "use": "Seta fresca por pase",
+    "ratio": "60-100 g",
+    "note": "en crudo y limpia"
+   },
+   {
+    "use": "Seta deshidratada",
+    "ratio": "10 g seca = 80-100 g fresca",
+    "note": "hidratar en agua templada 20 minutos y colar"
+   },
+   {
+    "use": "Salteado",
+    "ratio": "Sartén muy caliente, 2-3 minutos",
+    "note": "sin amontonar, sal al final"
+   },
+   {
+    "use": "Caldo de setas",
+    "ratio": "100 g de setas por litro",
+    "note": "con sofrito y cocción 30-40 minutos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas",
+    "name": "Setas",
+    "note": "Ficha de producto."
+   },
+   {
+    "id": "guarniciones-de-setas",
+    "name": "Guarniciones de setas",
+    "note": "Para acompañar carnes y pescados."
+   },
+   {
+    "id": "niscalos",
+    "name": "Níscalos",
+    "note": "Especie firme y resinosa."
+   }
+  ],
+  "keys": [
+   "Compra solo setas que conozcas o con procedencia garantizada.",
+   "No amontones la sartén: la seta suelta agua y hierve.",
+   "Sal tarde: la sal saca el agua.",
+   "Combina especies con texturas distintas en un mismo menú.",
+   "El aroma está en la grasa: mantequilla, yema y aceites aromáticos lo llevan."
+  ],
+  "errors": [
+   {
+    "p": "Setas blandas y grises",
+    "fix": "Sartén sin calor suficiente o demasiada cantidad. Saltea por tandas."
+   },
+   {
+    "p": "Terrosas",
+    "fix": "Limpia con un paño húmedo o cepillo; lavar solo si es imprescindible y secar bien."
+   },
+   {
+    "p": "Intoxicaciones",
+    "fix": "No usar setas sin identificar. Muchas se comen solo cocinadas y bien hechas; la colmenilla cruda es tóxica."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Seta vieja o mal conservada. Compra firme y úsala en 1-2 días."
+   }
+  ],
+  "history": "El consumo de setas tiene una larga tradición en la cocina del norte y del interior peninsulares y en otras regiones europeas; la recolección y la identificación se han transmitido de generación en generación.",
+  "uses": [
+   "Menú de otoño",
+   "Menú de primavera con colmenillas",
+   "Cenas de maridaje con tintos",
+   "Menús vegetarianos"
+  ],
+  "keep": "Las setas frescas duran 2-3 días en bandeja abierta con papel a 2-4 °C. Las deshidratadas, meses en frasco seco y oscuro.",
+  "pro": "Trabaja según temporada y ten seta cultivada (champiñón, shiitake, seta de cardo) de reserva. Prepara duxelles y caldo en tanda; la seta fresca se acaba al pase.",
+  "related": [
+   "setas",
+   "niscalos",
+   "boletus",
+   "colmenillas",
+   "guarniciones-de-setas",
+   "caldo-de-setas"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-tapas-y-raciones",
+  "name": "Menú de tapas y raciones",
+  "name_en": "Tapas and sharing plates menu",
+  "aka": [
+   "menu de tapeo",
+   "tapas",
+   "raciones",
+   "medias raciones",
+   "menu para compartir",
+   "small plates"
+  ],
+  "summary": "Platos pequeños pensados para compartir, con ritmo de mesa informal y salida escalonada desde la cocina.",
+  "what": "Un menú de tapas y raciones se piensa como una conversación: salen platos de tamaño pequeño en oleadas, la mesa los reparte y el comensal construye su comida. Exige platos que se puedan partir fácilmente, que aguanten dos minutos en la mesa y que no necesiten cubiertos complicados. La variedad es el objetivo: frío y caliente, frito y fresco, verdura, mar y carne en cantidades justas.",
+  "method": [
+   "Calcula el número de platos: de 7 a 9 platos distintos para una comida completa, 4 o 5 para un picoteo.",
+   "Reparte la variedad: 1 o 2 fríos o crudos, 2 de verdura, 2 de mar, 1 o 2 de carne, 1 plato de arroz o pan, y un cierre dulce.",
+   "Elige platos que se partan bien (croquetas, tortilla, pulpo, pinchos, banderillas) y que no se estropeen con 5 minutos de mesa.",
+   "Programa las salidas: primero fríos y fritos, luego brasa y guisos, al final lo contundente.",
+   "Cuida los tamaños: una ración compartida de 150-250 g entre 2-3 comensales, unos 60-100 g por persona y plato.",
+   "Prepara una carta corta de lo que sale con rapidez y un par de platos más trabajados que den personalidad."
+  ],
+  "ratios": [
+   {
+    "use": "Platos distintos en una comida completa",
+    "ratio": "7 a 9 platos",
+    "note": "para compartir entre 2-4; cada persona toma unos 60-100 g de cada uno"
+   },
+   {
+    "use": "Ración compartida",
+    "ratio": "150-250 g por plato",
+    "note": "para 2-3 personas"
+   },
+   {
+    "use": "Salidas",
+    "ratio": "1 plato cada 6-8 minutos",
+    "note": "para sostener la conversación"
+   },
+   {
+    "use": "Fritos",
+    "ratio": "Máximo 2 por mesa",
+    "note": "para no saturar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocinar-para-compartir",
+    "name": "Cocinar para compartir",
+    "note": "La filosofía de fondo."
+   },
+   {
+    "id": "aperitivos-y-snacks",
+    "name": "Aperitivos y snacks",
+    "note": "Los primeros bocados de la secuencia."
+   },
+   {
+    "id": "menu-infantil",
+    "name": "Menú infantil",
+    "note": "Las tapas funcionan con niños."
+   }
+  ],
+  "keys": [
+   "Platos que se parten y se comparten sin cubiertos complicados.",
+   "Salida escalonada: fríos, fritos, brasa, guiso.",
+   "La variedad de técnicas manda más que la cantidad.",
+   "Los platos con salsa pedirán pan: cuenta con él.",
+   "Tamaño pequeño no es mala calidad: cada bocado tiene que ser bueno."
+  ],
+  "errors": [
+   {
+    "p": "Todo llega a la vez",
+    "fix": "Escalona las salidas en oleadas, no todo de golpe."
+   },
+   {
+    "p": "Todo frito",
+    "fix": "Equilibra con verdura, crudo y brasa."
+   },
+   {
+    "p": "Platos que no se comparten",
+    "fix": "Evita montajes que se rompan al tomar el primer trozo; sirve partido."
+   },
+   {
+    "p": "Ración mal calculada",
+    "fix": "Prueba con un grupo de 4 y ajusta tamaño y número."
+   }
+  ],
+  "history": "La cultura de la tapa y la ración es muy española: pequeños platos que acompañan la bebida y han evolucionado en barras, tabernas y restaurantes, con variaciones en cada región.",
+  "uses": [
+   "Restaurante de picoteo",
+   "Cenas de verano",
+   "Terrazas",
+   "Eventos informales"
+  ],
+  "keep": "Las bases (croquetas formadas, ensaladillas, escabeches, salsas) se preparan antes. Los fritos y las brasas, al momento.",
+  "pro": "Organiza la cocina por tipos de plato: frío, fritura, brasa, plancha, y saca los platos por oleadas, no uno a uno.",
+  "related": [
+   "cocinar-para-compartir",
+   "aperitivos-y-snacks",
+   "croquetas",
+   "pulpo-a-la-brasa",
+   "tortilla-de-patatas",
+   "menu-infantil"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-brunch",
+  "name": "Menú de brunch",
+  "name_en": "Brunch menu",
+  "aka": [
+   "brunch",
+   "desayuno tardio",
+   "menu de manana",
+   "menu de fin de semana",
+   "almuerzo tardio"
+  ],
+  "summary": "Platos de mañana y mediodía que mezclan lo dulce y lo salado, con huevo, pan y fruta como ejes.",
+  "what": "El brunch es una comida de transición, de media mañana a primera hora de la tarde, y se rige por la pausa: se pide, se comparte y se alarga. Se apoya en huevos, panes, bollería, quesos, verduras y platos calientes ligeros, junto a fruta y algo dulce. En un restaurante de brasa se puede dar un giro propio con verdura y pan a la brasa, huevos con sobrasada, tostadas con aceite y tomate, o pescado ahumado.",
+  "method": [
+   "Define el formato: carta de platos a la mesa, buffet o menú cerrado por pases.",
+   "Estructura: algo fresco y ácido (fruta, yogur, zumo), un pase de pan y bollería, un plato de huevo, un plato caliente salado y un dulce.",
+   "Elige huevos de varias formas: revueltos cremosos, escalfados, a baja temperatura, en tortilla ([[tortilla-y-huevos-de-brunch]], [[puntos-del-huevo]]).",
+   "Incluye tostadas o panes: de masa madre, a la brasa, con aceite y tomate o con productos de la tierra.",
+   "Añade un plato con carácter local: sobrasada, queso de la isla, verduras asadas, pescado ahumado.",
+   "Cierra con dulce suave: fruta, bizcocho, crema, helado sencillo."
+  ],
+  "ratios": [
+   {
+    "use": "Número de platos",
+    "ratio": "4 a 5 por persona",
+    "note": "a compartir o por pases pequeños"
+   },
+   {
+    "use": "Huevo por persona",
+    "ratio": "1 a 2",
+    "note": "según otros platos"
+   },
+   {
+    "use": "Pan por persona",
+    "ratio": "60-80 g",
+    "note": "tostado o a la brasa"
+   },
+   {
+    "use": "Fruta fresca",
+    "ratio": "100-150 g",
+    "note": "de temporada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "tortilla-y-huevos-de-brunch",
+    "name": "Tortilla y huevos de brunch",
+    "note": "Platos de huevo de mañana."
+   },
+   {
+    "id": "tostadas-y-montaditos",
+    "name": "Tostadas y montaditos",
+    "note": "Panes con acompañamiento."
+   },
+   {
+    "id": "menu-mediodia-y-noche",
+    "name": "Menú de mediodía y noche",
+    "note": "Diferencias de ritmo entre servicios."
+   }
+  ],
+  "keys": [
+   "El huevo es el eje: varía la forma de cocinarlo.",
+   "Equilibra dulce y salado sin mezclar demasiado.",
+   "El pan bueno hace el brunch.",
+   "Platos fáciles de servir en mesa grande y desordenada.",
+   "Fruta de temporada y una bebida fresca ayudan a que no sea pesado."
+  ],
+  "errors": [
+   {
+    "p": "Huevos duros y secos",
+    "fix": "Fuego bajo y retirada antes del punto final; el calor residual termina el huevo."
+   },
+   {
+    "p": "Servicio saturado de huevos",
+    "fix": "Escalona la salida y prepara bases listas: huevo a baja temperatura, bases de tortilla."
+   },
+   {
+    "p": "Todo dulce",
+    "fix": "Contrapon platos salados y ácidos, con verdura y encurtidos."
+   },
+   {
+    "p": "Pan blando",
+    "fix": "Tuesta al pedido y sirve caliente."
+   }
+  ],
+  "history": "El brunch como formato de comida tardía de fin de semana se popularizó en el mundo anglosajón y se ha adaptado en muchas ciudades, con versiones locales propias.",
+  "uses": [
+   "Servicio de fin de semana",
+   "Eventos de mañana",
+   "Hoteles y beach clubs",
+   "Celebraciones informales"
+  ],
+  "keep": "Las bases se preparan la víspera: masas, panes, mermeladas, cremas, encurtidos. Los huevos se cocinan al pedido; los de baja temperatura se mantienen en el baño a 63-65 °C como máximo 1 hora y se desechan si bajan de esa temperatura.",
+  "pro": "Dedica una estación a huevos y otra a tostado. Con servicio largo, cocina tandas pequeñas y no acumules platos en el pase.",
+  "related": [
+   "tortilla-y-huevos-de-brunch",
+   "tostadas-y-montaditos",
+   "puntos-del-huevo",
+   "menu-mediodia-y-noche",
+   "huevos-al-plato",
+   "pan-del-dia-y-pan-viejo"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-gala",
+  "name": "Menú de gala",
+  "name_en": "Gala dinner menu",
+  "aka": [
+   "cena de gala",
+   "menu formal",
+   "cena formal",
+   "banquete formal",
+   "gala menu"
+  ],
+  "summary": "Estructura y platos de una cena formal, con servicio sincronizado, platos de lucimiento y un ritmo medido.",
+  "what": "Una cena de gala es un acto: hay discursos, brindis y un horario. Todos los platos salen a la vez para todos los comensales, en un tiempo calculado. Los platos tienen que ser elegantes, de producto reconocible (marisco, pescado noble, carne tierna) y de montaje preciso. La creatividad se pone en el detalle: una salsa muy trabajada, una guarnición con técnica, un acabado cuidado. No hay sitio para el riesgo técnico: lo que no se puede repetir 100 veces igual, no entra.",
+  "method": [
+   "Fija el guion con quien organiza: hora de llegada, aperitivo, discursos, número de pases y hora de cierre.",
+   "Estructura de gala: aperitivo de pie, entrante frío, caldo o crema, pescado, carne, prepostre o queso, postre y café con dulces.",
+   "Elige platos que se puedan emplatar rápido en línea siguiendo un esquema de 3 o 4 gestos.",
+   "Planifica las cocciones: lo que se cocina en el momento (pescado) y lo que se hace de antemano y se regenera (carne a baja temperatura y brasa final).",
+   "Haz un emplatado de prueba con todos los platos, midiendo el tiempo.",
+   "Prepara el servicio: temperatura de platos calientes (65-70 °C), platos fríos a 6-8 °C, vajilla precalentada o enfriada."
+  ],
+  "ratios": [
+   {
+    "use": "Pases de gala",
+    "ratio": "5 a 7",
+    "note": "con 8-10 minutos entre ellos"
+   },
+   {
+    "use": "Tiempo de emplatado en línea",
+    "ratio": "10-12 segundos por plato",
+    "note": "en línea de pase"
+   },
+   {
+    "use": "Carne",
+    "ratio": "140-180 g",
+    "note": "corte noble y tierno"
+   },
+   {
+    "use": "Pescado",
+    "ratio": "120-150 g limpio",
+    "note": "cocción al momento"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-de-celebracion",
+    "name": "Menú de celebración",
+    "note": "Más relajado y de mesa compartida."
+   },
+   {
+    "id": "menu-con-chef-invitado",
+    "name": "Menú con chef invitado",
+    "note": "Cena especial coordinada."
+   },
+   {
+    "id": "ritmo-de-un-menu",
+    "name": "Ritmo de un menú",
+    "note": "Cómo medir los tiempos."
+   }
+  ],
+  "keys": [
+   "Un plato de gala se monta con pocos gestos y mucha precisión.",
+   "El mejor plato es el que sale igual 100 veces.",
+   "Mide los tiempos con una prueba real.",
+   "Vajilla a la temperatura correcta.",
+   "Un solo elemento de lucimiento por plato."
+  ],
+  "errors": [
+   {
+    "p": "Platos que se enfrían",
+    "fix": "Vajilla caliente, cloches o tapas y pase corto. Reduce los gestos de montaje."
+   },
+   {
+    "p": "Montaje demasiado complicado",
+    "fix": "Simplifica a tres gestos y ensaya hasta que salga igual cada vez."
+   },
+   {
+    "p": "Desajuste con los discursos",
+    "fix": "Pacta con el organizador pausas claras y deja platos que aguanten unos minutos de espera."
+   },
+   {
+    "p": "Carne que se pasa en espera",
+    "fix": "Cocina a baja temperatura y termina a la brasa o en sartén en el último momento."
+   }
+  ],
+  "history": "Las cenas de gala heredan el servicio formal de los banquetes de la cocina clásica, con pases ordenados.",
+  "uses": [
+   "Cenas de empresa",
+   "Galas benéficas",
+   "Bodas formales",
+   "Cenas de premios"
+  ],
+  "keep": "Fondos, salsas y guarniciones se preparan 1-2 días antes; las carnes a baja temperatura se enfrían en abatidor y se terminan al servicio. El pescado se cocina siempre en el momento.",
+  "pro": "Dibuja un plano de la línea de emplatado con el orden de cada elemento. Ensaya el pase completo y marca los tiempos en una hoja visible.",
+  "related": [
+   "menu-de-celebracion",
+   "menu-con-chef-invitado",
+   "ritmo-de-un-menu",
+   "emplatado",
+   "baja-temperatura",
+   "sellado-y-reposo"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-para-llevar",
+  "name": "Menú para llevar y picnic",
+  "name_en": "Takeaway and picnic menu",
+  "aka": [
+   "picnic",
+   "comida para llevar",
+   "take away",
+   "menu de picnic",
+   "catering ligero",
+   "cesta de picnic"
+  ],
+  "summary": "Platos que viajan bien: aguantan temperatura ambiente, transporte y espera sin perder sabor ni seguridad.",
+  "what": "Un menú para llevar tiene un enemigo: el tiempo entre la cocina y la boca. Hay que pensar en platos que mejoren o aguanten con el reposo (escabeches, tortillas, ensaladas de legumbre, panes rellenos, empanadas, cocas) y dejar para el último momento lo que necesita frescura (hojas, salsas, crujientes). La seguridad alimentaria importa tanto como el sabor: lo frío se mantiene por debajo de 5 °C y lo caliente por encima de 65 °C, y el tiempo en zona de peligro (5-65 °C) debe ser el mínimo posible.",
+  "method": [
+   "Define el viaje: cuánto dura, con qué temperatura ambiente y si habrá frío o calor disponible.",
+   "Elige platos estables: tortilla bien cuajada, empanadas, cocas, ensaladas de legumbre y de cereal, escabeches, embutidos, quesos, fruta.",
+   "Separa lo húmedo de lo crujiente: salsas, aliños y hojas en envases aparte, que se unen al comer.",
+   "Envasa con frío: neveras con placas, bolsas isotérmicas y los productos de riesgo (huevo, pescado, carne) en la parte fría.",
+   "Etiqueta con fecha, hora de elaboración y de consumo máximo.",
+   "Prueba el viaje real: lleva una caja de muestra, déjala 2-3 horas y cata el resultado."
+  ],
+  "ratios": [
+   {
+    "use": "Tiempo máximo fuera de frío",
+    "ratio": "2 horas a 5-65 °C",
+    "note": "1 hora si hace más de 30 °C"
+   },
+   {
+    "use": "Placas de frío",
+    "ratio": "1 placa por cada 3-4 l de volumen",
+    "note": "o más con calor"
+   },
+   {
+    "use": "Ración de picnic",
+    "ratio": "4 a 6 elementos por persona",
+    "note": "bocados, un plato, postre y fruta"
+   },
+   {
+    "use": "Aliño aparte",
+    "ratio": "15-20 ml por ración de ensalada",
+    "note": "en bote pequeño"
+   }
+  ],
+  "variants": [
+   {
+    "id": "coca-y-masas-saladas",
+    "name": "Coca y masas saladas",
+    "note": "Base ideal que viaja bien."
+   },
+   {
+    "id": "picos-y-reganas",
+    "name": "Picos y reganas",
+    "note": "Complemento crujiente."
+   },
+   {
+    "id": "cenas-en-casa",
+    "name": "Cenas en casa para amigos",
+    "note": "Otro caso de cocina fuera del pase."
+   }
+  ],
+  "keys": [
+   "Elige platos que aguanten el tiempo; los frágiles se montan al comer.",
+   "Frío y calor se controlan con termómetro.",
+   "Separa salsa, hoja y crujiente.",
+   "Los huevos, el marisco y las cremas son los más delicados en verano.",
+   "Prueba el viaje real antes de ofrecerlo."
+  ],
+  "errors": [
+   {
+    "p": "Ensalada que llega mustia",
+    "fix": "Aliño y hojas por separado, y lleva el aliño en bote."
+   },
+   {
+    "p": "Pan blando",
+    "fix": "Rellena justo antes o separa el relleno húmedo; usa pan con corteza y miga cerrada."
+   },
+   {
+    "p": "Mayonesa casera en verano",
+    "fix": "Con calor, es el elemento más peligroso. Usa mayonesa pasteurizada o aliños con aceite y limón."
+   },
+   {
+    "p": "Sin cubiertos ni servilletas",
+    "fix": "Piensa en el kit completo: cubiertos, servilletas, sal y una bolsa de residuos."
+   }
+  ],
+  "history": "Llevar la comida preparada es tan antiguo como el trabajo en el campo: las tortillas, los bocadillos, las empanadas y las cocas nacieron como comida de camino y de jornada larga.",
+  "uses": [
+   "Picnic en la playa o el campo",
+   "Comida para llevar de restaurante",
+   "Excursiones en barco",
+   "Catering ligero"
+  ],
+  "keep": "Todo lo preparado debe estar frío por debajo de 5 °C antes de envasar. Una vez entregado, se consume en el día.",
+  "pro": "Usa envases rígidos que no se aplasten y una lista de comprobación antes de salir. Un cartón con instrucciones breves de conservación ahorra problemas.",
+  "related": [
+   "coca-y-masas-saladas",
+   "picos-y-reganas",
+   "tortilla-de-patatas",
+   "escabeche",
+   "cadena-de-frio",
+   "cenas-en-casa"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "cenas-en-casa",
+  "name": "Cenas en casa para amigos",
+  "name_en": "Dinner parties at home",
+  "aka": [
+   "cena en casa",
+   "cocinar en casa",
+   "cena entre amigos",
+   "cena con invitados",
+   "dinner party"
+  ],
+  "summary": "Cómo cocinar una cena para ocho personas sin brigada, organizando el tiempo para estar también en la mesa.",
+  "what": "Cocinar en casa para amigos tiene una regla distinta a la del restaurante: no hay pase, ni ayudantes, ni refrigeración profesional. El objetivo es comer bien y estar presente. Se resuelve con platos que se hacen antes y se terminan rápido, un menú corto y una planificación honesta. El jefe de cocina tiende a complicarse: aquí gana el que simplifica.",
+  "method": [
+   "Menú corto: un aperitivo, un plato principal para compartir y un postre. Si añades un cuarto plato, que sea frío.",
+   "Elige un plato principal que se haga de antemano: guiso, asado reposado, arroz al horno, pescado entero a la sal.",
+   "Haz un calendario hacia atrás: dos días antes compra y bases; la víspera salsas y postre; el día, solo cocciones finales.",
+   "Prepara los platos fríos y el postre con antelación para tener libres los fuegos y las manos.",
+   "Haz una lista con horas: qué entra al horno, qué se saca, cuándo se calienta la vajilla.",
+   "Deja que los invitados participen: un cóctel, abrir el vino, partir el pan; quita tensión."
+  ],
+  "ratios": [
+   {
+    "use": "Cantidad por persona",
+    "ratio": "250-300 g de carne con hueso o 300-350 g de pescado entero",
+    "note": "según aperitivos"
+   },
+   {
+    "use": "Aperitivo",
+    "ratio": "3 a 4 bocados por persona",
+    "note": "sin que quiten el hambre"
+   },
+   {
+    "use": "Antelación",
+    "ratio": "Al menos 60-70 % del menú hecho antes de llegar los invitados",
+    "note": "el resto, en 20 minutos"
+   },
+   {
+    "use": "Margen",
+    "ratio": "1 invitado extra",
+    "note": "un plato que se pueda alargar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocinar-para-compartir",
+    "name": "Cocinar para compartir",
+    "note": "El estilo de la mesa."
+   },
+   {
+    "id": "menu-para-llevar",
+    "name": "Menú para llevar y picnic",
+    "note": "Platos que aguantan."
+   },
+   {
+    "id": "pop-up-y-cenas-puntuales",
+    "name": "Pop-up y cenas puntuales",
+    "note": "Cenas en formato profesional."
+   }
+  ],
+  "keys": [
+   "Menos platos y mejor elegidos.",
+   "Todo lo que se pueda hacer antes, se hace antes.",
+   "El plato principal es de los que no sufren con 15 minutos de espera.",
+   "Una lista con horas vale más que la memoria.",
+   "Estar en la mesa también es parte del menú."
+  ],
+  "errors": [
+   {
+    "p": "Demasiados platos",
+    "fix": "Reduce a tres. Un buen aperitivo, un plato principal y un postre sencillo bastan."
+   },
+   {
+    "p": "Plato que no admite espera",
+    "fix": "Cambia a uno que se regenere: guiso, asado reposado o arroz al horno."
+   },
+   {
+    "p": "Cocina desordenada",
+    "fix": "Friega y recoge mientras se hace; empieza con la encimera libre."
+   },
+   {
+    "p": "Probar una receta nueva ese día",
+    "fix": "Haz antes una prueba. En una cena con amigos, la técnica nueva se ensaya antes."
+   }
+  ],
+  "history": "Cocinar en casa para los amigos es la raíz de muchas cocinas profesionales: allí nace el gusto por compartir mesa, sin protocolo, con platos de casa y producto de calidad.",
+  "uses": [
+   "Cenas con amigos",
+   "Celebraciones familiares",
+   "Comidas de domingo",
+   "Cenas de pareja ampliadas"
+  ],
+  "keep": "Guisos y salsas se hacen el día anterior y mejoran. Los postres fríos se hacen la víspera y se guardan tapados.",
+  "pro": "Un cocinero profesional suele sobredimensionar: evita cocinar para 15 si son 8, porque llena la nevera y los fuegos. Y no te quedes en la cocina todo el rato.",
+  "related": [
+   "cocinar-para-compartir",
+   "menu-para-llevar",
+   "pop-up-y-cenas-puntuales",
+   "arroz-del-senyoret",
+   "menu-de-tapas-y-raciones",
+   "despensa-de-la-casa"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-postres",
+  "name": "Menú de postres",
+  "name_en": "Dessert tasting menu",
+  "aka": [
+   "menu dulce",
+   "degustacion de postres",
+   "carro de postres",
+   "dessert menu",
+   "secuencia de postres"
+  ],
+  "summary": "Una secuencia de postres que va de lo fresco a lo intenso, jugando con texturas, temperaturas y un cierre que no empalague.",
+  "what": "Un menú de postres de tres o cuatro pases tiene que cuidar la fatiga del paladar: el azúcar cansa antes que la sal. Se empieza con algo fresco y ácido (fruta, sorbete, cítrico), se pasa a un postre central de más cuerpo (chocolate, crema, masa) y se cierra con petit fours, café o un bocado amargo. Cada pase cambia la textura y la temperatura. El postre final tiene que dejar al comensal limpio, no pesado.",
+  "method": [
+   "Decide el número de pases: dos postres y un petit four en un menú normal; hasta cuatro en una degustación larga.",
+   "Primer pase: fruta, cítrico o hierba, con sorbete o espuma. Poca grasa y mucha acidez.",
+   "Segundo pase: el postre de cuerpo, con chocolate, crema, masa o fruta asada, y una textura crujiente ([[construir-un-postre]]).",
+   "Alterna temperaturas: frío con caliente (helado sobre bizcocho tibio, [[contraste-de-temperaturas]]).",
+   "Cierra con un bocado pequeño y amargo o salino: chocolate negro, fruto seco tostado, caramelo con flor de sal ([[final-del-menu]]).",
+   "Prueba la secuencia entera y quita lo que repite sabor o textura."
+  ],
+  "ratios": [
+   {
+    "use": "Peso del postre",
+    "ratio": "80-120 g por pase",
+    "note": "menos en degustación"
+   },
+   {
+    "use": "Azúcar en postre de fruta",
+    "ratio": "8-12 % del peso",
+    "note": "la fruta madura necesita menos"
+   },
+   {
+    "use": "Sorbete de limpieza",
+    "ratio": "40-60 g",
+    "note": "entre dulce y dulce"
+   },
+   {
+    "use": "Petit fours",
+    "ratio": "3 piezas por persona",
+    "note": "con café o infusión"
+   }
+  ],
+  "variants": [
+   {
+    "id": "construir-un-postre",
+    "name": "Construir un postre",
+    "note": "Cómo se arma cada plato."
+   },
+   {
+    "id": "postres-de-fruta-por-temporada",
+    "name": "Postres de fruta por temporada",
+    "note": "Producto de partida."
+   },
+   {
+    "id": "petit-fours",
+    "name": "Petit fours",
+    "note": "El cierre con café."
+   }
+  ],
+  "keys": [
+   "Empieza con acidez y fruta; el dulce cansa.",
+   "Un pase de cuerpo, no tres.",
+   "Cambia textura y temperatura en cada plato.",
+   "El último bocado debe limpiar, con amargo o salino.",
+   "Menos azúcar de lo que parece: se nota en el cuarto bocado."
+  ],
+  "errors": [
+   {
+    "p": "Postres repetidos",
+    "fix": "Dos postres de crema o de chocolate seguidos. Cambia base y textura."
+   },
+   {
+    "p": "Empalaga",
+    "fix": "Reduce azúcar y grasa y añade acidez o amargor."
+   },
+   {
+    "p": "Todo frío",
+    "fix": "Introduce un elemento tibio o caliente: bizcocho, fruta asada o salsa templada."
+   },
+   {
+    "p": "Postre que se deshace",
+    "fix": "Monta al pedido las partes frágiles y mantén el helado en el congelador hasta el último momento."
+   }
+  ],
+  "history": "El orden de los postres y el cierre de la comida con dulces, café y licor es una tradición de la cocina europea; la pastelería de restaurante ha ganado protagonismo con menús propios de postres.",
+  "uses": [
+   "Menú degustación",
+   "Cenas con maridaje de vinos dulces",
+   "Celebraciones",
+   "Carro de postres"
+  ],
+  "keep": "Bases de crema y bizcocho se hacen antes; helados y sorbetes se hacen en tanda; lo crujiente y lo fresco, al pase.",
+  "pro": "Organiza una estación de postres independiente del pase salado, con congelador y mise en place propia. Marca el número de platos por hora.",
+  "related": [
+   "construir-un-postre",
+   "final-del-menu",
+   "contraste-de-temperaturas",
+   "postres-de-fruta-por-temporada",
+   "petit-fours",
+   "helados-y-sorbetes"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "cocteles-de-cocina",
+  "name": "Cócteles con ingredientes de cocina",
+  "name_en": "Kitchen-ingredient cocktails",
+  "aka": [
+   "aperitivos con caldos",
+   "cocteles salados",
+   "bloody mary de cocina",
+   "cocteleria de cocina",
+   "savory cocktails"
+  ],
+  "summary": "Aperitivos líquidos hechos con caldos, hierbas, encurtidos y especias de la cocina, con o sin alcohol.",
+  "what": "La cocina tiene un despensa que sirve para beber: caldos claros, aguas de tomate, jugos de encurtido, aceites aromáticos, hierbas, cítricos y vinagres. Un cóctel de cocina se construye con el mismo equilibrio de un plato: sal, ácido, amargo, dulce y aroma. Funciona como aperitivo o como pase intermedio, y se puede hacer sin alcohol, algo cada vez más pedido ([[maridaje-sin-alcohol]]).",
+  "method": [
+   "Elige una base líquida con sabor: agua de tomate clarificada, caldo claro frío, jugo de pepino, escabeche colado, [[shrubs-y-cordiales]].",
+   "Añade acidez (limón, vinagre, jugo de encurtido), un punto dulce (miel, almíbar) y un amargo (cítrico, hierbas, tónica).",
+   "Aromatiza con hierbas, especias, aceites o destilados caseros, sin pasarte.",
+   "Equilibra sal y temperatura: sirve muy frío, a 2-4 °C, con hielo claro y sin diluir.",
+   "Prueba con y sin alcohol: la misma base admite un chorro de ginebra, vermut o jerez.",
+   "Presenta con un adorno comestible de la cocina: encurtido, hierba, sal aromática, tira de cítrico."
+  ],
+  "ratios": [
+   {
+    "use": "Base líquida",
+    "ratio": "60 ml",
+    "note": "agua de tomate, caldo o jugo"
+   },
+   {
+    "use": "Alcohol (si lleva)",
+    "ratio": "30-45 ml",
+    "note": "vermut, ginebra o jerez"
+   },
+   {
+    "use": "Ácido",
+    "ratio": "5-10 ml",
+    "note": "limón, vinagre o jugo de encurtido"
+   },
+   {
+    "use": "Dulce",
+    "ratio": "5-10 ml de almíbar o miel",
+    "note": "a ajustar al gusto"
+   },
+   {
+    "use": "Sal",
+    "ratio": "0,3-0,5 g por copa",
+    "note": "o una gota de salmuera"
+   }
+  ],
+  "variants": [
+   {
+    "id": "shrubs-y-cordiales",
+    "name": "Shrubs y cordiales",
+    "note": "Bases ácidas y dulces para mezclar."
+   },
+   {
+    "id": "maridaje-sin-alcohol",
+    "name": "Maridaje sin alcohol",
+    "note": "Versiones sin alcohol en el menú."
+   },
+   {
+    "id": "kombucha-y-fermentados-de-bebida",
+    "name": "Kombucha y fermentados",
+    "note": "Bebidas fermentadas."
+   }
+  ],
+  "keys": [
+   "Piensa en el cóctel como en un plato: sal, acidez, dulce, amargo y aroma.",
+   "Un caldo claro frío con limón sorprende y despierta.",
+   "Sirve muy frío y con hielo limpio.",
+   "La sal es un ingrediente más: una gota de salmuera redondea.",
+   "Versión sin alcohol de la misma calidad que la alcohólica."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado salado",
+    "fix": "Diluye con agua o tónica y compensa con un poco de azúcar."
+   },
+   {
+    "p": "Turbio",
+    "fix": "Clarifica la base por filtrado (filtro de café o malla de tela) antes de mezclar."
+   },
+   {
+    "p": "Demasiado agresivo",
+    "fix": "Reduce vinagre o especia. En un aperitivo, lo suave abre más que lo fuerte."
+   },
+   {
+    "p": "Aroma que desaparece",
+    "fix": "Añade hierbas frescas al final o aceite aromático en superficie."
+   }
+  ],
+  "history": "Mezclar bebidas con ingredientes salados o ácidos tiene tradición en muchos lugares: los vermuts con aceituna o encurtido, las bebidas con tomate y las de hierbas son ejemplos. Los cocineros han ampliado el recurso con caldos y fermentados.",
+  "uses": [
+   "Aperitivo de bienvenida",
+   "Pase intermedio líquido",
+   "Menú sin alcohol",
+   "Eventos y cócteles de pie"
+  ],
+  "keep": "Las bases se guardan a 4 °C o menos en botella cerrada 2-3 días; el cóctel se monta al momento con hielo.",
+  "pro": "Haz las bases en tanda, filtradas y embotelladas, para servir con rapidez. Que el aperitivo salga a la vez que los primeros bocados.",
+  "related": [
+   "maridaje-sin-alcohol",
+   "shrubs-y-cordiales",
+   "kombucha-y-fermentados-de-bebida",
+   "aperitivos-y-snacks",
+   "gazpacho-y-salmorejo",
+   "acidez-en-cocina"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "sopas-de-apertura",
+  "name": "Sopas de apertura",
+  "name_en": "Opening soups",
+  "aka": [
+   "sopas de inicio",
+   "caldos de entrada",
+   "cremas de entrada",
+   "sopa para abrir menu",
+   "consome de entrada"
+  ],
+  "summary": "Caldos y cremas pequeñas como primer pase caliente o frío, que preparan el paladar y marcan el tono del menú.",
+  "what": "Una sopa de apertura es un pase corto, de 80 a 120 ml, que despierta el apetito sin llenar. Puede ser un caldo claro, un consomé, una crema fina, un gazpacho o una sopa fría de fruta. Funciona como carta de presentación: concentra producto, técnica y temporada en un trago. Tiene que ser intensa de sabor, ligera de cuerpo y servida a la temperatura exacta.",
+  "method": [
+   "Elige el estilo según la estación: caliente y claro en invierno ([[consome]], [[caldo-de-gallina]]), frío y vegetal en verano ([[gazpacho-y-salmorejo]], [[cremas-frias-de-verdura]]).",
+   "Concentra el sabor: reduce, tuesta, asa o ahúma el producto antes de hacer el caldo.",
+   "Cuela fino y desgrasa: una sopa de apertura debe ser limpia y brillante, sin grasa flotando.",
+   "Ajusta sal y acidez con cuidado: al ser pequeña, un gramo de más se nota.",
+   "Añade una guarnición mínima: una hierba, aceite aromático, una pequeña pieza de producto, un crujiente.",
+   "Sirve en taza, vaso o cuenco pequeño, a la temperatura correcta: 70-75 °C o 4-8 °C."
+  ],
+  "ratios": [
+   {
+    "use": "Volumen por persona",
+    "ratio": "80-120 ml",
+    "note": "en menú degustación"
+   },
+   {
+    "use": "Sal en caldo",
+    "ratio": "6-8 g por litro",
+    "note": "ajustar al servir"
+   },
+   {
+    "use": "Crema fina",
+    "ratio": "500 g de verdura por 500 ml de líquido",
+    "note": "triturada y pasada por colador"
+   },
+   {
+    "use": "Aceite aromático de remate",
+    "ratio": "2-3 ml",
+    "note": "en superficie"
+   }
+  ],
+  "variants": [
+   {
+    "id": "consome",
+    "name": "Consomé",
+    "note": "El caldo claro por excelencia."
+   },
+   {
+    "id": "gazpacho-y-salmorejo",
+    "name": "Gazpacho y salmorejo",
+    "note": "La sopa fría mediterránea."
+   },
+   {
+    "id": "cremas-de-verdura-calientes",
+    "name": "Cremas de verdura calientes",
+    "note": "Cremas finas de temporada."
+   }
+  ],
+  "keys": [
+   "Poco volumen, mucho sabor.",
+   "Limpia y desgrasa: claridad y brillo.",
+   "Temperatura de servicio exacta.",
+   "Una guarnición pequeña, no un plato dentro de la taza.",
+   "La acidez final despierta el apetito."
+  ],
+  "errors": [
+   {
+    "p": "Sopa pesada",
+    "fix": "Demasiada nata o harina. Aligera con caldo y cuela fino."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Concentra más o tuesta el producto; añade un toque de acidez."
+   },
+   {
+    "p": "Sale tibia",
+    "fix": "Calienta la taza y sirve a 75 °C. Para frías, enfría vasos y sirve a 4-8 °C."
+   },
+   {
+    "p": "Turbio",
+    "fix": "Hierve suave, espuma y cuela por un paño. Para consomé, clarifica."
+   }
+  ],
+  "history": "La sopa ha abierto la comida en casi todas las cocinas europeas durante siglos; hoy, en formato de degustación, se reduce al tamaño de un trago.",
+  "uses": [
+   "Primer pase caliente",
+   "Pase frío de verano",
+   "Menú de temporada",
+   "Aperitivo servido en taza"
+  ],
+  "keep": "Caldos y cremas se enfrían rápido en abatidor y se guardan 3 días a 4 °C o menos; la guarnición se prepara al momento.",
+  "pro": "Ten el caldo en baño maría a 75 °C durante el servicio. Las frías se sirven de botella enfriada. Una sopa de apertura se sirve en menos de 2 minutos.",
+  "related": [
+   "consome",
+   "gazpacho-y-salmorejo",
+   "cremas-frias-de-verdura",
+   "cremas-de-verdura-calientes",
+   "caldo-de-gallina",
+   "ritmo-de-un-menu"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-de-arroces-y-pastas",
+  "name": "Menú de arroces y pastas",
+  "name_en": "Rice and pasta menu",
+  "aka": [
+   "menu de cereales",
+   "menu de arroces",
+   "menu de pasta",
+   "menu de arroz y fideos",
+   "rice and pasta tasting menu"
+  ],
+  "summary": "Una secuencia con arroces, pastas y otros cereales que alterna caldos, texturas y cocciones sin saturar de almidón.",
+  "what": "Los arroces y las pastas llenan, así que un menú entero de cereales exige cuidado: cada pase tiene que ser pequeño (80-120 g de cocido) y distinto de los demás. Se pueden alternar un arroz meloso, un arroz seco con costra, una pasta fresca rellena, unos fideos finos y un risotto, cada uno con su caldo y su grasa. El hilo es el grano, y los contrastes vienen de caldo, brasa, acidez y producto.",
+  "method": [
+   "Decide 4 o 5 pases cortos y diferencia cada uno por técnica: meloso, seco, caldoso, al horno, salteado.",
+   "Orden: lo más ligero primero (fideos finos o pasta en caldo), luego rellenos o cremosos, y al final el arroz con costra o a la brasa.",
+   "Cada pase con su caldo o salsa propia: fumet, caldo de ave, sofrito, jugo de carne o mantequilla.",
+   "Ajusta porciones: 25-40 g de arroz o pasta seca en crudo por pase, y 40-60 g de pasta fresca, para un menú largo.",
+   "Mantén el punto: arroz y pasta se cocinan al pedido; lo que se prepara antes es el caldo, el sofrito y la salsa ([[bases-para-arroces]]).",
+   "Cierra con un plato de más cuerpo o con un dulce de arroz o de pasta si el menú lo pide."
+  ],
+  "ratios": [
+   {
+    "use": "Arroz meloso por pase",
+    "ratio": "30-40 g crudo por ración",
+    "note": "1 parte de arroz por 3-3,5 de caldo"
+   },
+   {
+    "use": "Arroz seco",
+    "ratio": "1 parte de arroz por 2-2,5 de caldo",
+    "note": "20 minutos de cocción en paella"
+   },
+   {
+    "use": "Pasta fresca",
+    "ratio": "40-60 g por ración",
+    "note": "2 minutos de cocción para finas"
+   },
+   {
+    "use": "Pasta seca",
+    "ratio": "30-40 g por ración",
+    "note": "al dente, según formato"
+   }
+  ],
+  "variants": [
+   {
+    "id": "arroces",
+    "name": "Arroces",
+    "note": "Ficha de producto y técnica."
+   },
+   {
+    "id": "pasta-fresca",
+    "name": "Pasta fresca",
+    "note": "Base de rellenas y tallarines."
+   },
+   {
+    "id": "risotto-y-arroces-cremosos",
+    "name": "Risotto y arroces cremosos",
+    "note": "El grano meloso."
+   },
+   {
+    "id": "fideos-a-la-cazuela",
+    "name": "Fideos a la cazuela",
+    "note": "Tradición mediterránea."
+   }
+  ],
+  "keys": [
+   "Raciones pequeñas: un menú de cereales llena rápido.",
+   "Cada pase con técnica y caldo distintos.",
+   "El arroz y la pasta se hacen al pedido; las bases, antes.",
+   "Alterna meloso y seco, caldoso y salteado.",
+   "La acidez y el amargor evitan la saturación."
+  ],
+  "errors": [
+   {
+    "p": "Menú pesado",
+    "fix": "Reduce las raciones y alterna con un plato de verdura o fresco."
+   },
+   {
+    "p": "Pasta pasada",
+    "fix": "Cuece al dente y termina en la salsa; el calor residual sigue cocinando."
+   },
+   {
+    "p": "Arroz sin costra",
+    "fix": "Fuego fuerte en los últimos minutos para tostar el fondo, sin remover."
+   },
+   {
+    "p": "Todos los pases con el mismo caldo",
+    "fix": "Cambia el líquido: fumet, ave, verduras, jugo, mantequilla."
+   }
+  ],
+  "history": "El arroz llegó a la península con la presencia árabe y se consolidó en las cocinas de la costa levantina; la pasta es de uso muy extendido en el Mediterráneo, con tradiciones propias en la península y en las islas.",
+  "uses": [
+   "Menú de cereales",
+   "Cenas de temporada",
+   "Comidas de domingo",
+   "Carta de arroces"
+  ],
+  "keep": "Caldos y sofritos se hacen 1-2 días antes. La pasta fresca se congela formada en bandeja. El arroz cocido se enfría en menos de una hora y se guarda 24 horas a 4 °C o menos.",
+  "pro": "Escalona las paelleras por tiempos y ten el sofrito y el caldo en caliente. La pasta fresca pide agua con sal a hervor constante y colador de mano.",
+  "related": [
+   "arroces",
+   "pasta-fresca",
+   "risotto-y-arroces-cremosos",
+   "bases-para-arroces",
+   "fideos-a-la-cazuela",
+   "arroz-con-costra"
+  ]
+ },
+ {
+  "cat": "creatividad",
+  "group": "Menús",
+  "id": "menu-con-chef-invitado",
+  "name": "Menú con chef invitado",
+  "name_en": "Guest chef dinner",
+  "aka": [
+   "cena a cuatro manos con invitado",
+   "cena con chef invitado",
+   "menu compartido",
+   "guest chef menu",
+   "cena de intercambio"
+  ],
+  "summary": "Cómo preparar una cena compartida con otro cocinero: reparto de pases, producto, tiempos y respeto mutuo por la técnica del otro.",
+  "what": "Una cena con chef invitado funciona cuando los dos cocineros saben qué pone cada uno y cuándo. Se trata de combinar estilos sin perder la coherencia: un menú que se entienda como un solo recorrido, con platos de cada uno y alguno hecho entre los dos. La coordinación empieza semanas antes y termina en el último ensayo. Lo que se pacta por escrito se cumple; lo que se deja a la improvisación falla.",
+  "method": [
+   "Define el reparto con tiempo: número de pases, quién hace cuál y si hay platos conjuntos ([[menu-a-cuatro-manos]]).",
+   "Intercambia fichas: ingredientes, técnicas, utensilios y aparatos necesarios, alérgenos y tiempos de cada plato.",
+   "Decide qué producto trae el invitado y cuál se cocina con el de la casa, y anota qué versión de cada plato se hace con cada uno.",
+   "Haz un ensayo con los platos del invitado en tu cocina, aunque sea con una versión reducida: ajusta aparatos, mise en place y tiempos.",
+   "Escribe el orden de los pases y la idea de cada plato en una página, para que el menú se lea como un recorrido.",
+   "Después de la cena, revisad juntos qué funcionó y apuntadlo en la libreta."
+  ],
+  "ratios": [
+   {
+    "use": "Pases de un menú compartido",
+    "ratio": "6 a 8",
+    "note": "3-4 de cada chef y uno conjunto"
+   },
+   {
+    "use": "Antelación de las pruebas",
+    "ratio": "2 a 4 semanas",
+    "note": "para ajustar recetas, producto y alérgenos"
+   },
+   {
+    "use": "Ensayo",
+    "ratio": "1 o 2 antes de la cena",
+    "note": "con tiempos medidos"
+   },
+   {
+    "use": "Producto de prueba",
+    "ratio": "10-15 % extra",
+    "note": "para ajustes y ensayos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-a-cuatro-manos",
+    "name": "Menú a cuatro manos",
+    "note": "Cena donde los dos cocinan juntos."
+   },
+   {
+    "id": "colaborar-con-otros-creadores",
+    "name": "Colaborar con otros creadores",
+    "note": "La parte creativa de compartir."
+   },
+   {
+    "id": "pop-up-y-cenas-puntuales",
+    "name": "Pop-up y cenas puntuales",
+    "note": "Formato de cena única."
+   }
+  ],
+  "keys": [
+   "Todo por escrito: pases, ingredientes, tiempos y alérgenos.",
+   "Un ensayo antes vale por diez ajustes en el servicio.",
+   "Haz que el menú se lea como una sola historia.",
+   "Respeta la técnica y el estilo del invitado; no lo adaptes a tu cocina.",
+   "Una cena compartida es una ocasión para aprender."
+  ],
+  "errors": [
+   {
+    "p": "Menú que parece dos cenas",
+    "fix": "Busca un hilo: un producto, un aroma o una técnica en común."
+   },
+   {
+    "p": "Falta de equipo",
+    "fix": "Pide la lista de equipo con antelación y comprueba que lo tienes."
+   },
+   {
+    "p": "Tiempos mal calculados",
+    "fix": "Ensaya con reloj; los platos del invitado tienen ritmos distintos."
+   },
+   {
+    "p": "Dos manos en el mismo plato",
+    "fix": "Acordad quién decide el punto, la sal y el sabor final de cada plato."
+   }
+  ],
+  "history": "Las cenas compartidas entre cocineros son una forma habitual de intercambio en el oficio: se aprenden técnicas, se mueve la cocina de una región a otra y se abre el público a otras propuestas.",
+  "uses": [
+   "Cenas especiales",
+   "Cenas de aniversario",
+   "Festivales gastronómicos",
+   "Intercambios entre cocinas"
+  ],
+  "keep": "Las bases del invitado se preparan con sus indicaciones y se etiquetan con su nombre y fecha.",
+  "pro": "Pon por escrito, en una hoja visible, el punto de cada plato del invitado (temperatura, sal, acidez) para que salga igual todas las veces.",
+  "related": [
+   "menu-a-cuatro-manos",
+   "colaborar-con-otros-creadores",
+   "pop-up-y-cenas-puntuales",
+   "menu-de-gala",
+   "aprender-de-un-stage",
+   "escribir-tu-idea-de-cocina"
+  ]
  }
 ]

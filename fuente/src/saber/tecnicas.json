@@ -45651,5 +45651,2913 @@
    "pan-y-masas-a-la-brasa",
    "falafel-y-fritos-de-legumbre"
   ]
+ },
+ {
+  "id": "saltimbocca",
+  "name": "Saltimbocca",
+  "name_en": "Saltimbocca alla romana",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "salteado",
+  "aka": [
+   "saltimbocca alla romana",
+   "saltimbocca de ternera",
+   "escalope con jamón y salvia",
+   "salta en boca"
+  ],
+  "summary": "Escalopes finos de ternera con jamón curado y salvia, sellados en mantequilla y terminados con una salsa de vino de un minuto.",
+  "what": "Es un plato clásico de la cocina romana: un escalope fino de ternera cubierto con una loncha de jamón y una hoja de salvia, sujeto con un palillo y marcado en sartén. La gracia está en la rapidez: la carne se cocina en dos o tres minutos y la salsa sale del fondo de la sartén con vino y un poco de mantequilla. Hay que comprar el corte adecuado, magro y sin nervio, como los de [[ternera-lechal]] o un buen lomo de [[vacuno-por-razas-y-edades|vacuno joven]]. El jamón debe ser curado, de sabor limpio, porque aporta la sal.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Escalopes de ternera de 50 g (lomo o cadera)",
+     "8 (400 g)"
+    ],
+    [
+     "Jamón curado en lonchas finas",
+     "8 (80 g)"
+    ],
+    [
+     "Hojas de salvia frescas",
+     "8"
+    ],
+    [
+     "Harina de trigo",
+     "30 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ],
+    [
+     "Vino blanco seco",
+     "100 ml"
+    ],
+    [
+     "Pimienta negra",
+     "al gusto"
+    ],
+    [
+     "Sal",
+     "solo si el jamón es suave"
+    ]
+   ],
+   "steps": [
+    "Corta los filetes a contrafibra y aplástalos entre dos láminas de film hasta 4-5 mm, sin romper la carne.",
+    "Pon una hoja de salvia y una loncha de jamón sobre cada escalope y fíjalos con un palillo. Ve fácil con la sal: el jamón ya sazona.",
+    "Pasa solo el lado de la carne por harina y sacude el exceso.",
+    "Calienta aceite y 15 g de mantequilla en sartén ancha a fuego fuerte. Marca primero el lado de la carne, 1 minuto y medio, hasta dorar.",
+    "Da la vuelta y cocina el lado del jamón 30-40 segundos. Saca y reserva tapado.",
+    "Desglasa con el vino, deja reducir a la mitad (1 minuto), retira del fuego y monta con los 25 g de mantequilla restantes.",
+    "Napa los escalopes con la salsa y sirve al momento."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Carne por ración",
+    "ratio": "2 escalopes de 50 g",
+    "note": "100 g por persona, ración de segundo ligero"
+   },
+   {
+    "use": "Grosor del escalope",
+    "ratio": "4-5 mm",
+    "note": "más fino se seca, más grueso pide más tiempo"
+   },
+   {
+    "use": "Salsa",
+    "ratio": "25 g de mantequilla por 100 ml de vino",
+    "note": "para 4 raciones"
+   }
+  ],
+  "variants": [
+   {
+    "id": "scaloppine-al-limone",
+    "name": "Scaloppine al limone",
+    "note": "Mismo escalope sin jamón, con salsa de limón."
+   },
+   {
+    "id": null,
+    "name": "Con pollo o pavo",
+    "note": "Pechuga fina; cocinar hasta 74 °C en el centro."
+   }
+  ],
+  "keys": [
+   "Ternera aplastada y uniforme: cocina pareja en dos minutos.",
+   "Harina solo por la cara de la carne, para que el jamón no se queme ni se despegue.",
+   "Sartén muy caliente y sin amontonar: si no, la carne suelta agua y se cuece.",
+   "Montar la mantequilla fuera del fuego da una salsa brillante, no grasa separada."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca y gris",
+    "fix": "Demasiado tiempo o sartén fría. Un minuto y medio por la carne y medio por el jamón, nada más."
+   },
+   {
+    "p": "Plato salado en exceso",
+    "fix": "No sales la carne y usas jamón suave o lo escurres. La reducción del vino concentra la sal."
+   },
+   {
+    "p": "Jamón despegado",
+    "fix": "Palillo bien clavado y apretar la loncha contra la carne al marcar."
+   }
+  ],
+  "history": "Es un plato tradicional de Roma. El nombre significa algo así como «salta en la boca». Hoy se hace también con pollo o pescado, con la misma técnica de escalope fino y sellado corto.",
+  "uses": [
+   "Segundo ligero de mediodía",
+   "Plato de pase rápido con espinacas"
+  ],
+  "keep": "Se hace al momento. Los escalopes montados aguantan 12 horas tapados en frío, sin harina; enharina justo antes.",
+  "pro": "Escalopes aplastados, montados y filmados en bandejas. En línea se marcan dos sartenes a la vez y se terminan con la misma salsa. En la brasa no funciona: la plancha muy caliente da dorado, pero pierdes la salsa de fondo.",
+  "related": [
+   "sellado-y-reposo",
+   "scaloppine-al-limone",
+   "ternera-lechal",
+   "jamon-curado",
+   "mantequilla-noisette"
+  ]
+ },
+ {
+  "id": "pasta-alla-norma",
+  "name": "Pasta alla Norma",
+  "name_en": "Pasta alla Norma",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "guiso",
+  "aka": [
+   "pasta a la norma",
+   "macarrones a la norma",
+   "pasta con berenjena y ricotta salata",
+   "pasta alla Norma catanese"
+  ],
+  "summary": "Pasta con salsa de tomate fresco, berenjena frita, albahaca y ricotta salata rallada: plato siciliano de verano.",
+  "what": "Es una receta de Sicilia, asociada a Catania, que combina la [[berenjena]] frita, una salsa de tomate sencilla, albahaca y ricotta salata, un queso de oveja o mezcla prensado y curado que se ralla. Por el nombre se relaciona con la ópera Norma, de Bellini, que era de Catania; en cocina lo importante es el equilibrio: berenjena dorada y sin grasa de más, tomate fresco y ácido, y un queso seco y salino que sazona por encima. Funciona con pasta corta de estría, como rigatoni o macarrones, para que atrape la salsa y los trozos.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Pasta corta (rigatoni o macarrones)",
+     "360 g"
+    ],
+    [
+     "Berenjenas",
+     "800 g"
+    ],
+    [
+     "Aceite para freír",
+     "600 ml"
+    ],
+    [
+     "Tomate triturado o pelado",
+     "500 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "40 ml"
+    ],
+    [
+     "Albahaca",
+     "12 hojas"
+    ],
+    [
+     "Ricotta salata",
+     "80 g"
+    ],
+    [
+     "Sal gruesa y sal fina",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Corta las berenjenas en dados de 2 cm o bastones. Sala y deja 20 minutos; seca bien con paño.",
+    "Fríe a 175 °C en tandas de 3-4 minutos, hasta dorar y quedar tiernas por dentro. Escurre sobre papel y sala ligeramente.",
+    "Dora el ajo laminado en el aceite de oliva a fuego suave, sin que tome color.",
+    "Añade el tomate, sazona y cuece 15-20 minutos a fuego medio hasta que espese y pierda el agua.",
+    "Cuece la pasta en agua con 10 g de sal por litro, 1 minuto menos de lo que marca el paquete. Reserva un vaso del agua.",
+    "Termina la pasta 1-2 minutos en la salsa con un poco de agua de cocción, fuera del fuego añade la mitad de la berenjena y la albahaca rota.",
+    "Sirve con el resto de berenjena arriba y ricotta salata rallada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pasta por ración",
+    "ratio": "90 g en seco",
+    "note": "360 g para 4"
+   },
+   {
+    "use": "Berenjena",
+    "ratio": "200 g por ración",
+    "note": "antes de freír, pierde un tercio"
+   },
+   {
+    "use": "Tomate",
+    "ratio": "125 g por ración",
+    "note": "salsa sin cebolla, muy fresca"
+   },
+   {
+    "use": "Queso",
+    "ratio": "20 g por ración",
+    "note": "rallado fino al final"
+   }
+  ],
+  "variants": [
+   {
+    "id": "parmigiana",
+    "name": "Parmigiana",
+    "note": "Misma berenjena y tomate en capas, al horno."
+   },
+   {
+    "id": "berenjenas-fritas-con-miel",
+    "name": "Berenjena frita",
+    "note": "Técnica base de la fritura de berenjena."
+   },
+   {
+    "id": null,
+    "name": "Berenjena a la brasa",
+    "note": "Versión más ligera con dados asados al josper."
+   }
+  ],
+  "keys": [
+   "Berenjena salada y seca antes de freír: absorbe menos aceite.",
+   "Aceite a 175 °C; si está frío, la berenjena se empapa.",
+   "Salsa corta y fresca, con el tomate apenas cocido.",
+   "Mantecar la pasta con agua de cocción para ligar.",
+   "Ricotta salata sobre la pasta caliente, no mezclada, para que no se funda."
+  ],
+  "errors": [
+   {
+    "p": "Berenjena aceitosa",
+    "fix": "Aceite poco caliente o berenjena húmeda. Seca y fríe por tandas."
+   },
+   {
+    "p": "Salsa aguada",
+    "fix": "Tomate poco reducido. Cuece hasta que deje un surco al pasar la cuchara."
+   },
+   {
+    "p": "Queso apelmazado",
+    "fix": "Se añadió antes de tiempo. Rallar al final, encima."
+   },
+   {
+    "p": "Berenjena amarga",
+    "fix": "Pieza grande con muchas semillas. Elige piezas pequeñas y prensadas con sal."
+   }
+  ],
+  "history": "Es una receta siciliana asociada a Catania. El nombre se vincula a la ópera Norma, de Bellini, nacido en esa ciudad, aunque el origen exacto del plato se cuenta de varias maneras y conviene no darlo por cerrado. Se come sobre todo en verano.",
+  "uses": [
+   "Primer plato de pasta de verano",
+   "Plato vegetariano del menú",
+   "Relleno de pasta al horno",
+   "Arroz o cuscús con la misma salsa"
+  ],
+  "keep": "Berenjena frita 3 días en frío, salsa 4 días o congelada. La pasta se monta al momento; no se guarda ya mezclada.",
+  "pro": "Fríe la berenjena al principio del servicio y mantenla en bandeja con rejilla. La salsa se hace en lote y se regenera por ración con pasta cocida al dente en el momento. Un chorro de aceite crudo y albahaca al final aportan frescor.",
+  "related": [
+   "berenjena",
+   "tomate",
+   "salsa-de-tomate",
+   "coccion-de-pasta-y-noquis",
+   "fritura",
+   "parmigiana"
+  ]
+ },
+ {
+  "id": "pasta-con-sardinas",
+  "name": "Pasta con sardinas",
+  "name_en": "Pasta con le sarde",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "guiso",
+  "aka": [
+   "pasta con le sarde",
+   "pasta con sardinas y hinojo",
+   "bucatini con sardinas",
+   "pasta con sarde"
+  ],
+  "summary": "Plato siciliano de pasta larga con sardinas, hinojo silvestre, piñones, pasas y pan tostado, en equilibrio entre dulce, salino y anisado.",
+  "what": "La pasta con sardinas es una receta de Sicilia, con muchas versiones por provincia, que une [[pescado-azul|sardina fresca]], hinojo silvestre, anchoas, piñones y pasas. El hinojo se cuece primero y esa agua sirve para cocer la pasta, que toma su aroma. La mezcla de sabores dulce, salado y de anís es lo que lo define. En España el hinojo silvestre no siempre se encuentra. Como alternativa razonable sirve el bulbo de hinojo tierno con sus barbas y un poco de eneldo, que se acerca bastante aunque con menos carácter.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Bucatini o espaguetis",
+     "360 g"
+    ],
+    [
+     "Sardinas frescas, limpias y en filetes",
+     "400 g"
+    ],
+    [
+     "Hinojo silvestre o bulbo con barbas",
+     "300 g (o bulbo con barbas y 1 cucharada de eneldo)"
+    ],
+    [
+     "Cebolla",
+     "150 g"
+    ],
+    [
+     "Anchoas en aceite",
+     "20 g"
+    ],
+    [
+     "Piñones",
+     "30 g"
+    ],
+    [
+     "Pasas",
+     "30 g"
+    ],
+    [
+     "Azafrán",
+     "0,2 g"
+    ],
+    [
+     "Pan rallado tostado",
+     "40 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Hidrata las pasas 15 minutos en agua tibia y tuesta los piñones. Tuesta el pan rallado en sartén con 10 ml de aceite hasta dorar.",
+    "Cuece el hinojo en 3 l de agua con sal 10 minutos. Sácalo, escúrrelo y pícalo; conserva el agua para la pasta.",
+    "Sofríe la cebolla picada en 40 ml de aceite a fuego suave 10 minutos. Añade las anchoas y deshazlas.",
+    "Incorpora el hinojo picado, las pasas, los piñones y el azafrán disuelto en 2 cucharadas de agua. Cocina 5 minutos.",
+    "Añade las sardinas en trozos, cocina 2 minutos justos sin remover mucho para que no se deshagan.",
+    "Cuece la pasta en el agua del hinojo, al dente. Pásala a la sartén con un cazo de agua y mezcla 1 minuto.",
+    "Sirve con el pan tostado por encima y un hilo de aceite."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sardina",
+    "ratio": "100 g de filete limpio por ración",
+    "note": "unos 200 g enteras"
+   },
+   {
+    "use": "Pasta",
+    "ratio": "90 g por ración",
+    "note": "larga y gruesa"
+   },
+   {
+    "use": "Pasas y piñones",
+    "ratio": "7 g de cada por ración",
+    "note": "poca cantidad, que no domine"
+   },
+   {
+    "use": "Pan tostado",
+    "ratio": "10 g por ración",
+    "note": "hace de queso"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-azul",
+    "name": "Con otro pescado azul",
+    "note": "Boquerón o alacha dan una versión más fina."
+   },
+   {
+    "id": "alacha-y-sardinela",
+    "name": "Con alacha",
+    "note": "Más pequeña; menos tiempo de cocción."
+   },
+   {
+    "id": null,
+    "name": "Versión al horno",
+    "note": "En timbal con las sardinas en capas."
+   }
+  ],
+  "keys": [
+   "Cocer la pasta en el agua del hinojo para dar aroma.",
+   "Sardina fresca, sin espinas y con la cocción justa: el centro por encima de 63 °C.",
+   "Equilibrio: las pasas dulcifican, la anchoa sala, el pan tuesta.",
+   "Pan rallado tostado en lugar de queso: tradicional en pescado.",
+   "Pasar la pasta a la salsa para mantecar con almidón."
+  ],
+  "errors": [
+   {
+    "p": "Sardina deshecha",
+    "fix": "Cocida demasiado o removida en exceso. Dos minutos y mezcla suave."
+   },
+   {
+    "p": "Dulce excesivo",
+    "fix": "Demasiada pasa. Reduce y sube la anchoa o el limón."
+   },
+   {
+    "p": "Hinojo fibroso",
+    "fix": "Pieza grande o vieja. Usa bulbo tierno y pícalo fino."
+   },
+   {
+    "p": "Pescado con sabor fuerte",
+    "fix": "Sardina no fresca. Elige ojo brillante y agallas rojas."
+   }
+  ],
+  "history": "Es un plato tradicional de la cocina siciliana, ligado a los puertos y a la costa. Existen versiones con y sin tomate, y en algunas se cuece al horno. Las pasas y los piñones se suelen atribuir a una influencia antigua en la cocina de la isla, sin que haga falta precisar más.",
+  "uses": [
+   "Primer plato de pescado",
+   "Plato de temporada con sardina",
+   "Menú de mar con pan tostado",
+   "Relleno de pasta al horno"
+  ],
+  "keep": "El sofrito de hinojo, cebolla y pasas aguanta 3 días en frío. La sardina se añade al montar. No se recalienta ya terminado.",
+  "pro": "Prepara el sofrito base en lote y las sardinas limpias en filetes sobre bandeja. Al pase, salsa y sardina entran juntas, pasta aparte. Mantén el pan tostado en recipiente seco.",
+  "related": [
+   "pescado-azul",
+   "alacha-y-sardinela",
+   "coccion-de-pasta-y-noquis",
+   "salazones-y-huevas",
+   "hinojo-y-apio",
+   "frutos-secos"
+  ]
+ },
+ {
+  "id": "fiorentina",
+  "name": "Fiorentina a la brasa",
+  "name_en": "Florentine steak on the grill",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "brasa",
+  "aka": [
+   "fiorentina",
+   "bistecca fiorentina",
+   "chuletón a la florentina",
+   "costata alla fiorentina"
+  ],
+  "summary": "Chuletón alto de lomo y solomillo con hueso, a la brasa, poco hecho, salado al final y reposado.",
+  "what": "La fiorentina es el plato toscano; el corte y sus variantes están en [[t-bone-y-porterhouse]], y el chuletón de vaca madurada de asador, con más grasa y sal gorda desde el principio, en [[chuleton-a-la-brasa]]. Aquí se trata la receta: un corte alto de vacuno joven con hueso en T, con lomo bajo y solomillo, asado entero sin marinada, poco hecho, sin sal antes y con reposo largo. Pide 4-5 cm de grosor y 1,1-1,3 kg por pieza; más delgada, se pasa antes de coger color.",
+  "base": {
+   "for": "1 pieza de 1,2 kg para 2 personas",
+   "items": [
+    [
+     "Chuletón de vacuno con hueso, de 4-5 cm",
+     "1,2 kg"
+    ],
+    [
+     "Sal gruesa",
+     "8 g"
+    ],
+    [
+     "Pimienta negra recién molida",
+     "al gusto"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "20 ml"
+    ],
+    [
+     "Romero (opcional, para servir)",
+     "1 ramita"
+    ],
+    [
+     "Limón",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Saca la carne del frío 1 hora antes para que no esté helada en el centro. Mide el grosor: mínimo 4 cm.",
+    "Prepara una brasa fuerte de leña o carbón con zona caliente y zona más templada.",
+    "Seca bien la superficie. No salar antes de asar: la sal extrae agua y la costra tarda más en formarse.",
+    "Sella 4-5 minutos por la cara plana sobre fuego fuerte sin moverla. Gira y sella otros 4-5 minutos.",
+    "Sostén el chuletón de pie sobre el hueso 3-4 minutos para dorar los laterales. Pasa a la zona templada y termina con la sonda: los tiempos son orientativos.",
+    "Retira cuando el centro esté a 46-48 °C. Reposa 8-10 minutos sobre rejilla sin tapar; el centro sube hasta 50-53 °C.",
+    "Corta la carne del hueso, lamina a contrafibra en 1 cm y sala ahora con la sal gruesa. Termina con un hilo de aceite, pimienta y limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ración",
+    "ratio": "500-600 g con hueso por persona",
+    "note": "dos personas por pieza de 1,1-1,2 kg"
+   },
+   {
+    "use": "Temperatura de retirada",
+    "ratio": "46-48 °C en el centro",
+    "note": "el reposo sube 3-5 °C: punto final de 50-53 °C, poco hecho"
+   },
+   {
+    "use": "Reposo",
+    "ratio": "8-10 minutos",
+    "note": "en rejilla, sin tapar; no pases de 10 minutos"
+   },
+   {
+    "use": "Sal",
+    "ratio": "7 g por kg de pieza con hueso",
+    "note": "al final, sobre la carne ya laminada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "chuleton-a-la-brasa",
+    "name": "Chuletón a la brasa",
+    "note": "Versión de vaca madurada, con más grasa."
+   },
+   {
+    "id": "brasa-final-tras-baja-temperatura",
+    "name": "Baja temperatura y brasa",
+    "note": "Cocción previa y sellado final."
+   },
+   {
+    "id": null,
+    "name": "Tagliata",
+    "note": "El mismo corte sin hueso, laminado sobre rúcula."
+   }
+  ],
+  "keys": [
+   "Corte alto, mínimo 4 cm, para que el interior quede rosado.",
+   "Brasa fuerte y limpia, sin llama que ahume.",
+   "Sin sal antes: se sala al final, ya laminada.",
+   "Reposo en rejilla para que los jugos se asienten sin cocerse al vapor.",
+   "Termómetro de sonda: retirar a 46-48 °C y dejar subir a 50-53 °C. Es la única forma de repetir el punto."
+  ],
+  "errors": [
+   {
+    "p": "Centro frío",
+    "fix": "Carne sin atemperar o fuego demasiado fuerte desde el inicio. Saca del frío 1 hora antes."
+   },
+   {
+    "p": "Exterior quemado",
+    "fix": "Llama con grasa. Mueve a una zona templada y deja que acabe."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Retirada tarde. Controla con sonda y saca a 46-48 °C."
+   },
+   {
+    "p": "Jugos en la tabla",
+    "fix": "Cortada sin reposar. Espera 8-10 minutos."
+   },
+   {
+    "p": "Costra pálida",
+    "fix": "Carne salada antes o húmeda. Seca la superficie y sala al final."
+   }
+  ],
+  "history": "Es uno de los platos más conocidos de Florencia y de la Toscana. Se prepara con técnicas muy sencillas de brasa y sal, y por su tamaño se ha pensado siempre para compartir. Se suele hacer con carne de vacuno joven de la zona.",
+  "uses": [
+   "Plato principal para compartir",
+   "Menú de brasa con ensalada de rúcula",
+   "Corte laminado en mesa"
+  ],
+  "keep": "Mejor al momento. Si sobra, se lamina fino y se come frío con aceite y limón o se pasa 20 segundos por la brasa. No recalentar entera. Enfriar el sobrante en menos de 2 horas.",
+  "pro": "Pide chuletones del mismo grosor y peso para repetir el punto. Empieza en zona caliente y acaba en zona templada. Mantén las piezas en rejilla con sonda mientras se terminan otras mesas, sin pasar de 10 minutos.",
+  "related": [
+   "chuleton-a-la-brasa",
+   "sellado-y-reposo",
+   "vaca-vieja-y-buey",
+   "brasa-final-tras-baja-temperatura",
+   "t-bone-y-porterhouse"
+  ]
+ },
+ {
+  "id": "panzanella",
+  "name": "Panzanella",
+  "name_en": "Panzanella",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "crudo",
+  "aka": [
+   "ensalada de pan toscana",
+   "ensalada de pan y tomate",
+   "panzanella toscana",
+   "ensalada de pan seco"
+  ],
+  "summary": "Ensalada toscana de pan seco, tomate maduro, cebolla, pepino y albahaca, aliñada con aceite y vinagre y reposada hasta que el pan chupa el jugo.",
+  "what": "La panzanella es una ensalada de pan duro con tomate, que se aprovecha desde hace mucho en la cocina de la Toscana y del centro de Italia. El pan hace de esponja: absorbe el jugo del tomate, el vinagre y el aceite y queda blando pero con mordida. Por eso importa el pan: de miga firme y corteza gruesa, de un par de días. Es un plato de verano que funciona con el [[tomate]] en su mejor momento, y de paso es una buena forma de usar [[pan-del-dia-y-pan-viejo]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Pan rústico de 2-3 días",
+     "300 g"
+    ],
+    [
+     "Tomates maduros",
+     "600 g"
+    ],
+    [
+     "Pepino",
+     "150 g"
+    ],
+    [
+     "Cebolla roja",
+     "60 g"
+    ],
+    [
+     "Albahaca",
+     "15 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "80 ml"
+    ],
+    [
+     "Vinagre de vino tinto",
+     "30 ml"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ]
+   ],
+   "steps": [
+    "Corta el pan en dados de 2-3 cm. Si está tierno, sécalo en horno a 150 °C 10 minutos.",
+    "Corta el tomate en trozos irregulares, sala con la mitad de la sal y deja 15 minutos en un colador para recoger el jugo.",
+    "Pela y corta el pepino en medias lunas. Corta la cebolla en pluma fina y pásala 5 minutos por agua fría con una gota de vinagre.",
+    "Mezcla el jugo del tomate con vinagre, aceite y el resto de la sal: es el aliño.",
+    "Mezcla el pan con el aliño y deja 5 minutos para que empiece a absorber.",
+    "Añade tomate, pepino, cebolla y albahaca rota.",
+    "Deja reposar 20-30 minutos a temperatura ambiente y remueve antes de servir con un hilo de aceite."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pan : tomate",
+    "ratio": "1 : 2 en peso",
+    "note": "300 g de pan por 600 g de tomate"
+   },
+   {
+    "use": "Aliño",
+    "ratio": "aceite 80 ml : vinagre 30 ml",
+    "note": "cerca de 3 a 1, el tomate aporta acidez"
+   },
+   {
+    "use": "Reposo",
+    "ratio": "20-30 minutos",
+    "note": "menos, el pan queda seco; más, se deshace"
+   }
+  ],
+  "variants": [
+   {
+    "id": "ensalada-payesa",
+    "name": "Ensalada payesa",
+    "note": "Parecida idea de pan y producto local."
+   },
+   {
+    "id": "ensalada-campera",
+    "name": "Ensalada campera",
+    "note": "Con patata y huevo, más contundente."
+   },
+   {
+    "id": null,
+    "name": "Con anchoas o atún",
+    "note": "Un toque de pescado en conserva para convertirla en plato único."
+   }
+  ],
+  "keys": [
+   "Pan duro de miga firme; el de molde se convierte en papilla.",
+   "Tomate maduro y salado antes: su jugo es el aliño.",
+   "Reposo corto: pan blando por fuera y con mordida en el centro.",
+   "Cebolla remojada para quitar agresividad.",
+   "Aceite bueno al final, el sabor sin cocer cuenta."
+  ],
+  "errors": [
+   {
+    "p": "Pan empapado",
+    "fix": "Demasiado reposo o aliño en exceso. Reduce el líquido y sirve antes."
+   },
+   {
+    "p": "Pan seco",
+    "fix": "Poco jugo o pan muy duro. Rocía con jugo de tomate y espera 5 minutos."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Tomate sin madurar. Sube el vinagre y sala más; no es plato de invierno."
+   },
+   {
+    "p": "Albahaca negra",
+    "fix": "Se cortó con cuchillo y mucho antes. Romper a mano y añadir al final."
+   }
+  ],
+  "history": "Es un plato tradicional de campesinos de la Toscana y zonas vecinas, nacido de aprovechar el pan que sobraba. Antiguamente se remojaba el pan en agua y se escurría; hoy casi siempre se usa pan seco y el jugo del tomate. Existen muchas versiones según la casa.",
+  "uses": [
+   "Entrante frío de verano",
+   "Guarnición de pescado a la brasa",
+   "Plato único con anchoas",
+   "Aprovechamiento del pan del día"
+  ],
+  "keep": "Se monta al momento. Los componentes por separado, 24 horas en frío; el pan seco aguanta días en recipiente cerrado. Ya mezclada no pasa de 3 horas.",
+  "pro": "Pan seco y troceado al inicio; tomate salado y colado en cubetas. Mezcla por tandas pequeñas cada hora para controlar la textura. Se puede añadir pan crujiente por encima para contraste.",
+  "related": [
+   "tomate",
+   "tomate-raf-y-tomates-de-variedad",
+   "pan-del-dia-y-pan-viejo",
+   "ensalada-payesa",
+   "aceite-de-oliva",
+   "vinagres"
+  ]
+ },
+ {
+  "id": "polpo-alla-luciana",
+  "name": "Polpo alla luciana",
+  "name_en": "Octopus alla luciana",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "guiso",
+  "aka": [
+   "pulpo a la luciana",
+   "pulpo alla Santa Lucia",
+   "pulpo guisado con tomate",
+   "polpo in cassuola",
+   "pulpo en cazuela napolitano"
+  ],
+  "summary": "Pulpo cocido despacio en cazuela tapada con tomate, ajo, guindilla y perejil, casi sin añadir líquido.",
+  "what": "Es un guiso napolitano de [[pulpo-comun|pulpo]] en tomate, con ajo, guindilla, perejil y aceite, y en algunas casas aceitunas y alcaparras. El pulpo suelta su propio jugo y se cuece en él, sin añadir agua ni caldo; por eso la cazuela va tapada y a fuego bajo. El resultado es un pulpo tierno con una salsa corta, intensa y marina. Se sirve caliente con pan tostado para mojar. Es distinto del [[pulpo-a-la-brasa]], que parte de un pulpo ya cocido.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Pulpo limpio (mejor congelado previamente)",
+     "1,2 kg"
+    ],
+    [
+     "Tomate pelado triturado",
+     "400 g"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Guindilla",
+     "1 pequeña"
+    ],
+    [
+     "Perejil",
+     "10 g"
+    ],
+    [
+     "Aceitunas negras",
+     "40 g"
+    ],
+    [
+     "Alcaparras desaladas",
+     "20 g"
+    ],
+    [
+     "Pimienta y sal",
+     "poca sal"
+    ]
+   ],
+   "steps": [
+    "Descongela el pulpo en frío y lávalo. Corta los tentáculos en 2-3 trozos y la cabeza en cuartos.",
+    "Dora el ajo laminado con la guindilla en el aceite a fuego suave, sin que tome color.",
+    "Añade el tomate y cuece 5 minutos. Sala poco: el pulpo y las aceitunas ya aportan sal.",
+    "Incorpora el pulpo, las aceitunas y las alcaparras. Tapa bien.",
+    "Cuece a fuego muy suave 70-90 minutos, removiendo cada 20. El líquido debe apenas burbujear.",
+    "Comprueba que un cuchillo entra en la parte gruesa sin resistencia. Si hay mucho jugo, destapa 10 minutos para reducir.",
+    "Termina con perejil picado y un hilo de aceite crudo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pulpo por ración",
+    "ratio": "300 g crudo",
+    "note": "pierde cerca de un 40 % al cocer"
+   },
+   {
+    "use": "Tomate",
+    "ratio": "1 parte por 3 de pulpo",
+    "note": "400 g por 1,2 kg"
+   },
+   {
+    "use": "Cocción",
+    "ratio": "70-90 minutos a 90-95 °C",
+    "note": "según tamaño y congelado previo"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pulpo-a-feira",
+    "name": "Pulpo á feira",
+    "note": "Cocido en agua, con pimentón y aceite."
+   },
+   {
+    "id": "pulpitos-y-pulpo-baby",
+    "name": "Con pulpitos",
+    "note": "Cocción de 25-30 minutos."
+   },
+   {
+    "id": "salsa-pizzaiola",
+    "name": "Salsa pizzaiola",
+    "note": "Tomate con ajo y orégano, usado con carnes y pescado."
+   }
+  ],
+  "keys": [
+   "Congelar el pulpo antes de cocerlo lo ablanda.",
+   "Tapa bien y sin agua: su propio jugo es la salsa.",
+   "Fuego mínimo: si hierve fuerte, la carne se endurece.",
+   "Sal al final; el jugo del pulpo concentra al reducir.",
+   "Reposar 10 minutos en la salsa antes de servir."
+  ],
+  "errors": [
+   {
+    "p": "Pulpo gomoso",
+    "fix": "Hervor fuerte o poco tiempo. Cocina más y más suave."
+   },
+   {
+    "p": "Salsa muy líquida",
+    "fix": "Cazuela con demasiada tapa. Destapa al final y reduce."
+   },
+   {
+    "p": "Plato salado",
+    "fix": "Sal al inicio más aceitunas y alcaparras. Prueba antes de salar."
+   },
+   {
+    "p": "Ajo amargo",
+    "fix": "Se quemó en el aceite. Fuego bajo y añade el tomate pronto."
+   }
+  ],
+  "history": "El nombre alude a Santa Lucia, barrio marinero de Nápoles, y la receta es tradicional de esa cocina de costa. Existen versiones con y sin aceitunas y alcaparras. Se cocina desde hace mucho en cazuela de barro.",
+  "uses": [
+   "Plato principal de pescado",
+   "Tapa caliente con pan",
+   "Base de pasta con pulpo",
+   "Arroz con pulpo y su salsa"
+  ],
+  "keep": "Aguanta 3 días en frío en su salsa y mejora al segundo. Congelado hasta 2 meses. Regenera suave en cazuela con un chorro de agua.",
+  "pro": "Cocina varias cazuelas a la vez en horno a 120 °C tapadas, que da cocción pareja. En servicio, regenera por ración en cazuelita y termina con perejil. Si sirves a la brasa, marca los tentáculos 1 minuto antes de napar.",
+  "related": [
+   "pulpo-comun",
+   "cefalopodos",
+   "salsa-pizzaiola",
+   "pulpo-a-feira",
+   "guisos-largos",
+   "pulpo-a-la-brasa"
+  ]
+ },
+ {
+  "id": "caponata",
+  "name": "Caponata",
+  "name_en": "Sicilian caponata",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "guiso",
+  "aka": [
+   "caponata siciliana",
+   "caponata de berenjena",
+   "berenjena agridulce siciliana",
+   "caponata di melanzane"
+  ],
+  "summary": "Guiso frío de berenjena frita con apio, cebolla, tomate, aceitunas y alcaparras, ligado con vinagre y azúcar.",
+  "what": "La caponata es un plato agridulce de Sicilia. La [[berenjena]] se fríe aparte y se une a un sofrito de cebolla, apio y tomate que se cierra con vinagre y azúcar. Aceitunas verdes, alcaparras y piñones aportan sal y textura. Se come templada o fría y mejora de un día para otro. Existen versiones con pasas, con cacao o con pescado, según la zona. Es una de las mejores guarniciones frías para pescado a la plancha y carnes a la brasa.",
+  "base": {
+   "for": "8 raciones de guarnición",
+   "items": [
+    [
+     "Berenjenas",
+     "800 g"
+    ],
+    [
+     "Aceite para freír",
+     "500 ml"
+    ],
+    [
+     "Apio",
+     "150 g"
+    ],
+    [
+     "Cebolla",
+     "150 g"
+    ],
+    [
+     "Tomate triturado",
+     "300 g"
+    ],
+    [
+     "Aceitunas verdes sin hueso",
+     "60 g"
+    ],
+    [
+     "Alcaparras desaladas",
+     "30 g"
+    ],
+    [
+     "Piñones",
+     "20 g"
+    ],
+    [
+     "Pasas",
+     "30 g"
+    ],
+    [
+     "Azúcar",
+     "30 g"
+    ],
+    [
+     "Vinagre de vino blanco",
+     "80 ml"
+    ],
+    [
+     "Aceite de oliva",
+     "40 ml"
+    ],
+    [
+     "Albahaca",
+     "unas hojas"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Corta la berenjena en dados de 2-3 cm, sala 20 minutos y seca.",
+    "Fríe a 175 °C por tandas hasta dorar. Escurre sobre rejilla.",
+    "Escalda el apio en dados 2 minutos y refresca.",
+    "Sofríe la cebolla en el aceite de oliva 8 minutos, añade el apio, el tomate y cuece 10 minutos.",
+    "Disuelve el azúcar en el vinagre, añádelo con aceitunas, alcaparras y pasas, y cocina 5 minutos.",
+    "Incorpora la berenjena, mezcla con cuidado y cuece 5 minutos más, sin romper los dados.",
+    "Enfría en la misma bandeja. Al servir, añade piñones tostados y albahaca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Agridulce",
+    "ratio": "80 ml de vinagre por 30 g de azúcar",
+    "note": "algo menos de 3 a 1; es un punto de partida, prueba y ajusta antes de enfriar (al enfriar el dulce se nota menos)"
+   },
+   {
+    "use": "Berenjena : sofrito",
+    "ratio": "800 g de berenjena por 600 g de sofrito",
+    "note": "sin contar la fritura"
+   },
+   {
+    "use": "Ración de guarnición",
+    "ratio": "130-150 g",
+    "note": "rinde unos 1,1 kg para 8 raciones, templada o fría"
+   }
+  ],
+  "variants": [
+   {
+    "id": "berenjenas-fritas-con-miel",
+    "name": "Berenjena frita con miel",
+    "note": "Versión sencilla de tapa."
+   },
+   {
+    "id": "crema-berenjena-brasa",
+    "name": "Berenjena a la brasa",
+    "note": "Versión asada, más ligera."
+   },
+   {
+    "id": "salsas-agridulces-y-gastriques",
+    "name": "Gastrique",
+    "note": "El mismo principio de azúcar y vinagre para salsas."
+   }
+  ],
+  "keys": [
+   "Fritura de la berenjena aparte, bien dorada y seca.",
+   "Agridulce al final, con prueba: tiene que equilibrar y no empalagar.",
+   "Dados enteros; no remover en exceso.",
+   "Reposo de 12-24 horas para que se integren los sabores.",
+   "Servir templada, no helada."
+  ],
+  "errors": [
+   {
+    "p": "Berenjena blanda y grasienta",
+    "fix": "Aceite poco caliente o mojada. Fríe a 175 °C y escurre."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Azúcar de más. Corrige con un poco más de vinagre y sal."
+   },
+   {
+    "p": "Aguada",
+    "fix": "Tomate sin reducir. Cuece destapado unos minutos."
+   },
+   {
+    "p": "Apio duro",
+    "fix": "Sin escaldar. Dos minutos en agua hirviendo antes del guiso."
+   }
+  ],
+  "history": "Es un plato tradicional siciliano, con variantes según la ciudad y la casa. Combina productos de huerta con aceitunas y alcaparras de la zona. No conviene fijar su origen exacto.",
+  "uses": [
+   "Entrante frío con pan",
+   "Guarnición de pescado a la plancha",
+   "Relleno de bocadillo",
+   "Acompañamiento de carne a la brasa"
+  ],
+  "keep": "5 días en frío en recipiente cerrado, cubierta con un poco de aceite. Se puede congelar sin piñones. Atempera 20 minutos antes de servir.",
+  "pro": "Prepara la caponata el día antes y guárdala en cubeta GN. Los piñones y la albahaca se añaden al emplatar para mantener textura. Funciona bien como base de una tapa con pan tostado a la brasa.",
+  "related": [
+   "berenjena",
+   "fritura",
+   "salsas-agridulces-y-gastriques",
+   "aceitunas-y-alcaparras",
+   "verduras-marinadas",
+   "tomate-alinado"
+  ]
+ },
+ {
+  "id": "pollo-alla-cacciatora",
+  "name": "Pollo alla cacciatora",
+  "name_en": "Chicken cacciatora",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "guiso",
+  "aka": [
+   "pollo a la cazadora",
+   "pollo cacciatore",
+   "pollo alla cacciatora",
+   "pollo guisado a la italiana"
+  ],
+  "summary": "Pollo troceado, dorado y guisado con sofrito, vino, tomate y hierbas leñosas hasta que la salsa queda corta y la carne tierna.",
+  "what": "La cacciatora, «a la cazadora», es un guiso rústico italiano con muchas versiones regionales: con tomate o sin él, con vino blanco o tinto, con setas o aceitunas. Aquí va la versión de [[sofrito]] de cebolla, zanahoria y apio, vino tinto, tomate, romero y salvia. El truco está en dorar bien el pollo, desglasar a fondo y terminar con una salsa que cubra sin ahogar. Es un buen uso del [[pollo-y-aves|pollo]] de corral y se puede preparar con conejo.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Pollo troceado en 8-10 piezas",
+     "1,6 kg"
+    ],
+    [
+     "Aceite de oliva",
+     "40 ml"
+    ],
+    [
+     "Cebolla",
+     "150 g"
+    ],
+    [
+     "Zanahoria",
+     "60 g"
+    ],
+    [
+     "Apio",
+     "60 g"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Vino tinto",
+     "150 ml"
+    ],
+    [
+     "Tomate triturado",
+     "300 g"
+    ],
+    [
+     "Caldo de pollo",
+     "150 ml"
+    ],
+    [
+     "Romero y salvia",
+     "2 ramas y 4 hojas"
+    ],
+    [
+     "Aceitunas negras (opcional)",
+     "40 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Seca el pollo y sazona. Dora las piezas en el aceite, a fuego fuerte y por tandas, 4-5 minutos por lado. Reserva.",
+    "En la misma cazuela, sofríe cebolla, zanahoria y apio picados 8 minutos con el ajo.",
+    "Desglasa con el vino y reduce a la mitad raspando el fondo.",
+    "Añade tomate, caldo y hierbas. Devuelve el pollo con su jugo.",
+    "Tapa a medias y cuece a fuego suave 35-40 minutos. Dale la vuelta a media cocción.",
+    "El muslo está listo cuando el hueso se mueve; la pechuga, a 74 °C. Saca las piezas finas antes.",
+    "Reduce la salsa unos minutos destapada. Añade aceitunas al final y corrige de sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pollo por ración",
+    "ratio": "400 g con hueso",
+    "note": "un cuarto de pollo"
+   },
+   {
+    "use": "Salsa",
+    "ratio": "190 ml de líquido por kg de pollo",
+    "note": "150 ml de vino y 150 ml de caldo para 1,6 kg; el tomate aporta el resto"
+   },
+   {
+    "use": "Cocción",
+    "ratio": "35-40 minutos",
+    "note": "muslos y contramuslos; pechuga 20 minutos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "estofados-al-vino",
+    "name": "Estofado al vino",
+    "note": "Principio de cocción similar con otras carnes."
+   },
+   {
+    "id": "guisos-de-caza",
+    "name": "Con conejo o caza",
+    "note": "Versión de caza, con más tiempo de cocción según la pieza."
+   },
+   {
+    "id": "pollo-al-ajillo",
+    "name": "Pollo al ajillo",
+    "note": "Versión española más sencilla."
+   }
+  ],
+  "keys": [
+   "Dorado profundo de la piel antes del guiso.",
+   "Desglasar el fondo para que el vino aporte sabor, no alcohol.",
+   "Pechuga y muslo no cuecen igual: sácala antes.",
+   "Salsa corta que nape, no sopa.",
+   "Hierbas leñosas enteras y retiradas al final."
+  ],
+  "errors": [
+   {
+    "p": "Pollo hervido",
+    "fix": "Fuego fuerte o sin dorar. Dora bien y cuece suave."
+   },
+   {
+    "p": "Pechuga seca",
+    "fix": "Mismo tiempo que el muslo. Retira a 74 °C."
+   },
+   {
+    "p": "Salsa ácida",
+    "fix": "Tomate poco cocido. Cuece más y baja con una pizca de azúcar."
+   },
+   {
+    "p": "Piel blanda",
+    "fix": "Se tapó del todo. Cuece con la tapa entreabierta."
+   }
+  ],
+  "history": "Es un plato campesino de toda Italia, con versiones propias en cada región. El nombre alude a una cocina de caza que aprovechaba lo que había en casa. Hoy se hace sobre todo con pollo.",
+  "uses": [
+   "Plato principal de pollo",
+   "Menú de cocina casera italiana",
+   "Relleno de pasta al horno",
+   "Acompañado de polenta o patata"
+  ],
+  "keep": "4 días en frío, mejora al segundo. Congelado 2 meses. Regenera tapado a 150 °C 20 minutos, con el centro a 74 °C como mínimo.",
+  "pro": "Para producción, dora el pollo en el josper o en la plancha antes de entrar en la cazuela, lo que aporta un matiz de brasa. Cocina en lotes en horno a 160 °C tapado. En el pase, sirve el muslo con salsa y retoca con hierbas frescas.",
+  "related": [
+   "sofrito",
+   "pollo-y-aves",
+   "estofados-al-vino",
+   "guisos-largos",
+   "sellado-y-reposo",
+   "pollo-al-ajillo"
+  ]
+ },
+ {
+  "id": "fritto-misto",
+  "name": "Fritto misto",
+  "name_en": "Italian mixed fry",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "fritura",
+  "aka": [
+   "fritura mixta italiana",
+   "fritto misto di mare",
+   "fritura de pescado y verduras",
+   "frito mixto"
+  ],
+  "summary": "Fritura variada de pescado, marisco y verdura con harina fina, a 180 °C, en tandas cortas y servida seca y crujiente.",
+  "what": "El fritto misto es la fritura mixta italiana. Hay versiones de mar (calamar, gamba, boquerón, pescadito) y de tierra (verduras, queso, carne). Se pasa todo por harina o una mezcla de harina y sémola, se sacude y se fríe en aceite limpio y caliente. Lo que lo define es el contraste: cada pieza tiene su tiempo y se saca cuando está justa. Se sirve en cucurucho o en plato con limón y sal. En nuestra casa se conecta con el [[pescaito-frito|pescaíto]] andaluz y la [[fritura]] general.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Calamar limpio en anillas",
+     "200 g"
+    ],
+    [
+     "Gambas peladas",
+     "200 g"
+    ],
+    [
+     "Boquerones o pescadito pequeño limpio",
+     "150 g"
+    ],
+    [
+     "Calabacín en bastones",
+     "200 g"
+    ],
+    [
+     "Harina de trigo",
+     "100 g"
+    ],
+    [
+     "Sémola de trigo duro fina",
+     "50 g"
+    ],
+    [
+     "Aceite de fritura",
+     "2 l"
+    ],
+    [
+     "Sal fina",
+     "al gusto"
+    ],
+    [
+     "Limón",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Seca bien todo el género con papel. La humedad es el enemigo del crujiente.",
+    "Mezcla harina y sémola. Pasa los calamares y el pescado pequeño, sacude con un colador.",
+    "Calienta el aceite a 180 °C. No freír con menos de 175 °C ni más de 190 °C.",
+    "Fríe en tandas pequeñas: calamar 1 minuto y medio, gamba 1 minuto, boquerón 1-2 minutos, calabacín 2 minutos.",
+    "Saca con espumadera y escurre sobre rejilla con papel, sin cubrir.",
+    "Sala al instante, mientras está caliente.",
+    "Sirve en cucurucho o bandeja con limón, a la mesa inmediatamente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Harina",
+    "ratio": "1 parte de rebozado por 5 de producto",
+    "note": "capa fina; poca harina"
+   },
+   {
+    "use": "Aceite",
+    "ratio": "10 veces el peso del producto por tanda",
+    "note": "2 l para tandas de 150-200 g; así el aceite no baja de 175 °C"
+   },
+   {
+    "use": "Temperatura",
+    "ratio": "180 °C",
+    "note": "según tamaño; el calamar pide la franja alta"
+   }
+  ],
+  "variants": [
+   {
+    "id": "calamares-a-la-romana",
+    "name": "Calamares a la romana",
+    "note": "Solo calamar en rebozado más grueso."
+   },
+   {
+    "id": "tempura",
+    "name": "Tempura",
+    "note": "Rebozado ligero y húmedo, otra técnica."
+   },
+   {
+    "id": "rebozados-y-empanados",
+    "name": "Rebozados y empanados",
+    "note": "Otras coberturas posibles."
+   }
+  ],
+  "keys": [
+   "Producto bien seco y harinado justo antes de freír.",
+   "Aceite limpio y a temperatura constante.",
+   "Tandas pequeñas para no bajar el aceite.",
+   "Sal fina al sacar, no antes.",
+   "Servir en 2 minutos: a los 5 el crujiente se pierde."
+  ],
+  "errors": [
+   {
+    "p": "Fritura blanda",
+    "fix": "Aceite frío o tanda grande. Fríe por partes y recupera temperatura."
+   },
+   {
+    "p": "Harina pastosa",
+    "fix": "Producto mojado o harina sin sacudir. Tamiza el exceso."
+   },
+   {
+    "p": "Calamar duro",
+    "fix": "Pasado de tiempo. Máximo 2 minutos."
+   },
+   {
+    "p": "Sabor a aceite viejo",
+    "fix": "Filtra y cambia el aceite según uso."
+   }
+  ],
+  "history": "Es una fritura tradicional de la cocina italiana en todas sus costas y ciudades, con composiciones distintas en cada zona. Es primo cercano de la fritura andaluza y de otras tradiciones mediterráneas.",
+  "uses": [
+   "Entrante para compartir",
+   "Plato de verano",
+   "Tapa caliente en cucurucho",
+   "Base de menú de mar"
+  ],
+  "keep": "No se guarda. El género limpio y seco aguanta 2-3 horas en frío; se harina justo antes de freír. Los restos se recalientan en horno a 200 °C 4 minutos.",
+  "pro": "Prepara el género limpio y seco en bandejas por separado. Usa una freidora con temperatura estable y filtra al cerrar. Los fritos van sobre rejilla caliente y se montan en el pase a la vez.",
+  "related": [
+   "fritura",
+   "pescaito-frito",
+   "calamares-a-la-romana",
+   "rebozados-y-empanados",
+   "aceite-de-fritura",
+   "tempura"
+  ]
+ },
+ {
+  "id": "acqua-pazza",
+  "name": "Pescado all'acqua pazza",
+  "name_en": "Fish in crazy water",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "hervido",
+  "aka": [
+   "acqua pazza",
+   "pescado en agua loca",
+   "pescado en agua pazza",
+   "pescado al caldo de tomate y ajo"
+  ],
+  "summary": "Pescado cocido suavemente en un caldo corto de agua, tomate cherry, ajo, guindilla y perejil.",
+  "what": "El «agua loca» es una cocción de pescado en un caldo ligero y rápido de agua, tomate fresco, ajo, aceite y guindilla. Es típica de la costa del sur de Italia. El caldo se hace en pocos minutos y el pescado cuece dentro, a baja temperatura, sin hervir. Es plato ligero, de sabor limpio, ideal para [[pescado-de-roca]] o una pieza entera de [[dorada-y-lubina]]. Se sirve en su caldo con pan tostado a la brasa.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Filetes de pescado blanco con piel de 180 g",
+     "4"
+    ],
+    [
+     "Tomate cherry",
+     "250 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "40 ml"
+    ],
+    [
+     "Agua",
+     "400 ml"
+    ],
+    [
+     "Vino blanco (opcional)",
+     "50 ml"
+    ],
+    [
+     "Perejil",
+     "10 g"
+    ],
+    [
+     "Guindilla",
+     "1 pequeña"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Dora el ajo y la guindilla en el aceite, a fuego suave 1 minuto.",
+    "Añade los tomates partidos por la mitad y rehoga 3 minutos, hasta que suelten jugo.",
+    "Vierte el vino, deja evaporar y añade el agua. Cuece 8-10 minutos hasta tener un caldo con cuerpo.",
+    "Sala el pescado 10 minutos antes y colócalo con la piel hacia arriba.",
+    "Baja el fuego: el caldo apenas debe temblar, a 85-90 °C. Tapa y cuece 6-8 minutos.",
+    "Retira cuando el centro llegue a 52-54 °C y la carne se separe en lascas; sigue subiendo unos grados fuera del caldo.",
+    "Sirve en plato hondo con el caldo, perejil picado y un hilo de aceite crudo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Líquido",
+    "ratio": "100 ml de agua por ración",
+    "note": "el caldo cubre hasta la mitad del pescado"
+   },
+   {
+    "use": "Tomate",
+    "ratio": "60 g por ración",
+    "note": "cherry, muy maduro"
+   },
+   {
+    "use": "Cocción",
+    "ratio": "6-8 minutos filetes, 20-25 minutos pieza de 1,2 kg",
+    "note": "a 85-90 °C, sin hervir"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-entero",
+    "name": "Pescado entero",
+    "note": "Pieza de 1,2 kg con más tiempo y caldo."
+   },
+   {
+    "id": "guisat-de-peix",
+    "name": "Guisat de peix",
+    "note": "Versión balear más contundente."
+   },
+   {
+    "id": "caldo-de-roca",
+    "name": "Caldo de roca",
+    "note": "Sustituye el agua por un caldo más concentrado."
+   }
+  ],
+  "keys": [
+   "Caldo sencillo y rápido: agua, tomate y ajo bastan.",
+   "Cocción sin hervir para que el pescado quede jugoso.",
+   "Piel hacia arriba y tapa: se cuece al vapor del caldo.",
+   "Aceite crudo al final, que da frescor.",
+   "Servir enseguida en plato caliente."
+  ],
+  "errors": [
+   {
+    "p": "Pescado seco",
+    "fix": "Hervor fuerte o tiempo excesivo. Cocina a 85-90 °C y retira a 52-54 °C."
+   },
+   {
+    "p": "Caldo insípido",
+    "fix": "Poco tomate o poco reducido. Cuece el caldo 10 minutos antes de poner el pescado."
+   },
+   {
+    "p": "Plato grasiento",
+    "fix": "Aceite en exceso en la cocción. Deja la mayor parte para el final."
+   },
+   {
+    "p": "Pescado deshecho",
+    "fix": "Filete fino o movido. No lo toques durante la cocción."
+   }
+  ],
+  "history": "Es una receta tradicional de la costa de Campania y del sur de Italia. Se explica de varias formas el nombre, ligado a la sencillez del caldo. Es un plato clásico de pescador.",
+  "uses": [
+   "Plato principal ligero",
+   "Menú de pescado de mediodía",
+   "Cena de verano",
+   "Opción sin gluten ni nata"
+  ],
+  "keep": "Se hace al momento. El caldo se prepara con 24 horas y se guarda frío; el pescado entra al pedido.",
+  "pro": "Caldo base en lote y enfriado. Por ración, calentar 120 ml, añadir pescado y tapar. Cocción en 7 minutos. Termina en el pase con perejil y aceite crudo.",
+  "related": [
+   "pescado-de-roca",
+   "dorada-y-lubina",
+   "pescado-entero",
+   "guisat-de-peix",
+   "caldo-de-roca",
+   "coccion-de-marisco"
+  ]
+ },
+ {
+  "id": "espaguetis-con-almejas",
+  "name": "Spaghetti alle vongole",
+  "name_en": "Spaghetti with clams",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "hervido",
+  "aka": [
+   "espaguetis con almejas",
+   "spaghetti vongole",
+   "pasta con almejas",
+   "spaghetti alle vongole veraci"
+  ],
+  "summary": "Espaguetis terminados en sartén con almejas abiertas al vino, ajo y perejil, ligados con el almidón y el jugo de las almejas.",
+  "what": "Plato napolitano y de toda la costa italiana en el que la pasta se termina dentro del jugo de las almejas. La salsa no se prepara aparte: se forma con el líquido que sueltan las [[mejillon-y-almeja|almejas]] al abrirse, el aceite, el vino y el almidón del agua de cocción. Se sirve «bianco», sin tomate, aunque algunas casas añaden un poco de tomate fresco. Mucho depende de la limpieza de las almejas y del punto de sal: no se sala casi nada, porque el marisco ya aporta.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Espaguetis",
+     "360 g"
+    ],
+    [
+     "Almejas finas o chirlas, purgadas",
+     "1,2 kg"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Vino blanco seco",
+     "100 ml"
+    ],
+    [
+     "Perejil",
+     "15 g"
+    ],
+    [
+     "Guindilla",
+     "1 pequeña"
+    ],
+    [
+     "Agua de cocción de la pasta",
+     "150 ml"
+    ],
+    [
+     "Sal",
+     "poca"
+    ]
+   ],
+   "steps": [
+    "Purga las almejas 2 horas en agua con 35 g de sal por litro, en frío y sin luz. Lávalas.",
+    "Pon agua a hervir con 8 g de sal por litro (menos que de costumbre). Cuece la pasta 2 minutos menos de lo indicado.",
+    "Mientras, dora el ajo y la guindilla en 40 ml de aceite, a fuego suave.",
+    "Sube el fuego, añade las almejas y el vino, tapa y espera 3-4 minutos hasta que se abran. Retira las que sigan cerradas y no las comas.",
+    "Añade la pasta escurrida y 100 ml de agua de cocción. Salta o remueve 1-2 minutos hasta que la salsa ligue.",
+    "Retira del fuego, añade el aceite restante y el perejil, y vuelve a mover para emulsionar.",
+    "Sirve enseguida en plato caliente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almejas por ración",
+    "ratio": "300 g con concha",
+    "note": "para 90 g de pasta"
+   },
+   {
+    "use": "Purga",
+    "ratio": "35 g de sal por litro de agua",
+    "note": "2 horas; sin agua dulce"
+   },
+   {
+    "use": "Agua de cocción",
+    "ratio": "25-40 ml por ración",
+    "note": "para ligar la salsa"
+   }
+  ],
+  "variants": [
+   {
+    "id": "almeja-japonesa-y-de-cultivo",
+    "name": "Con almeja de cultivo",
+    "note": "Más suave; necesita algo más de sal y vino."
+   },
+   {
+    "id": "fabes-con-almejas",
+    "name": "Fabes con almejas",
+    "note": "Mismo principio de jugo de almeja con legumbre."
+   },
+   {
+    "id": "coccion-de-pasta-y-noquis",
+    "name": "Cocción de pasta",
+    "note": "Principios del agua de cocción y mantecado."
+   }
+  ],
+  "keys": [
+   "Almejas purgadas: la arena arruina el plato.",
+   "Pasta que acaba de cocer en la sartén, no antes.",
+   "Poca sal: el jugo de las almejas concentra.",
+   "Agua de cocción para emulsionar con el aceite.",
+   "Almejas vivas: descartar las rotas, las abiertas que no cierran al tocarlas y las que no abren al cocinar."
+  ],
+  "errors": [
+   {
+    "p": "Arena",
+    "fix": "Purga insuficiente. Dos horas en agua salada y lavar de nuevo."
+   },
+   {
+    "p": "Salsa líquida",
+    "fix": "Falta almidón o reducción. Añade agua de cocción poco a poco y salta."
+   },
+   {
+    "p": "Almejas gomosas",
+    "fix": "Demasiado fuego o tiempo. Retira las que abren y deja el resto."
+   },
+   {
+    "p": "Plato salado",
+    "fix": "Sal en el agua y en la salsa. Reduce la sal del agua."
+   },
+   {
+    "p": "Almeja que no abre",
+    "fix": "Estaba muerta o dañada: se tira, no se fuerza. Tampoco se usan las rotas ni las abiertas que no cierren antes de cocinar."
+   }
+  ],
+  "history": "Es un clásico de la cocina napolitana y de la costa italiana, con versiones con y sin tomate. Se preparaba tradicionalmente con almeja verace, de pequeño tamaño y sabor marcado.",
+  "uses": [
+   "Primer plato de pescado",
+   "Plato principal con ensalada",
+   "Menú de mar de verano",
+   "Base de risotto de almejas"
+  ],
+  "keep": "Se hace al momento. Las almejas purgadas aguantan 24 horas en frío tapadas con paño húmedo. La salsa no se guarda.",
+  "pro": "Almejas purgadas y en bandeja con hielo. Mise en place de ajo, vino y perejil. La pasta se cuece 2 minutos menos de lo que marca el paquete y se termina por ración en sartén ancha, en 2 minutos. Utiliza sartenes del mismo tamaño para pase rápido.",
+  "related": [
+   "mejillon-y-almeja",
+   "almeja-japonesa-y-de-cultivo",
+   "coccion-de-pasta-y-noquis",
+   "pasta-seca",
+   "emulsiones-al-momento",
+   "coccion-de-marisco"
+  ]
+ },
+ {
+  "id": "orecchiette-con-cime-di-rapa",
+  "name": "Orecchiette con cime di rapa",
+  "name_en": "Orecchiette with turnip tops",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "hervido",
+  "aka": [
+   "orecchiette con brotes de nabo",
+   "orecchiette con grelos",
+   "orecchiette con cime di rapa y anchoas",
+   "orecchiette alle cime di rapa"
+  ],
+  "summary": "Pasta de la Apulia con brotes de nabo cocidos en la misma agua, salteados con ajo, anchoa y guindilla.",
+  "what": "Plato típico de Apulia. La verdura, brotes de nabo con su flor y hojas, ligeramente amarga, se cuece en la misma agua que la pasta y se saltea con ajo, anchoa y guindilla. La pasta, orecchiette, tiene forma de pequeña oreja que recoge la verdura. En España el producto más cercano son los grelos o los brotes de nabo; también sirve el brócoli rabe o el brócoli de hoja. Las anchoas se deshacen en el aceite y sazonan sin sabor a pescado.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Orecchiette secas",
+     "360 g"
+    ],
+    [
+     "Brotes de nabo o grelos limpios",
+     "500 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Anchoas en aceite",
+     "30 g"
+    ],
+    [
+     "Guindilla",
+     "1"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Pan rallado tostado (opcional)",
+     "30 g"
+    ],
+    [
+     "Sal",
+     "10 g por litro de agua"
+    ]
+   ],
+   "steps": [
+    "Limpia la verdura: hojas tiernas y flores, tallos gruesos pelados y partidos.",
+    "Hierve 4 litros de agua con 40 g de sal y echa la pasta.",
+    "Con la pasta a medias, a los 3-4 minutos, añade los tallos; cuando falten 4 minutos añade hojas y flores. Todo termina a la vez, 10-12 minutos si es seca (sigue el paquete).",
+    "Mientras, dora ajo y guindilla en el aceite a fuego suave. Añade las anchoas y deshaz.",
+    "Escurre pasta y verdura, reservando un vaso de agua.",
+    "Pasa todo a la sartén con 100 ml de agua; salta 1-2 minutos para ligar. Aplasta algo de verdura con la cuchara.",
+    "Sirve con pan rallado tostado y un hilo de aceite."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pasta",
+    "ratio": "90 g por ración",
+    "note": "seca"
+   },
+   {
+    "use": "Verdura",
+    "ratio": "125 g limpia por ración",
+    "note": "cerca de un 40 % de merma"
+   },
+   {
+    "use": "Anchoa",
+    "ratio": "7 g por ración",
+    "note": "se funde en el aceite"
+   }
+  ],
+  "variants": [
+   {
+    "id": "coles-y-brasicas",
+    "name": "Con otras brásicas",
+    "note": "Brócoli, grelos o kale con la misma técnica."
+   },
+   {
+    "id": "salazones-y-huevas",
+    "name": "Anchoas y salazones",
+    "note": "Sazonado con anchoa; puedes añadir bottarga."
+   },
+   {
+    "id": null,
+    "name": "Con salchicha",
+    "note": "Se añade salchicha desmigada y dorada."
+   }
+  ],
+  "keys": [
+   "Verdura y pasta en la misma agua: la pasta toma el sabor.",
+   "Cocer los tallos antes que las hojas.",
+   "Anchoa deshecha a fuego bajo; no debe freírse.",
+   "Verdura aplastada parcialmente para ligar con la pasta.",
+   "Un poco de amargor es parte del plato; no lo corrijas de más."
+  ],
+  "errors": [
+   {
+    "p": "Verdura amarilla",
+    "fix": "Cocción larga. Tiempo exacto y sirve enseguida."
+   },
+   {
+    "p": "Amargor excesivo",
+    "fix": "Tallos viejos o hoja basta. Pela y cuece más los tallos."
+   },
+   {
+    "p": "Pasta sin ligar",
+    "fix": "Poca agua en la sartén. Añade agua de cocción y salta."
+   },
+   {
+    "p": "Sabor fuerte a anchoa",
+    "fix": "Se frió. Deshaz con calor bajo."
+   }
+  ],
+  "history": "Es una receta tradicional de Apulia, en el sur de Italia, de cocina casera. Las orecchiette son una pasta fresca típica de esa región. El plato se prepara en invierno, con la verdura de temporada.",
+  "uses": [
+   "Primer plato vegetal",
+   "Plato principal con anchoas",
+   "Menú de temporada",
+   "Relleno de empanada con la verdura"
+  ],
+  "keep": "La verdura cocida aguanta 2 días en frío. La pasta se hace al momento. No recalentar ya mezclada.",
+  "pro": "Cuece la verdura en lotes y reserva escurrida. La pasta se cocina por tandas y se termina en sartén. Usa pasta seca de calidad con textura rugosa. El pan tostado se mantiene en recipiente seco.",
+  "related": [
+   "coles-y-brasicas",
+   "pasta-seca",
+   "coccion-de-pasta-y-noquis",
+   "salazones-y-huevas",
+   "verduras-de-hoja-salteadas",
+   "pasta-fresca"
+  ]
+ },
+ {
+  "id": "pasta-e-fagioli",
+  "name": "Pasta e fagioli",
+  "name_en": "Pasta and beans",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "guiso",
+  "aka": [
+   "pasta y alubias",
+   "pasta fagioli",
+   "pasta con alubias",
+   "sopa de pasta y alubias"
+  ],
+  "summary": "Guiso espeso de alubias y pasta corta, con sofrito, hierbas y parte de las legumbres trituradas para dar cuerpo.",
+  "what": "Plato de cuchara de la cocina italiana, tradicional en casi todas las regiones con variantes. Se parte de un sofrito, se cuecen las alubias con hierbas, se tritura una parte para dar cremosidad y se cuece la pasta directamente en el guiso. El almidón de la pasta espesa el conjunto. La densidad final debe ser de crema espesa, que casi se sostenga en la cuchara, no de sopa. Se trabaja igual que la [[coccion-de-legumbres|cocción de legumbres]], con la pasta añadida al final.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Alubias secas (cannellini o borlotti), remojadas",
+     "300 g"
+    ],
+    [
+     "Cebolla",
+     "100 g"
+    ],
+    [
+     "Zanahoria",
+     "60 g"
+    ],
+    [
+     "Apio",
+     "60 g"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Panceta o corteza de jamón (opcional)",
+     "60 g"
+    ],
+    [
+     "Tomate triturado",
+     "100 g"
+    ],
+    [
+     "Romero",
+     "1 rama"
+    ],
+    [
+     "Agua o caldo",
+     "1,5 l"
+    ],
+    [
+     "Pasta corta (ditalini o macarrón pequeño)",
+     "150 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "50 ml"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Remoja las alubias 10-12 horas. Escurre.",
+    "Sofríe cebolla, zanahoria, apio, ajo y panceta en 30 ml de aceite 10 minutos a fuego medio.",
+    "Añade el tomate y el romero. Incorpora las alubias y cubre con agua o caldo. Hierve fuerte los primeros 10 minutos (las alubias rojas y blancas crudas lo necesitan) y baja el fuego.",
+    "Cuece a fuego suave 60-90 minutos, hasta que estén cremosas. Sala al final.",
+    "Tritura un tercio del guiso y devuélvelo a la cazuela.",
+    "Lleva a hervor y añade la pasta. Cuece 8-10 minutos removiendo, añadiendo agua caliente si espesa demasiado.",
+    "Deja reposar 10 minutos. Sirve con aceite crudo y pimienta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Alubia : pasta",
+    "ratio": "2 : 1 en seco",
+    "note": "300 g de alubia por 150 g de pasta"
+   },
+   {
+    "use": "Líquido",
+    "ratio": "5 veces el peso de la alubia seca",
+    "note": "1,5 l para 300 g; ajusta al final"
+   },
+   {
+    "use": "Triturado",
+    "ratio": "un tercio del guiso",
+    "note": "da cuerpo sin perder la textura de grano"
+   }
+  ],
+  "variants": [
+   {
+    "id": "legumbres",
+    "name": "Con otras legumbres",
+    "note": "Garbanzos o lentejas, tiempos distintos."
+   },
+   {
+    "id": "caldo-de-cortezas-de-queso",
+    "name": "Con caldo de cortezas",
+    "note": "Da sabor y untuosidad."
+   },
+   {
+    "id": "alubias-de-tolosa",
+    "name": "Con alubias de Tolosa",
+    "note": "Variedad local de grano negro, muy cremosa."
+   }
+  ],
+  "keys": [
+   "Remojo y cocción lenta para alubias cremosas.",
+   "Triturar parte del guiso en vez de añadir harina.",
+   "Pasta cocida en el guiso: libera almidón y espesa.",
+   "Más líquido en la reserva: el guiso sigue espesando al reposar.",
+   "Aceite crudo al final."
+  ],
+  "errors": [
+   {
+    "p": "Pasta pasada",
+    "fix": "Tiempo excesivo. Cuece al dente; seguirá en el calor."
+   },
+   {
+    "p": "Guiso demasiado espeso",
+    "fix": "Añade agua caliente o caldo al regenerar."
+   },
+   {
+    "p": "Alubias duras",
+    "fix": "Alubia vieja, o sal y ácido en exceso al inicio. Usa alubia del año, sala cuando estén casi tiernas y no pases de 100 g de tomate."
+   },
+   {
+    "p": "Sabor soso",
+    "fix": "Falta de sofrito. Cocina más el sofrito y sube la sal."
+   }
+  ],
+  "history": "Es un plato de cuchara tradicional italiano de cocina campesina, con versiones por regiones. Utiliza pocas materias primas y es de aprovechamiento. En algunas zonas lleva más caldo, en otras es casi un puré.",
+  "uses": [
+   "Plato único de invierno",
+   "Primer plato de cuchara",
+   "Menú de cocina casera",
+   "Acompañamiento de pescado azul a la brasa"
+  ],
+  "keep": "Mejora al día siguiente. Sin pasta aguanta 4 días en frío y 2 meses congelado. Añade la pasta al regenerar.",
+  "pro": "Prepara el guiso de alubia sin pasta en lote y abátelo. En servicio, regenera por tandas y cuece la pasta en el guiso. Ajusta densidad con caldo. Termina con aceite y romero.",
+  "related": [
+   "coccion-de-legumbres",
+   "legumbres",
+   "sofrito",
+   "pasta-seca",
+   "caldo-de-cortezas-de-queso",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "gratin-dauphinois",
+  "name": "Gratin dauphinois",
+  "name_en": "Gratin dauphinois",
+  "cat": "tecnicas",
+  "group": "Cocina francesa",
+  "technique": "gratinado",
+  "aka": [
+   "gratinado delfinés",
+   "patatas al gratén francesas",
+   "gratén de patatas con nata",
+   "gratin de patata"
+  ],
+  "summary": "Patatas laminadas finas cocidas lentamente en nata y leche con ajo, hasta quedar cremosas y doradas por arriba.",
+  "what": "Es un plato clásico de la región francesa del Delfinado. Se hace con patata laminada fina, nata, leche y ajo, y se hornea a temperatura moderada hasta que el líquido espesa con el almidón. La versión tradicional no lleva queso; el queso lo añaden las versiones de otras zonas, como la saboyana. Es distinta del gratinado con salsa [[mornay|mornay]]: aquí la salsa se forma con la propia patata. Elige [[patata-y-boniato|patata]] de carne firme y almidón medio.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Patata",
+     "1 kg"
+    ],
+    [
+     "Nata para cocinar (35 % grasa)",
+     "300 ml"
+    ],
+    [
+     "Leche entera",
+     "300 ml"
+    ],
+    [
+     "Ajo",
+     "1 diente"
+    ],
+    [
+     "Mantequilla",
+     "20 g"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Nuez moscada y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Frota una fuente con el ajo partido y unta con mantequilla.",
+    "Pela y lamina la patata a 2-3 mm. No la laves: el almidón es la ligazón.",
+    "Calienta nata y leche con sal, pimienta, nuez moscada y el ajo hasta casi hervir.",
+    "Cuece las patatas en el líquido 8-10 minutos a fuego suave, removiendo, hasta que empiecen a espesar.",
+    "Pasa a la fuente en capas regulares y vierte el líquido.",
+    "Hornea a 160 °C 45-55 minutos (la patata ya viene precocida), hasta que el cuchillo entre sin resistencia y la superficie esté dorada.",
+    "Reposa 15 minutos antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Líquido",
+    "ratio": "600 ml por kg de patata",
+    "note": "mitad nata y mitad leche"
+   },
+   {
+    "use": "Sal",
+    "ratio": "8 g por kg de patata",
+    "note": "en total, repartida en el líquido; no añadas más al montar"
+   },
+   {
+    "use": "Laminado",
+    "ratio": "2-3 mm",
+    "note": "más grueso, cuece desigual"
+   }
+  ],
+  "variants": [
+   {
+    "id": "patatas-a-la-riojana",
+    "name": "Patatas a la riojana",
+    "note": "Otra patata guisada, con chorizo y pimentón."
+   },
+   {
+    "id": "patata-chafada-brasa",
+    "name": "Patata chafada",
+    "note": "Textura más rústica, sin horno."
+   },
+   {
+    "id": "reposos-y-regeneracion",
+    "name": "Reposos y regeneración",
+    "note": "Cómo regenerar sin que se corte."
+   }
+  ],
+  "keys": [
+   "Laminar fino y uniforme para que cuezan a la vez.",
+   "No lavar la patata, el almidón liga.",
+   "Calentar el líquido con la patata antes de hornear para evitar que se corte.",
+   "Horno suave: 160 °C, sin prisa.",
+   "Reposo de 15 minutos antes de porcionar."
+  ],
+  "errors": [
+   {
+    "p": "Nata cortada",
+    "fix": "Horno demasiado fuerte o nata con poca grasa. Baja a 160 °C y usa nata de 35 %."
+   },
+   {
+    "p": "Patata cruda",
+    "fix": "Laminado grueso. Lamina fino o tapa con papel al principio."
+   },
+   {
+    "p": "Plato seco",
+    "fix": "Poco líquido. Debe cubrir casi toda la patata."
+   },
+   {
+    "p": "Ajo amargo",
+    "fix": "Ajo picado y quemado. Frota la fuente y retira el diente."
+   }
+  ],
+  "history": "Es un plato tradicional del Delfinado, en el sureste de Francia, y un clásico de la cocina francesa. La versión tradicional lleva patata, leche o nata y ajo, sin queso. Hoy se hace con muchas variantes, con y sin queso.",
+  "uses": [
+   "Guarnición de carne a la brasa",
+   "Acompañamiento de cordero",
+   "Plato vegetal con ensalada",
+   "Menú de invierno"
+  ],
+  "keep": "Se corta en porciones y se enfría rápido. Aguanta 3 días en frío. Regenera tapado a 160 °C 15-20 minutos, con el centro a 70 °C como mínimo, y gratina al final.",
+  "pro": "Hornea en bandeja GN, enfría con peso suave, corta en rectángulos y regenera por ración. Gratina en salamandra o con soplete un instante para el color antes del pase.",
+  "related": [
+   "patata-y-boniato",
+   "mornay",
+   "reposos-y-regeneracion",
+   "cordero-y-cabrito-a-la-brasa",
+   "quesos-en-cocina"
+  ]
+ },
+ {
+  "id": "ensalada-nicoise",
+  "name": "Ensalada niçoise",
+  "name_en": "Salade niçoise",
+  "cat": "tecnicas",
+  "group": "Cocina francesa",
+  "technique": "crudo",
+  "aka": [
+   "salade niçoise",
+   "ensalada de Niza",
+   "ensalada nizarda",
+   "niçoise"
+  ],
+  "summary": "Ensalada de tomate, judías, huevo duro, atún, anchoa y aceitunas, aliñada con aceite de oliva y vinagre.",
+  "what": "Es una ensalada de la ciudad de Niza, en la Costa Azul. La base es tomate, huevo duro, anchoas, aceitunas pequeñas, atún y verduras de temporada como pimiento verde, cebolleta y a veces alcachofa cruda. Hay un viejo debate sobre si lleva verduras cocidas, como judía o patata: las versiones más estrictas las excluyen y muchas de restaurante las incluyen. Aquí se sigue la versión con judía. Lo esencial es el producto de calidad y un buen [[aceite-de-oliva]]. Se monta en plato llano, sin mezclar demasiado.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Tomates maduros",
+     "400 g"
+    ],
+    [
+     "Judías verdes finas",
+     "200 g"
+    ],
+    [
+     "Huevos",
+     "4"
+    ],
+    [
+     "Atún en conserva de calidad o atún fresco sellado",
+     "200 g"
+    ],
+    [
+     "Anchoas en aceite",
+     "8 filetes (30 g)"
+    ],
+    [
+     "Aceitunas negras pequeñas",
+     "60 g"
+    ],
+    [
+     "Pimiento verde",
+     "60 g"
+    ],
+    [
+     "Cebolleta",
+     "40 g"
+    ],
+    [
+     "Albahaca",
+     "unas hojas"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "60 ml"
+    ],
+    [
+     "Vinagre de vino",
+     "20 ml"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cuece los huevos 9 minutos desde que hierve, enfría en agua con hielo y pela.",
+    "Cuece las judías 4 minutos en agua con 10 g de sal por litro y enfría en agua helada.",
+    "Corta el tomate en gajos y sálalo un poco. Corta pimiento y cebolleta en láminas finas.",
+    "Emulsiona el aceite con el vinagre y sal; esta es la vinagreta.",
+    "Reparte el tomate en el plato, añade judías, pimiento y cebolleta.",
+    "Coloca el atún en láminas, los huevos en cuartos, las anchoas y las aceitunas.",
+    "Aliña al momento y termina con albahaca rota."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Vinagreta",
+    "ratio": "3 partes de aceite por 1 de vinagre",
+    "note": "60 ml por 20 ml"
+   },
+   {
+    "use": "Atún",
+    "ratio": "50 g por ración",
+    "note": "en conserva, bien escurrido"
+   },
+   {
+    "use": "Huevo",
+    "ratio": "1 por ración",
+    "note": "huevo duro, 9 minutos desde que hierve: yema cuajada, sin anillo gris"
+   }
+  ],
+  "variants": [
+   {
+    "id": "ensalada-campera",
+    "name": "Ensalada campera",
+    "note": "Con patata y huevo, versión española."
+   },
+   {
+    "id": "atun-rojo-y-bonito",
+    "name": "Con atún fresco",
+    "note": "Sellado a la plancha y laminado."
+   },
+   {
+    "id": "ensaladas-templadas",
+    "name": "Versión templada",
+    "note": "Judías y atún tibios."
+   }
+  ],
+  "keys": [
+   "Producto de calidad: tomate maduro y buen atún.",
+   "Judías crujientes, refrescadas al momento.",
+   "Aliñar al servir para que no se ahogue.",
+   "Huevo duro con yema cuajada y amarilla, no gris.",
+   "No mezclar todo: cada ingrediente se reconoce."
+  ],
+  "errors": [
+   {
+    "p": "Huevo con anillo gris",
+    "fix": "Cocción larga o sin enfriar. Nueve minutos y agua con hielo."
+   },
+   {
+    "p": "Judías apagadas",
+    "fix": "Cocidas de más. Cuatro minutos y shock."
+   },
+   {
+    "p": "Plato salado",
+    "fix": "Anchoa y aceitunas ya salan. Sala el tomate con medida."
+   },
+   {
+    "p": "Ensalada aguada",
+    "fix": "Tomate sin escurrir. Corta y sala 10 minutos antes."
+   }
+  ],
+  "history": "Es una ensalada tradicional de Niza, famosa en toda Francia y fuera. El debate sobre sus ingredientes permitidos es antiguo y se mantiene en la ciudad.",
+  "uses": [
+   "Entrante o plato único de verano",
+   "Menú de mediodía",
+   "Plato frío con pan a la brasa",
+   "Base de bocadillo"
+  ],
+  "keep": "Los elementos se guardan por separado 24 horas en frío. El tomate y la vinagreta se preparan al servicio.",
+  "pro": "Mise en place en cubetas separadas y montaje al pase. Para versión de brasa, atún fresco marcado 30 segundos por cara; si queda crudo en el centro, congélalo antes 24 horas a -20 °C o más frío, por el anisakis. Plato frío, no helado.",
+  "related": [
+   "huevos",
+   "atun-rojo-y-bonito",
+   "judia-verde-y-habas",
+   "aceitunas-y-alcaparras",
+   "vinagreta",
+   "aceite-de-oliva"
+  ]
+ },
+ {
+  "id": "moules-marinieres",
+  "name": "Moules marinières",
+  "name_en": "Moules marinières",
+  "cat": "tecnicas",
+  "group": "Cocina francesa",
+  "technique": "vapor",
+  "aka": [
+   "mejillones a la marinera francesa",
+   "mejillones al vino blanco",
+   "mejillones con chalota",
+   "mussels marinière"
+  ],
+  "summary": "Mejillones abiertos al vapor en cazuela tapada con chalota, vino blanco y mantequilla, servidos con su propio jugo.",
+  "what": "Es la forma más sencilla y limpia de cocinar mejillones: se abren en la cazuela con chalota, ajo, vino blanco y un poco de mantequilla, y el líquido que sueltan se convierte en el caldo. No lleva harina ni nata (esa es la variante «à la crème»). La calidad del mejillón y la cocción corta lo son todo. Se sirve en la misma cazuela, con pan o patatas fritas. Mira [[mejillon-y-almeja]] para la limpieza y compra del producto.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Mejillones limpios",
+     "2 kg"
+    ],
+    [
+     "Chalota",
+     "80 g"
+    ],
+    [
+     "Ajo",
+     "1 diente"
+    ],
+    [
+     "Vino blanco seco",
+     "150 ml"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Perejil",
+     "15 g"
+    ],
+    [
+     "Laurel",
+     "1 hoja"
+    ],
+    [
+     "Pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Compra mejillones vivos. Lávalos, retira las barbas y descarta los rotos y los abiertos que no cierren al golpearlos.",
+    "Sofríe la chalota y el ajo en 15 g de mantequilla, 2-3 minutos, sin color.",
+    "Añade el vino y el laurel, y reduce 1 minuto para evaporar el alcohol.",
+    "Echa los mejillones, tapa y cuece a fuego fuerte 4-5 minutos, moviendo la cazuela una vez.",
+    "Retira los que han abierto. Descarta los que sigan cerrados.",
+    "Cuela el jugo, ponlo al fuego y monta con 25 g de mantequilla fuera del fuego.",
+    "Sirve los mejillones con el jugo por encima y perejil picado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mejillones",
+    "ratio": "500 g con concha por ración",
+    "note": "plato principal; 250 g de entrante"
+   },
+   {
+    "use": "Vino",
+    "ratio": "75 ml por kg de mejillón",
+    "note": "150 ml para 2 kg; los mejillones sueltan líquido"
+   },
+   {
+    "use": "Mantequilla",
+    "ratio": "10 g por ración",
+    "note": "40 g en total: 15 g en el sofrito y 25 g montados al final"
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-marinera",
+    "name": "Salsa marinera",
+    "note": "Base de salsa para pescados."
+   },
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "Reducción y mantecado."
+   },
+   {
+    "id": "fabes-con-almejas",
+    "name": "Con legumbre",
+    "note": "Mismo jugo de molusco usado con alubias."
+   }
+  ],
+  "keys": [
+   "Mejillones vivos: los abiertos que no cierran se descartan.",
+   "Cazuela tapada y fuego fuerte: vapor, no hervido.",
+   "Cocción corta: 4-5 minutos y retirar al abrir.",
+   "No salar hasta probar el jugo.",
+   "Jugo colado para eliminar arena."
+  ],
+  "errors": [
+   {
+    "p": "Mejillones pequeños y duros",
+    "fix": "Cocción larga. Retira cada tanda en cuanto abre."
+   },
+   {
+    "p": "Jugo arenoso",
+    "fix": "Falta de limpieza. Cuela con paño o filtro fino."
+   },
+   {
+    "p": "Plato salado",
+    "fix": "Sal añadida al inicio. El mejillón ya aporta."
+   },
+   {
+    "p": "Mejillones cerrados",
+    "fix": "Muertos antes de cocinar. No los fuerces; descarta."
+   }
+  ],
+  "history": "Es un plato tradicional de la costa atlántica y del Canal de Francia, muy extendido también en Bélgica. «Marinière» alude al estilo de los marineros. Es la base de muchas versiones de mejillones al vino.",
+  "uses": [
+   "Plato principal con patatas fritas",
+   "Entrante de marisco",
+   "Base de pasta de mejillones",
+   "Cena rápida de brasa con pan tostado"
+  ],
+  "keep": "Se hace al momento. Los mejillones crudos y vivos aguantan 24 horas en frío, en paño húmedo, nunca en agua dulce. Cocidos 1 día, mejor sin concha en su jugo; recalentar hasta 74 °C.",
+  "pro": "Cazuelas de 1 kg por ración doble, con tapa. Prepara el sofrito de chalota en lote y añade el mejillón al pedido. Cocción 4-5 minutos. No hagas más de 2 kg por cazuela, o se cuecen desigual.",
+  "related": [
+   "mejillon-y-almeja",
+   "coccion-de-marisco",
+   "salsa-marinera",
+   "salsas-de-vino",
+   "salsa-vin-blanc"
+  ]
+ },
+ {
+  "id": "brandada-de-bacalao",
+  "name": "Brandada de bacalao",
+  "name_en": "Brandade of salt cod",
+  "cat": "tecnicas",
+  "group": "Cocina francesa",
+  "technique": "emulsion",
+  "aka": [
+   "brandade de morue",
+   "brandada de bacalao a la nimesa",
+   "brandada nimesa",
+   "brandada"
+  ],
+  "summary": "Emulsión templada de bacalao desalado, aceite de oliva, leche, ajo y patata, con textura de crema espesa.",
+  "what": "La brandada es una emulsión de bacalao salado y aceite, ligada con un poco de leche y a veces patata. Es tradicional del sur de Francia, sobre todo Nimes y Provenza, y también de Cataluña. El bacalao se pocha, se desmiga y se trabaja con aceite tibio y leche, como una mayonesa pero con la proteína del pescado. La textura debe ser cremosa, con un punto de fibra. Usa [[bacalao]] bien desalado; mira [[desalado-y-remojo]] para el método.",
+  "base": {
+   "for": "8 raciones de tapa",
+   "items": [
+    [
+     "Bacalao desalado",
+     "500 g"
+    ],
+    [
+     "Patata cocida",
+     "150 g"
+    ],
+    [
+     "Aceite de oliva suave",
+     "250 ml"
+    ],
+    [
+     "Leche entera",
+     "150 ml"
+    ],
+    [
+     "Ajo",
+     "2 dientes"
+    ],
+    [
+     "Nata (opcional)",
+     "50 ml"
+    ],
+    [
+     "Pimienta blanca y nuez moscada",
+     "al gusto"
+    ],
+    [
+     "Zumo de limón",
+     "unas gotas"
+    ]
+   ],
+   "steps": [
+    "Desala el bacalao en agua fría 36-48 horas con 4-5 cambios, según grosor. Prueba un trozo: debe estar justo sabroso.",
+    "Pocha el bacalao 8 minutos en agua o leche a 80 °C, sin hervir. Escurre, retira piel y espinas y desmiga.",
+    "Cuece la patata y aplástala. Calienta aceite y leche por separado a unos 60 °C con el ajo; retira el ajo.",
+    "En la batidora o a mano, trabaja el bacalao con la patata y añade aceite y leche alternando, en hilo fino.",
+    "Para al conseguir crema espesa y brillante. No sigas batiendo más de 1 minuto para evitar que se corte.",
+    "Rectifica con pimienta, nuez moscada y limón. Sala solo si hace falta.",
+    "Sirve templada, sobre pan tostado o en cazuelita gratinada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite : bacalao",
+    "ratio": "1 : 2 aprox. en peso",
+    "note": "250 ml (unos 230 g) de aceite por 500 g de bacalao desalado; para una brandada más rica sube a 300 ml"
+   },
+   {
+    "use": "Patata",
+    "ratio": "30 % del bacalao",
+    "note": "150 g por 500 g; da cuerpo y baja la sal"
+   },
+   {
+    "use": "Temperatura",
+    "ratio": "55-60 °C",
+    "note": "aceite y leche tibios al emulsionar, no calientes"
+   }
+  ],
+  "variants": [
+   {
+    "id": "bacalao-ajoarriero",
+    "name": "Ajoarriero",
+    "note": "Bacalao desmigado en salsa, otra preparación."
+   },
+   {
+    "id": "emulsiones",
+    "name": "Emulsiones",
+    "note": "Principio de la emulsión de aceite."
+   },
+   {
+    "id": "bacalao-club-ranero",
+    "name": "Club ranero",
+    "note": "Otra receta clásica de bacalao."
+   }
+  ],
+  "keys": [
+   "Bacalao bien desalado: si sigue salado no tiene arreglo.",
+   "Aceite y leche templados, en hilo.",
+   "Poca potencia de batidora: demasiado la vuelve pegajosa.",
+   "Ajo infusionado y retirado: sabor, sin agresividad.",
+   "Servir tibia, el frío endurece la textura."
+  ],
+  "errors": [
+   {
+    "p": "Brandada salada",
+    "fix": "Desalado corto. Añade patata, o más leche, y prueba antes de mezclar."
+   },
+   {
+    "p": "Brandada aceitosa y cortada",
+    "fix": "Aceite muy rápido o muy caliente. Tempera y añade en hilo."
+   },
+   {
+    "p": "Textura gomosa",
+    "fix": "Trabajada de más. Mezcla poco y deja fibra."
+   },
+   {
+    "p": "Sabor a pescado fuerte",
+    "fix": "Bacalao de baja calidad o mal pochado. Usa lomo grueso y pocha suave."
+   }
+  ],
+  "history": "Es una receta tradicional del sur de Francia, ligada a Nimes y a la Provenza, y presente también en Cataluña. Es de las preparaciones clásicas del bacalao en salazón.",
+  "uses": [
+   "Tapa sobre pan tostado",
+   "Relleno de pimientos o croquetas",
+   "Gratinada en cazuelita",
+   "Guarnición de pescado a la brasa"
+  ],
+  "keep": "3 días en frío, bien cubierta. Congela mal. Regenera a baño maría suave con un chorro de leche hasta 70 °C en el centro, sin pasar de 75 °C para que no se corte.",
+  "pro": "Mantén una base preparada en bolsa para sifonar o manga. Regenera en roner a 70 °C. Para el pase: crostini a la brasa, brandada templada y aceite de oliva por encima.",
+  "related": [
+   "bacalao",
+   "desalado-y-remojo",
+   "emulsiones",
+   "bacalao-ajoarriero",
+   "patata-y-boniato",
+   "aceite-de-oliva"
+  ]
+ },
+ {
+  "id": "scaloppine-al-limone",
+  "name": "Scaloppine al limone",
+  "name_en": "Veal scaloppine with lemon",
+  "cat": "tecnicas",
+  "group": "Cocina italiana",
+  "technique": "salteado",
+  "aka": [
+   "escalopes al limón",
+   "escalope de ternera al limón",
+   "scaloppine al limone",
+   "ternera al limón"
+  ],
+  "summary": "Escalopes finos de ternera enharinados, sellados en mantequilla y terminados en una salsa de limón corta.",
+  "what": "Es un clásico de la cocina italiana: lonchas finas de ternera aplastadas, enharinadas y selladas en dos minutos, con una salsa hecha en la misma sartén con zumo de limón, caldo y mantequilla. La técnica es la de [[saltimbocca]] sin jamón ni salvia. El limón aporta frescor y corta la grasa. Funciona con ternera, pollo o pavo. La ración se cuece en tandas pequeñas para que se doren, no se cuezan en su jugo. Ver también [[sellado-y-reposo]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Escalopes de ternera de 50 g",
+     "8 (400 g)"
+    ],
+    [
+     "Harina de trigo",
+     "40 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ],
+    [
+     "Zumo de limón",
+     "60 ml"
+    ],
+    [
+     "Caldo de ave o vino blanco",
+     "50 ml"
+    ],
+    [
+     "Perejil",
+     "10 g"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Corta los filetes a contrafibra y aplástalos a 4-5 mm entre dos láminas de film.",
+    "Sazona y pasa por harina; sacude el exceso justo antes de cocinar.",
+    "Calienta el aceite y 15 g de mantequilla a fuego fuerte. Sella los escalopes por tandas, 1 minuto y medio por lado.",
+    "Retira y reserva en un plato templado y tapado.",
+    "Desglasa la sartén con el caldo y el zumo, reduce a la mitad durante 1 minuto.",
+    "Fuera del fuego, monta con 25 g de mantequilla fría a cubos.",
+    "Vuelve a poner la carne 20 segundos en la salsa, termina con perejil y rodajas finas de limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Carne por ración",
+    "ratio": "100 g, dos escalopes",
+    "note": "aplastados a 4-5 mm"
+   },
+   {
+    "use": "Salsa",
+    "ratio": "110 ml de líquido por 25 g de mantequilla",
+    "note": "limón y caldo; ajusta el limón al gusto"
+   },
+   {
+    "use": "Harina",
+    "ratio": "10 g por ración",
+    "note": "capa fina, sacudida"
+   }
+  ],
+  "variants": [
+   {
+    "id": "saltimbocca",
+    "name": "Saltimbocca",
+    "note": "Con jamón y salvia, vino en vez de limón."
+   },
+   {
+    "id": "salsa-meuniere",
+    "name": "Meunière",
+    "note": "Mantequilla, limón y perejil, también para pescado."
+   },
+   {
+    "id": "salsas-citricas-para-pescado",
+    "name": "Salsa cítrica",
+    "note": "Misma lógica para pescado."
+   }
+  ],
+  "keys": [
+   "Escalopes finos y uniformes: dos minutos y listos.",
+   "Sartén muy caliente y por tandas.",
+   "Harina fina para dorar sin empastar.",
+   "Mantequilla fría fuera del fuego para la salsa.",
+   "Limón al final: cocinado de más amarga."
+  ],
+  "errors": [
+   {
+    "p": "Carne gris",
+    "fix": "Sartén fría o amontonado. Sella por tandas y a fuego fuerte."
+   },
+   {
+    "p": "Harina pastosa",
+    "fix": "Demasiada harina. Sacude y enharina al momento."
+   },
+   {
+    "p": "Salsa amarga",
+    "fix": "Limón cocido de más o con piel blanca. Reduce poco y añade al final."
+   },
+   {
+    "p": "Salsa cortada",
+    "fix": "Mantequilla en fuego fuerte. Retira del calor y monta."
+   }
+  ],
+  "history": "Es un plato clásico de la cocina italiana, conocido en restaurantes de todo el mundo. La técnica de escalope fino y salsa rápida de sartén es común a muchas recetas europeas.",
+  "uses": [
+   "Segundo ligero",
+   "Menú ejecutivo",
+   "Plato con puré o espinacas",
+   "Versión con pollo o pavo (centro a 74 °C)"
+  ],
+  "keep": "Se hace al momento. Escalopes aplastados 24 horas en frío tapados; la salsa se monta cada vez.",
+  "pro": "Aplastado y mise en place por la mañana. Dos sartenes en línea, cada una con tandas de 4 escalopes. Salsa en sartén aparte para repetirla con rapidez. Mantén la carne tapada 2 minutos como máximo.",
+  "related": [
+   "saltimbocca",
+   "sellado-y-reposo",
+   "salsa-meuniere",
+   "ternera-lechal",
+   "salsas-citricas-para-pescado",
+   "mantequilla-noisette"
+  ]
+ },
+ {
+  "id": "daube-provenzal",
+  "name": "Daube provenzal",
+  "name_en": "Provençal daube",
+  "cat": "tecnicas",
+  "group": "Cocina francesa",
+  "technique": "guiso",
+  "aka": [
+   "daube de boeuf",
+   "estofado provenzal",
+   "daube de vacuno",
+   "ternera al vino con naranja",
+   "estofado de vacuno con vino tinto"
+  ],
+  "summary": "Estofado de vacuno en vino tinto con panceta, tomate, aceitunas, hierbas y piel de naranja, cocido muy despacio.",
+  "what": "La daube es el estofado de Provenza: carne de vacuno de cocción larga, marinada en vino tinto con hierbas y cocida durante horas en cazuela cerrada. La piel de naranja, el laurel y el tomillo definen su aroma, y la panceta y las aceitunas ponen sal y grasa. Es un plato de cortes duros y gelatinosos, como aguja, jarrete o carrillera, que se ablandan al convertir el colágeno en gelatina. Se trabaja igual que otros [[estofados-al-vino]] pero con el sabor mediterráneo de naranja y hierbas.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Vacuno (aguja, falda o jarrete) en trozos de 60 g",
+     "1,2 kg"
+    ],
+    [
+     "Vino tinto",
+     "500 ml"
+    ],
+    [
+     "Panceta salada",
+     "100 g"
+    ],
+    [
+     "Cebolla",
+     "150 g"
+    ],
+    [
+     "Zanahoria",
+     "100 g"
+    ],
+    [
+     "Ajo",
+     "4 dientes"
+    ],
+    [
+     "Tomate triturado",
+     "150 g"
+    ],
+    [
+     "Aceitunas negras",
+     "60 g"
+    ],
+    [
+     "Piel de naranja (sin lo blanco)",
+     "2 tiras"
+    ],
+    [
+     "Laurel y tomillo",
+     "2 hojas y 4 ramitas"
+    ],
+    [
+     "Aceite de oliva",
+     "40 ml"
+    ],
+    [
+     "Sal y pimienta",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Marina la carne 12 horas en frío con el vino, la mitad de la cebolla y zanahoria, el ajo, las hierbas y la naranja. Escurre y seca la carne; reserva el vino y la naranja.",
+    "Dora la panceta en el aceite, retírala y dora la carne por tandas a fuego fuerte.",
+    "Sofríe el resto de cebolla y zanahoria, añade el tomate y vuelve a poner carne y panceta.",
+    "Cuela el vino de la marinada, hiérvelo 5 minutos y viértelo. Añade la naranja y las hierbas. Cubre apenas.",
+    "Tapa y cuece en horno a 140 °C 2 horas y media a 3, hasta que la carne se deshaga con la cuchara. Retira la naranja a la hora y media.",
+    "Añade las aceitunas los últimos 20 minutos. Retira el laurel y el tomillo.",
+    "Reposa 20 minutos; si la salsa está floja, reduce en fuego fuerte con la tapa quitada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Vino",
+    "ratio": "400 ml por kg de carne",
+    "note": "cubre apenas; tapado se evapora poco, así que no añadas de más"
+   },
+   {
+    "use": "Carne por ración",
+    "ratio": "200 g cruda",
+    "note": "pierde un 35-40 % al guisar"
+   },
+   {
+    "use": "Temperatura de horno",
+    "ratio": "140 °C, 2,5-3 horas",
+    "note": "el líquido apenas bulle"
+   }
+  ],
+  "variants": [
+   {
+    "id": "estofados-al-vino",
+    "name": "Estofado al vino",
+    "note": "Estofado genérico con otras carnes."
+   },
+   {
+    "id": "guisos-largos",
+    "name": "Guisos largos",
+    "note": "Principios de cocción lenta."
+   },
+   {
+    "id": "colageno-y-gelatina",
+    "name": "Colágeno y gelatina",
+    "note": "Por qué los cortes duros dan cuerpo."
+   }
+  ],
+  "keys": [
+   "Marinada de al menos 12 horas para aromas y ternura.",
+   "Hervir el vino antes de usarlo para quitar aspereza.",
+   "Cocción suave: si hierve fuerte la carne se seca.",
+   "Piel de naranja sin parte blanca: amarga.",
+   "Reposar un día mejora el sabor."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca y fibrosa",
+    "fix": "Hervor fuerte o corte magro. Usa cortes con colágeno y cuece a 140 °C."
+   },
+   {
+    "p": "Salsa ácida y áspera",
+    "fix": "Vino sin hervir. Hierve la marinada y cuece más."
+   },
+   {
+    "p": "Plato amargo",
+    "fix": "Piel blanca de naranja o demasiado tiempo. Quita el blanco y retírala a la hora y media."
+   },
+   {
+    "p": "Salsa grasa",
+    "fix": "Panceta de más. Desgrasa en frío al día siguiente."
+   }
+  ],
+  "history": "Es un estofado tradicional del sur de Francia, de cocina de casa, con variantes por localidad. Se hacía en recipientes de barro cerrados, cocidos lentamente en la lumbre. Hoy se prepara en horno.",
+  "uses": [
+   "Plato principal de invierno",
+   "Guarnición de patata, pasta o polenta",
+   "Relleno de pasta o empanada",
+   "Menú de cocina de caza"
+  ],
+  "keep": "Mejora al segundo día. 5 días en frío, 3 meses congelada. Regenera tapada a 150 °C 30 minutos, con el centro a 75 °C como mínimo.",
+  "pro": "Prepara el lote entero en cazuela de hierro y abátelo. Porciona con salsa. Para un toque de brasa, sella la carne en el josper antes de guisar. Termina con piel de naranja fresca rallada.",
+  "related": [
+   "estofados-al-vino",
+   "guisos-largos",
+   "colageno-y-gelatina",
+   "vacuno-por-razas-y-edades",
+   "laurel-oregano-y-hierbas-secas",
+   "citricos"
+  ]
+ },
+ {
+  "id": "soupe-au-pistou",
+  "name": "Soupe au pistou",
+  "name_en": "Soupe au pistou",
+  "cat": "tecnicas",
+  "group": "Cocina francesa",
+  "technique": "hervido",
+  "aka": [
+   "sopa de pistou",
+   "sopa provenzal de verduras",
+   "sopa de verduras con albahaca",
+   "soupe au pistou provenzal"
+  ],
+  "summary": "Sopa espesa de verduras de verano, alubias y pasta, terminada con pistou de albahaca, ajo y aceite.",
+  "what": "Es una sopa de verduras de la Provenza, en la que se cuecen con agua judías verdes, calabacín, patata, zanahoria, alubias y un poco de pasta, y se sirve con una salsa cruda de albahaca, ajo y aceite, el pistou, que se añade al plato. Se parece al [[pesto]], pero el pistou no lleva piñones y suele ir sin queso o con muy poco. El aroma de la albahaca fresca es el eje del plato; por eso nunca se hierve. Se sirve templada, más que muy caliente.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Agua",
+     "2 l"
+    ],
+    [
+     "Patata",
+     "200 g"
+    ],
+    [
+     "Judías verdes",
+     "150 g"
+    ],
+    [
+     "Calabacín",
+     "200 g"
+    ],
+    [
+     "Zanahoria",
+     "100 g"
+    ],
+    [
+     "Cebolla",
+     "100 g"
+    ],
+    [
+     "Alubias blancas cocidas",
+     "200 g"
+    ],
+    [
+     "Tomate maduro",
+     "200 g"
+    ],
+    [
+     "Pasta corta",
+     "60 g"
+    ],
+    [
+     "Aceite de oliva",
+     "30 ml"
+    ],
+    [
+     "Albahaca (hojas)",
+     "60 g"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Aceite de oliva para el pistou",
+     "100 ml"
+    ],
+    [
+     "Queso curado rallado (opcional)",
+     "40 g"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Corta todas las verduras en dados de 1 cm. Pela y trocea el tomate.",
+    "Sofríe cebolla y zanahoria 5 minutos en 30 ml de aceite. Añade el agua y sal, y lleva a hervor.",
+    "Añade patata y judías verdes. A los 10 minutos suma calabacín, tomate y alubias.",
+    "Cuece 10 minutos más y añade la pasta. Cuece hasta que esté al dente, 8-10 minutos.",
+    "Maja en mortero ajo y sal, añade la albahaca y trabaja en pasta; incorpora el aceite poco a poco y el queso si lo usas.",
+    "Retira la sopa del fuego y deja templar 5 minutos.",
+    "Sirve con una cucharada de pistou en cada plato, o a la mesa para que lo mezclen."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pistou",
+    "ratio": "60 g de albahaca por 100 ml de aceite",
+    "note": "3 ajos; hace cantidad para 6 raciones"
+   },
+   {
+    "use": "Agua",
+    "ratio": "330 ml por ración",
+    "note": "más la que sueltan las verduras"
+   },
+   {
+    "use": "Pistou por ración",
+    "ratio": "25-30 g",
+    "note": "una cucharada colmada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pesto",
+    "name": "Pesto",
+    "note": "Parecido, pero con piñones y queso."
+   },
+   {
+    "id": "minestrone",
+    "name": "Minestrone",
+    "note": "Sopa italiana de verduras, con tomate y legumbres."
+   },
+   {
+    "id": "legumbres-salteadas-de-guarnicion",
+    "name": "Versión sin pasta",
+    "note": "Más legumbre y verdura."
+   }
+  ],
+  "keys": [
+   "Verduras en orden según su tiempo de cocción.",
+   "Pistou crudo y fuera del fuego: la albahaca no aguanta calor.",
+   "Sopa espesa, casi un guiso, con pasta al dente.",
+   "Ajo majado con sal antes de la albahaca.",
+   "Sazonar bien: el agua sola no da sabor."
+  ],
+  "errors": [
+   {
+    "p": "Verduras deshechas",
+    "fix": "Todo junto desde el inicio. Entran por orden de dureza."
+   },
+   {
+    "p": "Pistou negro",
+    "fix": "Albahaca machacada en exceso o con calor. Maja rápido y tapa con aceite."
+   },
+   {
+    "p": "Sopa sosa",
+    "fix": "Poca sal o sofrito corto. Sube la sal y el pistou."
+   },
+   {
+    "p": "Pasta pasada",
+    "fix": "Se pasó de tiempo. Añádela al final y sirve en 10 minutos."
+   }
+  ],
+  "history": "Es una sopa tradicional de la Provenza, de verano, que aprovecha las verduras de huerta. El nombre viene de la salsa, que significa «majado». Se parece al pesto, pero el pistou no lleva piñones.",
+  "uses": [
+   "Primer plato de verano",
+   "Plato único vegetal",
+   "Menú de mediodía",
+   "Acompañamiento de pescado a la plancha"
+  ],
+  "keep": "La sopa 3 días en frío, sin pasta mejor. El pistou, 2 días en frío, bien cubierto con aceite y en recipiente cerrado; mejor del día. Nunca a temperatura ambiente.",
+  "pro": "Verduras cortadas en tamaños uniformes y blanqueadas por separado. Sopa en lote y regenerada por tandas. Pistou fresco cada día en robot, con las hojas frías para que no oxide.",
+  "related": [
+   "pesto",
+   "hierbas-frescas",
+   "legumbres",
+   "minestrone",
+   "coccion-de-pasta-y-noquis",
+   "verduras-de-verano-a-la-plancha"
+  ]
  }
 ]

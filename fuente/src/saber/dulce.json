@@ -31351,5 +31351,2763 @@
    "masa-quebrada",
    "crema-pastelera"
   ]
+ },
+ {
+  "id": "helado-de-jengibre",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de jengibre",
+  "name_en": "Ginger ice cream",
+  "aka": [
+   "gelato de jengibre",
+   "helado de gengibre",
+   "ginger ice cream",
+   "glace au gingembre"
+  ],
+  "summary": "Helado de crema infusionado con jengibre fresco y con trocitos de jengibre confitado: picante limpio, dulce justo y sin que la leche se corte.",
+  "what": "Es un helado de [[crema-inglesa]] en el que el aroma sale de la raíz fresca infusionada en la leche y la nata, y el mordisco, de jengibre confitado en dados pequeños. El picante del jengibre (gingeroles) se suaviza con el frío y con la grasa, así que se puede ir más cargado de lo que parece al probar la base caliente.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "540 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Agua para hervir el jengibre",
+     "60 g"
+    ],
+    [
+     "Yemas",
+     "80 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Jengibre fresco, pelado y rallado",
+     "70 g"
+    ],
+    [
+     "Jengibre confitado en dados de 3 mm",
+     "40 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ],
+    [
+     "Zumo de limón",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Hierve el jengibre rallado con los 60 g de agua durante 3 minutos: el jengibre fresco lleva una enzima que cuaja la leche y solo el calor la inactiva.",
+    "Añade la leche y la nata y llévalo todo a un hervor suave.",
+    "Tapa e infusiona 30 minutos. Cuela apretando bien el jengibre y recupera el peso perdido con leche hasta los 800 g (leche, nata y agua).",
+    "Bate las yemas con el azúcar, la dextrosa y la sal, añade la leche caliente y cuece a 82-84 °C removiendo, hasta que nape.",
+    "Cuela, enfría sobre hielo, añade el zumo de limón y deja madurar en frío 8-12 horas.",
+    "Prueba la base fría: debe picar un poco más de lo que quieres en el plato. Mantéca.",
+    "Al sacar, mezcla el jengibre confitado, o añádelo en los últimos 20 segundos de la máquina."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Infusión",
+    "ratio": "60-80 g de jengibre fresco por kilo de base",
+    "note": "Con 70 g sale un picante claro pero amable. Con 100 g ya manda sobre todo lo demás."
+   },
+   {
+    "use": "Equilibrio",
+    "ratio": "16-18 % de azúcares añadidos y 10-11 % de grasa",
+    "note": "La base de arriba da algo más de 16 % de azúcares añadidos y cerca de 10 % de grasa; el confitado sube el dulzor un par de puntos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-regaliz",
+    "name": "Helado de regaliz",
+    "note": "Otra raíz que se infusiona; mismo método, otro carácter."
+   },
+   {
+    "id": "helados-de-autor",
+    "name": "Helados infusionados",
+    "note": "Una base, muchos aromas."
+   },
+   {
+    "id": "helado-de-vainilla",
+    "name": "Base de vainilla",
+    "note": "La crema de referencia, sin el picante."
+   }
+  ],
+  "keys": [
+   "Hierve antes el jengibre rallado con un poco de agua: así la enzima queda inactiva y no cuaja la leche. Después se añaden la leche y la nata.",
+   "Pela el jengibre y rállalo fino; el cuchillo da menos extracción que el rallador.",
+   "Prueba siempre la base fría y madurada, no caliente: el frío apaga el picante.",
+   "El jengibre confitado, en dados diminutos; si no, congela en bloques duros."
+  ],
+  "errors": [
+   {
+    "p": "La leche se corta o se ve granulosa",
+    "fix": "La enzima del jengibre actuó sobre la leche. Hierve antes el jengibre con agua 3 minutos."
+   },
+   {
+    "p": "Sabe a poco",
+    "fix": "Poca raíz o raíz vieja y seca. Usa jengibre fresco, firme, y sube a 80-90 g por kilo."
+   },
+   {
+    "p": "Picante agresivo y amargo",
+    "fix": "Infusión demasiado larga o raíz con mucha piel. Pela, y no pases de 30-40 minutos."
+   }
+  ],
+  "history": "El jengibre llegó a las cocinas europeas por la ruta de las especias y lleva siglos en galletas, pan especiado y confitados. En helado es una pareja habitual en heladerías y restaurantes.",
+  "uses": [
+   "Con melocotón o albaricoque a la brasa",
+   "Con chocolate negro",
+   "Con cítricos y frutas de hueso"
+  ],
+  "keep": "Tapado y a -18 °C, mejor en 1-2 semanas; el picante se atenúa con los días. Si falta, repasa el helado sacándolo 10 minutos antes del servicio. No se recongela.",
+  "pro": "Infusiona en tanda, congela el mix colado en porciones y mantéca según el servicio. Apunta los gramos de jengibre por kilo: la raíz varía mucho.",
+  "related": [
+   "crema-inglesa",
+   "helados-y-sorbetes",
+   "helados-de-autor",
+   "helado-de-vainilla",
+   "infusiones",
+   "picante-y-pungencia"
+  ]
+ },
+ {
+  "id": "granita-siciliana",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Granita siciliana",
+  "name_en": "Sicilian granita",
+  "aka": [
+   "granita",
+   "granita di limone",
+   "granita de limón",
+   "granita di mandorla",
+   "granita al caffè con panna",
+   "sorbete raspado"
+  ],
+  "summary": "Hielo de agua, azúcar y fruta (o almendra, o café) congelado con cristales finos y sedosos, tomado con cuchara y a menudo con brioche.",
+  "what": "La granita siciliana es una mezcla de agua, azúcar y un aroma intenso, congelada removiendo para que los cristales salgan pequeños. No es un granizado de hielo picado ni un sorbete mantecado: tiene que quedar nevada, algo más suave que la nieve y todavía con grano. En Sicilia se toma con un brioche, sobre todo en verano y a primera hora. Las más conocidas son las de limón, de almendra, de café con nata, de moras y de pistacho.",
+  "base": {
+   "for": "unos 1 l",
+   "items": [
+    [
+     "Agua",
+     "600 g"
+    ],
+    [
+     "Zumo de limón colado",
+     "250 g"
+    ],
+    [
+     "Azúcar",
+     "190 g"
+    ],
+    [
+     "Ralladura de limón (solo la parte amarilla)",
+     "de 2 limones"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Calienta el agua con el azúcar y la ralladura hasta que se disuelva y apártalo; infusiona 10 minutos.",
+    "Cuela, añade el zumo y la sal y enfría del todo. Comprueba que marca 18-20 °Bx.",
+    "Sin máquina: vierte en una bandeja baja de acero y congela a -20 °C. Cada 30 minutos remueve y rasca con un tenedor, de los bordes al centro, hasta que todo esté en grano fino (unas 3-4 horas).",
+    "Con granizadora: pon la mezcla fría y déjala girar hasta que salga cremosa, a unos -4 a -3 °C.",
+    "Sirve en copa fría, con cuchara, enseguida."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Granita de limón",
+    "ratio": "Unos 17-19 % de azúcar sobre el total",
+    "note": "Sale a unos 19-20 °Bx con la base de arriba; con menos, un bloque; con más, sirope."
+   },
+   {
+    "use": "Granita de almendra",
+    "ratio": "130-150 g de almendra por litro y 130-150 g de azúcar",
+    "note": "Almendra cruda triturada con agua y colada; ver [[leches-vegetales]]."
+   },
+   {
+    "use": "Granita de café",
+    "ratio": "Café espresso con 150-180 g de azúcar por litro",
+    "note": "Café más concentrado que el de taza, dulce para que no se haga bloque, y se acompaña con nata sin azúcar."
+   },
+   {
+    "use": "Fruta madura",
+    "ratio": "400-500 g de pulpa por litro",
+    "note": "Ajusta azúcar a 17-20 °Bx según la fruta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sorbetes-de-citricos",
+    "name": "Sorbete de cítricos",
+    "note": "Mismo punto de dulzor, pero mantecado: más cremoso."
+   },
+   {
+    "id": "helados-y-sorbetes",
+    "name": "Helados y sorbetes",
+    "note": "El equilibrio general de azúcares."
+   },
+   {
+    "id": "leches-vegetales",
+    "name": "Leches vegetales",
+    "note": "Base de la granita de almendra."
+   },
+   {
+    "id": null,
+    "name": "Granita de café con nata",
+    "note": "Café sin mucho azúcar, nata semimontada, sin azúcar, por encima."
+   }
+  ],
+  "keys": [
+   "Mide el dulzor: por debajo de 15 °Bx se queda un bloque de hielo y por encima de 22 °Bx no llega a cuajar.",
+   "Los cristales se hacen pequeños con remoción constante; la granita no se deja quieta.",
+   "Enfría la mezcla antes de congelar: entra más rápido y el grano sale más fino.",
+   "Sirve a -4 °C aproximadamente; si se pasa de frío, rasca de nuevo con un tenedor.",
+   "El limón con un poco de sal sabe más a limón."
+  ],
+  "errors": [
+   {
+    "p": "Bloque duro imposible de rascar",
+    "fix": "Poco azúcar o se dejó quieta. Sube 20-30 g de azúcar por litro y remueve más a menudo."
+   },
+   {
+    "p": "Almíbar medio líquido",
+    "fix": "Demasiado dulce, o poco frío el congelador. Baja azúcar o añade agua."
+   },
+   {
+    "p": "Cristales grandes como hielo picado",
+    "fix": "Se removió poco o tarde. Bandeja más baja y rascar cada 30 minutos."
+   },
+   {
+    "p": "Sabe a poco",
+    "fix": "El frío apaga el sabor: concentra el zumo y añade ralladura."
+   }
+  ],
+  "history": "Es una tradición siciliana de hielo y nieve aromatizados, muy ligada al verano de la isla y a los puestos de bar que la sirven con brioche a primera hora. Las versiones han ido cambiando con la fruta de cada zona.",
+  "uses": [
+   "Entre dos platos como limpiador de paladar",
+   "Con brioche a media mañana",
+   "Sobre fresas o melón",
+   "En cocteles sin alcohol",
+   "Con helado de fior di latte"
+  ],
+  "keep": "A -18 °C se vuelve bloque. Se conserva bien una semana y se rasca de nuevo en el momento: no la guardes como si fuera helado terminado.",
+  "pro": "En servicio largo, una bandeja de acero baja a -20 °C y la cámara la mantienen a punto; rasca en el pase justo antes de emplatar. En un restaurante de brasa, la de limón con ralladura y la de tomate de ensalada hacen de entreplato fresco entre dos platos de brasa.",
+  "related": [
+   "helados-y-sorbetes",
+   "sorbetes-de-citricos",
+   "helados-sin-maquina",
+   "leches-vegetales",
+   "congelacion-y-cristales-de-hielo",
+   "densidad-y-grados-brix"
+  ]
+ },
+ {
+  "id": "helado-de-aceite-de-oliva",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de aceite de oliva",
+  "name_en": "Olive oil ice cream",
+  "aka": [
+   "helado de AOVE",
+   "gelato all'olio d'oliva",
+   "helado de oliva",
+   "olive oil gelato"
+  ],
+  "summary": "Helado de crema en el que parte de la grasa es aceite de oliva virgen extra emulsionado en frío, para un helado sedoso, frutal y con un final ligeramente picante.",
+  "what": "Es una base de leche y yema ligera de nata, a la que se añade aceite de oliva virgen extra ya fría y emulsionada con batidora. Así el aceite conserva todo su aroma, que se perdería con calor. La [[emulsiones|emulsión]] queda estable gracias a la lecitina de la yema y a las proteínas de la leche. El resultado se sirve con sal en escamas y algo de aceite por encima, tanto en postres como en platos salados.",
+  "base": {
+   "for": "unos 1,1 kg",
+   "items": [
+    [
+     "Leche entera",
+     "750 g"
+    ],
+    [
+     "Yemas",
+     "60 g"
+    ],
+    [
+     "Azúcar",
+     "140 g"
+    ],
+    [
+     "Dextrosa",
+     "40 g"
+    ],
+    [
+     "Leche en polvo desnatada",
+     "30 g"
+    ],
+    [
+     "Aceite de oliva virgen extra, suave y frutal",
+     "70 g"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Calienta la leche con la leche en polvo a unos 40 °C. Bate las yemas con el azúcar, la dextrosa y la sal y mezcla.",
+    "Cuece a 82-84 °C removiendo, hasta que nape. Cuela y enfría sobre hielo hasta 20-25 °C.",
+    "Con la batidora de mano, añade el aceite en hilo fino hasta emulsionar. Debe quedar brillante y sin ojos de grasa.",
+    "Enfría a 4 °C y deja madurar 8-12 horas.",
+    "Antes de mantecar, vuelve a pasar la batidora 10 segundos.",
+    "Mantéca y congela. Sirve con escamas de sal y un hilo de aceite."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aceite",
+    "ratio": "6-8 % del peso total",
+    "note": "Con 70 g sobre 1.090 g salen 6,4 %. Más de 10 % da un helado graso y pesado."
+   },
+   {
+    "use": "Equilibrio",
+    "ratio": "16-18 % de azúcares añadidos y 10-11 % de grasa total",
+    "note": "Aceite y yema suman casi toda la grasa."
+   },
+   {
+    "use": "Aceite por encima",
+    "ratio": "3-5 g por ración",
+    "note": "Sin pasarse: un hilo, no un charco."
+   }
+  ],
+  "variants": [
+   {
+    "id": "postres-de-aceite-y-hierbas",
+    "name": "Postres de aceite y hierbas",
+    "note": "Más ideas con aceite en el postre."
+   },
+   {
+    "id": "aceite-de-oliva",
+    "name": "Aceite de oliva",
+    "note": "Variedades y cómo elegir el aceite."
+   },
+   {
+    "id": "helados-de-autor",
+    "name": "Helados infusionados",
+    "note": "Otra manera de dar aroma a una base."
+   },
+   {
+    "id": null,
+    "name": "Aceite de oliva y limón",
+    "note": "Ralladura de limón en la base."
+   }
+  ],
+  "keys": [
+   "Aceite suave, frutal y sin amargor fuerte: el frío acentúa el picante y el amargo.",
+   "Añádelo en frío, nunca en la cocción; ahí se pierde el aroma.",
+   "Emulsiona con batidora de mano y vuelve a pasarla justo antes de mantecar.",
+   "Sal en escamas al servir: es lo que lo hace sabroso.",
+   "Prueba el aceite crudo antes: si es amargo, el helado lo será más."
+  ],
+  "errors": [
+   {
+    "p": "Se corta y se ven gotas de aceite",
+    "fix": "Base caliente al añadir el aceite o aceite añadido de golpe. Enfría a 20-25 °C y añade en hilo."
+   },
+   {
+    "p": "Sabe amargo y picante",
+    "fix": "Aceite demasiado intenso. Usa uno frutal y suave o baja a 55 g."
+   },
+   {
+    "p": "Graso en el paladar",
+    "fix": "Demasiado aceite. Mantente por debajo del 8 %."
+   },
+   {
+    "p": "Sin sabor a aceite",
+    "fix": "Aceite viejo o refinado. Usa virgen extra reciente."
+   }
+  ],
+  "history": "El aceite de oliva lleva siglos en el dulce mediterráneo, en bizcochos, galletas y pastas. En el helado es una incorporación más reciente, de heladería de autor, que se ha extendido por la afinidad entre la grasa vegetal y los postres con fruta y chocolate.",
+  "uses": [
+   "Con fresas o tomate confitado dulce",
+   "Sobre bizcocho de naranja",
+   "Con chocolate negro y sal",
+   "Con anchoa o crudos de mar, de entrante",
+   "Con higos a la brasa"
+  ],
+  "keep": "A -18 °C, 1-2 semanas. El aroma del aceite se apaga con el tiempo, así que mejor usarlo pronto. Al descongelar se separa; no lo recongeles.",
+  "pro": "Ten dos aceites: uno suave para el helado y otro intenso para el hilo final, que da el contraste. Sirve con una cuchara caliente para sacar bolas lisas.",
+  "related": [
+   "aceite-de-oliva",
+   "emulsiones",
+   "helados-de-autor",
+   "postres-de-aceite-y-hierbas",
+   "crema-inglesa",
+   "contraste-y-equilibrio"
+  ]
+ },
+ {
+  "id": "helado-de-stracciatella",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de stracciatella",
+  "name_en": "Stracciatella gelato",
+  "aka": [
+   "stracciatella",
+   "gelato alla stracciatella",
+   "helado de chocolate en hilos",
+   "helado de nata con chips",
+   "chocolate chip gelato"
+  ],
+  "summary": "Helado de leche y nata (fior di latte) con chocolate fundido vertido en hilo fino al final del mantecado, que se rompe en láminas crujientes.",
+  "what": "La stracciatella es un helado de nata y leche, sin sabores añadidos, con láminas finísimas de chocolate. El chocolate se vierte fundido y tibio sobre el helado mientras la heladora sigue girando: al contacto con el frío se solidifica y las palas lo rompen en trozos irregulares. Es una creación italiana del siglo XX. Su gracia está en que el chocolate se derrita al instante en la boca, no en que sea duro.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "650 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Leche en polvo desnatada",
+     "30 g"
+    ],
+    [
+     "Chocolate negro 60-70 %",
+     "100 g"
+    ],
+    [
+     "Aceite de girasol o de coco refinado",
+     "20 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla la leche, la nata, la leche en polvo, el azúcar, la dextrosa y la sal en frío y calienta a 85 °C removiendo. Esa temperatura pasteuriza y disuelve todo.",
+    "Enfría rápido a 4 °C y deja madurar 6-12 horas.",
+    "Funde el chocolate al baño maría con el aceite y mantenlo a 35-40 °C.",
+    "Mantéca la base hasta que esté cremosa. Con la máquina girando, vierte el chocolate en un hilo fino y continuo.",
+    "Para al cabo de 20-30 segundos: debe haber láminas, no una masa de chocolate.",
+    "Saca y congela. Sirve a -12 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chocolate",
+    "ratio": "80-120 g por kilo de helado",
+    "note": "Con más, hay trozos grandes y duros."
+   },
+   {
+    "use": "Aceite en el chocolate",
+    "ratio": "15-25 % del peso del chocolate",
+    "note": "Mantiene el chocolate quebradizo y blando a -12 °C. Sin aceite queda duro como una tableta."
+   },
+   {
+    "use": "Base",
+    "ratio": "Unos 15 % de azúcares añadidos y unos 9 % de grasa en la base",
+    "note": "Igual que el [[helado-de-fior-di-latte]]; con el chocolate y el aceite, el helado terminado sube a cerca de 13 % de grasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-fior-di-latte",
+    "name": "Fior di latte",
+    "note": "La base sin chocolate."
+   },
+   {
+    "id": "helado-de-chocolate",
+    "name": "Helado de chocolate",
+    "note": "Chocolate dentro de la base, no en hilos."
+   },
+   {
+    "id": "chocolate-y-templado",
+    "name": "Chocolate y templado",
+    "note": "Cómo trabajar el chocolate fundido."
+   },
+   {
+    "id": null,
+    "name": "Stracciatella de pistacho o avellana",
+    "note": "Hilos de chocolate sobre una base de frutos secos."
+   }
+  ],
+  "keys": [
+   "Chocolate tibio (35-40 °C), no caliente: si está caliente, derrite el helado y se mezcla.",
+   "El aceite es lo que garantiza láminas finas y blandas.",
+   "Vierte en hilo fino, con la máquina en marcha; para en cuanto se reparta.",
+   "Base muy fría y firme: cuanto más frío, más fino se rompe el hilo.",
+   "Usa un chocolate con sabor: aquí no se esconde detrás de nada."
+  ],
+  "errors": [
+   {
+    "p": "Trozos grandes y duros",
+    "fix": "Poco aceite o chocolate vertido a goterones. Añade aceite y vierte en hilo."
+   },
+   {
+    "p": "El chocolate se queda en grumos pastosos",
+    "fix": "El helado estaba blando. Mantéca más firme antes de verter."
+   },
+   {
+    "p": "El helado se vuelve marrón",
+    "fix": "Chocolate demasiado caliente o demasiado tiempo girando. Para a los 20-30 s."
+   },
+   {
+    "p": "Láminas finas que desaparecen",
+    "fix": "Chocolate sin cacao suficiente o demasiado aceite. Ajusta a 15-20 %."
+   }
+  ],
+  "history": "La stracciatella es una creación de la heladería italiana del siglo XX, de Lombardía según la tradición. El nombre se parece al del queso fresco de pasta hilada, porque en italiano significa «desgarrado» y alude a las hebras.",
+  "uses": [
+   "Con fruta roja",
+   "Como helado de postre de carta infantil o familiar",
+   "Con café",
+   "En copas con salsa de fresa"
+  ],
+  "keep": "A -18 °C, 2 semanas. Con los días el chocolate se endurece y el helado se airea: mejor pronto.",
+  "pro": "Prepara el chocolate con aceite en un biberón o jarra con pico para controlar el hilo. En servicio, una copa fría a -18 °C y bolas de 50-60 g.",
+  "related": [
+   "helado-de-fior-di-latte",
+   "helado-de-chocolate",
+   "chocolate-y-templado",
+   "helados-y-sorbetes",
+   "helado-de-vainilla",
+   "postres-helados-montados"
+  ]
+ },
+ {
+  "id": "helado-de-caramelo-salado",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de caramelo salado",
+  "name_en": "Salted caramel ice cream",
+  "aka": [
+   "caramelo salado",
+   "salted caramel ice cream",
+   "helado de caramelo con sal",
+   "gelato al caramello salato"
+  ],
+  "summary": "Helado de crema con caramelo en seco cocido hasta oscuro, desglasado con nata caliente y rematado con sal en escamas.",
+  "what": "El sabor sale de un [[caramelo]] hecho en seco, llevado a un tono ámbar oscuro donde ya hay amargor, no solo dulzor. Se desglasa con nata caliente y se integra en la base de leche y yema. La sal no está para que sepa a sal, sino para redondear el amargor del caramelo y alargar el sabor. Si el caramelo se queda claro, el helado es solo dulce y plano.",
+  "base": {
+   "for": "unos 1 kg de helado",
+   "items": [
+    [
+     "Azúcar para el caramelo",
+     "130 g"
+    ],
+    [
+     "Nata 35 %, caliente",
+     "150 g"
+    ],
+    [
+     "Leche entera",
+     "550 g"
+    ],
+    [
+     "Yemas",
+     "80 g"
+    ],
+    [
+     "Azúcar",
+     "20 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Sal en escamas",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Cuece los 130 g de azúcar en un cazo de fondo grueso, sin remover, hasta un caramelo ámbar oscuro (unos 175-180 °C).",
+    "Aparta del fuego y añade la nata caliente en tres veces, con cuidado: salpica y echa vapor. Remueve hasta disolver.",
+    "Agrega la leche, calienta a 65-70 °C y deja que se funda cualquier trozo.",
+    "Bate las yemas con los 20 g de azúcar, la dextrosa y la sal; añade la leche caliente y cuece a 82-84 °C.",
+    "Cuela, enfría sobre hielo y madura 8-12 horas.",
+    "Prueba la base fría, ajusta la sal y mantéca. Congela."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Caramelo",
+    "ratio": "120-140 g de azúcar en caramelo por kilo",
+    "note": "El caramelo oscuro endulza menos que el azúcar sin cocer."
+   },
+   {
+    "use": "Sal",
+    "ratio": "2-4 g por kilo",
+    "note": "Se nota como un matiz; a partir de 5 g sabe a sal."
+   },
+   {
+    "use": "Equilibrio",
+    "ratio": "17-19 % de azúcares añadidos y 10 % de grasa",
+    "note": "La base de arriba da cerca de 18,5 % de azúcares añadidos. Es más que en otros helados porque el caramelo oscuro endulza menos que el azúcar sin cocer."
+   }
+  ],
+  "variants": [
+   {
+    "id": "caramelo",
+    "name": "Caramelo y almíbares",
+    "note": "Cómo llevar el caramelo al punto."
+   },
+   {
+    "id": "caramelos-y-toffees",
+    "name": "Caramelos y toffees",
+    "note": "Otras elaboraciones con azúcar cocido."
+   },
+   {
+    "id": "helado-de-vainilla",
+    "name": "Base de vainilla",
+    "note": "La crema base."
+   },
+   {
+    "id": null,
+    "name": "Caramelo de miel",
+    "note": "Parte del azúcar sustituido por miel; más aroma, más color."
+   }
+  ],
+  "keys": [
+   "Caramelo oscuro, con humo ligero: ahí está el sabor.",
+   "Nata caliente al desglasar; fría, el caramelo cristaliza o salta.",
+   "La sal se ajusta con la base fría; fría parece menos salada.",
+   "Una pizca de vinagre o un chorrito de limón en el azúcar ayuda a que no cristalice.",
+   "Si pasas de oscuro, tira: amargo a quemado no se arregla."
+  ],
+  "errors": [
+   {
+    "p": "Cristaliza y salen grumos de azúcar",
+    "fix": "Se removió el caramelo o había salpicaduras en la pared. Limpia con pincel mojado y no remuevas."
+   },
+   {
+    "p": "Sabe solo a dulce",
+    "fix": "Caramelo demasiado claro. Llévalo a un ámbar oscuro."
+   },
+   {
+    "p": "Sabe a quemado",
+    "fix": "Te pasaste. Baja del fuego a 175 °C y para la cocción con la nata."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Más base sin sal o menos escamas. Se ajusta antes de mantecar."
+   }
+  ],
+  "history": "El caramelo con sal es muy tradicional en la repostería de Bretaña, en Francia, con su mantequilla salada. Pasó al helado y a las salsas de postre en el siglo XX y se ha vuelto un sabor de carta en todo el mundo.",
+  "uses": [
+   "Con manzana asada o plátano a la brasa",
+   "Con chocolate negro",
+   "Con frutos secos tostados",
+   "En copas, con crujiente de almendra"
+  ],
+  "keep": "A -18 °C, 1-2 semanas. La sal se nota más al cabo de unos días. Congela el mix madurado si quieres hacerlo en tandas.",
+  "pro": "Haz el caramelo en cazo ancho y con guantes. Mide la temperatura con termómetro. Una escama de sal sobre la bola, en el momento de servir, aporta el contraste.",
+  "related": [
+   "caramelo",
+   "caramelos-y-toffees",
+   "crema-inglesa",
+   "helados-y-sorbetes",
+   "caramelizacion-de-azucares",
+   "bombones-de-caramelo"
+  ]
+ },
+ {
+  "id": "helado-de-turron",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de turrón",
+  "name_en": "Turrón ice cream",
+  "aka": [
+   "helado de turrón de Jijona",
+   "helado de turrón blando",
+   "gelato al torrone",
+   "nougat ice cream",
+   "helado de turrón de Alicante"
+  ],
+  "summary": "Helado de crema ligera en el que el turrón blando se tritura con la base caliente y se rematan trozos de turrón duro: sabor a almendra y miel, textura sedosa.",
+  "what": "El turrón blando (el de Jijona) ya es una pasta de almendra, miel y azúcar. Por eso este helado no lleva nata y lleva poco azúcar: el turrón aporta grasa, sólidos y dulzor. Se tritura dentro de la crema inglesa aún caliente para que se disuelva y quede fino. Para el contraste se añaden trozos de turrón duro (el de Alicante), que se mantienen crujientes. Es un helado típico de las fiestas, pero funciona todo el año.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "700 g"
+    ],
+    [
+     "Yemas",
+     "60 g"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Turrón blando de Jijona, en trozos",
+     "250 g"
+    ],
+    [
+     "Turrón duro de Alicante, en dados de 5 mm",
+     "80 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Bate las yemas con el azúcar y la sal. Calienta la leche a 70 °C y vierte sobre las yemas.",
+    "Cuece a 82-84 °C removiendo hasta que nape.",
+    "Retira del fuego, deja que baje a unos 70 °C, añade el turrón blando en trozos y deja 2 minutos para que se ablande.",
+    "Tritura con la batidora hasta que no queden grumos; pasa por colador fino.",
+    "Enfría rápido sobre hielo y madura 8-12 horas.",
+    "Prueba la base fría y ajusta. Mantéca. Al sacar, mezcla los dados de turrón duro."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Turrón blando",
+    "ratio": "220-280 g por kilo de helado",
+    "note": "Con 250 g el sabor es claro sin ahogar la leche."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "Azúcar total de 17-19 %",
+    "note": "Con 60 g de azúcar, más lo que lleva el turrón, sale en ese rango. Comprueba antes de añadir más."
+   },
+   {
+    "use": "Grasa",
+    "ratio": "10-12 %",
+    "note": "Casi toda viene de la almendra del turrón. Por eso no hay nata."
+   },
+   {
+    "use": "Trozos de turrón duro",
+    "ratio": "60-100 g por kilo",
+    "note": "Dados pequeños: si son grandes, se congelan como piedras."
+   }
+  ],
+  "variants": [
+   {
+    "id": "turrones-y-pralines",
+    "name": "Turrones y pralines",
+    "note": "Las bases de almendra, miel y azúcar."
+   },
+   {
+    "id": "helados-de-frutos-secos",
+    "name": "Helados de frutos secos",
+    "note": "La técnica general de pastas de fruto seco."
+   },
+   {
+    "id": "nougat-glace",
+    "name": "Nougat glacé",
+    "note": "Otro postre helado de miel y frutos secos."
+   },
+   {
+    "id": null,
+    "name": "Helado de turrón de yema o de chocolate",
+    "note": "Con otro tipo de turrón blando; ajusta el azúcar."
+   }
+  ],
+  "keys": [
+   "Turrón blando para la base, duro para los trozos: es lo que da textura y contraste.",
+   "Tritúralo dentro de la crema caliente y cuela: así quedan fino y sin grumos.",
+   "Sin nata: la grasa de la almendra ya es suficiente.",
+   "Prueba el azúcar al final; cada marca de turrón varía.",
+   "Dados pequeños de turrón duro, para que no hagan piedras."
+  ],
+  "errors": [
+   {
+    "p": "Textura arenosa",
+    "fix": "El turrón no se trituró bien o no se coló. Más batidora, más tiempo caliente, pasar por colador."
+   },
+   {
+    "p": "Demasiado dulce y pegajoso",
+    "fix": "Turrón muy azucarado. Quita azúcar a la base o usa menos turrón."
+   },
+   {
+    "p": "Aceite en superficie",
+    "fix": "Se calentó de más al triturar. Triturar a 60-70 °C y enfriar rápido."
+   },
+   {
+    "p": "Trozos duros como piedras",
+    "fix": "Dados grandes. Pícalos a 5 mm o menos."
+   }
+  ],
+  "history": "El turrón es un dulce de almendra y miel muy ligado a las fiestas de invierno en España, con zonas de elaboración tradicionales como Jijona y Alicante. Pasar el turrón a postre helado es una evolución natural, y es habitual en cartas navideñas.",
+  "uses": [
+   "Postre de Navidad",
+   "Con higos o naranja",
+   "Sobre un bizcocho de almendra",
+   "Con café",
+   "Con miel de romero"
+  ],
+  "keep": "A -18 °C, 2 semanas. Los trozos de turrón duro se ablandan un poco con los días; añádelos al montar si quieres que estén crujientes.",
+  "pro": "Cuando hay sobras de turrón en Navidad, es una buena manera de aprovecharlas. Anota los gramos y la marca. Evita los turrones de baja calidad con poca almendra: dan un helado soso.",
+  "related": [
+   "turrones-y-pralines",
+   "helados-de-frutos-secos",
+   "nougat-glace",
+   "crema-inglesa",
+   "almendra",
+   "helados-y-sorbetes"
+  ]
+ },
+ {
+  "id": "helado-de-fior-di-latte",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de fior di latte",
+  "name_en": "Fior di latte gelato",
+  "aka": [
+   "fior di latte",
+   "gelato fior di latte",
+   "helado de leche",
+   "helado de nata",
+   "helado sin huevo",
+   "helado de crema sin yema"
+  ],
+  "summary": "Helado de leche y nata sin huevo, solo con azúcar y sólidos de leche: sabor limpio a lácteo, el que más delata la calidad de la leche y el equilibrio.",
+  "what": "Es un helado «blanco», sin yema ni aromas: leche, nata, azúcar y poco más. Por eso se llama a veces el helado de la verdad: no hay con qué esconder una leche mediocre, un azúcar mal ajustado o una máquina mal manejada. Es la base de la [[helado-de-stracciatella|stracciatella]], de las salsas de postre heladas y de muchas combinaciones con fruta. Se pasteuriza la mezcla, se deja madurar y se manteca firme.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "700 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Leche en polvo desnatada",
+     "40 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla en seco el azúcar, la dextrosa y la leche en polvo, para que no hagan grumos.",
+    "Calienta la leche y la nata hasta 40 °C, añade la mezcla seca y bate.",
+    "Sube a 85 °C removiendo y mantén 1 minuto. Esa temperatura pasteuriza y disuelve todo.",
+    "Enfría rápido a 4 °C, sobre hielo o en abatidor.",
+    "Madura 6-12 horas en frío, tapado.",
+    "Mantéca hasta que esté sedoso y firme; congela a -18 °C. Sirve a -12 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grasa",
+    "ratio": "8-10 %",
+    "note": "La base de arriba da cerca de 9 %. Con más nata, más graso y menos fresco."
+   },
+   {
+    "use": "Azúcar añadido",
+    "ratio": "14-15 %",
+    "note": "Con la lactosa de la leche y la nata, el total de azúcares llega a cerca de 20 %."
+   },
+   {
+    "use": "Sólidos totales",
+    "ratio": "34-38 %",
+    "note": "La base de arriba da cerca de 34 %. La leche en polvo sube los sólidos sin añadir agua."
+   },
+   {
+    "use": "Leche en polvo",
+    "ratio": "3-5 %",
+    "note": "Más cuerpo y menos hielo; más de 5 % puede dar arenosidad."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-stracciatella",
+    "name": "Stracciatella",
+    "note": "Fior di latte con chocolate en hilos."
+   },
+   {
+    "id": "helado-de-vainilla",
+    "name": "Helado de vainilla",
+    "note": "Base con yema y vainilla."
+   },
+   {
+    "id": "helados-y-sorbetes",
+    "name": "Helados y sorbetes",
+    "note": "Equilibrio general."
+   },
+   {
+    "id": "balance-de-helados",
+    "name": "Balance de helados",
+    "note": "Cómo calcular una base."
+   }
+  ],
+  "keys": [
+   "Sin huevo ni aroma: la calidad de la leche y la nata se nota.",
+   "Pasteuriza a 85 °C y madura en frío; sin madurar, queda más basto.",
+   "Sólidos de leche ajustados: no más agua de la necesaria.",
+   "Mantéca firme y no lo batas de más, para que no entre demasiado aire.",
+   "Sirve a -12 °C para que se note el dulzor y la leche."
+  ],
+  "errors": [
+   {
+    "p": "Textura de hielo",
+    "fix": "Poco azúcar o sólidos, o se descongeló. Revisa el equilibrio y no recongeles."
+   },
+   {
+    "p": "Sabe a poco o a agua",
+    "fix": "Poca grasa o poca leche en polvo. Sube a 50 g y revisa la nata."
+   },
+   {
+    "p": "Arenoso",
+    "fix": "Demasiada leche en polvo o lactosa que cristaliza. Baja a 30 g y evita recongelar."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Baja el azúcar, no la dextrosa, y sirve más frío."
+   }
+  ],
+  "history": "El nombre es italiano y significa «flor de leche». Es el helado de nata de las heladerías italianas, que se hace sin huevo y es la base de muchos otros sabores.",
+  "uses": [
+   "Con fruta de temporada a la brasa",
+   "Con miel o aceite de oliva",
+   "Con café, en affogato",
+   "Base de otros sabores",
+   "Con galletas o bizcocho"
+  ],
+  "keep": "Tapado a -18 °C, 1-2 semanas. Cuanto más fresco, mejor: sin yema ni grasas extra, pierde textura antes.",
+  "pro": "Es el helado para probar la heladora y el equilibrio: si sale bien, el resto sale. Mantén la base madurada en frío hasta 48 horas y mantéca en tandas pequeñas.",
+  "related": [
+   "helados-y-sorbetes",
+   "balance-de-helados",
+   "helado-de-stracciatella",
+   "helado-de-vainilla",
+   "leche-nata-y-mantequilla",
+   "helados-sin-maquina"
+  ]
+ },
+ {
+  "id": "helado-de-azafran",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de azafrán",
+  "name_en": "Saffron ice cream",
+  "aka": [
+   "gelato allo zafferano",
+   "saffron ice cream",
+   "helado de safrán",
+   "helado de azafrán y miel"
+  ],
+  "summary": "Helado de crema con hebras de azafrán infusionadas a temperatura suave: color dorado natural, aroma floral y un fondo ligeramente amargo.",
+  "what": "El azafrán da tres cosas distintas: color (la crocina), sabor amargo suave (la picrocrocina) y aroma (el safranal). El color sale bien en agua caliente, pero el aroma es volátil y se pierde si se hierve mucho. Por eso la infusión se hace a 70-80 °C y no en la cocción de la yema. Es poco azafrán, y por eso hay que medirlo en décimas de gramo.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "600 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Yemas",
+     "80 g"
+    ],
+    [
+     "Azúcar",
+     "140 g"
+    ],
+    [
+     "Miel suave",
+     "20 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Azafrán en hebra",
+     "0,4 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Tuesta las hebras 20 segundos en seco, a fuego muy bajo, y májalas con una pizca del azúcar.",
+    "Calienta la leche y la nata a 75 °C, añade el azafrán y deja infusionar tapado 25-30 minutos.",
+    "Bate las yemas con el azúcar, la miel, la dextrosa y la sal; añade la leche colada y cuece a 82-84 °C.",
+    "Cuela, enfría sobre hielo y madura 12 horas: el color se intensifica.",
+    "Prueba, ajusta con una pizca de sal y mantéca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Azafrán",
+    "ratio": "0,3-0,5 g por kilo de base",
+    "note": "Con 0,4 g el helado queda dorado y claro. Más de 0,6 g amarga y da sabor medicinal."
+   },
+   {
+    "use": "Equilibrio",
+    "ratio": "17-18 % de azúcares y 10-11 % de grasa",
+    "note": "La miel suaviza el amargo; no la subas, porque tapa el azafrán."
+   },
+   {
+    "use": "Infusión",
+    "ratio": "25-30 minutos a 70-80 °C",
+    "note": "Menos, queda pálido; más, sabe a medicina."
+   }
+  ],
+  "variants": [
+   {
+    "id": "azafran",
+    "name": "Azafrán",
+    "note": "El producto y cómo reconocer uno bueno."
+   },
+   {
+    "id": "infusiones",
+    "name": "Infusiones",
+    "note": "Técnica de extracción en caliente."
+   },
+   {
+    "id": "helado-de-vainilla",
+    "name": "Helado de vainilla",
+    "note": "Base de crema para otros aromas."
+   },
+   {
+    "id": null,
+    "name": "Azafrán y pistacho o higo",
+    "note": "Un fruto seco o fruta como acompañamiento."
+   }
+  ],
+  "keys": [
+   "Pesa el azafrán con precisión, en décimas de gramo.",
+   "Infusiona a 70-80 °C, no hirviendo: se conserva el aroma.",
+   "Madura toda la noche: el color se asienta y el sabor se redondea.",
+   "Una pizca de sal y un punto de miel; sin pasarse.",
+   "Usa azafrán en hebra de calidad, no polvo mezclado."
+  ],
+  "errors": [
+   {
+    "p": "Sabe a medicina o amargo",
+    "fix": "Demasiado azafrán o infusión muy larga. Baja a 0,3 g y 25 minutos."
+   },
+   {
+    "p": "Color pálido",
+    "fix": "Poco azafrán, poca infusión o azafrán viejo. Sube a 0,5 g o alarga 10 minutos."
+   },
+   {
+    "p": "Sin aroma",
+    "fix": "Se coció en la crema o el azafrán era viejo. Infusiona aparte y coce solo la yema."
+   },
+   {
+    "p": "Sabe a polvo",
+    "fix": "No se coló bien. Cuela dos veces."
+   }
+  ],
+  "history": "El azafrán es una especia de uso milenario en el Mediterráneo y Oriente Medio, tanto en cocina salada como en dulces. En España es una especia central; llevarlo al helado es una forma moderna y muy extendida.",
+  "uses": [
+   "Con higos, albaricoque o melocotón",
+   "Con almendra o pistacho",
+   "Con cítricos",
+   "Entre dos platos de arroz",
+   "Con miel de romero"
+  ],
+  "keep": "A -18 °C, 2 semanas. El color se conserva bien; el aroma, menos.",
+  "pro": "Usa hebra entera, seca y de color rojo intenso, y pésala siempre. Guarda las hebras en frasco opaco, al abrigo de la luz.",
+  "related": [
+   "azafran",
+   "infusiones",
+   "crema-inglesa",
+   "helados-de-autor",
+   "helados-y-sorbetes",
+   "aromas-y-volatiles"
+  ]
+ },
+ {
+  "id": "baked-alaska",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Baked Alaska",
+  "name_en": "Baked Alaska",
+  "aka": [
+   "tortilla noruega",
+   "omelette norvégienne",
+   "omelette surprise",
+   "Alaska al horno",
+   "postre helado flambeado"
+  ],
+  "summary": "Bizcocho con helado muy duro, cubierto de merengue y dorado en horno fuerte o con soplete, y a veces flambeado: caliente por fuera, helado por dentro.",
+  "what": "Es un postre de contraste de temperaturas: base de bizcocho, un núcleo de helado congelado muy duro y una capa de merengue que lo aísla. El merengue, lleno de aire, conduce mal el calor, así que se dora en pocos minutos sin que el helado se derrita. Es un clásico de la cocina francesa y norteamericana del siglo XIX, conocido en Francia como «omelette norvégienne». Es un postre de espectáculo.",
+  "base": {
+   "for": "8 raciones, molde de 16 cm",
+   "items": [
+    [
+     "Bizcocho fino de 1 cm de grosor",
+     "100 g"
+    ],
+    [
+     "Helado de vainilla o fruta, muy duro",
+     "600 g"
+    ],
+    [
+     "Claras",
+     "100 g"
+    ],
+    [
+     "Azúcar para el merengue",
+     "200 g"
+    ],
+    [
+     "Agua",
+     "60 g"
+    ],
+    [
+     "Ron o brandy para flambear, 40 %",
+     "40-60 ml"
+    ]
+   ],
+   "steps": [
+    "Forra un molde semiesférico con film, rellena con el helado, alisa y congela a -25 °C mínimo 6 horas.",
+    "Corta un disco de bizcocho del tamaño de la base y colócalo en una bandeja fría.",
+    "Merengue italiano: cuece el azúcar y el agua a 118-121 °C y viértelo en hilo sobre las claras a media montar; bate hasta que enfríe y quede firme y brillante.",
+    "Desmolda el helado sobre el bizcocho y cúbrelo enseguida con 1,5 cm de merengue sin dejar huecos; sella contra el bizcocho.",
+    "Dora con soplete o en horno a 250 °C 2-3 minutos, vigilando.",
+    "Para flambear (opcional): templa el ron apenas, hasta unos 40 °C, en un cazo pequeño con mango largo, lejos de cualquier llama y con la botella cerrada y apartada. Enciéndelo con un encendedor largo y vierte el alcohol ardiendo en un hilo sobre el postre, con la zona despejada. Nunca flambees directamente desde la botella."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Merengue",
+    "ratio": "Claras : azúcar = 1 : 2",
+    "note": "Merengue italiano, estable y cocido. Cuenta unos 300-350 g para el postre."
+   },
+   {
+    "use": "Capa de merengue",
+    "ratio": "1,5-2 cm",
+    "note": "Menos aísla poco; más, se queda crudo por dentro."
+   },
+   {
+    "use": "Helado",
+    "ratio": "Congelado a -25 °C o menos",
+    "note": "Cuanto más duro, más tarda en ablandar."
+   },
+   {
+    "use": "Horno",
+    "ratio": "250 °C, 2-3 minutos",
+    "note": "Rápido y sin abrir la puerta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "merengues",
+    "name": "Merengues",
+    "note": "El italiano, el francés y el suizo."
+   },
+   {
+    "id": "postres-helados-montados",
+    "name": "Postres helados montados",
+    "note": "Otros postres de helado con base."
+   },
+   {
+    "id": "frutas-flambeadas",
+    "name": "Frutas flambeadas",
+    "note": "El flambeo y sus precauciones."
+   },
+   {
+    "id": "contraste-de-temperaturas",
+    "name": "Contraste de temperaturas",
+    "note": "Por qué funciona."
+   }
+  ],
+  "keys": [
+   "Helado durísimo: monta con el helado a -25 °C, no a -18 °C.",
+   "Merengue italiano, no francés crudo: es más estable y más seguro.",
+   "Cubre todo, sin huecos, y sella contra el bizcocho: el merengue es el aislante.",
+   "Horno muy fuerte y poco tiempo; o soplete.",
+   "Flambea solo con alcohol templado a unos 40 °C, nunca desde la botella, con la zona despejada y un paño húmedo o un extintor a mano."
+  ],
+  "errors": [
+   {
+    "p": "El helado se derrite y chorrea",
+    "fix": "Poco frío, capa fina o hueco en el merengue. Congela más y cubre sin huecos."
+   },
+   {
+    "p": "Merengue que llora",
+    "fix": "Se bate menos de lo necesario o se hace con anticipación. Bate hasta enfriar y monta al momento."
+   },
+   {
+    "p": "Merengue crudo o aguado por dentro",
+    "fix": "Capa muy gruesa o horno flojo. Sube a 250 °C y baja el espesor."
+   },
+   {
+    "p": "Se apaga el flambeado",
+    "fix": "Alcohol frío o poco. Templa a unos 40 °C (más caliente es peligroso) y usa 40-60 ml."
+   }
+  ],
+  "history": "Se conoce desde el siglo XIX como postre de helado cubierto de merengue y horneado, con nombres distintos en Francia y en Norteamérica. Es un clásico de banquete y de sala.",
+  "uses": [
+   "Postre de sala con flambeado",
+   "Versión individual con soplete",
+   "Con helado de fruta ácida",
+   "Con salsa de frambuesa"
+  ],
+  "keep": "Se puede montar sin dorar y congelar 24 horas, tapado. El dorado se hace al momento; una vez horneado, no se guarda.",
+  "pro": "Monta en tandas de moldes individuales y guarda en el congelador de cámara, en bandeja. Un soplete es más rápido que el horno en servicio. Si flambeas, avisa de la llama a la sala.",
+  "related": [
+   "merengues",
+   "postres-helados-montados",
+   "frutas-flambeadas",
+   "contraste-de-temperaturas",
+   "helado-de-vainilla",
+   "pavlova-y-postres-de-merengue"
+  ]
+ },
+ {
+  "id": "helado-de-lavanda",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de lavanda",
+  "name_en": "Lavender ice cream",
+  "aka": [
+   "gelato alla lavanda",
+   "glace à la lavande",
+   "lavender ice cream",
+   "helado de espliego"
+  ],
+  "summary": "Helado de crema con flor seca de lavanda culinaria infusionada poco tiempo: aroma floral y fresco, sin llegar a perfume ni a jabón.",
+  "what": "La lavanda aporta un aroma intenso, floral, con matices de resina y de alcanfor. Es muy fácil pasarse: la dosis correcta es pequeña y la infusión, corta. Para cocinar se usa lavanda sin tratar, de flor seca, comprada para uso alimentario. Va bien con miel, limón, higo y frutos rojos, y como contraste con chocolate blanco o negro.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "600 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Yemas",
+     "80 g"
+    ],
+    [
+     "Azúcar",
+     "140 g"
+    ],
+    [
+     "Miel de flores",
+     "30 g"
+    ],
+    [
+     "Dextrosa",
+     "20 g"
+    ],
+    [
+     "Flor de lavanda seca, de uso culinario",
+     "2 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Calienta la leche y la nata a 80 °C, sin hervir. Retira del fuego.",
+    "Añade la lavanda, tapa e infusiona 10-12 minutos. Cuela y recupera el peso con leche.",
+    "Bate las yemas con el azúcar, la miel, la dextrosa y la sal; añade la leche colada.",
+    "Cuece a 82-84 °C removiendo hasta que nape.",
+    "Cuela, enfría sobre hielo y madura 8-12 horas.",
+    "Prueba la base fría: el aroma debe notarse claro pero suave, porque el helado congelado lo apaga un poco. Mantéca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Lavanda seca",
+    "ratio": "1,5-2,5 g por kilo de base",
+    "note": "Con 2 g sale un aroma claro y limpio. A partir de 3 g huele a producto de limpieza."
+   },
+   {
+    "use": "Infusión",
+    "ratio": "10-15 minutos a 75-80 °C",
+    "note": "Más tiempo extrae amargor y notas de jabón."
+   },
+   {
+    "use": "Equilibrio",
+    "ratio": "17-18 % de azúcares y 10-11 % de grasa",
+    "note": "La miel complementa el aroma floral."
+   }
+  ],
+  "variants": [
+   {
+    "id": "infusiones",
+    "name": "Infusiones",
+    "note": "Cómo extraer aroma sin amargor."
+   },
+   {
+    "id": "helados-de-autor",
+    "name": "Helados infusionados",
+    "note": "Otras flores y hierbas."
+   },
+   {
+    "id": "postres-de-miel",
+    "name": "Postres de miel",
+    "note": "La pareja habitual de la lavanda."
+   },
+   {
+    "id": null,
+    "name": "Lavanda y limón",
+    "note": "Ralladura de limón al enfriar la base."
+   }
+  ],
+  "keys": [
+   "Dosis pequeña, infusión corta: es el único secreto.",
+   "Lavanda culinaria y sin tratar; la de ornamento puede llevar tratamientos.",
+   "Prueba la base fría, no caliente: en caliente el aroma engaña y parece más fuerte.",
+   "Colar bien: las flores en el helado amargan.",
+   "Combínala con miel, limón o fruta: sola, cansa."
+  ],
+  "errors": [
+   {
+    "p": "Sabe a jabón o a perfume",
+    "fix": "Demasiada lavanda o infusión larga. Baja a 1,5 g y 10 minutos."
+   },
+   {
+    "p": "No se nota",
+    "fix": "Lavanda vieja o muy poca. Renueva y sube a 2,5 g, con infusión corta."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Se coció con la flor. Infusiona fuera del fuego y cuela."
+   },
+   {
+    "p": "Granos de flor en el helado",
+    "fix": "Colado insuficiente. Cuela con colador fino y filtra de nuevo."
+   }
+  ],
+  "history": "La lavanda es una planta aromática mediterránea, usada desde hace siglos en perfumería y en la cocina de la Provenza, en miel, dulces y mezclas de hierbas. Su uso en helado es habitual en la cocina moderna francesa y europea.",
+  "uses": [
+   "Con melocotón o albaricoque a la brasa",
+   "Con miel y almendra",
+   "Con frutos rojos",
+   "Con chocolate blanco",
+   "Para terminar un menú de verano"
+  ],
+  "keep": "A -18 °C, 1-2 semanas. El aroma se atenúa con los días, así que no sobredoses para compensar.",
+  "pro": "Pesa la lavanda con báscula de precisión. Haz una prueba pequeña antes de la tanda. En un menú de verano, un helado de lavanda con miel sorprende pero no pesa.",
+  "related": [
+   "infusiones",
+   "helados-de-autor",
+   "postres-de-miel",
+   "crema-inglesa",
+   "hierbas-frescas",
+   "aromas-y-volatiles"
+  ]
+ },
+ {
+  "id": "balance-de-helados",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Balance de helados",
+  "name_en": "Ice cream balancing",
+  "aka": [
+   "equilibrio de helados",
+   "balanceo de mezclas",
+   "PAC y POD",
+   "poder anticongelante",
+   "poder edulcorante",
+   "cálculo de helado",
+   "ice cream formulation"
+  ],
+  "summary": "Cómo calcular una mezcla de helado: azúcares, grasa, sólidos y poder anticongelante, para que sea cremosa, no dure ni se funda en el pase.",
+  "what": "Un helado es agua, grasa, proteínas, azúcares y aire. Lo que decide si es cremoso o es hielo duro es el reparto entre esos componentes, sobre todo cuánta parte del agua queda sin congelar a la temperatura de servicio. Cada azúcar baja el punto de congelación de una manera distinta y endulza de otra. Calcular el balance es sumar esas cifras antes de mantecar, no corregir después. Se parte de las reglas de [[helados-y-sorbetes]] y se afina con la receta de cada sabor.",
+  "method": [
+   "Define el tipo: helado de crema (grasa 8-12 %), helado de leche o fior di latte (6-9 %) o sorbete (sin grasa).",
+   "Fija los sólidos totales: 34-42 % en helado de crema; 28-32 % de azúcares y fruta en sorbete (28-32 °Bx).",
+   "Reparte los azúcares: 14-20 % de azúcares añadidos (sin contar la lactosa de la leche) en helado de crema, entre sacarosa, dextrosa o glucosa. En un sorbete, 22-30 % según la acidez de la fruta.",
+   "Calcula el poder anticongelante (PAC): multiplica los gramos de cada azúcar por su factor y suma. Un helado de vitrina a -12 °C se mueve entre 220 y 280 por kilo.",
+   "Calcula el poder edulcorante (POD) de la misma forma. Debe quedar en torno a 140-190 por kilo en un helado de crema.",
+   "Ajusta: si es muy duro, sube PAC con dextrosa o con un jarabe de glucosa de DE alto; si es muy dulce, cambia sacarosa por dextrosa, que enfría más y endulza menos.",
+   "Mantéca, mide la temperatura al sacar y prueba. Apunta el resultado junto a los porcentajes, y corrige la siguiente tanda."
+  ],
+  "ratios": [
+   {
+    "use": "Factores PAC",
+    "ratio": "Sacarosa 1, dextrosa 1,9, lactosa 1, jarabe de glucosa 0,5-0,8",
+    "note": "Aproximados: varían con la marca y el grado de hidrólisis del jarabe."
+   },
+   {
+    "use": "Factores POD",
+    "ratio": "Sacarosa 1, dextrosa 0,7, lactosa 0,16, jarabe de glucosa 0,3-0,5",
+    "note": "La lactosa casi no endulza, pero sí baja el punto de congelación."
+   },
+   {
+    "use": "Ejemplo de cambio",
+    "ratio": "30 g de sacarosa por 30 g de dextrosa",
+    "note": "El PAC sube de 30 a 57 y el POD baja de 30 a 21: más blando y menos dulce."
+   },
+   {
+    "use": "Estabilizante",
+    "ratio": "0,2-0,5 % del peso",
+    "note": "Retiene agua y evita cristales; no sustituye al equilibrio."
+   },
+   {
+    "use": "Aire (overrun)",
+    "ratio": "20-35 % en helado artesanal",
+    "note": "Con más, es más ligero y funde más rápido."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helados-y-sorbetes",
+    "name": "Helados y sorbetes",
+    "note": "Las reglas generales."
+   },
+   {
+    "id": "helado-de-fior-di-latte",
+    "name": "Fior di latte",
+    "note": "Un ejemplo sin huevo ni aromas."
+   },
+   {
+    "id": "congelacion-y-cristales-de-hielo",
+    "name": "Congelación y cristales",
+    "note": "Por qué el tamaño del cristal importa."
+   }
+  ],
+  "keys": [
+   "El PAC decide la dureza: más PAC, más blando a la misma temperatura.",
+   "El POD decide el dulzor: dos helados con el mismo azúcar pueden dulzar distinto.",
+   "La dextrosa baja el punto de congelación más que la sacarosa y endulza menos.",
+   "Grasa y sólidos de leche dan cuerpo; sin ellos, queda aguado.",
+   "Apunta siempre porcentajes, no solo gramos: así puedes escalar y cambiar de fruta."
+  ],
+  "errors": [
+   {
+    "p": "Helado duro de nevera",
+    "fix": "PAC bajo. Sube dextrosa o sirve el helado 2-3 °C más caliente."
+   },
+   {
+    "p": "Helado blando que no se sostiene",
+    "fix": "PAC o azúcar altos. Cambia dextrosa por sacarosa y quita algo de azúcar."
+   },
+   {
+    "p": "Sabe demasiado dulce",
+    "fix": "POD alto. Sustituye sacarosa por dextrosa o por lactosa (más leche en polvo)."
+   }
+  ],
+  "history": "El cálculo de mezclas de helado nació en la industria láctea y la heladería artesanal, para repetir la textura de una receta con otros ingredientes. Hoy basta una hoja de cálculo.",
+  "uses": [
+   "Diseñar un helado nuevo",
+   "Ajustar una receta con fruta distinta",
+   "Adaptar una receta a una vitrina más fría o más cálida"
+  ],
+  "keep": "Una mezcla bien equilibrada aguanta mejor los cambios de temperatura.",
+  "pro": "Haz una hoja con los ingredientes del obrador, sus azúcares y grasa y los factores PAC y POD; cada helado nuevo se calcula en minutos. Prueba con 1 kg antes de producir.",
+  "related": [
+   "helados-y-sorbetes",
+   "helado-de-fior-di-latte",
+   "congelacion-y-cristales-de-hielo",
+   "densidad-y-grados-brix",
+   "miel-y-azucares",
+   "helados-sin-maquina"
+  ]
+ },
+ {
+  "id": "horchata-de-chufa",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Horchata de chufa",
+  "name_en": "Tiger nut horchata",
+  "aka": [
+   "orxata de xufa",
+   "horchata valenciana",
+   "horchata de chufas",
+   "tiger nut milk",
+   "orxata"
+  ],
+  "summary": "Bebida fría de chufa remojada, triturada con agua, colada y endulzada, típica de Valencia: lechosa, dulce y refrescante.",
+  "what": "La horchata valenciana se hace con chufa, un pequeño tubérculo seco de color pardo que se cultiva en Valencia. La chufa se lava, se remoja, se tritura con agua y se cuela; el líquido blanco resultante se endulza y se sirve muy frío. No lleva leche ni lácteos. Se toma sobre todo en verano, con fartons. No es lo mismo que la «horchata» de arroz de otros países, que se hace con otro cereal y canela.",
+  "base": {
+   "for": "unos 2,5 l",
+   "items": [
+    [
+     "Chufa seca, lavada",
+     "500 g"
+    ],
+    [
+     "Agua para remojar",
+     "1 l"
+    ],
+    [
+     "Agua fría para triturar",
+     "2,5 l"
+    ],
+    [
+     "Azúcar",
+     "350 g"
+    ],
+    [
+     "Piel de limón o canela (opcional)",
+     "1 tira"
+    ]
+   ],
+   "steps": [
+    "Lava la chufa en varias aguas hasta que salga limpia; quita las piedrecitas. Cubre con 1 l de agua fresca y deja 8-12 horas en frío.",
+    "Escurre y tira el agua de remojo. Enjuaga.",
+    "Tritura la chufa con 1 l de agua fría, 3-4 minutos, hasta una pasta granulada fina.",
+    "Añade el resto del agua, el azúcar y la piel de limón, y deja 30 minutos en la nevera para que suelte sabor.",
+    "Cuela por una estameña o tela fina, apretando bien.",
+    "Enfría a 2-4 °C. Sirve muy fría, y agita antes de servir porque se separa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chufa y agua",
+    "ratio": "1 parte de chufa por 5-6 de agua",
+    "note": "Con 500 g de chufa y 2,5 l de agua de triturar sale 1:5; el agua de remojo no cuenta, porque se tira."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "130-150 g por litro",
+    "note": "Con 350 g sobre unos 2,5 l salen unos 140 g por litro."
+   },
+   {
+    "use": "Granizada",
+    "ratio": "Congelar y rascar",
+    "note": "Pon una bandeja a -20 °C y rasca cada 30 minutos."
+   },
+   {
+    "use": "Remojo",
+    "ratio": "8-12 horas en frío",
+    "note": "Menos, queda dura de triturar; más, se vuelve ácida."
+   }
+  ],
+  "variants": [
+   {
+    "id": "fartons",
+    "name": "Fartons",
+    "note": "El bollo largo y azucarado para mojar en la horchata."
+   },
+   {
+    "id": "leches-vegetales",
+    "name": "Leches vegetales",
+    "note": "Otras bebidas de fruto seco y cereal."
+   },
+   {
+    "id": "granita-siciliana",
+    "name": "Granita siciliana",
+    "note": "La versión granizada."
+   },
+   {
+    "id": null,
+    "name": "Horchata de almendra o de arroz",
+    "note": "Otras bebidas con el mismo nombre, no equivalentes."
+   }
+  ],
+  "keys": [
+   "Chufa de buena calidad, firme y sin moho, y lavada a fondo.",
+   "Remoja en frío y con agua fresca, y tira el agua de remojo.",
+   "Cuela por tela fina y aprieta: ahí está el rendimiento.",
+   "Sirve a 2-4 °C: caliente o tibia sabe a empalagosa.",
+   "Remueve antes de servir, porque la horchata se separa y se asienta.",
+   "Todo el proceso, en frío: remojo, triturado y colado, y a la nevera sin demora."
+  ],
+  "errors": [
+   {
+    "p": "Sabe a tierra",
+    "fix": "Chufa sin lavar bien. Lava hasta que el agua salga clara."
+   },
+   {
+    "p": "Aguada",
+    "fix": "Demasiada agua o poco triturado. Ajusta a 1:5 y tritura más."
+   },
+   {
+    "p": "Agria a las pocas horas",
+    "fix": "Se dejó fuera de frío o en remojo largo. Remoja en frío y guarda a 4 °C."
+   },
+   {
+    "p": "Granulosa",
+    "fix": "Colado flojo. Pasa por estameña doble."
+   }
+  ],
+  "history": "La horchata de chufa es una bebida tradicional de Valencia, con denominación de origen para la chufa que se cultiva allí. Se vende en horchaterías y se acompaña con fartons desde hace generaciones.",
+  "uses": [
+   "Bebida fría con fartons",
+   "Granizada",
+   "Helado de horchata",
+   "Salsa fría para fruta",
+   "Cóctel sin alcohol"
+  ],
+  "keep": "Hecha en cocina, es un producto crudo y perecedero: a 2-4 °C, mejor en 24 horas y máximo 2 días. No la dejes a temperatura ambiente más allá del servicio. Pasteurizarla la hace durar más pero cambia el sabor.",
+  "pro": "Hazla cada mañana en pequeña cantidad, con el abatidor para enfriar rápido. Una máquina de granizado la mantiene en grano, siempre que esté bien limpia y a 4 °C o menos.",
+  "related": [
+   "leches-vegetales",
+   "fartons",
+   "granita-siciliana",
+   "helados-y-sorbetes",
+   "frutos-secos",
+   "leche-merengada"
+  ]
+ },
+ {
+  "id": "sorbete-de-tomate",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Sorbete de tomate",
+  "name_en": "Tomato sorbet",
+  "aka": [
+   "helado de tomate",
+   "granizado de tomate",
+   "tomato sorbet",
+   "sorbetto di pomodoro",
+   "sorbete salado de tomate"
+  ],
+  "summary": "Sorbete salado-dulce de tomate maduro colado, con sal, acidez y albahaca, para entrantes, ensaladas y platos fríos.",
+  "what": "Es un sorbete pensado para el plato salado: se hace con tomate muy maduro, poca azúcar, sal y un punto de acidez. El tomate aporta dulzor y umami, y el frío lo realza menos de lo que parece, así que hay que sazonar más. Es muy útil al lado de un tartar, de un pescado crudo o de una ensalada, porque aporta frescor y acidez sin salsa líquida.",
+  "base": {
+   "for": "unos 1,2 kg",
+   "items": [
+    [
+     "Tomate muy maduro, triturado y colado",
+     "1 kg"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Dextrosa",
+     "50 g"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Vinagre de Jerez",
+     "15 g"
+    ],
+    [
+     "Aceite de oliva virgen extra",
+     "20 g"
+    ],
+    [
+     "Albahaca fresca",
+     "8 hojas"
+    ]
+   ],
+   "steps": [
+    "Tritura los tomates con la piel y las semillas; pasa por colador fino hasta quedar con 1 kg de jugo con algo de pulpa.",
+    "Calienta 100 g del jugo a 50 °C y disuelve el azúcar, la dextrosa y la sal.",
+    "Mezcla con el resto del tomate, el vinagre y el aceite.",
+    "Añade la albahaca y tritura 10 segundos; cuela otra vez.",
+    "Comprueba 18-22 °Bx; sala para que parezca un poco pasada, porque el frío la apaga.",
+    "Enfría a 4 °C y mantéca. Sirve enseguida o congela."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grados Brix",
+    "ratio": "18-22 °Bx",
+    "note": "Tomate maduro marca 5-7; la diferencia la ponen azúcar y dextrosa."
+   },
+   {
+    "use": "Sal",
+    "ratio": "6-9 g por kilo",
+    "note": "Más sal que en un sorbete dulce, pero menos que en un gazpacho."
+   },
+   {
+    "use": "Acidez",
+    "ratio": "1-1,5 % de vinagre",
+    "note": "Levanta el sabor; sin él, resulta plano."
+   },
+   {
+    "use": "Aceite",
+    "ratio": "1,5-2 %",
+    "note": "Da cuerpo y redondez; más, se separa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tomate",
+    "name": "Tomate",
+    "note": "Variedades y cómo elegirlo."
+   },
+   {
+    "id": "tomates-a-la-brasa",
+    "name": "Tomates a la brasa",
+    "note": "Versión con tomates asados: más ahumado."
+   },
+   {
+    "id": "gazpacho-y-salmorejo",
+    "name": "Gazpacho y salmorejo",
+    "note": "La sopa fría que comparte sabores."
+   },
+   {
+    "id": "caldo-de-tomate-asado",
+    "name": "Caldo de tomate asado",
+    "note": "Base para un sorbete más profundo."
+   }
+  ],
+  "keys": [
+   "Tomate muy maduro y de temporada: no se arregla con azúcar.",
+   "Cuela fino y sin pasar la pulpa dura.",
+   "Sazona más de lo que parece: el frío apaga sal y acidez.",
+   "Albahaca triturada al final para que no se oxide ni se oscurezca.",
+   "Mantéca a punto y sirve en el momento."
+  ],
+  "errors": [
+   {
+    "p": "Sabe soso",
+    "fix": "Tomate poco maduro o sal escasa. Sube sal y acidez."
+   },
+   {
+    "p": "Duro como bloque",
+    "fix": "Poco azúcar. Sube a 20 °Bx con dextrosa."
+   },
+   {
+    "p": "Se separa en agua y pulpa",
+    "fix": "Pulpa sin colar o poca grasa. Cuela bien y añade el aceite."
+   },
+   {
+    "p": "Color apagado",
+    "fix": "Tomate poco maduro o sobrecalentado. Usa tomate rojo y no cuezas."
+   }
+  ],
+  "history": "El tomate llegó a Europa desde América y se integró en la cocina mediterránea. El sorbete salado de tomate pertenece a la cocina moderna de restaurante, que usa el helado también fuera del postre.",
+  "uses": [
+   "Con tartar de atún o gamba",
+   "Con burrata o queso fresco",
+   "Sobre ensalada de verano",
+   "Con ostras o crudos",
+   "Como entreplato"
+  ],
+  "keep": "A -18 °C, 3-5 días; luego pierde sabor y color. Mejor mantecar en tandas pequeñas.",
+  "pro": "Congela el jugo colado en bolsas y mantéca según demanda. Sirve en cuenco muy frío, a -10 °C, con una pizca de sal en escamas.",
+  "related": [
+   "tomate",
+   "tomates-a-la-brasa",
+   "gazpacho-y-salmorejo",
+   "caldo-de-tomate-asado",
+   "helados-y-sorbetes",
+   "contraste-de-temperaturas"
+  ]
+ },
+ {
+  "id": "sorbete-de-pepino-y-hierbas",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Sorbete de pepino y hierbas",
+  "name_en": "Cucumber and herb sorbet",
+  "aka": [
+   "sorbete de pepino",
+   "granizado de pepino",
+   "cucumber sorbet",
+   "sorbete de pepino y menta",
+   "sorbete verde"
+  ],
+  "summary": "Sorbete verde y fresco de pepino con menta y un poco de eneldo o hinojo, con azúcar justa y lima para equilibrar.",
+  "what": "El pepino es casi todo agua (95 %) con muy poco sabor, así que el sorbete depende de añadir azúcar, acidez y hierbas. El pepino da frescor y una nota vegetal; las hierbas, el carácter. Es ideal para limpiar el paladar entre platos de brasa o como cierre ligero. Se trabaja rápido, porque el color verde se apaga con el aire y con el calor.",
+  "base": {
+   "for": "unos 1 kg",
+   "items": [
+    [
+     "Pepino pelado y sin semillas",
+     "800 g"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Dextrosa",
+     "50 g"
+    ],
+    [
+     "Zumo de lima",
+     "40 g"
+    ],
+    [
+     "Menta fresca",
+     "12 g"
+    ],
+    [
+     "Eneldo o hinojo fresco",
+     "8 g"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Trocea el pepino y tritúralo con el azúcar, la dextrosa, la sal y el zumo de lima hasta que esté fino.",
+    "Pasa por colador fino sin apretar demasiado; deberías obtener unos 850 g de líquido.",
+    "Añade las hierbas y tritura 10-15 segundos, justo lo necesario para que suelten sabor sin calentarse.",
+    "Cuela de nuevo y enfría a 2-4 °C. Comprueba que marca 20-21 °Bx.",
+    "Mantéca enseguida y sirve en el día."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Brix",
+    "ratio": "20-22 °Bx",
+    "note": "El pepino aporta muy poco; casi todo el azúcar es añadido. Sin esto sale hielo."
+   },
+   {
+    "use": "Hierbas",
+    "ratio": "15-25 g por kilo",
+    "note": "Menta como base; eneldo, hinojo o albahaca como acento."
+   },
+   {
+    "use": "Acidez",
+    "ratio": "3-5 % de zumo de lima o limón",
+    "note": "Sin acidez, sabe plano y dulce."
+   },
+   {
+    "use": "Alcohol opcional",
+    "ratio": "15-20 g de ginebra por kilo",
+    "note": "Baja el punto de congelación y da un toque; se puede omitir."
+   }
+  ],
+  "variants": [
+   {
+    "id": "calabacin-y-pepino",
+    "name": "Calabacín y pepino",
+    "note": "El producto y sus variedades."
+   },
+   {
+    "id": "hierbas-frescas",
+    "name": "Hierbas frescas",
+    "note": "Cómo elegir y usar menta, eneldo y otras."
+   },
+   {
+    "id": "sorbetes-de-citricos",
+    "name": "Sorbetes de cítricos",
+    "note": "Otro sorbete de acidez limpia."
+   },
+   {
+    "id": "granita-siciliana",
+    "name": "Granita",
+    "note": "La misma idea, con grano y sin mantecar."
+   }
+  ],
+  "keys": [
+   "Quita piel y semillas: amargan y enturbian.",
+   "Hierbas al final y poco tiempo de triturado, para conservar el verde.",
+   "El azúcar da la estructura y la acidez el sabor; sin azúcar, es hielo.",
+   "Mantéca enseguida y sirve el mismo día: el color se apaga.",
+   "Prueba la base fría con un poco de sal."
+  ],
+  "errors": [
+   {
+    "p": "Sabe a agua",
+    "fix": "Poco azúcar, poca lima o hierbas escasas. Sube a 22 °Bx y refuerza las hierbas."
+   },
+   {
+    "p": "Color apagado o marrón",
+    "fix": "Se oxidó o calentó. Tritura frío, enfría rápido y mantéca el mismo día."
+   },
+   {
+    "p": "Amargo",
+    "fix": "Piel y semillas del pepino. Pela y quita el centro."
+   },
+   {
+    "p": "Se vuelve hielo duro",
+    "fix": "Poco azúcar. Sube dextrosa un 10 %."
+   }
+  ],
+  "history": "El pepino con menta es una pareja muy antigua en cocinas del Mediterráneo oriental y de Oriente Medio. En sorbete es un recurso de cocina moderna para limpiar el paladar y refrescar un menú.",
+  "uses": [
+   "Con ostras, gambas o ceviche",
+   "Con yogur o queso fresco",
+   "Entre dos platos",
+   "Con melón o sandía",
+   "En cocteles sin alcohol"
+  ],
+  "keep": "A -18 °C, 2-3 días; después pierde color y sabor. Haz tandas pequeñas.",
+  "pro": "Pela y tritura al momento, con la base fría en la cámara. Sirve en vaso de cristal frío o encima de una ensalada de pescado crudo.",
+  "related": [
+   "calabacin-y-pepino",
+   "hierbas-frescas",
+   "sorbetes-de-citricos",
+   "granita-siciliana",
+   "helados-y-sorbetes",
+   "contraste-de-temperaturas"
+  ]
+ },
+ {
+  "id": "helado-de-matcha",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de matcha",
+  "name_en": "Matcha ice cream",
+  "aka": [
+   "helado de té verde",
+   "gelato al tè matcha",
+   "green tea ice cream",
+   "helado de té verde en polvo"
+  ],
+  "summary": "Helado sin huevo con té verde en polvo disperso en la base tibia: verde vivo, amargor suave y fondo herbáceo.",
+  "what": "El matcha es té verde molido que se toma entero, no infusionado, por lo que todo su color, sabor y amargor pasan al helado. Aporta un verde vivo, notas vegetales y un amargor agradable por las catequinas. Pierde color con el calor y la luz, y se vuelve pardo. Por eso se parte de una base sin yema, pasteurizada y enfriada, a la que se añade el matcha disperso en frío o tibio.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "650 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Leche en polvo desnatada",
+     "30 g"
+    ],
+    [
+     "Matcha de grado culinario",
+     "18 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla en seco el azúcar, la dextrosa y la leche en polvo.",
+    "Calienta la leche y la nata a 40 °C, añade la mezcla seca y sube a 85 °C. Enfría rápido a 40-45 °C.",
+    "Tamiza el matcha sobre un cuenco y deslíelo con 100 g de la base tibia, con batidor, sin grumos.",
+    "Incorpora a la base con batidora de mano y cuela.",
+    "Enfría a 4 °C y madura 8-12 horas, tapado y a oscuras.",
+    "Mantéca y congela. Sirve a -12 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Matcha",
+    "ratio": "1,5-2 % del peso, 15-20 g por kilo",
+    "note": "Con 18 g el verde es claro y el amargor, medio. Más de 25 g amarga."
+   },
+   {
+    "use": "Equilibrio",
+    "ratio": "16-17 % de azúcares y 9 % de grasa",
+    "note": "El amargor del té pide algo más de dulzor que otros helados."
+   },
+   {
+    "use": "Dispersión",
+    "ratio": "Matcha con 5-6 veces su peso en base tibia",
+    "note": "Menos, hace grumos; con base caliente, se oscurece."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cafe-y-te-en-cocina",
+    "name": "Café y té en cocina",
+    "note": "Cómo usar el té en el postre."
+   },
+   {
+    "id": "postres-asiaticos",
+    "name": "Postres asiáticos",
+    "note": "Combinaciones clásicas con matcha."
+   },
+   {
+    "id": "helado-de-fior-di-latte",
+    "name": "Fior di latte",
+    "note": "La base sin yema."
+   },
+   {
+    "id": "helados-de-autor",
+    "name": "Helados infusionados",
+    "note": "Otros aromas en la misma base."
+   }
+  ],
+  "keys": [
+   "Matcha de buen color verde vivo; si es pardo o amarillento, está viejo.",
+   "Tamiza y dispersa en base tibia, no caliente: el calor lo oscurece.",
+   "Sin yema: el amarillo del huevo apaga el verde.",
+   "Madura tapado y a oscuras; la luz degrada el color.",
+   "Algo más de dulzor para compensar el amargor."
+  ],
+  "errors": [
+   {
+    "p": "Grumos verdes",
+    "fix": "No se tamizó o se echó seco. Tamiza y deslíe con base tibia."
+   },
+   {
+    "p": "Color pardo",
+    "fix": "Matcha viejo, base caliente o luz. Usa matcha fresco y añade a 40-45 °C."
+   },
+   {
+    "p": "Demasiado amargo",
+    "fix": "Dosis alta o té de baja calidad. Baja a 15 g y sube un poco el azúcar."
+   },
+   {
+    "p": "Sabe a hierba cortada",
+    "fix": "Matcha de baja calidad. Usa un grado culinario de buen origen."
+   }
+  ],
+  "history": "El matcha es un té verde molido ligado a la ceremonia del té japonesa. Su uso en helados y postres se popularizó en Japón y después fuera de él.",
+  "uses": [
+   "Con judía roja dulce y mochi",
+   "Con fresas o cerezas",
+   "Con chocolate blanco",
+   "Con yuzu",
+   "Como helado de contraste en un postre de chocolate"
+  ],
+  "keep": "A -18 °C, 1-2 semanas, tapado y a oscuras. El color se apaga con el tiempo.",
+  "pro": "Guarda el matcha en frasco opaco en la nevera. Lleva cafeína, tenlo en cuenta con quien lo toma. Para servir, una bola de 50 g con un hilo de miel o de salsa de fruta.",
+  "related": [
+   "cafe-y-te-en-cocina",
+   "postres-asiaticos",
+   "helado-de-fior-di-latte",
+   "helados-de-autor",
+   "helados-y-sorbetes",
+   "amargor-y-astringencia"
+  ]
+ },
+ {
+  "id": "helado-de-mantequilla-de-cacahuete",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de mantequilla de cacahuete",
+  "name_en": "Peanut butter ice cream",
+  "aka": [
+   "helado de crema de cacahuete",
+   "helado de pasta de cacahuete",
+   "peanut butter ice cream",
+   "helado de cacahuete"
+  ],
+  "summary": "Helado de leche y yema con pasta de cacahuete tostado, sal y una espiral de pasta más espesa por dentro.",
+  "what": "La pasta de cacahuete es una grasa y un sólido a la vez: lleva cerca de la mitad de su peso en grasa y mucha proteína. En el helado, eso da cuerpo y sabor tostado, pero obliga a rebajar la nata y el azúcar de la base. La sal es imprescindible, porque el cacahuete sin sal sabe plano. Para las espirales se prepara una pasta algo más suelta que se reparte al sacar el helado de la máquina. Es un alérgeno de alta gravedad: hay que avisarlo siempre.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "700 g"
+    ],
+    [
+     "Yemas",
+     "60 g"
+    ],
+    [
+     "Azúcar",
+     "110 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Pasta de cacahuete tostado, 100 %",
+     "160 g"
+    ],
+    [
+     "Sal",
+     "3 g"
+    ],
+    [
+     "Pasta de cacahuete para las espirales",
+     "60 g"
+    ],
+    [
+     "Miel",
+     "15 g"
+    ],
+    [
+     "Aceite de girasol",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Bate las yemas con el azúcar, la dextrosa y la sal. Calienta la leche a 70 °C, mezcla y cuece a 82-84 °C hasta que nape.",
+    "Añade la pasta de cacahuete de la base (160 g) en caliente y tritura con batidora hasta que se disuelva y quede fina.",
+    "Cuela, enfría sobre hielo y madura 8-12 horas.",
+    "Para las espirales, mezcla los 60 g de pasta con la miel y el aceite hasta una crema untable, y deja a temperatura ambiente.",
+    "Mantéca la base. Al sacar, alterna capas de helado y filetes de la pasta, y remueve una sola vez para no mezclarlo.",
+    "Congela a -18 °C y sirve a -12 °C, con un poco de sal en escamas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pasta de cacahuete en la base",
+    "ratio": "140-180 g por kilo",
+    "note": "Con 160 g el sabor es claro sin saturar de grasa."
+   },
+   {
+    "use": "Grasa total",
+    "ratio": "11-12 % en la base",
+    "note": "Casi toda viene de la pasta; por eso la base no lleva nata."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "13-15 % de azúcar añadido",
+    "note": "Con la lactosa y los azúcares del cacahuete, el total ronda 18 %."
+   },
+   {
+    "use": "Espirales",
+    "ratio": "5-8 % del peso del helado",
+    "note": "Con más, quedan bolsas duras en el helado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cremas-untables-de-frutos-secos",
+    "name": "Cremas untables de frutos secos",
+    "note": "Cómo hacer la pasta en casa."
+   },
+   {
+    "id": "helados-de-frutos-secos",
+    "name": "Helados de frutos secos",
+    "note": "La técnica general con pastas."
+   },
+   {
+    "id": "helado-de-chocolate",
+    "name": "Helado de chocolate",
+    "note": "Con espirales de cacahuete; es una pareja clásica."
+   },
+   {
+    "id": "salsa-de-cacahuete-y-satay",
+    "name": "Salsa de cacahuete",
+    "note": "Su versión salada, otro mundo."
+   }
+  ],
+  "keys": [
+   "Pasta de cacahuete 100 %, sin azúcar ni aceite añadido: tú controlas el equilibrio.",
+   "Sin nata: la grasa del cacahuete ya es mucha.",
+   "La sal define el sabor: prueba la base fría y ajusta.",
+   "La pasta de las espirales ha de ser más blanda que el helado, para repartirse sin romperlo.",
+   "Avisa del alérgeno y evita contaminación cruzada en la heladora."
+  ],
+  "errors": [
+   {
+    "p": "Textura grasa y pesada",
+    "fix": "Demasiada pasta o se añadió nata. Baja a 140 g y no pongas nata."
+   },
+   {
+    "p": "Se separa aceite",
+    "fix": "Pasta no emulsionada. Tritura en caliente con batidora y cuela."
+   },
+   {
+    "p": "Las espirales se congelan duras",
+    "fix": "Faltan miel y aceite. Aflójalas hasta que fluyan a 20 °C."
+   },
+   {
+    "p": "Sabe soso",
+    "fix": "Falta sal o el cacahuete no está tostado. Sube la sal a 4 g y revisa la pasta."
+   }
+  ],
+  "history": "La pasta de cacahuete es un producto de despensa muy ligado a la cocina norteamericana, con la que forma parejas clásicas: mermelada, chocolate o plátano. En helado forma parte de la heladería popular y de los postres de sundae.",
+  "uses": [
+   "Con chocolate negro",
+   "Con plátano a la brasa",
+   "Con mermelada de fresa o de frambuesa",
+   "En copas con cacahuetes tostados",
+   "Con caramelo salado"
+  ],
+  "keep": "A -18 °C, 2 semanas. La grasa se pone dura con el frío, así que sírvelo 10 minutos después de sacarlo.",
+  "pro": "Usa un cuenco y utensilios separados para el cacahuete. Guarda la pasta de espirales en un biberón de cocina. Marca el cubo con el alérgeno en la etiqueta.",
+  "related": [
+   "cremas-untables-de-frutos-secos",
+   "helados-de-frutos-secos",
+   "helado-de-chocolate",
+   "crema-inglesa",
+   "helados-y-sorbetes",
+   "caramelos-y-toffees"
+  ]
+ },
+ {
+  "id": "helados-veganos",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helados veganos",
+  "name_en": "Vegan ice cream",
+  "aka": [
+   "helado vegano",
+   "helado sin lácteos",
+   "helado de leche vegetal",
+   "non-dairy ice cream",
+   "helado de coco",
+   "helado de anacardos"
+  ],
+  "summary": "Helados sin leche, nata ni huevo, hechos con coco, frutos secos o bebidas vegetales, con grasa y estabilizante bien ajustados.",
+  "what": "Sin leche ni yema se pierden proteínas, lecitina y grasa láctea, que son las que dan cuerpo y suavidad. Se recuperan con otras fuentes: leche de coco, pasta de anacardos o aceite de coco, y con estabilizantes vegetales como la goma garrofín. Los sorbetes ya son veganos por naturaleza, pero un helado cremoso exige un trabajo de base. Hay que mirar la etiqueta de cada ingrediente, por si lleva trazas.",
+  "base": {
+   "for": "unos 1 kg de helado",
+   "items": [
+    [
+     "Leche de coco en lata, 17-20 % de grasa",
+     "400 g"
+    ],
+    [
+     "Bebida de avena o de soja",
+     "400 g"
+    ],
+    [
+     "Azúcar",
+     "120 g"
+    ],
+    [
+     "Dextrosa",
+     "40 g"
+    ],
+    [
+     "Aceite de coco refinado",
+     "30 g"
+    ],
+    [
+     "Goma garrofín",
+     "2 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla la goma garrofín con parte del azúcar en seco para que no haga grumos.",
+    "Calienta la bebida vegetal a 40 °C, añade la mezcla y el resto del azúcar y la dextrosa, y sube a 80 °C removiendo 2 minutos: la goma necesita calor para hidratarse.",
+    "Añade la leche de coco y el aceite de coco fundido, y tritura con batidora hasta emulsionar.",
+    "Enfría rápido sobre hielo y madura 8-12 horas.",
+    "Antes de mantecar, pasa otra vez la batidora.",
+    "Mantéca y congela a -18 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grasa total",
+    "ratio": "8-12 %",
+    "note": "La base de arriba da cerca de 11 %. Menos, queda aguada; más, queda pastosa."
+   },
+   {
+    "use": "Estabilizante",
+    "ratio": "0,2-0,4 % de goma garrofín",
+    "note": "Con 2 g sobre 1 kg, 0,2 %. La goma guar es otra opción, algo más viscosa."
+   },
+   {
+    "use": "Azúcares",
+    "ratio": "16-18 %",
+    "note": "Sin lactosa, el PAC baja; compensa con dextrosa."
+   },
+   {
+    "use": "Variante de anacardo",
+    "ratio": "150 g de anacardos remojados y triturados con 500 g de agua",
+    "note": "Da una crema neutra; hay que colar fino."
+   }
+  ],
+  "variants": [
+   {
+    "id": "leches-vegetales",
+    "name": "Leches vegetales",
+    "note": "Cómo hacer y elegir las bebidas base."
+   },
+   {
+    "id": "cocinar-con-restricciones",
+    "name": "Cocinar con restricciones",
+    "note": "Alérgenos y adaptaciones."
+   },
+   {
+    "id": "postres-sin-gluten-y-lacteos",
+    "name": "Postres sin gluten y lácteos",
+    "note": "Otros postres adaptados."
+   },
+   {
+    "id": "balance-de-helados",
+    "name": "Balance de helados",
+    "note": "Cómo calcular los azúcares y la grasa."
+   }
+  ],
+  "keys": [
+   "La grasa del coco o del fruto seco sustituye a la nata; la goma, a las proteínas de leche.",
+   "Hidrata la goma con calor y mezcla con parte del azúcar.",
+   "Dextrosa o glucosa para compensar la falta de lactosa y mantener blando.",
+   "Toma un coco de buena calidad: el aroma se nota más que en el helado lácteo.",
+   "Avisa de los alérgenos: frutos secos, soja, gluten de la avena."
+  ],
+  "errors": [
+   {
+    "p": "Arenoso o con hielo",
+    "fix": "Poco estabilizante o poco azúcar. Sube la goma a 3 g y añade dextrosa."
+   },
+   {
+    "p": "Demasiado graso y pesado",
+    "fix": "Exceso de coco. Baja a 300 g y sube la bebida vegetal."
+   },
+   {
+    "p": "Sabe a coco en todo",
+    "fix": "El coco domina. Usa coco desodorizado o parte de anacardo."
+   },
+   {
+    "p": "Se corta al mantecar",
+    "fix": "No se emulsionó. Pasa la batidora antes de mantecar."
+   }
+  ],
+  "history": "Los helados sin lácteos existen desde hace tiempo en forma de sorbetes de fruta. Los helados cremosos veganos, con bebidas y grasas vegetales, se han desarrollado sobre todo en las últimas décadas, por la demanda de dietas sin lácteos.",
+  "uses": [
+   "Postre para clientes veganos o alérgicos",
+   "Con fruta asada o a la brasa",
+   "Con chocolate negro",
+   "Sorbete cremoso con fruta",
+   "Base de helados salados"
+  ],
+  "keep": "A -18 °C, 1-2 semanas. Los helados con coco se endurecen más y se atemperan más tiempo.",
+  "pro": "Ten siempre un helado vegano en carta o en el congelador, con utensilios y espátulas separados para evitar contaminación cruzada. Anota el alérgeno de cada base.",
+  "related": [
+   "leches-vegetales",
+   "cocinar-con-restricciones",
+   "postres-sin-gluten-y-lacteos",
+   "balance-de-helados",
+   "helados-y-sorbetes",
+   "helados-de-frutos-secos"
+  ]
+ },
+ {
+  "id": "nougat-glace",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Nougat glacé",
+  "name_en": "Nougat glacé",
+  "aka": [
+   "turrón helado",
+   "nougat helado",
+   "semifrío de turrón",
+   "semifreddo al torrone",
+   "parfait de miel y frutos secos"
+  ],
+  "summary": "Semifrío de merengue italiano con miel, nata semimontada, frutos secos tostados y fruta confitada, congelado en molde sin heladora.",
+  "what": "Es un postre helado de la cocina francesa, hecho sin heladora. Lo airea un merengue italiano con miel, que le da una textura de espuma helada, y lo aligera la nata semimontada. Los frutos secos tostados y la fruta confitada dan el contraste y el aroma. Como el aire hace de textura, no se forman cristales grandes y se sirve en rodajas. Es un postre de preparación previa, ideal para el servicio.",
+  "base": {
+   "for": "8 raciones, molde de 1,2 l",
+   "items": [
+    [
+     "Claras",
+     "80 g"
+    ],
+    [
+     "Miel de flores",
+     "100 g"
+    ],
+    [
+     "Azúcar",
+     "50 g"
+    ],
+    [
+     "Agua",
+     "20 g"
+    ],
+    [
+     "Nata 35 %, semimontada",
+     "300 g"
+    ],
+    [
+     "Almendras, avellanas y pistachos tostados y picados",
+     "100 g"
+    ],
+    [
+     "Fruta confitada picada, macerada en licor",
+     "60 g"
+    ],
+    [
+     "Licor de naranja",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Cuece la miel, el azúcar y el agua a 118 °C.",
+    "Vierte en hilo sobre las claras a media montar, con la batidora en marcha, y bate hasta que enfríe y quede firme y brillante.",
+    "Monta la nata a picos blandos, que no se sostenga rígida.",
+    "Mezcla suavemente la nata con el merengue en dos veces, con espátula.",
+    "Añade los frutos secos, la fruta confitada escurrida y el licor, con cuidado de no bajar el volumen.",
+    "Rellena un molde forrado con film, alisa y congela a -18 °C al menos 6 horas. Desmolda y corta en rodajas de 2 cm."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Merengue italiano",
+    "ratio": "Claras : azúcar y miel = 1 : 1,9",
+    "note": "Con 80 g de claras y 150 g entre miel y azúcar. La miel aporta aroma."
+   },
+   {
+    "use": "Nata",
+    "ratio": "Unas 3-4 veces el peso de las claras",
+    "note": "Con 300 g, la mezcla queda ligera y sostiene el corte."
+   },
+   {
+    "use": "Frutos secos",
+    "ratio": "80-120 g por litro de mezcla",
+    "note": "Tostados y secos; húmedos, se ablandan."
+   },
+   {
+    "use": "Servicio",
+    "ratio": "Sacar 8-10 minutos antes",
+    "note": "Sale de -18 °C y se corta mejor a unos -10 °C, con cuchillo caliente."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-turron",
+    "name": "Helado de turrón",
+    "note": "La versión con heladora y crema inglesa."
+   },
+   {
+    "id": "turrones-y-pralines",
+    "name": "Turrones y pralines",
+    "note": "La pasta de almendra y miel."
+   },
+   {
+    "id": "merengues",
+    "name": "Merengues",
+    "note": "El merengue italiano, paso a paso."
+   },
+   {
+    "id": "postres-helados-montados",
+    "name": "Postres helados montados",
+    "note": "Otras bases semiheladas."
+   }
+  ],
+  "keys": [
+   "Merengue italiano con jarabe a 118 °C: es estable y más seguro que un merengue crudo.",
+   "Nata semimontada, a picos blandos, para mezclar sin romper el aire.",
+   "Frutos secos tostados y secos; los húmedos pierden el crujiente.",
+   "Molde forrado y congelación mínima de 6 horas.",
+   "Corta con cuchillo mojado en agua caliente y sirve con una salsa ácida."
+  ],
+  "errors": [
+   {
+    "p": "Se baja y queda denso",
+    "fix": "Nata muy montada o mezcla fuerte. Monta menos y envuelve con espátula."
+   },
+   {
+    "p": "Se corta en agua o con grumos",
+    "fix": "Merengue sin enfriar al mezclar. Espera a que enfríe a 25 °C."
+   },
+   {
+    "p": "Frutos secos blandos",
+    "fix": "Estaban húmedos o se añadieron muy pronto. Tuéstalos y mézclalos al final."
+   },
+   {
+    "p": "Duro como piedra",
+    "fix": "Poca nata o poca miel. Respeta las proporciones y atempera 8 minutos."
+   }
+  ],
+  "history": "El nougat glacé es un clásico de la pastelería francesa, de base de merengue, miel y frutos secos. El nombre alude al turrón o nougat por sus ingredientes, aunque no es turrón de verdad.",
+  "uses": [
+   "Postre de menú de Navidad",
+   "Con coulis de frambuesa o naranja",
+   "Con higos o cítricos",
+   "Para banquetes preparados con antelación"
+  ],
+  "keep": "Tapado a -18 °C, hasta 2 semanas. Sin cristales, porque no se manteca. Se corta y se sirve en el momento.",
+  "pro": "Hazlo en moldes alargados y corta rodajas iguales para el servicio. Sirve con un coulis ácido para cortar la miel. En un menú de brasa, aporta un cierre fresco y ligero.",
+  "related": [
+   "turrones-y-pralines",
+   "merengues",
+   "helado-de-turron",
+   "postres-helados-montados",
+   "coulis-y-geles-de-fruta",
+   "frutos-secos"
+  ]
+ },
+ {
+  "id": "copas-de-helado-clasicas",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Copas de helado clásicas",
+  "name_en": "Classic ice cream sundaes",
+  "aka": [
+   "sundae",
+   "copa Melba",
+   "peach Melba",
+   "banana split",
+   "copas heladas",
+   "copa de helado"
+  ],
+  "summary": "Cómo montar copas clásicas de helado: sundae, copa Melba y banana split, con proporciones, orden de capas y temperatura.",
+  "what": "Una copa de helado es un postre de montaje: helado, una salsa, fruta, nata y algo crujiente, todo frío salvo la salsa si es caliente. Lo que la hace buena no es la receta, sino el equilibrio: el helado manda, la salsa lo acompaña, y el crujiente da contraste. Los tres clásicos son el sundae (helado con salsa y frutos secos), la copa Melba (melocotón, helado de vainilla y salsa de frambuesa) y el banana split (plátano con tres bolas y salsas).",
+  "method": [
+   "Enfría las copas a -18 °C al menos 30 minutos. Prepara antes todos los elementos: salsas, fruta, nata y crujiente.",
+   "Sundae: 2-3 bolas de 50 g de helado de vainilla o chocolate, 40 g de salsa de chocolate o caramelo tibia, 15 g de frutos secos tostados y 20 g de nata semimontada.",
+   "Copa Melba: una mitad de melocotón escalfado y frío (60 g) en el fondo, 2 bolas de helado de vainilla (100 g), 40 g de coulis de frambuesa y almendra laminada tostada.",
+   "Banana split: plátano abierto en dos a lo largo, 3 bolas (vainilla, chocolate y fresa) de 40 g entre las mitades, salsas, nata y un crujiente.",
+   "Pon primero lo que sostiene (fruta o salsa en el fondo), luego las bolas, luego salsa por encima, nata, y por último el crujiente.",
+   "Sirve en menos de un minuto: el helado a -12 °C, la salsa tibia, a 40-45 °C, la nata sin azúcar en exceso."
+  ],
+  "ratios": [
+   {
+    "use": "Helado por ración",
+    "ratio": "100-150 g, 2-3 bolas",
+    "note": "Bolas de 40-60 g, con cuchara caliente."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "30-40 g por ración",
+    "note": "Suficiente para acompañar, no para ahogar el helado."
+   },
+   {
+    "use": "Fruta",
+    "ratio": "50-80 g por ración",
+    "note": "Escalfada o a la brasa y fría."
+   },
+   {
+    "use": "Crujiente",
+    "ratio": "10-15 g",
+    "note": "Almendra, avellana, teja o galleta triturada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-vainilla",
+    "name": "Helado de vainilla",
+    "note": "La base de casi todas las copas."
+   },
+   {
+    "id": "salsas-dulces",
+    "name": "Salsas dulces",
+    "note": "Chocolate, caramelo y frutas."
+   },
+   {
+    "id": "coulis-y-geles-de-fruta",
+    "name": "Coulis y geles de fruta",
+    "note": "El coulis de frambuesa de la copa Melba."
+   },
+   {
+    "id": "nata-montada-y-chantilly",
+    "name": "Nata montada y chantilly",
+    "note": "Cómo montarla y manejarla."
+   }
+  ],
+  "keys": [
+   "La copa, fría: una copa caliente deshace el helado en minutos.",
+   "Pocos elementos y bien equilibrados; el helado manda.",
+   "La salsa caliente, tibia; la fría, ácida, para cortar el dulce.",
+   "Un crujiente siempre: la copa sin textura se hace plana.",
+   "Todo preparado antes del servicio; se monta en segundos."
+  ],
+  "errors": [
+   {
+    "p": "El helado se derrite en la copa",
+    "fix": "Copa caliente o helado muy blando. Enfría la copa y saca el helado a -12 °C."
+   },
+   {
+    "p": "Salsa demasiado caliente que lo derrite",
+    "fix": "Sirve la salsa tibia, a 40-45 °C."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Salsa y nata muy dulces. Usa un coulis ácido y nata sin azúcar."
+   },
+   {
+    "p": "El plátano oscurece",
+    "fix": "Se cortó pronto. Corta al momento o pasa por zumo de limón."
+   }
+  ],
+  "history": "El sundae, la copa Melba y el banana split son clásicos de las heladerías y los hoteles de finales del siglo XIX y principios del XX. La copa Melba la creó Escoffier en honor de la cantante Nellie Melba. El banana split es de origen norteamericano.",
+  "uses": [
+   "Carta de postres infantil y familiar",
+   "Postre de terraza en verano",
+   "Con helados de la casa",
+   "Versión con fruta a la brasa"
+  ],
+  "keep": "Se montan al momento. Lo que se guarda son los elementos: helados a -18 °C, salsas en nevera y nata semimontada.",
+  "pro": "Prepara los componentes en bandejas por ración y monta en línea. Para una copa de carta, dos helados de la casa y una salsa de brasa (fruta asada) la diferencian de la de catálogo.",
+  "related": [
+   "helado-de-vainilla",
+   "helado-de-chocolate",
+   "salsas-dulces",
+   "coulis-y-geles-de-fruta",
+   "nata-montada-y-chantilly",
+   "postres-helados-montados"
+  ]
+ },
+ {
+  "id": "helado-de-regaliz",
+  "cat": "dulce",
+  "group": "Frío",
+  "name": "Helado de regaliz",
+  "name_en": "Liquorice ice cream",
+  "aka": [
+   "helado de paloduz",
+   "helado de orozuz",
+   "helado de regaliz de palo",
+   "licorice ice cream",
+   "gelato alla liquirizia"
+  ],
+  "summary": "Helado de crema infusionado con raíz de regaliz: dulzor natural, notas de anís y un fondo ligeramente amargo, de color gris oscuro.",
+  "what": "La raíz de regaliz (palo de regaliz, paloduz) contiene glicirricina, una sustancia unas 50 veces más dulce que el azúcar, con sabor a anís, a madera y a tierra. En el helado se infusiona en la leche y la nata y da un sabor profundo, que no tiene nada que ver con la golosina. El color sale de beige a gris pardo. Es muy intenso, y se usa con moderación: la glicirricina, tomada en cantidad y de forma continuada, sube la tensión arterial y baja el potasio. No conviene a personas con hipertensión ni a embarazadas, y hay que avisarlo. Una bola ocasional no suele suponer problema.",
+  "base": {
+   "for": "unos 1,1 kg de helado",
+   "items": [
+    [
+     "Leche entera",
+     "600 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 g"
+    ],
+    [
+     "Yemas",
+     "80 g"
+    ],
+    [
+     "Azúcar",
+     "130 g"
+    ],
+    [
+     "Dextrosa",
+     "30 g"
+    ],
+    [
+     "Raíz de regaliz seca, troceada y machacada",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Calienta la leche y la nata con el regaliz hasta hervir; baja el fuego y mantén 5 minutos.",
+    "Retira, tapa e infusiona 45-60 minutos. Cuela apretando y recupera el peso con leche.",
+    "Bate las yemas con el azúcar, la dextrosa y la sal; añade la leche colada.",
+    "Cuece a 82-84 °C hasta que nape; cuela fino.",
+    "Enfría sobre hielo y madura 12 horas en frío; el sabor se redondea.",
+    "Prueba la base fría y ajusta el azúcar: el regaliz endulza, así que no te pases. Mantéca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Raíz",
+    "ratio": "12-18 g por kilo de base",
+    "note": "Con 15 g el sabor es claro. Más de 25 g amarga y reseca."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "14-16 % de azúcar añadido",
+    "note": "Menos que en otros helados: el regaliz endulza por su cuenta."
+   },
+   {
+    "use": "Infusión",
+    "ratio": "45-60 minutos tras hervir",
+    "note": "La raíz es dura; necesita calor y tiempo para soltar el sabor."
+   },
+   {
+    "use": "Alternativa",
+    "ratio": "1-2 g de extracto o polvo puro por kilo",
+    "note": "Es mucho más concentrado en glicirricina; empieza por 1 g y prueba."
+   }
+  ],
+  "variants": [
+   {
+    "id": "infusiones",
+    "name": "Infusiones",
+    "note": "Cómo extraer sabor de raíces y hierbas."
+   },
+   {
+    "id": "helados-de-autor",
+    "name": "Helados infusionados",
+    "note": "Otras bases con aromas."
+   },
+   {
+    "id": "helado-de-jengibre",
+    "name": "Helado de jengibre",
+    "note": "Otra raíz, otro carácter."
+   },
+   {
+    "id": "amargor-y-astringencia",
+    "name": "Amargor y astringencia",
+    "note": "Por qué el regaliz reseca la boca."
+   }
+  ],
+  "keys": [
+   "Raíz de regaliz pura, sin azúcar ni aromas añadidos.",
+   "Hierve y deja infusionar largo: la raíz es dura.",
+   "Menos azúcar que en otros helados: el regaliz ya endulza.",
+   "Dosis moderada: es un sabor que se acaba pronto.",
+   "Avisa a quien tenga hipertensión o esté embarazada: la glicirricina no les conviene."
+  ],
+  "errors": [
+   {
+    "p": "Amargo y reseca la boca",
+    "fix": "Demasiada raíz o infusión larga. Baja a 12 g y 45 minutos."
+   },
+   {
+    "p": "Sabe a poco",
+    "fix": "Raíz vieja o gruesa sin machacar. Machaca bien y sube a 18 g."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "No bajaste el azúcar. Reduce a 110-120 g."
+   },
+   {
+    "p": "Color gris apagado",
+    "fix": "Es normal. Se puede acompañar con un elemento claro o frutal."
+   }
+  ],
+  "history": "El regaliz es una planta de uso milenario como golosina, medicina y aromatizante en el Mediterráneo y en Asia. En España se mastica la raíz seca, el paloduz, y en pastelería se usa en bombones y helados.",
+  "uses": [
+   "Con chocolate blanco o negro",
+   "Con frambuesa o fresa",
+   "Con naranja",
+   "Con higo a la brasa",
+   "Con helado de vainilla"
+  ],
+  "keep": "A -18 °C, 2 semanas. El sabor es estable; el color se oscurece algo.",
+  "pro": "Compra la raíz en trozos, no polvo, y machácala al momento. Tiene un uso limitado y un sabor que gusta o no gusta; ofrécelo en pequeñas bolas o como acento en un postre.",
+  "related": [
+   "infusiones",
+   "helados-de-autor",
+   "helado-de-jengibre",
+   "amargor-y-astringencia",
+   "crema-inglesa",
+   "helados-y-sorbetes"
+  ]
  }
 ]
