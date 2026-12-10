@@ -1,7 +1,7 @@
 // I+D · Radar: los avisos de tendencia, con sus fuentes. Llegan de dos sitios: del archivo radar.js que hay junto a la app
 // (lo puede poner al día Claude cada mañana) y de «Buscar tendencias de hoy», que prepara la búsqueda para Claude o ChatGPT
 // con internet y guarda lo que contesten. Aquí se leen, se guardan o se descartan, y cada idea se puede llevar a la libreta.
-import {role, technique} from '../flavor-core.js';
+import {role, technique, norm} from '../flavor-core.js';
 import {t, en, longDate, relDay, dayKey, shortDate} from '../i18n.js';
 import {esc, icon, $, toast, friendly, metaRow, short} from '../ui.js';
 import {state, liveTrends, markTrend, markRadarSeen, addTrends} from '../store.js';
@@ -14,9 +14,10 @@ import {cleanProfile} from '../ai-core.js';
 import {saveSettings, saveDoc} from '../store.js';
 import {INTERESTS} from './kitchen-view.js';
 
-// El radar se ve por tema (lo más útil arriba y cada tema con sus avisos), por fecha o solo lo guardado.
-// «filter» es la vista: 'tema', 'fecha', 'guardados', 'descartados' o el id de un tema abierto entero.
-let filter = 'tema', query = '', seenAtOpen = null;
+// El radar es un diario por días: lo más nuevo arriba, con un resumen del día (si lo hay), cada noticia con su enlace y un buscador.
+// «filter» es '' (todo), un tipo de aviso, 'guardados' o 'descartados'.
+let filter = '', query = '', seenAtOpen = null, daysShown = 14;
+const DAYS_STEP = 14;
 export const title = params => (params[0] ? t('Aviso', 'Alert') : t('Radar', 'Radar'));
 
 export const GROUPS = () => [
@@ -29,26 +30,18 @@ export const GROUPS = () => [
 ];
 const groupOf = tr => GROUPS().find(g => g[2].includes(tr.kind)) || GROUPS()[2];
 const isNew = tr => seenAtOpen !== null && String(tr.day) > seenAtOpen;
-const age = tr => Math.max(0, (Date.now() - new Date(tr.day + 'T12:00:00').getTime()) / 86400000);
-// Lo más útil: encaja con tu cocina (fit) y es reciente.
-const useful = list => list.filter(x => x.kind !== 'idea').map(x => [x, (Number(x.fit) || 60) - age(x) * 1.5 + (x.saved_at ? 5 : 0) + (followed(x) ? 20 : 0)]).sort((a, b) => b[1] - a[1]).map(x => x[0]);
-const norm = v => String(v || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 // Lo que te interesa (de Mi cocina): un aviso encaja si su texto lleva todas las palabras de alguno de tus temas.
 const interests = () => cleanProfile(state.settings).interests;
 const trWords = tr => norm([trText(tr, 'title'), trText(tr, 'summary'), trText(tr, 'adapt'), (tr.tags || []).join(' '), trIdeas(tr).map(i => i.name).join(' ')].join(' '));
 const followed = tr => { const text = trWords(tr); return interests().find(x => norm(x).split(' ').filter(w => w.length > 2).every(w => text.includes(w))) || null; };
-const matches = (tr, q) => !q || norm([trText(tr, 'title'), trText(tr, 'summary'), trText(tr, 'adapt'), (tr.tags || []).join(' '), trPlaces(tr).join(' '), trIdeas(tr).map(i => i.name).join(' ')].join(' ')).includes(q);
-
-// Un aviso en una línea: lo que es, el título y de dónde viene. Para leer muchos de un vistazo.
-function row(tr, {kind = true} = {}) {
- const src = trSources(tr)[0]?.name || (tr.kind === 'idea' ? t('Idea para tu cocina', 'An idea for your kitchen') : '');
- return '<li><a class="trow' + (tr.saved_at ? ' is-saved' : '') + '" href="#/radar/' + esc(tr.id) + '" data-kind="' + esc(tr.kind) + '">' +
-  '<span class="trow-title">' + esc(trText(tr, 'title')) + (isNew(tr) ? ' <span class="new">' + esc(t('Nuevo', 'New')) + '</span>' : '') + '</span>' +
-  '<span class="trow-sum">' + esc(short(trText(tr, 'summary'), 130)) + '</span>' +
-  '<span class="trow-top">' + metaRow([kind ? esc(kindLabel(tr.kind)) : '', tr.kind === 'idea' ? '' : heatMark(tr.heat), followed(tr) ? '<span class="follow">' + icon('check') + esc(followed(tr)) + '</span>' : '', tr.saved_at ? '<span class="saved-mark">' + icon('star') + esc(t('Guardado', 'Saved')) + '</span>' : '']) + '</span>' +
-  '<span class="trow-meta">' + metaRow([esc(relDay(tr.day)), esc(src)]) + '</span>' + icon('right') + '</a></li>';
-}
-const rows = (list, opts) => '<ul class="trows">' + list.map(x => row(x, opts)).join('') + '</ul>';
+const matches = (tr, q) => !q || norm([trText(tr, 'title'), trText(tr, 'summary'), trText(tr, 'why'), trText(tr, 'adapt'), (tr.tags || []).join(' '), trPlaces(tr).join(' '), trIdeas(tr).map(i => i.name).join(' '), trSources(tr).map(s => s.name).join(' ')].join(' ')).includes(q);
+// El resumen del día lo escribe la tarea diaria en window.ID_RADAR_DIAS {'AAAA-MM-DD': 'texto'}; si falta, el día sale sin resumen.
+const daySummary = day => { const all = typeof window !== 'undefined' ? window.ID_RADAR_DIAS : null, v = all && typeof all === 'object' ? all[day] : ''; return typeof v === 'string' ? v.trim() : ''; };
+const dayTitle = day => {
+ const d = new Date(day + 'T12:00:00'), yest = dayKey(new Date(Date.now() - 86400000));
+ const long = longDate(day) + (d.getFullYear() !== new Date().getFullYear() ? t(' de ', ' ') + d.getFullYear() : '');
+ return day === dayKey() || day === yest ? relDay(day) + ', ' + (long.charAt(0).toLowerCase() + long.slice(1)).replace(', ', ' ') : long;
+};
 
 function interestsSheet(done) {
  let chosen = interests().slice();
@@ -67,58 +60,65 @@ function interestsSheet(done) {
   if (act === 'i-save') { await saveSettings({...cleanProfile(state.settings), interests: chosen}); s.close(); toast(t('Guardado. El radar te lo pondrá primero.', 'Saved. The radar will put it first.')); done(); }
  });
 }
-function toolbar(live) {
- const saved = live.filter(x => x.saved_at).length, view = GROUPS().some(g => g[0] === filter) ? 'tema' : filter;
- const tabs = [['tema', t('Por tema', 'By topic')], ['fecha', t('Por fecha', 'By date')], ['guardados', t('Guardados', 'Saved') + (saved ? ' (' + saved + ')' : '')]];
- return '<div class="radar-bar"><div class="seg" role="tablist" aria-label="' + esc(t('Cómo ver el radar', 'How to view the radar')) + '">' + tabs.map(([id, label]) => '<button type="button" role="tab" class="seg-btn' + (view === id ? ' active' : '') + '" data-filter="' + id + '" aria-selected="' + (view === id) + '">' + (id === 'guardados' ? icon('star') : '') + esc(label) + '</button>').join('') + '</div>' +
-  '<button type="button" class="btn ghost radar-follow" data-act="interests">' + icon('star') + esc(interests().length ? t('Te interesa: ', 'You follow: ') + interests().slice(0, 3).join(', ') + (interests().length > 3 ? '…' : '') : t('Elegir lo que te interesa', 'Choose what you follow')) + '</button>' +
-  '<label class="sr" for="radarQ">' + esc(t('Buscar en el radar', 'Search the radar')) + '</label><div class="searchbox radar-q">' + icon('search') + '<input id="radarQ" type="search" value="' + esc(query) + '" placeholder="' + esc(t('Buscar: alcachofa, brasa, Etxebarri…', 'Search: artichoke, charcoal, Etxebarri…')) + '" autocomplete="off" enterkeyhint="search"></div></div>';
+// Una noticia: tipo y nivel, título, fuente y fecha, resumen, el enlace para leerla y, plegado, por qué te importa.
+function newsCard(tr) {
+ const kind = tr.kind in KINDS ? tr.kind : 'plato', sources = trSources(tr), main = sources[0], ideas = trIdeas(tr), why = trText(tr, 'why'), adapt = trText(tr, 'adapt'), mine = followed(tr);
+ const hasDate = main && /^\d{4}-\d{2}-\d{2}$/.test(main.date);
+ const head = metaRow([esc(kindLabel(kind)), kind === 'idea' ? '' : heatMark(tr.heat), mine ? '<span class="follow">' + icon('check') + esc(mine) + '</span>' : '', isNew(tr) ? '<span class="new">' + esc(t('Nuevo', 'New')) + '</span>' : '', tr.saved_at ? '<span class="saved-mark">' + icon('star') + esc(t('Guardado', 'Saved')) + '</span>' : ''], 'rd-kicker');
+ const from = main ? metaRow([esc(main.name), hasDate ? esc(shortDate(main.date)) : ''], 'rd-from') : (kind === 'idea' ? '<span class="rd-from">' + esc(t('Idea propia para tu cocina', 'An idea for your kitchen')) + '</span>' : '');
+ const more = sources.slice(1);
+ const fold = why || adapt || ideas.length;
+ return '<article class="rd-card" data-tid="' + esc(tr.id) + '" data-kind="' + esc(kind) + '">' + head +
+  '<h3 class="rd-title">' + esc(trText(tr, 'title')) + '</h3>' + from +
+  '<p class="rd-text">' + esc(trText(tr, 'summary')) + '</p>' +
+  '<div class="rd-acts">' + (main ? '<a class="btn ghost rd-read" href="' + esc(main.url) + '" target="_blank" rel="noopener noreferrer">' + esc(t('Leer la noticia', 'Read the story')) + icon('out') + '</a>' : '') +
+  (state.canEdit ? '<button type="button" class="btn ghost" data-act="save" aria-pressed="' + !!tr.saved_at + '">' + icon('star') + esc(tr.saved_at ? t('Guardado', 'Saved') : t('Guardar', 'Save')) + '</button><button type="button" class="btn ghost" data-act="dismiss">' + icon(tr.dismissed_at ? 'undo' : 'x') + esc(tr.dismissed_at ? t('Recuperar', 'Restore') : t('Descartar', 'Dismiss')) + '</button>' : '') + '</div>' +
+  (more.length ? '<p class="fine rd-others">' + esc(t('Otras fuentes: ', 'Other sources: ')) + more.map(s => '<a href="' + esc(s.url) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>').join(', ') + '</p>' : '') +
+  (fold ? '<details class="rd-why"><summary>' + esc(t('Por qué te importa', 'Why it matters to you')) + '</summary><div class="rd-why-body">' + (why ? '<p>' + esc(why) + '</p>' : '') + (adapt ? '<p>' + esc(adapt) + '</p>' : '') +
+   ideas.map((idea, k) => '<div class="rd-idea"><strong>' + esc(idea.name) + '</strong>' + (idea.line ? '<p>' + esc(idea.line) + '</p>' : '') + (state.canEdit ? '<button type="button" class="btn ghost" data-adopt="' + k + '">' + icon('book') + esc(t('Llevar a la libreta', 'Add to notebook')) + '</button>' : '') + '</div>').join('') +
+   '<a class="linkbtn" href="#/radar/' + esc(tr.id) + '">' + esc(t('Abrir el aviso entero', 'Open the full alert')) + '</a></div></details>' : '') + '</article>';
 }
-function body(live) {
+// Lo que se enseña ahora: según la vista (todo, tipo, guardados, descartados) y la búsqueda.
+function pool() {
  const q = norm(query.trim());
- if (q) {
-  const found = live.filter(x => matches(x, q));
-  return found.length ? '<p class="fine radar-count">' + esc(found.length === 1 ? t('1 aviso', '1 alert') : found.length + t(' avisos', ' alerts')) + '</p>' + rows(found) : emptyState('search', t('Nada con «', 'Nothing for “') + query.trim() + t('»', '”'), t('Prueba con otra palabra: un producto, una técnica o un restaurante.', 'Try another word: a product, a technique or a restaurant.'));
- }
- const group = GROUPS().find(g => g[0] === filter);
- if (group) {
-  const list = live.filter(x => group[2].includes(x.kind));
-  return '<button type="button" class="back linkback" data-filter="tema">' + icon('left') + esc(t('Todos los temas', 'All topics')) + '</button><h2 class="group-title">' + icon(group[3]) + esc(group[1]) + '<small>' + list.length + '</small></h2>' + (list.length ? '<div class="trend-grid">' + list.map(x => trendCard(x)).join('') + '</div>' : emptyState(group[3], t('Nada en este tema todavía', 'Nothing in this topic yet'), t('Cuando busques tendencias, lo que salga de aquí aparecerá en este apartado.', 'When you look for trends, anything on this topic will appear here.')));
- }
- if (filter === 'guardados') {
-  const list = live.filter(x => x.saved_at);
-  return list.length ? '<div class="trend-grid">' + list.map(x => trendCard(x)).join('') + '</div>' : emptyState('star', t('Aún no has guardado nada', 'Nothing saved yet'), t('Abre un aviso que te interese y pulsa «Guardar»: aquí los tendrás a mano.', 'Open an alert you like and press “Save”: you will have them here.'));
- }
- if (filter === 'fecha') {
-  const d = x => age(x), parts = [[t('Hoy', 'Today'), x => d(x) < 1], [t('Esta semana', 'This week'), x => d(x) >= 1 && d(x) < 7], [t('Este mes', 'This month'), x => d(x) >= 7 && d(x) < 31], [t('Antes', 'Earlier'), x => d(x) >= 31]];
-  return parts.map(([label, test]) => { const list = live.filter(test); return list.length ? '<section class="sec"><h2 class="day">' + esc(label) + '<span class="count">' + list.length + '</span></h2>' + rows(list) + '</section>' : ''; }).join('');
- }
- // Por tema: lo que sigues, lo más útil y luego cada tema con sus tres primeros.
- const top = useful(live).slice(0, 3), topIds = new Set(top.map(x => x.id)), mine = live.filter(x => followed(x) && !topIds.has(x.id)).slice(0, 5);
- let html = (mine.length ? '<section class="group card group-follow"><header class="group-head"><h2>' + icon('star') + esc(t('Lo que sigues', 'What you follow')) + '</h2><span class="group-n">' + live.filter(followed).length + '</span></header>' + rows(mine) + '</section>' : '') + top.length ? '<section class="sec"><h2 class="day">' + icon('pan') + esc(t('Lo más útil para tu cocina', 'Most useful for your kitchen')) + '</h2><div class="strip trend-strip">' + top.map(x => trendCard(x, {lead: true})).join('') + '</div></section>' : '';
- html += '<div class="groups">' + GROUPS().map(([id, label, kinds, ic]) => {
-  const all = live.filter(x => kinds.includes(x.kind)), rest = all.filter(x => !topIds.has(x.id)), list = (rest.length ? rest : all).slice(0, 3), fresh = all.filter(isNew).length;
-  if (!all.length) return '';
-  return '<section class="group card"><header class="group-head"><h2>' + icon(ic) + esc(label) + '</h2><span class="group-n">' + (fresh ? '<span class="new">' + fresh + ' ' + esc(fresh === 1 ? t('nuevo', 'new') : t('nuevos', 'new')) + '</span>' : '') + all.length + '</span></header>' +
-   (list.length ? rows(list, {kind: kinds.length > 1}) : '<p class="fine">' + esc(t('Lo de este tema está arriba, en lo más útil.', 'This topic\'s alerts are above, in the most useful.')) + '</p>') +
-   (all.length > list.length ? '<button type="button" class="linkbtn group-more" data-filter="' + id + '">' + esc(t('Ver los ', 'See all ') + all.length) + '</button>' : '') + '</section>';
- }).join('') + '</div>';
- return html;
+ const base = filter === 'descartados' ? state.trends.filter(x => x.dismissed_at) : filter === 'guardados' ? liveTrends().filter(x => x.saved_at) : liveTrends().filter(x => !filter || x.kind === filter);
+ return base.filter(x => matches(x, q)).slice().sort((a, b) => (String(a.day) < String(b.day) ? 1 : String(a.day) > String(b.day) ? -1 : 0));
+}
+const countText = list => (query.trim() ? (list.length === 1 ? t('1 noticia coincide', '1 story matches') : list.length + t(' noticias coinciden', ' stories match')) : '');
+function body() {
+ const found = pool(), q = query.trim(), days = [];
+ for (const x of found) { const last = days[days.length - 1]; if (last && last[0] === x.day) last[1].push(x); else days.push([x.day, [x]]); }
+ if (!days.length) return q ? emptyState('search', t('Nada con «', 'Nothing for “') + q + t('»', '”'), t('Prueba con otra palabra: un producto, una técnica o un restaurante.', 'Try another word: a product, a technique or a restaurant.')) :
+  filter === 'guardados' ? emptyState('star', t('Aún no has guardado nada', 'Nothing saved yet'), t('Pulsa «Guardar» en una noticia y la tendrás aquí a mano.', 'Press “Save” on a story and you will have it here.')) :
+  emptyState('radar', t('Nada en este tipo todavía', 'Nothing of this kind yet'), t('Prueba con «Todo» para ver todos los días.', 'Try “All” to see every day.'));
+ const shown = q ? days : days.slice(0, daysShown);
+ return shown.map(([day, items]) => { const sum = daySummary(day); return '<section class="rd-day" data-day="' + esc(day) + '" aria-labelledby="rd-' + esc(day) + '"><h2 class="rd-date" id="rd-' + esc(day) + '">' + esc(dayTitle(day)) + '</h2>' + (sum ? '<p class="rd-sum">' + esc(sum) + '</p>' : '') + '<div class="rd-list">' + items.map(newsCard).join('') + '</div></section>'; }).join('') +
+  (days.length > shown.length ? '<p class="center"><button type="button" class="btn ghost rd-moredays" data-act="more-days">' + esc(t('Ver días anteriores', 'See earlier days')) + '</button></p>' : '');
+}
+function controls(live) {
+ const kinds = Object.keys(KINDS).filter(k => live.some(x => x.kind === k) || filter === k), saved = live.filter(x => x.saved_at).length;
+ const tabs = [['', t('Todo', 'All')], ...kinds.map(k => [k, kindLabel(k)]), ['guardados', t('Guardados', 'Saved') + (saved ? ' (' + saved + ')' : '')]];
+ return '<div class="rd-bar"><label class="sr" for="radarQ">' + esc(t('Buscar en el radar', 'Search the radar')) + '</label><div class="searchbox radar-q">' + icon('search') + '<input id="radarQ" type="search" value="' + esc(query) + '" placeholder="' + esc(t('Buscar: alcachofa, brasa, Etxebarri…', 'Search: artichoke, charcoal, Etxebarri…')) + '" autocomplete="off" enterkeyhint="search"></div>' +
+  '<p class="fine rd-count" id="radarCount" role="status" aria-live="polite">' + esc(countText(pool())) + '</p>' +
+  '<div class="seg rd-filters" role="group" aria-label="' + esc(t('Filtrar por tipo', 'Filter by kind')) + '">' + tabs.map(([id, label]) => '<button type="button" class="seg-btn' + (filter === id ? ' active' : '') + '" data-filter="' + esc(id) + '" aria-pressed="' + (filter === id) + '">' + (id === 'guardados' ? icon('star') : '') + esc(label) + '</button>').join('') + '</div>' +
+  '<button type="button" class="btn ghost radar-follow" data-act="interests">' + icon('star') + esc(interests().length ? t('Te interesa: ', 'You follow: ') + interests().slice(0, 3).join(', ') + (interests().length > 3 ? '…' : '') : t('Elegir lo que te interesa', 'Choose what you follow')) + '</button></div>';
 }
 function list() {
  const all = state.trends, hidden = all.filter(x => x.dismissed_at).length, live = liveTrends();
  if (seenAtOpen === null) seenAtOpen = state.seen || '';
- const fresh = live.filter(isNew).length;
- let html = '<header class="page-head"><h1>' + esc(t('Radar', 'Radar')) + '</h1><p>' + esc(t('Lo que se mueve en las mejores cocinas y revistas, llevado a tu cocina.', 'What is moving in the best kitchens and magazines, brought to your kitchen.')) + (live.length ? ' <span class="radar-sum">' + esc(live.length + t(' avisos', ' alerts') + (fresh ? ', ' + fresh + ' ' + (fresh === 1 ? t('nuevo', 'new') : t('nuevos', 'new')) : '')) + '</span>' : '') + '</p><div class="row-actions row-left"><button type="button" class="btn primary" data-act="search">' + icon('search') + esc(t('Buscar tendencias de hoy', 'Find today\'s trends')) + '</button>' + (iaOn() ? '<button type="button" class="btn ghost" data-act="search-manual">' + esc(t('Hacerlo copiando y pegando', 'Do it by copy and paste')) + '</button>' : '') + '</div></header>';
+ const newest = all.reduce((m, x) => (String(x.day) > m ? String(x.day) : m), '');
+ let html = '<header class="page-head"><h1>' + esc(t('Radar', 'Radar')) + '</h1><p>' + esc(t('Lo que pasa en el mundo de la cocina, día a día: un resumen y el enlace para leer cada noticia.', 'What is happening in the kitchen world, day by day: a summary and the link to read each story.')) + '</p>' +
+  (newest ? '<p class="fine rd-updated">' + esc(t('Última actualización: ', 'Last updated: ') + longDate(newest)) + '</p>' : '') +
+  '<div class="row-actions row-left"><button type="button" class="btn primary" data-act="search">' + icon('search') + esc(t('Buscar tendencias de hoy', 'Find today\'s trends')) + '</button>' + (iaOn() ? '<button type="button" class="btn ghost" data-act="search-manual">' + esc(t('Hacerlo copiando y pegando', 'Do it by copy and paste')) + '</button>' : '') + '</div></header>';
  if (filter === 'descartados') {
   const gone = all.filter(x => x.dismissed_at);
-  return html + '<button type="button" class="back linkback" data-filter="tema">' + icon('left') + esc(t('Volver al radar', 'Back to the radar')) + '</button><h2 class="group-title">' + esc(t('Descartados', 'Dismissed')) + '<small>' + gone.length + '</small></h2>' + (gone.length ? rows(gone) : '');
+  return html + '<button type="button" class="back linkback" data-filter="">' + icon('left') + esc(t('Volver al radar', 'Back to the radar')) + '</button><h2 class="group-title">' + esc(t('Descartados', 'Dismissed')) + '<small>' + gone.length + '</small></h2><div id="radarBody">' + body() + '</div>';
  }
  if (!live.length) {
   return html + (!state.loaded && !state.loadError ? skeleton(3) : emptyState('radar', t('Aún no hay avisos', 'No alerts yet'), iaOn() ? t('Pulsa «Buscar tendencias de hoy» y ChatGPT buscará en internet lo que se mueve.', 'Press “Find today\'s trends” and ChatGPT will search the internet.') : t('Pulsa «Buscar tendencias de hoy»: la app prepara la búsqueda, tú la pegas en Claude o en ChatGPT y traes aquí lo que encuentren.', 'Press “Find today\'s trends”: the app prepares the search, you paste it into Claude or ChatGPT and bring back what they find.'))) +
    (hidden ? '<p class="fine center"><button type="button" class="linkbtn" data-filter="descartados">' + esc(t('Ver descartados', 'See dismissed')) + ' (' + hidden + ')</button></p>' : '');
  }
- html += toolbar(live) + '<div id="radarBody">' + body(live) + '</div>';
+ html += controls(live) + '<div id="radarBody">' + body() + '</div>';
  if (hidden) html += '<p class="fine center"><button type="button" class="linkbtn" data-filter="descartados">' + esc(t('Ver descartados', 'See dismissed')) + ' (' + hidden + ')</button></p>';
  return html;
 }
@@ -169,7 +169,7 @@ function searchSheet(root) {
   if (act === 'add') {
    const found = trendsFromReply($('#radarReply', s.el).value);
    if (!found.length) { toast(t('No encuentro avisos en ese texto. Pega la respuesta entera.', 'I cannot find alerts in that text. Paste the whole answer.'), 'error'); return; }
-   try { const n = addTrends(found); s.close(); filter = 'tema'; toast(n ? t('Radar al día: ' + n + ' avisos nuevos.', 'Radar updated: ' + n + ' new alerts.') : t('Esos avisos ya estaban en el radar.', 'Those alerts were already on the radar.')); if (root.isConnected) root.innerHTML = list(); }
+   try { const n = addTrends(found); s.close(); filter = ''; toast(n ? t('Radar al día: ' + n + ' avisos nuevos.', 'Radar updated: ' + n + ' new alerts.') : t('Esos avisos ya estaban en el radar.', 'Those alerts were already on the radar.')); if (root.isConnected) root.innerHTML = list(); }
    catch (err) { toast(friendly(err), 'error'); }
   }
  });
@@ -179,11 +179,12 @@ export const render = params => (params[0] ? detail(params[0]) : list());
 export function mount(root, params) {
  const id = params[0], tr = id && state.trends.find(x => x.id === id);
  if (!id) setTimeout(() => { if (root.isConnected && root.classList.contains('view-radar')) markRadarSeen(); }, 1200);
- root.addEventListener('input', e => { if (e.target.id !== 'radarQ') return; query = e.target.value; const b = $('#radarBody', root); if (b) b.innerHTML = body(liveTrends()); });
+ root.addEventListener('input', e => { if (e.target.id !== 'radarQ') return; query = e.target.value; const b = $('#radarBody', root), c = $('#radarCount', root); if (b) b.innerHTML = body(); if (c) c.textContent = countText(pool()); });
  root.addEventListener('click', async e => {
   if (e.target.closest('[data-act=interests]')) { interestsSheet(() => { if (root.isConnected) root.innerHTML = list(); }); return; }
   const f = e.target.closest('[data-filter]');
-  if (f) { filter = f.dataset.filter; query = ''; root.innerHTML = list(); if (!f.closest('.radar-bar')) root.querySelector('.radar-bar, .group-title')?.scrollIntoView({block: 'start', behavior: 'smooth'}); return; }
+  if (f) { filter = f.dataset.filter; daysShown = DAYS_STEP; root.innerHTML = list(); return; }
+  if (e.target.closest('[data-act=more-days]')) { daysShown += DAYS_STEP; const b = $('#radarBody', root); if (b) b.innerHTML = body(); return; }
   if (e.target.closest('[data-act=search-manual]')) { searchSheet(root); return; }
   const sb = e.target.closest('[data-act=search]');
   if (sb && !iaOn()) { searchSheet(root); return; }
@@ -193,26 +194,26 @@ export function mount(root, params) {
    try {
     const found = trendsFromReply(await askIa({text: radarPrompt(), web: true}));
     if (!found.length) throw Object.assign(Error('empty'), {kind: 'empty'});
-    const n = addTrends(found); filter = 'tema';
-    toast(n ? t('Radar al día: ' + n + ' avisos nuevos.', 'Radar updated: ' + n + ' new alerts.') : t('No hay avisos nuevos desde la última búsqueda.', 'No new alerts since the last search.')); filter = 'tema';
+    const n = addTrends(found); filter = '';
+    toast(n ? t('Radar al día: ' + n + ' avisos nuevos.', 'Radar updated: ' + n + ' new alerts.') : t('No hay avisos nuevos desde la última búsqueda.', 'No new alerts since the last search.'));
     if (root.isConnected) root.innerHTML = list();
    } catch (err) { toast(iaMessage(err), 'error', 7000); if (sb.isConnected) { sb.disabled = false; sb.classList.remove('is-busy'); sb.lastChild.textContent = t('Buscar tendencias de hoy', 'Find today\'s trends'); } }
    return;
   }
-  if (!tr) return;
+  const card = e.target.closest('[data-tid]'), item = card ? state.trends.find(x => x.id === card.dataset.tid) : tr;
+  if (!item) return;
   const adopt = e.target.closest('[data-adopt]');
-  if (adopt) { const idea = trIdeas(tr)[Number(adopt.dataset.adopt)]; if (!idea) return; adopt.disabled = true; await adoptIdea(idea, {kind: 'radar', trend_id: tr.id, title: tr.title}); if (adopt.isConnected) adopt.disabled = false; return; }
+  if (adopt) { const idea = trIdeas(item)[Number(adopt.dataset.adopt)]; if (!idea) return; adopt.disabled = true; await adoptIdea(idea, {kind: 'radar', trend_id: item.id, title: item.title}); if (adopt.isConnected) adopt.disabled = false; return; }
   const act = e.target.closest('[data-act]')?.dataset.act;
   if (!act) return;
-  const button = e.target.closest('[data-act]');
   try {
-   if (act === 'spark') { await saveDoc('chispa', null, {text: trText(tr, 'title') + '. ' + (trText(tr, 'adapt') || trText(tr, 'summary')), from: {kind: 'radar', id: tr.id}}); toast(t('Guardada en tu cuaderno de chispas (Laboratorio).', 'Saved to your spark notebook (Lab).')); return; }
-   if (act === 'save') { await markTrend(tr.id, {saved_at: tr.saved_at ? null : new Date().toISOString()}); toast(tr.saved_at ? t('Guardado en tu radar.', 'Saved to your radar.') : t('Quitado de guardados.', 'Removed from saved.')); }
+   if (act === 'spark') { await saveDoc('chispa', null, {text: trText(item, 'title') + '. ' + (trText(item, 'adapt') || trText(item, 'summary')), from: {kind: 'radar', id: item.id}}); toast(t('Guardada en tu cuaderno de chispas (Laboratorio).', 'Saved to your spark notebook (Lab).')); return; }
+   if (act === 'save') { const was = !!item.saved_at; await markTrend(item.id, {saved_at: was ? null : new Date().toISOString()}); toast(was ? t('Quitado de guardados.', 'Removed from saved.') : t('Guardado en tu radar.', 'Saved to your radar.')); }
    if (act === 'dismiss') {
-    const undo = !!tr.dismissed_at;
-    await markTrend(tr.id, {dismissed_at: undo ? null : new Date().toISOString()});
+    const undo = !!item.dismissed_at;
+    await markTrend(item.id, {dismissed_at: undo ? null : new Date().toISOString()});
     toast(undo ? t('Recuperado.', 'Restored.') : t('Descartado: el radar lo tendrá en cuenta.', 'Dismissed: the radar will take note.'));
-    if (!undo) go('radar');
+    if (!undo && tr) go('radar');
    }
   } catch (err) {
    toast(friendly(err), 'error');

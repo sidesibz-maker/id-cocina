@@ -1565,3 +1565,28 @@ button.exopt:hover{border-color:var(--ink);background:var(--soft)}
  .cstats .stat span{font-size:14px}
 }
 @media (max-width:640px){.stat span{font-size:12.5px}}
+
+/* Radar: el diario por días (lámina de laboratorio: líneas de 1 px, esquinas rectas, sin sombras) */
+.rd-updated{margin-top:4px;font-variant-numeric:tabular-nums}
+.rd-bar{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;margin:16px 0 8px}.rd-bar .searchbox{margin:0}
+.rd-count{margin:0;min-height:1.2em;font-variant-numeric:tabular-nums}
+.rd-filters{border-radius:0;flex-wrap:wrap;width:auto;overflow:visible}.rd-filters .seg-btn{min-height:44px;border-radius:0}
+.rd-bar .radar-follow{justify-self:start;min-height:44px;max-width:100%;text-align:left}
+.rd-day{margin-top:32px;min-width:0}
+.rd-date{font-family:var(--narrow);font-weight:600;font-size:20px;line-height:1.2;color:var(--ink);padding-bottom:8px;border-bottom:1px solid var(--line);margin:0}
+.rd-sum{margin:12px 0 0;max-width:68ch;color:var(--ink2);font-size:16px;line-height:1.5}
+.rd-list{display:grid;gap:12px;margin-top:16px;grid-template-columns:minmax(0,1fr)}
+.rd-card{display:flex;flex-direction:column;gap:8px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:0;background:var(--card);box-shadow:none}
+.rd-kicker,.rd-from{font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.rd-title{font-family:var(--narrow);font-weight:700;font-size:19px;line-height:1.2;margin:0;overflow-wrap:anywhere}
+.rd-text{margin:0;color:var(--ink2);font-size:15.5px;line-height:1.5;max-width:68ch;overflow-wrap:anywhere}
+.rd-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}.rd-acts .btn{min-height:44px;border-radius:0;max-width:100%}
+.rd-others{margin:0;overflow-wrap:anywhere}.rd-others a{color:var(--ink);text-decoration:underline;text-underline-offset:.18em}
+.rd-why{border-top:1px solid var(--line);margin-top:4px}
+.rd-why summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600;color:var(--ink2)}
+.rd-why-body{display:grid;gap:8px;padding-bottom:8px;font-size:15px;line-height:1.5;color:var(--ink2);overflow-wrap:anywhere}.rd-why-body p{margin:0}
+.rd-idea{display:grid;gap:4px;padding:8px 0;border-top:1px solid var(--line)}.rd-idea .btn{justify-self:start;min-height:44px;border-radius:0;max-width:100%}
+.rd-moredays{min-height:44px;margin-top:24px;border-radius:0}
+.rd-card :focus-visible,.rd-bar :focus-visible,.rd-moredays:focus-visible{outline:2px solid var(--ember);outline-offset:2px}
+@media (min-width:960px){.rd-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.rd-acts .btn{flex:1 1 auto}.rd-date{font-size:18px}}

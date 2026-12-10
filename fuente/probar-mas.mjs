@@ -102,8 +102,41 @@ await page.click('.month[href="#/temporada/7"]'); await wait(300); ok((await pag
 
 // 7. Radar a tu medida
 await go('#/radar'); await page.waitForSelector('[data-act=interests]'); await page.click('[data-act=interests]'); await page.fill('#iNew', 'alcachofa'); await page.press('#iNew', 'Enter'); await page.click('[data-act=i-save]'); await wait(300);
-ok(await page.locator('.group-follow').count() === 1 || await page.locator('.trend-strip .follow, .trows .follow').count() > 0, 'el radar no destaca lo que sigues');
+ok(await page.locator('.rd-card .follow, .group-follow, .trend-strip .follow, .trows .follow').count() > 0, 'el radar no destaca lo que sigues');
 ok((await page.evaluate(() => JSON.parse(localStorage.getItem('id-cocina-v1')).settings.interests)).includes('alcachofa'), 'no se guarda lo que te interesa');
+
+// 7b. Radar como diario: días agrupados y en orden, buscador, enlace «Leer la noticia» y resumen del día
+{
+ const radarJs = `window.ID_RADAR = [
+  {day: '2026-12-10', kind: 'tecnica', heat: 'alza', fit: 80, title: 'Fermentos de ajo negro', summary: 'Los cocineros curan el ajo durante semanas.', why: 'Aporta umami dulce.', adapt: 'Prueba un puré sobre brasa.', sources: [{name: 'El Comidista', url: 'https://example.org/ajo', date: '2026-12-10'}, {name: 'Otra revista', url: 'https://example.org/ajo2', date: '2026-12-10'}], ideas: [], tags: ['fermento']},
+  {day: '2026-12-10', kind: 'producto', heat: 'emergente', fit: 70, title: 'Algas de la costa', summary: 'Nori local y dulse en carta.', why: '', adapt: '', sources: [{name: 'Revista Mar', url: 'https://example.org/algas', date: '2026-12-10'}], ideas: [], tags: []},
+  {day: '2026-11-02', kind: 'plato', heat: 'consolidada', fit: 60, title: 'El arroz seco vuelve', summary: 'Arroces con socarrat y poco caldo conquistan las cartas.', why: 'Mucho sabor.', adapt: 'Cocer en paellera honda.', sources: [{name: 'Gastro Diario', url: 'https://example.org/arroz', date: '2026-11-02'}], ideas: [], tags: ['arroz']},
+  {day: '2026-10-20', kind: 'dulce', heat: 'alza', fit: 60, title: 'Helado de aceituna', summary: 'La aceituna negra pasa al postre.', why: '', adapt: '', sources: [{name: 'Dulce Revista', url: 'https://example.org/helado', date: '2026-10-20'}], ideas: [], tags: []}
+ ];
+ window.ID_RADAR_DIAS = {'2026-12-10': 'Día de fermentos y algas: dos ideas para la carta de invierno.'};`;
+ const c2 = await browser.newContext({viewport: {width: 375, height: 800}});
+ await c2.route(/dyacksxibcwvrdsulsfc\.supabase\.co\/rest\/v1\/rpc\//, rpc);
+ await c2.route(/radar\.js(\?.*)?$/, r => r.fulfill({contentType: 'application/javascript', body: radarJs}));
+ const p2 = await c2.newPage(), errs2 = []; p2.on('pageerror', e => errs2.push(String(e)));
+ await p2.goto(url + '#/radar'); await p2.waitForSelector('.rd-card'); await wait(300);
+ const ids = await p2.$$eval('.rd-date', els => els.map(e => e.id));
+ ok(ids.join() === 'rd-2026-12-10,rd-2026-11-02,rd-2026-10-20', 'el radar no agrupa los días en orden: ' + ids.join());
+ ok(await p2.locator('section.rd-day article.rd-card').count() === 4, 'las noticias no son article dentro de su día');
+ ok((await p2.textContent('.rd-sum')).includes('Día de fermentos y algas'), 'no sale el resumen del día');
+ ok(await p2.locator('.rd-day').nth(1).locator('.rd-sum').count() === 0, 'un día sin resumen enseña uno');
+ const read = p2.locator('.rd-card a.rd-read').first();
+ ok((await read.textContent()).includes('Leer la noticia') && await read.getAttribute('href') === 'https://example.org/ajo' && await read.getAttribute('target') === '_blank', 'el enlace «Leer la noticia» no apunta a sources[0]');
+ ok((await p2.textContent('.rd-others')).includes('Otra revista'), 'no salen las otras fuentes');
+ ok(await p2.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'el radar se sale de la pantalla a 375 px');
+ ok((await p2.$$eval('.rd-card .btn, .rd-filters .seg-btn', els => els.map(e => e.getBoundingClientRect().height))).every(h => h >= 43.5), 'hay botones del radar de menos de 44 px');
+ await p2.fill('#radarQ', 'socarrát'); await wait(250);
+ ok(await p2.locator('.rd-card').count() === 1 && (await p2.textContent('.rd-card')).includes('arroz seco'), 'el buscador no encuentra una noticia antigua por una palabra de su resumen (sin tildes)');
+ ok((await p2.textContent('#radarCount')).includes('1 noticia'), 'el buscador no dice cuántas noticias coinciden');
+ await p2.fill('#radarQ', ''); await p2.click('[data-filter=dulce]'); await wait(250);
+ ok(await p2.locator('.rd-card').count() === 1 && await p2.locator('[data-filter=dulce]').getAttribute('aria-pressed') === 'true', 'el filtro por tipo no funciona');
+ ok(!errs2.length, 'errores en el radar: ' + errs2.join('; '));
+ await c2.close();
+}
 
 // 8. Carta para sala y maridaje del menú
 await go('#/menus'); await page.locator('[data-act=new]').first().click(); await page.waitForSelector('#menuName'); await page.fill('#menuName', 'Menú de prueba'); await wait(600);

@@ -24,14 +24,14 @@ function latestDay(trends) {
  const today = dayKey();
  return trends.some(x => x.day === today) ? today : trends.reduce((m, x) => (x.day > m ? x.day : m), '');
 }
-function lead(tr, day) {
+function lead(tr, day, n = 0) {
  const ideas = trIdeas(tr);
- return '<a class="cover" href="#/radar/' + esc(tr.id) + '">' +
+ return '<a class="cover" href="#/radar">' +
   '<span class="cover-title">' + esc(trText(tr, 'title')) + '</span>' +
   metaRow([esc(t('Radar de ', 'Radar, ') + relDay(day).toLowerCase()), esc(kindLabel(tr.kind)), tr.kind === 'idea' ? '' : heatMark(tr.heat)], 'cover-meta') +
   '<span class="cover-sum">' + esc(trText(tr, 'summary')) + '</span>' +
   (ideas.length ? '<span class="cover-idea">' + esc(t('En tu cocina: ', 'In your kitchen: ') + ideas[0].name) + '</span>' : '') +
-  '<span class="cover-foot"><span>' + (sourceLine(tr) || esc(t('Idea propia', 'Our own idea'))) + '</span><span class="cover-go">' + esc(t('Ver cómo llevarlo a tu cocina', 'See how to bring it to your kitchen')) + '</span></span></a>';
+  '<span class="cover-foot"><span>' + (sourceLine(tr) || esc(t('Idea propia', 'Our own idea'))) + '</span><span class="cover-go">' + esc(n > 0 ? (n === 1 ? t('1 noticia nueva hoy', '1 new story today') : n + t(' noticias nuevas hoy', ' new stories today')) : t('Ver el diario del radar', 'Open the radar diary')) + '</span></span></a>';
 }
 function seasonal() {
  const kb = state.kb;
@@ -123,7 +123,7 @@ export function render() {
  const dishes = liveDishes().filter(d => !['carta', 'descartada'].includes(d.status)).slice(0, 4);
  const name = userName(), k = state.kitchen?.stats;
  const counts = [];
- if (todays.length) counts.push(day === dayKey() ? (todays.length === 1 ? t('1 aviso nuevo en el radar', '1 new alert on the radar') : todays.length + t(' avisos nuevos en el radar', ' new alerts on the radar')) : t('el último radar es de ', 'the latest radar is from ') + relDay(day).toLowerCase());
+ if (todays.length) counts.push(day === dayKey() ? (todays.length === 1 ? t('1 noticia nueva en el radar', '1 new story on the radar') : todays.length + t(' noticias nuevas en el radar', ' new stories on the radar')) : t('el último radar es de ', 'the latest radar is from ') + relDay(day).toLowerCase());
  if (dishes.length) counts.push(dishes.length === 1 ? t('1 plato en marcha', '1 dish in progress') : dishes.length + t(' platos en marcha', ' dishes in progress'));
 
  let html = '<header class="hello hello-row"><div><h1>' + esc(greeting()) + (name ? ', ' + esc(name) : '') + '.</h1>' +
@@ -135,7 +135,7 @@ export function render() {
  html += firstSteps();
  if (show('question')) html += questionOfDay();
  if (!show('radar')) {}
- else if (top) html += lead(top, day);
+ else if (top) html += lead(top, day, day === dayKey() ? todays.length : 0);
  else html += '<div class="cover cover-empty"><span class="cover-title">' + esc(state.loaded ? t('El radar está vacío', 'The radar is empty') : t('Abriendo el radar…', 'Opening the radar…')) + '</span>' +
   '<span class="cover-sum">' + esc(t('Aquí sale lo que se mueve en las mejores cocinas y revistas, llevado a tu cocina. Entra en el Radar y pulsa «Buscar tendencias de hoy».', 'What is moving in the best kitchens and magazines, brought to your kitchen, shows up here. Open the Radar and press “Find today\'s trends”.')) + '</span></div>';
 
