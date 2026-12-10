@@ -34109,5 +34109,2537 @@
    "crema-inglesa",
    "helados-y-sorbetes"
   ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "chocolate-por-origenes",
+  "name": "Chocolate por orígenes y porcentajes",
+  "name_en": "Single-origin chocolate and cacao percentages",
+  "aka": [
+   "chocolate de origen",
+   "porcentaje de cacao",
+   "chocolate monovarietal",
+   "single origin",
+   "criollo trinitario forastero"
+  ],
+  "summary": "Cómo leer el porcentaje de cacao y el origen de un chocolate para elegir el adecuado en cada elaboración.",
+  "what": "El porcentaje que figura en la etiqueta es el total de ingredientes derivados del cacao: masa y manteca. Un 70 % lleva un 30 % de azúcar y poco más. No mide calidad, mide proporción. El origen y la variedad del grano, además de la fermentación y el tostado, dan el perfil: unos orígenes tiran a fruta roja y acidez, otros a frutos secos, tabaco o torrefacto. Para cocinar importa más conocer el perfil y el contenido en manteca que el nombre del país. Lo trabajamos con [[chocolate-y-templado]] y [[ganache]].",
+  "base": {
+   "for": "Cata comparativa de 3 chocolates",
+   "items": [
+    [
+     "Chocolate negro de 55-60 %",
+     "20 g"
+    ],
+    [
+     "Chocolate negro de 64-70 %",
+     "20 g"
+    ],
+    [
+     "Chocolate negro de 75-85 %",
+     "20 g"
+    ],
+    [
+     "Agua a temperatura ambiente y pan sin sal",
+     "para limpiar el paladar"
+    ]
+   ],
+   "steps": [
+    "Prueba cada chocolate a unos 20 °C, no recién salido de nevera.",
+    "Parte un trozo y escucha el chasquido; mira el brillo del corte.",
+    "Deja fundir un cuadrado en la lengua sin masticar: anota acidez, amargor, fruta, tostado y persistencia.",
+    "Limpia con agua y pan entre muestra y muestra.",
+    "Anota el resultado con el fabricante y el lote para repetirlo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ganache de glaseado",
+    "ratio": "60-70 % de cacao",
+    "note": "Cuaja bien y deja amargor limpio."
+   },
+   {
+    "use": "Mousse",
+    "ratio": "55-66 %",
+    "note": "Por debajo es muy dulce y por encima queda densa."
+   },
+   {
+    "use": "Helado y cremosos",
+    "ratio": "55-70 %",
+    "note": "Más cacao da más amargor y una textura menos cremosa."
+   },
+   {
+    "use": "Galletas y brownies",
+    "ratio": "55-70 %",
+    "note": "Soporta el horno sin quemarse."
+   },
+   {
+    "use": "Salsas para carne",
+    "ratio": "70-85 %",
+    "note": "10-20 g por litro, al final."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tabletas-de-chocolate",
+    "name": "Tabletas de chocolate",
+    "note": "Cómo elaborarlas y presentarlas."
+   },
+   {
+    "id": null,
+    "name": "Chocolate con leche",
+    "note": "En general del 30 al 40 % de cacao; más suave y con menos estructura."
+   }
+  ],
+  "keys": [
+   "Porcentaje alto no es sinónimo de mejor: es más amargo y menos dulce.",
+   "Dos chocolates del mismo porcentaje saben distinto: cambia la manteca, el origen y el tostado.",
+   "A mayor cacao se necesita menos chocolate para dar cuerpo, pero más azúcar de apoyo en el postre.",
+   "Los orígenes de aromas finos van en postres donde se note: ganache, bombón, trufa. En masas horneadas se pierden.",
+   "Compra un negro de uso diario, uno intenso y uno de origen para el plato de firma."
+  ],
+  "errors": [
+   {
+    "p": "Sustituir sin ajustar",
+    "fix": "Cambiar un 55 % por un 75 % en una mousse la vuelve dura y amarga. Corrige azúcar y líquido, o sube el chocolate un 10-15 % si bajas porcentaje."
+   },
+   {
+    "p": "Elegir por el nombre del país",
+    "fix": "Un origen no garantiza perfil. Prueba el lote y confía en tu cata."
+   },
+   {
+    "p": "Comparar chocolates fríos",
+    "fix": "El frío apaga el aroma. Prueba a 20 °C."
+   }
+  ],
+  "history": "El cacao se bebía y se usaba en Mesoamérica mucho antes de llegar a Europa. El chocolate sólido, con azúcar y manteca añadida, se desarrolló en Europa en el siglo XIX. El porcentaje en etiqueta es práctica comercial reciente.",
+  "uses": [
+   "Elegir chocolate para ganache y mousse",
+   "Tabletas y bombones de origen",
+   "Cata del equipo",
+   "Selección de chocolate para salsas y guisos"
+  ],
+  "keep": "Guárdalo a 15-18 °C, en seco y sin olores fuertes. El blanqueo gris es manteca migrada: no es moho y se puede fundir.",
+  "pro": "Fija en la carta de pastelería un negro base, un chocolate con leche y uno de origen. Anota fabricante y porcentaje en cada ficha técnica: cambiar de marca sin ajustar es la causa más común de que una receta falle.",
+  "related": [
+   "chocolate-y-templado",
+   "ganache",
+   "tabletas-de-chocolate",
+   "vainilla-y-cacao",
+   "postres-de-chocolate"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "chocolate-blanco-y-blondie",
+  "name": "Chocolate blanco y blondie",
+  "name_en": "White chocolate and caramelised white chocolate (blondie)",
+  "aka": [
+   "chocolate blanco caramelizado",
+   "blondie",
+   "chocolate dorado",
+   "white chocolate",
+   "chocolate blanco horneado"
+  ],
+  "summary": "El chocolate blanco en pastelería, con su ganache específica, y cómo tostarlo en horno para hacer un chocolate dorado de sabor a galleta y caramelo.",
+  "what": "El chocolate blanco no lleva masa de cacao: es manteca de cacao, azúcar y leche en polvo. Es muy dulce y funde a baja temperatura, por eso se quema y se agarra con facilidad. «Blondie» se usa aquí para el chocolate blanco horneado lentamente hasta dorarse: la leche y el azúcar se caramelizan y el resultado sabe a galleta, dulce de leche y mantequilla. No confundir con el pastel americano del mismo nombre, que es una masa tipo brownie sin cacao. Para los puntos de temperado mira [[chocolate-y-templado]].",
+  "base": {
+   "for": "500 g de chocolate blanco dorado",
+   "items": [
+    [
+     "Chocolate blanco de calidad, con al menos un 30 % de manteca de cacao",
+     "500 g"
+    ],
+    [
+     "Sal fina",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Pica o usa pastillas y extiéndelo en bandeja de horno con papel, capa de 1-1,5 cm.",
+    "Hornea a 120 °C. A los 10 minutos remueve con espátula de silicona, y repite cada 10 minutos.",
+    "Sigue durante 40-60 minutos hasta color ámbar claro, como de caramelo de leche.",
+    "Si se pone grumoso, sácalo y pasa por túrmix con unas gotas de aceite neutro.",
+    "Sala, tritura hasta ser fluido y guarda en un bote hermético."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ganache blanca para rellenos",
+    "ratio": "2,5-3 partes de chocolate por 1 de nata",
+    "note": "Cuaja menos que el negro."
+   },
+   {
+    "use": "Ganache blanca para glaseado",
+    "ratio": "2 partes de chocolate por 1 de nata",
+    "note": "Usar a 30-32 °C."
+   },
+   {
+    "use": "Mousse de chocolate blanco",
+    "ratio": "200-250 g por litro de nata semimontada",
+    "note": "Más nata si buscas ligereza."
+   },
+   {
+    "use": "Ganache de chocolate dorado",
+    "ratio": "2-2,5 partes por 1 de nata",
+    "note": "Cuaja algo menos que el blanco por el caramelo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tabletas-de-chocolate",
+    "name": "Tabletas",
+    "note": "Blondie puede templarse y hacerse tableta."
+   },
+   {
+    "id": null,
+    "name": "Blondie con café o sal",
+    "note": "Pizca de sal o espresso reducido realza el caramelo."
+   }
+  ],
+  "keys": [
+   "Funde siempre a menos de 40 °C. El blanco no se cocina, se atempera.",
+   "Para dorarlo, calor bajo y mucha paciencia: remueve cada 10 minutos o se tuesta por los bordes.",
+   "El dorado resulta más dulce que el blanco: compensa con sal, ácido o fruta.",
+   "El blanco aguanta mal la humedad: ni una gota de agua o se granula.",
+   "Tempera el dorado igual que un blanco si lo vas a moldear."
+  ],
+  "errors": [
+   {
+    "p": "Granuloso en el horno",
+    "fix": "Estaba demasiado caliente o no se removió. Pasa por túrmix tibio con un chorro de aceite o de manteca de cacao fundida."
+   },
+   {
+    "p": "Blanco amarillento y rancio",
+    "fix": "Mal almacenaje. Compra poco y guárdalo oscuro y fresco."
+   },
+   {
+    "p": "Ganache blanca que no cuaja",
+    "fix": "Poca proporción de chocolate. Sube a 3:1 y deja cristalizar en frío 12 horas."
+   }
+  ],
+  "history": "El chocolate blanco como producto industrial es del siglo XX. El dorado en horno es una técnica de pastelería reciente, extendida en obradores de chocolate en las últimas décadas.",
+  "uses": [
+   "Ganache de relleno",
+   "Mousse y bavarois",
+   "Helado",
+   "Crujiente con sal",
+   "Cobertura de postres de fruta ácida"
+  ],
+  "keep": "Chocolate blanco sin abrir, en fresco y seco, 6-8 meses. El dorado, en bote cerrado, un par de meses; solidifica y se vuelve a templar suavemente.",
+  "pro": "Prepara el dorado en lotes grandes en un horno de convección a 110-120 °C y bandejas fijas: una hora de trabajo da para semanas. Pruébalo con fruta ácida (frambuesa, maracuyá) para equilibrar.",
+  "related": [
+   "chocolate-y-templado",
+   "ganache",
+   "mousses-y-cremosos",
+   "bombones-y-trufas",
+   "postres-de-chocolate"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "moldeado-de-bombones",
+  "name": "Moldeado de bombones",
+  "name_en": "Moulded chocolates",
+  "aka": [
+   "bombones moldeados",
+   "bombones en molde",
+   "pintado de molde",
+   "shell moulding",
+   "bombones de policarbonato"
+  ],
+  "summary": "Cómo pintar, llenar, cerrar y desmoldar bombones en molde de policarbonato con chocolate templado y relleno de ganache.",
+  "what": "Un bombón moldeado es una cáscara fina de chocolate templado que se hace en molde, se rellena y se cierra. El brillo, el chasquido y el desmoldado fácil dependen de templar bien y de que el molde esté limpio y a temperatura. La cáscara debe ser fina, de unos 1,5-2 mm, y el relleno tiene que quedar a 1-2 mm del borde para tener sitio para el cierre. Conviene dominar antes [[chocolate-y-templado]] y [[ganache]].",
+  "base": {
+   "for": "24 bombones de unos 13 g (cáscara y relleno)",
+   "items": [
+    [
+     "Chocolate negro templado (para cáscara y cierre)",
+     "400 g (se usan unos 120 g)"
+    ],
+    [
+     "Chocolate negro 66 % para ganache",
+     "120 g"
+    ],
+    [
+     "Nata 35 %",
+     "60 g"
+    ],
+    [
+     "Glucosa",
+     "10 g"
+    ],
+    [
+     "Manteca de cacao coloreada para pintar (opcional)",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Pule el molde con algodón limpio y déjalo a 20-22 °C.",
+    "Pinta con manteca de cacao templada (30-32 °C, no fundida) si quieres dibujo; deja secar 5 minutos.",
+    "Llena el molde con chocolate negro templado (31-32 °C), golpea 2-3 veces, vuelca sobre el cuenco y raspa el borde.",
+    "Deja boca abajo sobre papel 5 minutos y raspa de nuevo; cristaliza 15 minutos a 16-18 °C.",
+    "Haz la ganache (nata caliente con glucosa sobre el chocolate), deja a 28-30 °C y rellena hasta 1-2 mm del borde.",
+    "Cristaliza 12-24 horas a 16-18 °C, cierra con chocolate templado, raspa a nivel y enfría 15-20 minutos a 12-15 °C.",
+    "Desmolda golpeando suave sobre una superficie forrada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ganache de bombón blando",
+    "ratio": "1,5-2 partes de chocolate por 1 de nata",
+    "note": "Vida corta, más suave."
+   },
+   {
+    "use": "Ganache firme para bombón",
+    "ratio": "2-2,5 partes por 1",
+    "note": "Se corta y se mueve mejor."
+   },
+   {
+    "use": "Cáscara",
+    "ratio": "1,5-2 mm",
+    "note": "Más fina se rompe al manipular; más gruesa tapa el relleno."
+   },
+   {
+    "use": "Relleno por unidad",
+    "ratio": "6-8 g en cavidad de unos 10 ml",
+    "note": "Ajusta al molde."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bombones-y-trufas",
+    "name": "Trufas y bombones de bolear",
+    "note": "Sin molde, con ganache firme y baño."
+   },
+   {
+    "id": "ganache",
+    "name": "Ganache",
+    "note": "El relleno básico."
+   }
+  ],
+  "keys": [
+   "El molde brillante da bombón brillante: limpia con algodón, nunca con agua ni jabón fuerte.",
+   "Relleno a 28-30 °C: más caliente funde la cáscara.",
+   "Deja cristalizar el relleno antes de cerrar; cerrar con ganache líquida abomba el bombón.",
+   "Para cerrar y desmoldar, enfriar a 12-15 °C acelera la cristalización; más frío provoca condensación.",
+   "Reserva el chocolate templado que sobre: si cristaliza, se vuelve a templar."
+  ],
+  "errors": [
+   {
+    "p": "No se desmoldan",
+    "fix": "Chocolate mal templado o poca contracción. Enfría 15 minutos más y vuelve a probar; si no, templa de nuevo."
+   },
+   {
+    "p": "Manchas blancas o grises",
+    "fix": "Temperado incorrecto o molde húmedo. Se pueden fundir y repetir."
+   },
+   {
+    "p": "Fugas por el cierre",
+    "fix": "Cáscara fina o grietas. Cubre con una segunda capa fina."
+   },
+   {
+    "p": "Burbujas en el cierre",
+    "fix": "Relleno demasiado caliente. Espera a 28-30 °C."
+   }
+  ],
+  "history": "La técnica de moldear con chocolate templado en moldes rígidos se consolidó en la pastelería europea del siglo XX con el desarrollo de los moldes de plástico transparente.",
+  "uses": [
+   "Bombones de ganache",
+   "Bombones de caramelo",
+   "Bombones de fruta",
+   "Petit four de fin de menú"
+  ],
+  "keep": "Bombones con ganache, 2-3 semanas a 16-18 °C, sin luz ni olores. Los con fruta, menos. No guardar en nevera salvo calor extremo.",
+  "pro": "En servicio de eventos, haz las cáscaras el día antes y rellena y cierra el mismo día. Una máquina de templado mantiene a punto el chocolate durante toda la sesión.",
+  "related": [
+   "chocolate-y-templado",
+   "ganache",
+   "bombones-y-trufas",
+   "bombones-de-caramelo",
+   "decoraciones-de-azucar-y-chocolate"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "glaseado-de-chocolate-sin-gelatina",
+  "name": "Glaseado de chocolate sin gelatina",
+  "name_en": "Gelatine-free chocolate glaze",
+  "aka": [
+   "glaseado espejo vegetal",
+   "glasa de chocolate con pectina",
+   "cobertura brillante sin gelatina",
+   "glaseado de chocolate vegano",
+   "mirror glaze sin gelatina"
+  ],
+  "summary": "Cobertura brillante de chocolate con nata, glucosa y pectina NH que sustituye a la gelatina y se usa a 32-35 °C sobre postres fríos o congelados.",
+  "what": "Es un glaseado de ganache ligero al que se da cuerpo con pectina NH, que gelifica con el calcio y al enfriarse (no por el azúcar) y es termorreversible. La nata de vaca ya aporta calcio; las natas vegetales varían según la marca, así que haz antes una tanda de prueba. Sirve a quien no usa gelatina por razones religiosas o por no usar producto animal, siempre que la nata sea vegetal si se quiere vegano; en ese caso comprueba también que el chocolate no lleve trazas de leche. La nata y la glucosa aportan sedosidad y brillo. Se aplica sobre mousse o entremet congelado o muy frío. Sobre la pectina y otros gelificantes, [[gelificantes-y-espesantes]] y sobre cobertura en [[glaseados-y-glasa-real]].",
+  "base": {
+   "for": "Unos 530 g, para cubrir 10-12 raciones",
+   "items": [
+    [
+     "Nata 35 %",
+     "200 ml"
+    ],
+    [
+     "Agua",
+     "60 ml"
+    ],
+    [
+     "Glucosa",
+     "40 g"
+    ],
+    [
+     "Azúcar",
+     "30 g"
+    ],
+    [
+     "Pectina NH",
+     "3 g"
+    ],
+    [
+     "Chocolate negro 60-66 %",
+     "200 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla la pectina con el azúcar en seco para que no haga grumos.",
+    "Calienta nata, agua y glucosa a 40 °C, añade la mezcla de azúcar y pectina en lluvia, batiendo.",
+    "Lleva a ebullición, mantén 1 minuto y retira.",
+    "Vierte sobre el chocolate picado, espera 1 minuto y emulsiona con túrmix sin meter aire.",
+    "Cubre con film a piel y reposa 12 horas en nevera.",
+    "Calienta a 35-40 °C en microondas o baño maría, pasa por colador y deja a 32-35 °C.",
+    "Glasea el postre congelado a -18 °C en una sola pasada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pectina NH",
+    "ratio": "0,4-0,7 % del peso total",
+    "note": "Más pectina, más espeso. Depende de la marca: prueba una tanda pequeña."
+   },
+   {
+    "use": "Chocolate y nata",
+    "ratio": "1 : 1",
+    "note": "Misma proporción que una ganache de glaseado clásica."
+   },
+   {
+    "use": "Temperatura de uso",
+    "ratio": "32-35 °C",
+    "note": "Cubre fino sin escurrirse en exceso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "ganache",
+    "name": "Ganache de glaseado",
+    "note": "Versión clásica con nata y chocolate, sin pectina."
+   },
+   {
+    "id": "glaseados-y-glasa-real",
+    "name": "Glaseados",
+    "note": "Otras coberturas."
+   }
+  ],
+  "keys": [
+   "Dispersa la pectina en azúcar seco antes de mojarla.",
+   "Hierve 1 minuto para activar la pectina y deja reposar 12 horas.",
+   "Usa túrmix inclinado, sin meter aire: las burbujas se ven al glasear.",
+   "Postre a -18 °C y glaseado a 32-35 °C: el contraste fija la capa en segundos.",
+   "Cuela siempre antes de usar."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado espeso",
+    "fix": "Calienta a 38 °C y aclara con 10-20 ml de nata caliente."
+   },
+   {
+    "p": "Demasiado líquido",
+    "fix": "Falta pectina o está caliente. Enfría 2-3 °C o repite con 0,1 g más de pectina por 100 g de glaseado."
+   },
+   {
+    "p": "Burbujas y poros",
+    "fix": "Se ha emulsionado con aire. Cuela y deja reposar tapado."
+   },
+   {
+    "p": "Pierde brillo",
+    "fix": "Glaseado demasiado caliente o postre húmedo por la congelación. Baja a 32-35 °C y sécalo ligeramente en frío antes de glasear."
+   }
+  ],
+  "history": "Los glaseados espejo se popularizaron en la pastelería de entremets en los años recientes. La versión con pectina responde a la demanda de sustituir la gelatina.",
+  "uses": [
+   "Entremets de chocolate",
+   "Tartas de mousse",
+   "Semifríos",
+   "Trufas glaseadas"
+  ],
+  "keep": "Hecho, se conserva 5 días en nevera con film a piel y 3 meses congelado. Se recalienta a 35-40 °C sin hervir.",
+  "pro": "Prepara un lote grande, repártelo en bolsas de vacío y descongela por turnos. Glasea sobre rejilla con bandeja debajo y recupera el sobrante.",
+  "related": [
+   "ganache",
+   "gelificantes-y-espesantes",
+   "glaseados-y-glasa-real",
+   "montaje-y-cobertura-de-tartas",
+   "tarta-opera-y-entremets"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "ganache-montada",
+  "name": "Ganache montada",
+  "name_en": "Whipped ganache",
+  "aka": [
+   "crema de chocolate montada",
+   "chantilly de chocolate",
+   "whipped ganache",
+   "mousse de ganache",
+   "crema ligera de chocolate"
+  ],
+  "summary": "Ganache con mucha nata que se deja reposar y se monta como una chantilly de chocolate, para rellenar, cubrir y escudillar.",
+  "what": "Se hace una ganache con una parte de chocolate y dos o tres de nata, se enfría y reposa al menos 12 horas, y luego se monta. La grasa de la nata y del chocolate cristaliza con el frío y permite aire. Más ligera que una mousse y más estable que una chantilly de chocolate, se escudilla bien y tiene un sabor pleno. Se apoya en [[ganache]] y en [[nata-montada-y-chantilly]].",
+  "base": {
+   "for": "Unos 700 g (llena 12-14 raciones)",
+   "items": [
+    [
+     "Chocolate negro 64 %",
+     "200 g"
+    ],
+    [
+     "Nata 35 %",
+     "500 g"
+    ],
+    [
+     "Glucosa",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Calienta 170 g de nata con la glucosa casi a ebullición.",
+    "Vierte sobre el chocolate picado en tres veces y emulsiona.",
+    "Añade los 330 g de nata fría restantes y túrmix sin levantar.",
+    "Cubre con film a piel y reposa 12 horas a 4 °C.",
+    "Monta a 4 °C con varillas, a velocidad media y sin pasarte, hasta textura de chantilly blanda.",
+    "Usa enseguida; si se corta, corrige con un chorro de nata sin montar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Ganache montada firme",
+    "ratio": "1 de chocolate por 2 de nata",
+    "note": "Aguanta manga y relleno. La receta base va a 1 : 2,5, entre las dos."
+   },
+   {
+    "use": "Ganache montada ligera",
+    "ratio": "1 de chocolate por 3 de nata",
+    "note": "Aireada; mejor en vaso o cobertura."
+   },
+   {
+    "use": "Con chocolate con leche",
+    "ratio": "1 por 1,5-2 de nata",
+    "note": "Cuaja menos."
+   },
+   {
+    "use": "Con chocolate blanco",
+    "ratio": "1 por 1,5-2 de nata",
+    "note": "Misma lógica."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mousses-y-cremosos",
+    "name": "Mousse",
+    "note": "Con yema o merengue, más ligera."
+   },
+   {
+    "id": "ganache",
+    "name": "Ganache",
+    "note": "La base."
+   }
+  ],
+  "keys": [
+   "Reposo de 12 horas a 4 °C: sin él no monta bien.",
+   "Monta fría, con el bol frío si trabajas con calor.",
+   "Para a punto de chantilly blanda: en la manga sigue espesando por el calor de la mano y el roce.",
+   "Al infusionar con café, especias o hierbas, cuela y completa con nata antes de mezclar.",
+   "Combina con coulis ácido para equilibrar la grasa."
+  ],
+  "errors": [
+   {
+    "p": "Se granula al montar",
+    "fix": "Está sobremontada. Añade un chorro de nata fría y mezcla suave."
+   },
+   {
+    "p": "No monta",
+    "fix": "Poco reposo o poco chocolate. Deja 24 horas y repite."
+   },
+   {
+    "p": "Pierde aire",
+    "fix": "Se montó caliente. Trabaja a 4 °C y sirve a 8-10 °C."
+   }
+  ],
+  "history": "Es una evolución reciente de la ganache clásica, que se difundió en pastelería moderna por su facilidad y su textura.",
+  "uses": [
+   "Relleno de tartas y pasteles",
+   "Cobertura rápida",
+   "Vasos y verrinas",
+   "Macarons y choux"
+  ],
+  "keep": "Sin montar, 4 días en nevera con film a piel. Montada, mejor en el día y en nevera.",
+  "pro": "Deja ganache base preparada y bien tapada; monta por tandas pequeñas según el servicio. Un robot con varillas y poca potencia da mejor control.",
+  "related": [
+   "ganache",
+   "nata-montada-y-chantilly",
+   "mousses-y-cremosos",
+   "montaje-y-cobertura-de-tartas",
+   "manga-pastelera-y-escudillado"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "chocolate-y-aceite-de-oliva",
+  "name": "Chocolate y aceite de oliva",
+  "name_en": "Chocolate and olive oil",
+  "aka": [
+   "ganache de aceite de oliva",
+   "cremoso de chocolate y aove",
+   "salsa de chocolate con aceite",
+   "chocolate con aceite",
+   "trufa de aceite de oliva"
+  ],
+  "summary": "Cómo sustituir parte de la nata o la mantequilla por aceite de oliva virgen extra en ganaches, cremosos y salsas de chocolate.",
+  "what": "El aceite de oliva y el chocolate se llevan bien porque comparten notas de fruta, amargor y tostado. El aceite aporta grasa líquida y sabor, pero no lleva agua ni proteína, así que la emulsión necesita un líquido acuoso (agua, leche o nata) y se hace en caliente, a unos 40 °C, con túrmix. El resultado es una ganache más fluida y de sabor mediterráneo, sin mantequilla. Es muy útil en la cocina de brasa, donde el postre acompaña a carnes y verduras. Ver [[aceite-de-oliva]] y [[emulsiones]].",
+  "base": {
+   "for": "Unos 370 g de cremoso de chocolate y aceite",
+   "items": [
+    [
+     "Chocolate negro 64-70 %",
+     "200 g"
+    ],
+    [
+     "Agua mineral o leche entera",
+     "110 ml"
+    ],
+    [
+     "Aceite de oliva virgen extra suave (arbequina o similar)",
+     "60 ml"
+    ],
+    [
+     "Flor de sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Hierve el agua o la leche y viértela sobre el chocolate picado en dos veces, emulsionando desde el centro.",
+    "Deja que baje a 40-45 °C.",
+    "Añade el aceite en hilo con el túrmix en marcha, sin levantar, hasta que quede brillante y ligado.",
+    "Sala y rectifica de sabor.",
+    "Cubre con film a piel; deja cristalizar 3-4 horas a temperatura fresca y usa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cremoso para rellenar o escudillar",
+    "ratio": "100 de chocolate : 55 de líquido : 30 de aceite",
+    "note": "Se mantiene en manga a 20 °C."
+   },
+   {
+    "use": "Salsa fluida",
+    "ratio": "100 de chocolate : 200 de agua : 30 de aceite",
+    "note": "Se sirve tibia."
+   },
+   {
+    "use": "Aceite máximo",
+    "ratio": "30 % sobre el chocolate",
+    "note": "Pasado, se corta y deja la boca grasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-aceite-de-oliva",
+    "name": "Helado de aceite de oliva",
+    "note": "Combina con una salsa de chocolate negro."
+   },
+   {
+    "id": "ganache",
+    "name": "Ganache clásica",
+    "note": "Con nata, base del método."
+   }
+  ],
+  "keys": [
+   "Elige un AOVE frutado y suave: uno muy amargo y picante choca con el chocolate.",
+   "Emulsiona a 40-45 °C: frío no liga y caliente separa.",
+   "La sal ayuda a que el aceite se note y realza el cacao.",
+   "Mejor chocolate de 64 a 70 %: sus sólidos de cacao ayudan a ligar el aceite sin cortar.",
+   "Prueba también con aceite de oliva verde frutado en salsa fría de postre."
+  ],
+  "errors": [
+   {
+    "p": "Se corta y suelta aceite",
+    "fix": "Estaba demasiado caliente o se añadió de golpe. Añade 20-30 ml de agua caliente y túrmix."
+   },
+   {
+    "p": "Sabe a aceite crudo",
+    "fix": "Aceite demasiado amargo o en exceso. Reduce el aceite a 20 % y usa uno más suave."
+   },
+   {
+    "p": "Queda duro",
+    "fix": "Poca agua. Suaviza con 10-20 ml de leche tibia."
+   }
+  ],
+  "history": "El aceite de oliva en el chocolate es una combinación moderna de la cocina mediterránea. En la tradición española es común mojar pan con aceite y chocolate, algo que ha pasado a la pastelería de restaurante.",
+  "uses": [
+   "Salsa de chocolate para helado",
+   "Relleno de bombones",
+   "Cremoso para bizcocho",
+   "Tostada con chocolate, aceite y sal",
+   "Postre con fruta ácida o con cítricos"
+  ],
+  "keep": "En nevera, 5 días con film a piel; se atempera a 20 °C antes de usarlo. Congela bien.",
+  "pro": "Prepara una base grande y reparte en biberones o mangas. Sirve a 20-22 °C: más frío, se pone apelmazada. Combina con sal en escamas en el pase.",
+  "related": [
+   "aceite-de-oliva",
+   "ganache",
+   "emulsiones",
+   "helado-de-aceite-de-oliva",
+   "chocolate-a-la-taza",
+   "sal-y-flor-de-sal"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "chocolate-con-chile-y-especias",
+  "name": "Chocolate con chile y especias",
+  "name_en": "Chocolate with chilli and spices",
+  "aka": [
+   "chocolate picante",
+   "ganache de chile",
+   "chocolate especiado",
+   "chocolate con guindilla",
+   "chocolate con canela y chile"
+  ],
+  "summary": "Cómo infusionar chile y especias en nata o leche para ganaches, bebidas y salsas de chocolate, con dosis medidas y usos.",
+  "what": "El chocolate se lleva muy bien con el calor del chile y con especias como canela, cardamomo, pimienta, jengibre o clavo. Se infusionan en el líquido caliente antes de hacer la ganache, se cuelan y se completa el peso. El chile aporta calor y fruta; el chocolate, amargor y grasa, que la suaviza. La dosis es lo difícil: el picante cambia con las horas de reposo y se nota más al día siguiente. Los chiles secos se explican en [[chiles-secos-y-frescos]] y las especias en [[especias]].",
+  "base": {
+   "for": "Unos 500 g de ganache especiada",
+   "items": [
+    [
+     "Nata 35 %",
+     "260 ml"
+    ],
+    [
+     "Chile seco tipo ancho o guajillo",
+     "4 g (1 chile pequeño)"
+    ],
+    [
+     "Canela en rama",
+     "1 g"
+    ],
+    [
+     "Pimienta negra en grano",
+     "0,5 g"
+    ],
+    [
+     "Chocolate negro 64-70 %",
+     "250 g"
+    ]
+   ],
+   "steps": [
+    "Abre el chile, quita semillas y venas y tuéstalo 20 segundos en seco.",
+    "Calienta la nata con el chile, la canela y la pimienta hasta 80 °C, tapa y deja infusionar 20 minutos.",
+    "Cuela y repon la nata evaporada hasta los 250 ml.",
+    "Lleva a punto de hervor y vierte sobre el chocolate en tres veces.",
+    "Emulsiona con túrmix, cubre con film a piel y deja cristalizar.",
+    "Prueba 24 horas después y ajusta el picante."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chile seco suave (ancho, guajillo)",
+    "ratio": "1-2 % del peso de la nata",
+    "note": "Aroma a fruta y poco picante."
+   },
+   {
+    "use": "Guindilla picante",
+    "ratio": "0,1-0,3 % del peso de la nata",
+    "note": "Prueba por tandas."
+   },
+   {
+    "use": "Canela, cardamomo, clavo",
+    "ratio": "0,2-0,5 % del líquido",
+    "note": "El clavo, la mitad."
+   },
+   {
+    "use": "Infusión",
+    "ratio": "80 °C, 15-30 minutos, tapado",
+    "note": "Mejor reposo en frío 12 horas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chocolate-a-la-taza",
+    "name": "Chocolate a la taza",
+    "note": "Se perfuma con canela y un poco de chile."
+   },
+   {
+    "id": null,
+    "name": "Chocolate con jengibre y pimienta de Sichuan",
+    "note": "Notas cítricas y entumecedoras."
+   }
+  ],
+  "keys": [
+   "Quita semillas y venas si quieres aroma sin dolor.",
+   "Prueba siempre a la temperatura de servicio, y otra vez al día siguiente: el picante evoluciona.",
+   "Infusiona en la grasa o en el líquido, no en el chocolate seco.",
+   "Equilibra con sal y un toque de fruta ácida."
+  ],
+  "errors": [
+   {
+    "p": "Pica demasiado",
+    "fix": "Mezcla con ganache sin picante hasta equilibrar. Si es salsa, añade nata."
+   },
+   {
+    "p": "Gusto a especia cruda",
+    "fix": "Poca infusión o especia vieja. Tuesta las especias 20 segundos y aumenta el tiempo."
+   },
+   {
+    "p": "Sabor amargo y tánico",
+    "fix": "Infusión demasiado larga o caliente. Cuela antes y baja a 80 °C."
+   }
+  ],
+  "history": "En Mesoamérica el cacao se bebía con chile y otras especias mucho antes de la llegada a Europa. En Europa se pasó al azúcar y la canela, y el chile ha vuelto a la pastelería en las últimas décadas.",
+  "uses": [
+   "Bombones y trufas",
+   "Salsa para helado de vainilla",
+   "Chocolate caliente especiado",
+   "Postre con fruta de hueso",
+   "Glaseado de carne a la brasa en pequeña dosis"
+  ],
+  "keep": "Ganache especiada, 5 días en nevera con film a piel. El picante aumenta con el tiempo.",
+  "pro": "Documenta la dosis exacta por kilo para no depender del criterio de cada cocinero. Cuela con colador fino para que no queden fragmentos en el bombón.",
+  "related": [
+   "chiles-secos-y-frescos",
+   "especias",
+   "ganache",
+   "chocolate-a-la-taza",
+   "canela-y-especias-dulces",
+   "bombones-y-trufas"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "nibs-y-manteca-de-cacao",
+  "name": "Nibs y manteca de cacao",
+  "name_en": "Cacao nibs and cocoa butter",
+  "aka": [
+   "nibs de cacao",
+   "manteca de cacao",
+   "cocoa butter",
+   "cacao en grano",
+   "terciopelo de chocolate",
+   "velvet spray"
+  ],
+  "summary": "Los nibs y la manteca de cacao como ingredientes: crujiente, infusión, pistola de terciopelo y grasa para texturas.",
+  "what": "Los nibs son los granos de cacao tostados y troceados: crujientes, amargos y aromáticos, sin azúcar. La manteca de cacao es la grasa del grano: sólida a 20 °C, funde a unos 34-36 °C y casi no tiene sabor propio si está desodorizada. Con ellos se aprovecha el cacao como ingrediente de cocina, no solo de chocolate. Más en [[vainilla-y-cacao]] y en [[chocolate-y-templado]].",
+  "base": {
+   "for": "300 g de cobertura de terciopelo para pistola",
+   "items": [
+    [
+     "Chocolate negro 60-70 %",
+     "150 g"
+    ],
+    [
+     "Manteca de cacao",
+     "150 g"
+    ],
+    [
+     "Colorante liposoluble (opcional)",
+     "1-2 g"
+    ]
+   ],
+   "steps": [
+    "Funde la manteca y el chocolate juntos a 45 °C.",
+    "Añade el colorante si lo usas y túrmix suave.",
+    "Cuela por colador fino.",
+    "Rellena la pistola y mantén a 40-45 °C.",
+    "Pulveriza sobre postre congelado a -18 °C, a 25-30 cm, en pasadas finas.",
+    "El terciopelo cuaja al instante y queda mate y aterciopelado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Terciopelo para pistola",
+    "ratio": "1 de chocolate : 1 de manteca",
+    "note": "Se trabaja a 40-45 °C. Más manteca da un velo más fino y mate."
+   },
+   {
+    "use": "Infusión de nibs en leche o nata",
+    "ratio": "30 g por 500 ml, 30 minutos a 80 °C",
+    "note": "Cuela y completa el peso."
+   },
+   {
+    "use": "Nibs como crujiente",
+    "ratio": "3-5 g por ración",
+    "note": "Tostados un instante."
+   },
+   {
+    "use": "Manteca para firmar ganache blanda",
+    "ratio": "3-5 % del peso",
+    "note": "Funde y emulsiona a 40 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tierras-y-polvos-dulces",
+    "name": "Tierras dulces",
+    "note": "Nibs triturados en polvo con cacao."
+   },
+   {
+    "id": null,
+    "name": "Manteca para pintar moldes",
+    "note": "Templada y coloreada, a 30-32 °C, con pincel."
+   }
+  ],
+  "keys": [
+   "Tuesta los nibs 4-6 minutos a 140-150 °C y sácalos al soltar aroma.",
+   "Para pintar, la manteca debe estar templada y trabajarse a 30-32 °C: fúndela a 45 °C, siémbrala con un 10-20 % de manteca sólida picada y llévala a 30-32 °C. Si pasa de 33 °C, vuelve a templar.",
+   "El terciopelo solo funciona sobre postres muy fríos.",
+   "Los nibs no se ablandan en grasa pero sí en líquido: añádelos al final para dar textura.",
+   "Nibs en salsas oscuras o en pan: dan amargor y aroma tostado sin dulce."
+  ],
+  "errors": [
+   {
+    "p": "Terciopelo que gotea",
+    "fix": "Postre poco frío o mezcla caliente. Congela a -18 °C y baja a 40 °C."
+   },
+   {
+    "p": "La pistola se tapa",
+    "fix": "Mezcla fría o con grumos. Mantén caliente y cuela."
+   },
+   {
+    "p": "Nibs amargos y astringentes",
+    "fix": "Infusión excesiva. Reduce a 20 minutos."
+   }
+  ],
+  "history": "Prensar la pasta de cacao para separar manteca y polvo fue un hito del siglo XIX que permitió hacer el chocolate sólido tal como hoy se conoce.",
+  "uses": [
+   "Terciopelo para entremets",
+   "Crujiente sobre postres y helados",
+   "Pan con nibs",
+   "Infusión en helado",
+   "Salsas y guisos oscuros"
+  ],
+  "keep": "La manteca de cacao, en frío o a 18 °C, sin olores, 1 año. Los nibs, en bote hermético, 6 meses.",
+  "pro": "Una pistola de pintura con depósito caliente y compresor permite terminar 40 postres en pocos minutos. Cubre antes el entorno con papel.",
+  "related": [
+   "vainilla-y-cacao",
+   "chocolate-y-templado",
+   "tierras-y-polvos-dulces",
+   "crujientes-de-cereal-y-semillas",
+   "decoraciones-de-azucar-y-chocolate"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "bombones-de-licor",
+  "name": "Bombones de licor",
+  "name_en": "Liqueur chocolates",
+  "aka": [
+   "bombones con licor",
+   "bombones de licor con capa de azúcar",
+   "licor en chocolate",
+   "bombones borrachos",
+   "sugar-shell liqueur chocolates"
+  ],
+  "summary": "Bombones con relleno líquido de licor: capa de azúcar cristalizada en almidón y baño de chocolate, y alternativas más sencillas con ganache.",
+  "what": "El bombón de licor clásico tiene una cáscara fina de azúcar cristalizado que contiene el licor líquido, y por fuera un baño de chocolate. La capa de azúcar impide que el alcohol disuelva el chocolate. Se hace vertiendo un jarabe con licor en huellas hechas sobre almidón seco y dejando cristalizar. Llevan alcohol: hay que avisarlo en carta. Es una técnica de obrador que pide control de temperatura y humedad. La versión sencilla es una ganache con licor, que se hace como en [[bombones-y-trufas]].",
+  "base": {
+   "for": "Unos 60 bombones de licor pequeños (unos 12 g de jarabe cada uno)",
+   "items": [
+    [
+     "Azúcar",
+     "500 g"
+    ],
+    [
+     "Agua",
+     "170 ml"
+    ],
+    [
+     "Licor de 40 % vol.",
+     "100 ml"
+    ],
+    [
+     "Almidón de maíz seco, para huellas",
+     "1 kg"
+    ],
+    [
+     "Chocolate negro templado",
+     "300 g"
+    ]
+   ],
+   "steps": [
+    "Seca el almidón a 40 °C en horno y llena una bandeja de 3 cm; marca huellas de 2 cm con un molde.",
+    "Cuece el azúcar y el agua a 108-110 °C y deja bajar a 70 °C.",
+    "Añade el licor, mezcla y deja a 60-65 °C.",
+    "Rellena las huellas con embudo y cubre con una capa de almidón.",
+    "Deja cristalizar 24 horas a 25 °C en lugar seco.",
+    "Saca los bombones, quita el almidón con pincel y pinta el exterior con una capa fina de chocolate.",
+    "Baña en chocolate templado y deja secar boca arriba."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Jarabe",
+    "ratio": "3 partes de azúcar por 1 de agua, cocido a 108-110 °C",
+    "note": "Con termómetro o refractómetro. Salen unos 700 g de jarabe cocido; con 100 ml de licor, 60-65 bombones de 12 g."
+   },
+   {
+    "use": "Licor en el jarabe",
+    "ratio": "10-15 % del peso del jarabe",
+    "note": "Demasiado impide cristalizar."
+   },
+   {
+    "use": "Cristalización",
+    "ratio": "24 horas a 25 °C",
+    "note": "La capa debe tener 1-2 mm."
+   },
+   {
+    "use": "Ganache con licor",
+    "ratio": "10-15 % del peso de la nata",
+    "note": "Se añade tras emulsionar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bombones-y-trufas",
+    "name": "Trufa con licor",
+    "note": "Ganache con licor, sin capa de azúcar."
+   },
+   {
+    "id": "vinos-y-licores",
+    "name": "Vinos y licores",
+    "note": "Elección del licor."
+   }
+  ],
+  "keys": [
+   "Controla humedad y temperatura: sin ellas la capa no cristaliza.",
+   "Vierte a 60-65 °C: más frío cuaja en el embudo y más caliente evapora alcohol y deforma las huellas.",
+   "El licor debe ser de 35-40 %: menos alcohol impide la capa y más la rompe.",
+   "Un baño de chocolate fino y bien templado mantiene la capa intacta.",
+   "Elige un licor con carácter: aniseados, hierbas, cítricos o aguardientes.",
+   "Llevan alcohol (alrededor del 5 % vol. en el relleno): avísalo en carta y no los des a niños, embarazadas ni conductores."
+  ],
+  "errors": [
+   {
+    "p": "No se forma capa",
+    "fix": "Poca concentración o humedad. Sube a 110 °C y seca el almidón."
+   },
+   {
+    "p": "Se rompe y fuga",
+    "fix": "Capa fina. Aumenta el tiempo y manipula con cuidado."
+   },
+   {
+    "p": "El chocolate se ablanda",
+    "fix": "Fuga de licor. Comprueba la capa antes de bañar."
+   }
+  ],
+  "history": "Los bombones de licor con capa de azúcar son una especialidad clásica de la confitería europea; el uso de moldes de almidón fue habitual en la elaboración industrial y artesana antes de los moldes de plástico.",
+  "uses": [
+   "Fin de menú",
+   "Regalo de temporada",
+   "Bombón con hierbas ibicencas",
+   "Mignardises con café"
+  ],
+  "keep": "En lugar fresco y seco, 3-4 semanas. Sin nevera.",
+  "pro": "Es una elaboración de obrador. Si no tienes sala seca ni almidón, usa la ganache con licor. Informa del alcohol en el pase.",
+  "related": [
+   "bombones-y-trufas",
+   "vinos-y-licores",
+   "caramelizacion-de-azucares",
+   "bombones-de-caramelo",
+   "chocolate-y-templado"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "barritas-y-granola-de-chocolate",
+  "name": "Barritas y granola de chocolate",
+  "name_en": "Chocolate granola and bars",
+  "aka": [
+   "granola con chocolate",
+   "barritas de cereales y chocolate",
+   "granola casera",
+   "barritas de avena",
+   "cereal bar"
+  ],
+  "summary": "Mezcla de cereal, frutos secos y aglutinante horneada para granola suelta o barritas, terminada con chocolate.",
+  "what": "Una granola es una mezcla de copos y frutos secos ligada con miel y aceite y tostada al horno. Para barritas se sube la cantidad de aglutinante y se prensa en un molde. El chocolate se añade al final, frío ya el cereal, en trozos o como baño. Es un snack de pastelería de hotel y de desayuno, fácil de producir en batch. Ver [[crujientes-de-cereal-y-semillas]] y [[tostado-de-frutos-secos]].",
+  "base": {
+   "for": "12 barritas (molde de 20 x 20 cm)",
+   "items": [
+    [
+     "Copos de avena",
+     "250 g"
+    ],
+    [
+     "Almendra laminada",
+     "100 g"
+    ],
+    [
+     "Pipas de girasol",
+     "50 g"
+    ],
+    [
+     "Sésamo",
+     "20 g"
+    ],
+    [
+     "Miel",
+     "100 g"
+    ],
+    [
+     "Azúcar moreno",
+     "40 g"
+    ],
+    [
+     "Aceite de oliva suave",
+     "40 g"
+    ],
+    [
+     "Sal",
+     "3 g"
+    ],
+    [
+     "Chocolate negro 60-66 %",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla los secos en un bol.",
+    "Calienta miel, azúcar y aceite hasta disolver y vierte sobre los secos.",
+    "Reparte en un molde de 20 x 20 cm con papel y presiona muy fuerte con otra bandeja.",
+    "Hornea a 160 °C 20-25 minutos hasta dorado.",
+    "Enfría del todo prensada y corta en barras.",
+    "Templa el chocolate (negro: funde a 45-50 °C y trabaja a 31-32 °C) y báñalo en la base o en cobertura parcial.",
+    "Cristaliza 20 minutos en frío."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Granola suelta",
+    "ratio": "18-22 % de aglutinante sobre el seco",
+    "note": "Unos 85 g por 420 g, en bandeja, a 150 °C."
+   },
+   {
+    "use": "Barrita",
+    "ratio": "35-45 % de aglutinante sobre el seco",
+    "note": "Se presiona y corta."
+   },
+   {
+    "use": "Chocolate",
+    "ratio": "30-40 % del peso del seco",
+    "note": "En trozo o baño."
+   }
+  ],
+  "variants": [
+   {
+    "id": "crujientes-de-cereal-y-semillas",
+    "name": "Crujientes de cereal y semillas",
+    "note": "Versión salada."
+   },
+   {
+    "id": "cremas-untables-de-frutos-secos",
+    "name": "Con crema de frutos secos",
+    "note": "Sustituye parte del aceite."
+   }
+  ],
+  "keys": [
+   "Prensar bien da barritas que no se desmenuzan.",
+   "Enfría completamente antes de cortar y bañar.",
+   "Añade chocolate solo con el cereal frío o se funde.",
+   "Remueve la granola suelta cada 10 minutos para color uniforme.",
+   "Salar es clave para equilibrar la miel."
+  ],
+  "errors": [
+   {
+    "p": "Se desmenuza",
+    "fix": "Poca ligazón o poco prensado. Sube el aglutinante un 5 % y presiona más."
+   },
+   {
+    "p": "Queda blanda",
+    "fix": "Horno corto o poco aireado. Seca 10 minutos más a 130 °C."
+   },
+   {
+    "p": "Se quema",
+    "fix": "Azúcar o miel excesiva. Baja a 150 °C y tapa con papel."
+   }
+  ],
+  "history": "La granola nació como alimento de desayuno de cereal horneado en los Estados Unidos a finales del siglo XIX y se popularizó a mediados del XX; las barritas son su derivado.",
+  "uses": [
+   "Desayunos de hotel",
+   "Snack de fin de menú",
+   "Crumble para helado",
+   "Postre con yogur y fruta"
+  ],
+  "keep": "En bote hermético, 3 semanas. Las barritas bañadas, 10 días a 20 °C.",
+  "pro": "Hornea en bandeja grande, corta y cubre con chocolate al día siguiente. Pesa por raciones y etiqueta alérgenos (frutos secos, sésamo, gluten).",
+  "related": [
+   "crujientes-de-cereal-y-semillas",
+   "tostado-de-frutos-secos",
+   "frutos-secos",
+   "cremas-untables-de-frutos-secos",
+   "chocolate-y-templado"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "chocolate-sin-lactosa-y-vegano",
+  "name": "Chocolate sin lactosa y vegano",
+  "name_en": "Dairy-free and vegan chocolate",
+  "aka": [
+   "chocolate sin leche",
+   "ganache vegana",
+   "chocolate apto para veganos",
+   "dairy free chocolate",
+   "mousse de chocolate con aquafaba"
+  ],
+  "summary": "Cómo sustituir nata, leche y mantequilla en ganaches, cremosos y mousses de chocolate sin perder textura, y qué vigilar en alérgenos.",
+  "what": "El chocolate negro puro lleva cacao, azúcar y manteca de cacao, y en teoría no lleva lácteos. En la práctica muchas marcas lo producen en líneas donde hay leche, así que hay que leer la etiqueta y las trazas. El reto no está en el chocolate sino en lo que lo rodea: la nata aporta grasa y agua, la mantequilla aporta firmeza. Con bebidas y natas vegetales la emulsión funciona igual, pero cambia la cantidad de grasa y por tanto el punto de cuajado. Las natas vegetales se comportan según la marca (grasa, estabilizantes, proteína): prueba siempre una tanda pequeña con tu marca antes de producir. Para la base mira [[ganache]] y para las bebidas [[leches-vegetales]].",
+  "base": {
+   "for": "Unos 420 g de ganache vegana para rellenar o glasear",
+   "items": [
+    [
+     "Chocolate negro 64-70 % sin leche",
+     "200 g"
+    ],
+    [
+     "Nata vegetal para cocinar (avena o soja; mira la grasa en la etiqueta)",
+     "200 g"
+    ],
+    [
+     "Glucosa o sirope de arroz",
+     "20 g"
+    ],
+    [
+     "Sal fina",
+     "0,5 g"
+    ]
+   ],
+   "steps": [
+    "Pica el chocolate fino y ponlo en un bol alto.",
+    "Calienta la nata vegetal con la glucosa a 80 °C, sin hervir fuerte, porque algunas natas vegetales se cortan.",
+    "Vierte en dos veces sobre el chocolate, espera 30 segundos y emulsiona desde el centro.",
+    "Termina con túrmix inclinado, sin meter aire, y ajusta de sal.",
+    "Film a piel y cristaliza 4-6 horas a 18 °C; a 30-32 °C sirve como glaseado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Glaseado o relleno blando",
+    "ratio": "1 de chocolate : 1 de nata vegetal",
+    "note": "Punto de partida prudente: si queda blanda, sube el chocolate. Se vierte a 32 °C."
+   },
+   {
+    "use": "Relleno firme o trufa",
+    "ratio": "2 de chocolate : 1 de nata vegetal",
+    "note": "La nata vegetal suele llevar menos grasa que la de vaca: no bajes de este punto y prueba antes."
+   },
+   {
+    "use": "Mousse con aquafaba",
+    "ratio": "100 g de chocolate fundido a 40-45 °C : 100 g de aquafaba montada",
+    "note": "Monta la aquafaba con 15 g de azúcar y mezcla con espátula."
+   }
+  ],
+  "variants": [
+   {
+    "id": "leches-vegetales",
+    "name": "Bebidas vegetales",
+    "note": "Cuál usar según la grasa y el sabor."
+   },
+   {
+    "id": "helados-veganos",
+    "name": "Helado de chocolate vegano",
+    "note": "Base de bebida de coco o avena, con más chocolate y algo de azúcar invertido."
+   },
+   {
+    "id": "postres-sin-gluten-y-lacteos",
+    "name": "Postres sin gluten ni lácteos",
+    "note": "Cuando se juntan ambas restricciones."
+   }
+  ],
+  "keys": [
+   "Muchas coberturas «sin leche» llevan trazas de leche («puede contener»): para un alérgico no valen sin confirmación del fabricante. «Sin lactosa» tampoco es «sin proteína de leche».",
+   "Con nata vegetal el chocolate cuaja menos: sube el chocolate un 10 % si la ganache queda blanda.",
+   "El coco aporta mucha grasa saturada y sabor propio; avena y soja son más neutras.",
+   "Las natas vegetales se cortan con ácido y sal en exceso: añade ambos al final.",
+   "Avena puede llevar gluten y la soja es alérgeno: avísalo según la nata que uses."
+  ],
+  "errors": [
+   {
+    "p": "La ganache se corta",
+    "fix": "Nata vegetal demasiado caliente o hervida. Baja a 80 °C y rescata con un chorro de nata templada y túrmix."
+   },
+   {
+    "p": "Queda aceitosa en boca",
+    "fix": "Demasiada grasa vegetal o de coco añadida. Reduce esa grasa y sube el chocolate."
+   },
+   {
+    "p": "La mousse con aquafaba se hunde",
+    "fix": "Aquafaba mal montada o chocolate demasiado caliente. Monta a pico firme y mezcla con el chocolate a 40-45 °C."
+   }
+  ],
+  "history": "Las intolerancias a la lactosa y las dietas veganas han llevado a los obradores a reformular sus ganaches con bebidas vegetales en lugar de nata.",
+  "uses": [
+   "Ganaches y bombones",
+   "Mousse con aquafaba",
+   "Salsas de chocolate"
+  ],
+  "keep": "La ganache vegetal aguanta 4-5 días en nevera con film a piel y se congela bien. La mousse con aquafaba, en el día.",
+  "pro": "Evita la contaminación cruzada con lácteos y marca la elaboración como apta solo si todo el proceso lo es. Fija un negro sin leche y una nata vegetal probados.",
+  "related": [
+   "ganache",
+   "leches-vegetales",
+   "helados-veganos",
+   "postres-sin-gluten-y-lacteos",
+   "chocolate-y-templado"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "tartaleta-de-chocolate-y-caramelo",
+  "name": "Tartaleta de chocolate y caramelo",
+  "name_en": "Chocolate and caramel tartlet",
+  "aka": [
+   "tartaleta de caramelo salado",
+   "tarta de chocolate y caramelo",
+   "tartaleta sablée de chocolate",
+   "chocolate caramel tart"
+  ],
+  "summary": "Base sablée horneada en blanco, capa de caramelo a la crema y ganache de chocolate: una tartaleta de postre de pase rápido y muy estable.",
+  "what": "Son tres capas con una función clara cada una. La sablée aporta el crujido y la mantequilla. El caramelo aporta el punto dulce y algo amargo, y se hace con nata para que quede blando y cortable. La ganache aporta el cacao y la cremosidad. Si la sablée no está bien horneada y sellada, la humedad del relleno la ablanda; si el caramelo está poco cocido, corre por todas partes al cortar. Se apoya en [[tartaletas-y-barquetas]], [[caramelo]] y [[ganache]].",
+  "base": {
+   "for": "8 tartaletas de 8 cm",
+   "items": [
+    [
+     "Mantequilla pomada",
+     "150 g"
+    ],
+    [
+     "Azúcar glas",
+     "100 g"
+    ],
+    [
+     "Almendra molida",
+     "30 g"
+    ],
+    [
+     "Huevo",
+     "50 g"
+    ],
+    [
+     "Harina de repostería",
+     "250 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ],
+    [
+     "Azúcar para el caramelo",
+     "100 g"
+    ],
+    [
+     "Nata 35 %",
+     "100 g"
+    ],
+    [
+     "Mantequilla para el caramelo",
+     "30 g"
+    ],
+    [
+     "Sal en escamas para el caramelo",
+     "1,5 g"
+    ],
+    [
+     "Chocolate negro 60-66 %",
+     "140 g"
+    ],
+    [
+     "Nata 35 % para la ganache",
+     "140 g"
+    ]
+   ],
+   "steps": [
+    "Sablée: crema la mantequilla con el azúcar glas, la almendra y la sal sin airear; añade el huevo y la harina y deja de mezclar en cuanto se junte. Reposa 2 horas en frío.",
+    "Extiende a 3 mm, forra los aros de 8 cm y pincha el fondo. Reposa 30 minutos en frío.",
+    "Hornea en blanco con peso a 165 °C 12 minutos; retira el peso y sigue 5-6 minutos hasta dorar. Pinta el fondo con chocolate fundido para sellar.",
+    "Caramelo: haz un caramelo en seco con el azúcar hasta ámbar oscuro (175-180 °C), desliza la nata caliente, cuece a 105 °C, retira y añade la mantequilla y la sal. Reparte unos 25 g por tartaleta y deja cuajar 30 minutos.",
+    "Ganache: nata a ebullición sobre el chocolate, túrmix suave y vierte a 35 °C, unos 35 g por tartaleta. Cristaliza 2 horas a 18 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sablée",
+    "ratio": "100 de mantequilla : 67 de azúcar glas : 167 de harina",
+    "note": "Más harina da una masa más seca y menos friable."
+   },
+   {
+    "use": "Caramelo blando",
+    "ratio": "1 de azúcar : 1 de nata",
+    "note": "Cocido a 105 °C queda cortable; a 110 °C, masticable."
+   },
+   {
+    "use": "Ganache de relleno",
+    "ratio": "1 de chocolate negro : 1 de nata",
+    "note": "Corta limpio a temperatura fresca."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tartaletas-y-barquetas",
+    "name": "Tartaletas y barquetas",
+    "note": "Otros fondos y rellenos."
+   },
+   {
+    "id": "caramelos-y-toffees",
+    "name": "Caramelo más cocido",
+    "note": "Si lo quieres de textura de toffee, sube a 112 °C."
+   }
+  ],
+  "keys": [
+   "Sella la sablée con chocolate fundido: es la barrera contra la humedad del caramelo.",
+   "Pasa el caramelo por 105 °C y deja que se enfríe antes de poner la ganache o se mezclarán las capas.",
+   "Vierte la ganache a 35 °C; más caliente derrite el caramelo.",
+   "Usa sal en escamas en el caramelo y en el acabado: equilibra el dulce."
+  ],
+  "errors": [
+   {
+    "p": "Base blanda al día siguiente",
+    "fix": "No se selló o se horneó poco. Hornea hasta dorado uniforme y pinta con chocolate."
+   },
+   {
+    "p": "Caramelo líquido que se escapa",
+    "fix": "Poca cocción. Llévalo a 105 °C y mídelo con termómetro."
+   },
+   {
+    "p": "Caramelo con grumos",
+    "fix": "La nata estaba fría y el caramelo se cristalizó. Calienta la nata antes y mezcla lejos del fuego."
+   }
+  ],
+  "history": "La tartaleta de chocolate es un clásico de la pastelería francesa; el caramelo con sal se ha sumado en las últimas décadas.",
+  "uses": [
+   "Postre de carta",
+   "Mignardises en formato pequeño"
+  ],
+  "keep": "Sablée sellada y montada, 3 días en nevera; saca 20 minutos antes de servir. Las bases vacías aguantan 5 días en caja hermética.",
+  "pro": "Hornea y sella las bases el día antes y monta el caramelo y la ganache la víspera. Corta con cuchillo caliente y termina con flor de sal en el pase.",
+  "related": [
+   "tartaletas-y-barquetas",
+   "caramelo",
+   "ganache",
+   "sable-y-galletas",
+   "sal-y-flor-de-sal",
+   "masa-quebrada"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "tarta-moka",
+  "name": "Tarta moka",
+  "name_en": "Mocha cake",
+  "aka": [
+   "tarta de café y chocolate",
+   "pastel moka",
+   "tarta de moca",
+   "mocha cake",
+   "tarta de crema de café"
+  ],
+  "summary": "Bizcocho genovés empapado en café, relleno de crema de mantequilla de café y cubierto de ganache de chocolate.",
+  "what": "Es un pastel de capas con tres elementos: un bizcocho esponjoso, un almíbar de café y una crema de mantequilla de yemas (base de pâte à bombe) con café. La cobertura es de ganache o de chocolate fundido. El nombre alude al moca, la mezcla de café y chocolate. La clave es equilibrar el amargor del café con el dulce de la crema. Se trabaja con [[bizcochos]], [[cremas-de-mantequilla]] y [[cafe-y-te-en-cocina]].",
+  "base": {
+   "for": "Una tarta de 20 cm (10 raciones)",
+   "items": [
+    [
+     "Huevos",
+     "200 g"
+    ],
+    [
+     "Azúcar",
+     "110 g"
+    ],
+    [
+     "Harina de repostería",
+     "90 g"
+    ],
+    [
+     "Maicena",
+     "20 g"
+    ],
+    [
+     "Mantequilla fundida",
+     "30 g"
+    ],
+    [
+     "Café espresso",
+     "100 g"
+    ],
+    [
+     "Azúcar para el almíbar",
+     "25 g"
+    ],
+    [
+     "Yemas",
+     "80 g"
+    ],
+    [
+     "Azúcar para el jarabe",
+     "100 g"
+    ],
+    [
+     "Agua",
+     "35 g"
+    ],
+    [
+     "Mantequilla pomada",
+     "250 g"
+    ],
+    [
+     "Café concentrado o extracto",
+     "40 g"
+    ],
+    [
+     "Chocolate negro 60 %",
+     "150 g"
+    ],
+    [
+     "Nata 35 %",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Bizcocho: bate huevos y azúcar al baño maría hasta 40 °C y monta hasta que dobles volumen; envuelve la harina y la maicena tamizadas y la mantequilla fundida. Hornea en molde de 20 cm a 175 °C, 25-28 minutos. Enfría y corta en 3 discos.",
+    "Almíbar: mezcla el espresso caliente con el azúcar y deja enfriar.",
+    "Crema: cuece azúcar y agua a 118 °C y viértelo en hilo sobre las yemas montadas; sigue batiendo hasta que la mezcla esté fría (25 °C). Añade la mantequilla en trozos y al final el café.",
+    "Monta: empapa cada disco con 30 g de almíbar, extiende 130 g de crema entre capas y deja el resto para cubrir y decorar. Enfría 2 horas.",
+    "Ganache: nata hirviendo sobre el chocolate, túrmix y deja a 32 °C; vierte sobre la tarta y alisa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almíbar de café",
+    "ratio": "100 g de espresso : 25 g de azúcar",
+    "note": "Un 20-25 % de azúcar; sin pasar de dulce."
+   },
+   {
+    "use": "Crema de mantequilla de café",
+    "ratio": "250 g de mantequilla : 80 g de yemas : 100 g de azúcar : 40 g de café",
+    "note": "Salen unos 500 g. Si quieres más café, usa extracto o espresso reducido, no más líquido, para que no se corte."
+   },
+   {
+    "use": "Ganache de cobertura",
+    "ratio": "1 de chocolate : 1 de nata",
+    "note": "Se vierte a 32 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "postres-de-cafe",
+    "name": "Postres de café",
+    "note": "Otras elaboraciones con café."
+   },
+   {
+    "id": "tarta-opera-y-entremets",
+    "name": "Ópera",
+    "note": "Tarta de capas con café y chocolate, más técnica."
+   },
+   {
+    "id": null,
+    "name": "Con licor",
+    "note": "15 g de ron o brandy en el almíbar; lleva alcohol, avísalo."
+   }
+  ],
+  "keys": [
+   "Monta las yemas con el jarabe a 118 °C: las cuece en parte y da cuerpo y estabilidad.",
+   "La mantequilla debe estar a 20 °C al entrar en la crema; más fría deja grumos y más caliente la corta.",
+   "Usa un café fuerte, de calidad, y cuélalo bien.",
+   "Empapa sin encharcar: el disco debe quedar húmedo, no mojado.",
+   "Deja reposar 12 horas en frío antes de cortar: los sabores se asientan."
+  ],
+  "errors": [
+   {
+    "p": "Crema cortada",
+    "fix": "La mantequilla estaba fría o la base caliente. Calienta suavemente el bol y bate hasta recuperar."
+   },
+   {
+    "p": "Bizcocho seco",
+    "fix": "Se horneó de más o faltó almíbar. Humedece más y baja a 170 °C."
+   },
+   {
+    "p": "Ganache se escurre",
+    "fix": "Vertida muy caliente o sobre tarta tibia. Espera a 32 °C y trabaja con la tarta fría."
+   },
+   {
+    "p": "Sabe a café quemado",
+    "fix": "Espresso sobreextraído. Usa uno corto y recién hecho."
+   }
+  ],
+  "history": "El nombre moka viene del puerto de Moka, en Yemen, desde donde se exportó café durante siglos. En pastelería pasó a designar el sabor a café, a menudo con chocolate. La tarta moka es un clásico de la pastelería europea.",
+  "uses": [
+   "Tarta de cumpleaños",
+   "Postre de carta",
+   "Merienda con café",
+   "Entremet individual"
+  ],
+  "keep": "En nevera, 4 días tapada. Saca 30 minutos antes de servir. El bizcocho se congela bien sin cobertura.",
+  "pro": "Prepara los discos con antelación y congélalos; monta en dos fases. Mantén la crema entre 18 y 20 °C para extender. Con porciones de unos 130 g salen 10 de una tarta de 20 cm.",
+  "related": [
+   "bizcochos",
+   "cremas-de-mantequilla",
+   "postres-de-cafe",
+   "cafe-y-te-en-cocina",
+   "ganache",
+   "tarta-opera-y-entremets"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "peanut-butter-cups",
+  "name": "Peanut butter cups",
+  "name_en": "Peanut butter cups",
+  "aka": [
+   "bombones de mantequilla de cacahuete",
+   "cápsulas de cacahuete y chocolate",
+   "copas de crema de cacahuete",
+   "cacahuete y chocolate en cápsula"
+  ],
+  "summary": "Cápsulas de chocolate con leche rellenas de una crema firme de mantequilla de cacahuete, sal y azúcar glas.",
+  "what": "Son pequeñas copas de chocolate con un relleno sedoso y algo arenoso de cacahuete salado. Es un clásico de la confitería estadounidense, hoy habitual en pastelería de restaurante. El relleno es una pasta firme que no necesita cocción: mantequilla de cacahuete, azúcar glas, mantequilla y sal. El chocolate con leche suaviza el cacahuete mejor que un negro intenso. Se apoya en [[cremas-untables-de-frutos-secos]], [[chocolate-y-templado]] y [[bombones-y-trufas]].",
+  "base": {
+   "for": "12 unidades en cápsula de 4 cm",
+   "items": [
+    [
+     "Chocolate con leche 35-40 %",
+     "250 g"
+    ],
+    [
+     "Mantequilla de cacahuete tostado, sin azúcar",
+     "120 g"
+    ],
+    [
+     "Azúcar glas",
+     "50 g"
+    ],
+    [
+     "Mantequilla pomada",
+     "20 g"
+    ],
+    [
+     "Sal fina",
+     "1,5 g"
+    ],
+    [
+     "Cacahuete tostado picado, para el acabado",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Tempera el chocolate con leche: funde a 45 °C, baja a 27 °C y sube a 29-30 °C.",
+    "Pinta con una cucharadita el fondo y las paredes de 12 cápsulas de papel o silicona; reposa 10 minutos en frío para que cuaje.",
+    "Mezcla la mantequilla de cacahuete con el azúcar glas, la mantequilla y la sal hasta una pasta lisa. Debe poder formarse en bola sin pegarse.",
+    "Reparte unos 16 g por cápsula en forma de disco, sin tocar los bordes.",
+    "Cubre con el chocolate restante, golpea para alisar y reparte el cacahuete.",
+    "Cristaliza 20 minutos a 16-18 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Relleno",
+    "ratio": "100 de mantequilla de cacahuete : 42 de azúcar glas : 17 de mantequilla",
+    "note": "Más azúcar, más firme; menos, más untuoso."
+   },
+   {
+    "use": "Chocolate por unidad",
+    "ratio": "20 g por cápsula (copa y tapa)",
+    "note": "La mitad para la base y la mitad para cubrir."
+   },
+   {
+    "use": "Relleno por unidad",
+    "ratio": "14-16 g",
+    "note": "Que quede 2 mm de chocolate por todos lados."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helado-de-mantequilla-de-cacahuete",
+    "name": "Helado de mantequilla de cacahuete",
+    "note": "Con trozos de cup."
+   },
+   {
+    "id": "cremas-untables-de-frutos-secos",
+    "name": "Otras cremas de frutos secos",
+    "note": "Avellana o almendra funcionan igual."
+   },
+   {
+    "id": null,
+    "name": "Con chocolate negro",
+    "note": "Más amargo, equilibra el dulzor del relleno."
+   }
+  ],
+  "keys": [
+   "Usa mantequilla de cacahuete solo de cacahuete: las industriales con aceites añadidos sudan.",
+   "El relleno debe estar firme pero maleable; si no, cuando tapes se hunde.",
+   "El chocolate con leche templado da brillo y chasquido. Sin templar queda mate y blando.",
+   "Sala el relleno: el cacahuete tostado pide sal para brillar.",
+   "Deja una pared de chocolate de 2 mm o se romperá al morder.",
+   "Alérgenos: cacahuete y leche, y posibles trazas de otros frutos secos. Avísalo en carta y sirve en su cápsula."
+  ],
+  "errors": [
+   {
+    "p": "El relleno escurre aceite",
+    "fix": "Mantequilla de cacahuete separada. Remueve a fondo y reposa 10 minutos en frío antes de usar."
+   },
+   {
+    "p": "Chocolate agrietado",
+    "fix": "Cristalizó demasiado frío. Hazlo a 16-18 °C."
+   },
+   {
+    "p": "Chocolate sin brillo",
+    "fix": "No se templó. Vuelve a templarlo."
+   },
+   {
+    "p": "Relleno seco",
+    "fix": "Demasiado azúcar glas. Suaviza con 5 g de mantequilla."
+   }
+  ],
+  "history": "Es una golosina de origen estadounidense, nacida en las primeras décadas del siglo XX, y se ha popularizado fuera con las versiones artesanas. La combinación de cacahuete y chocolate con leche se ha convertido en un clásico.",
+  "uses": [
+   "Mignardises",
+   "Fin de menú",
+   "Acompañamiento de helado",
+   "Postre de bar de copas"
+  ],
+  "keep": "En frío 2 semanas, en caja hermética; sácalas 15 minutos antes de servir. Contienen cacahuete y leche.",
+  "pro": "Para producción, usa molde de silicona de 12 cavidades. Marca claramente alérgenos de cacahuete y leche, y sírvelas en su cápsula para que no se peguen.",
+  "related": [
+   "cremas-untables-de-frutos-secos",
+   "chocolate-y-templado",
+   "bombones-y-trufas",
+   "helado-de-mantequilla-de-cacahuete",
+   "frutos-secos"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "figuras-de-chocolate",
+  "name": "Figuras de chocolate",
+  "name_en": "Moulded chocolate figures",
+  "aka": [
+   "huevos de chocolate",
+   "figuras huecas de chocolate",
+   "chocolate en molde hueco",
+   "huevos de Pascua",
+   "chocolate figures"
+  ],
+  "summary": "Cómo hacer figuras y huevos huecos con chocolate templado en moldes de dos mitades y unirlos sin marcas.",
+  "what": "Una figura hueca se hace pintando la superficie interior de un molde de dos mitades con capas finas de chocolate templado, desmoldando cuando ha contraído y pegando las mitades. El grosor se controla por capas, y el brillo, por el templado y el molde limpio. Es técnica de pastelería de Pascua, cumpleaños y Navidad. Se parte de [[chocolate-y-templado]] y se parece al [[moldeado-de-bombones]] pero con paredes más gruesas.",
+  "base": {
+   "for": "2 huevos de 18 cm (cada uno de 2 mitades)",
+   "items": [
+    [
+     "Chocolate con leche o negro, templado",
+     "500 g"
+    ],
+    [
+     "Chocolate para pegar las mitades",
+     "30 g"
+    ],
+    [
+     "Manteca de cacao coloreada para decorar (opcional)",
+     "20 g"
+    ]
+   ],
+   "steps": [
+    "Limpia los moldes con algodón y déjalos a 20-22 °C, secos y sin huellas.",
+    "Tempera el chocolate: negro 31-32 °C, con leche 29-30 °C, blanco 28-29 °C.",
+    "Vierte en cada mitad hasta llenar, voltea sobre el cuenco y golpea para soltar el exceso; raspa los bordes.",
+    "Deja cristalizar 5 minutos boca abajo sobre papel. Da una segunda capa y enfría 10 minutos.",
+    "Da una tercera si el grosor es menor de 3 mm (tamaño grande). Enfría 20-30 minutos a 12-15 °C hasta que se separe de las paredes.",
+    "Desmolda sobre guante limpio, apoya el borde en una plancha caliente para igualarlo, junta las mitades con un hilo de chocolate templado y decora con manteca."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Grosor de pared",
+    "ratio": "2-3 mm",
+    "note": "Piezas grandes, 3 mm; más fino se rompe al manipular y más grueso pesa."
+   },
+   {
+    "use": "Peso por huevo de 18 cm",
+    "ratio": "150-200 g",
+    "note": "Cuenta cada capa."
+   },
+   {
+    "use": "Reposo en frío",
+    "ratio": "20-30 minutos a 12-15 °C",
+    "note": "Más tiempo en nevera condensa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "moldeado-de-bombones",
+    "name": "Moldeado de bombones",
+    "note": "Misma técnica con cavidad pequeña y relleno."
+   },
+   {
+    "id": "decoraciones-de-azucar-y-chocolate",
+    "name": "Decoraciones",
+    "note": "Complementos y detalles."
+   },
+   {
+    "id": null,
+    "name": "Con relleno sorpresa",
+    "note": "Cierra con bombones, frutos secos o cremosos antes de pegar."
+   }
+  ],
+  "keys": [
+   "El molde brillante da figura brillante: limpia con algodón seco, sin jabón.",
+   "Capas finas y repetidas, no una gruesa: la capa gruesa se agrieta y no suelta.",
+   "Desmolda solo cuando el chocolate se ha contraído y se separa de las paredes del molde.",
+   "Pega con chocolate templado en hilo fino y presiona con guantes limpios.",
+   "Trabaja en local fresco, a 18-20 °C."
+  ],
+  "errors": [
+   {
+    "p": "No sale del molde",
+    "fix": "Chocolate sin templar o poco frío. Deja 10 minutos más a 12 °C y golpea suave."
+   },
+   {
+    "p": "Huellas en la superficie",
+    "fix": "Se tocó con las manos o el molde estaba sucio. Usa guantes y pule el molde."
+   },
+   {
+    "p": "Pared irregular",
+    "fix": "Capas desiguales. Tras la primera capa, gira el molde y raspa bien."
+   },
+   {
+    "p": "Grietas al pegar",
+    "fix": "Plancha demasiado caliente o chocolate frío. Pega con el chocolate templado en su punto y deja 10 minutos."
+   }
+  ],
+  "history": "Los huevos de chocolate se asocian a la Pascua en buena parte de Europa. En Cataluña y la Comunidad Valenciana, entre otros lugares, la mona de Pascua lleva huevos y figuras de chocolate como adorno. La fabricación en molde de dos mitades es la forma habitual.",
+  "uses": [
+   "Huevos de Pascua",
+   "Figuras de temporada",
+   "Bolas de Navidad",
+   "Cuencos y copas de chocolate",
+   "Piezas de escaparate"
+  ],
+  "keep": "En lugar fresco y seco a 16-18 °C, hasta 3 meses; sin luz ni olores. No refrigerar si no es necesario.",
+  "pro": "Prepara las mitades en tandas, apiladas en caja con papel entre ellas, y pega el mismo día del servicio. Un termómetro láser mide el molde en segundos.",
+  "related": [
+   "chocolate-y-templado",
+   "moldeado-de-bombones",
+   "bombones-y-trufas",
+   "decoraciones-de-azucar-y-chocolate",
+   "tabletas-de-chocolate"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "turron-de-chocolate-crujiente",
+  "name": "Turrón de chocolate crujiente",
+  "name_en": "Crunchy chocolate nougat bar",
+  "aka": [
+   "turrón de chocolate con arroz inflado",
+   "turrón crujiente",
+   "chocolate crujiente",
+   "tableta de chocolate con arroz inflado",
+   "crunchy chocolate bar"
+  ],
+  "summary": "Tableta de chocolate con leche mezclada con arroz inflado y almendra tostada: el turrón de chocolate de las fiestas, sin horno.",
+  "what": "Pese al nombre, no lleva miel ni clara como el turrón tradicional: es chocolate con cereal inflado y fruto seco, moldeado en tableta. El crujiente viene del arroz inflado y de la almendra, y la textura limpia depende de que el chocolate esté bien templado. Es una elaboración de Navidad muy habitual en pastelerías y obradores. Se apoya en [[chocolate-y-templado]], [[tabletas-de-chocolate]] y [[turrones-y-pralines]].",
+  "base": {
+   "for": "2 tabletas de unos 250 g (molde de 18 x 8 cm)",
+   "items": [
+    [
+     "Chocolate con leche 35-40 %",
+     "350 g"
+    ],
+    [
+     "Manteca de cacao",
+     "15 g"
+    ],
+    [
+     "Arroz inflado",
+     "90 g"
+    ],
+    [
+     "Almendra tostada y picada",
+     "60 g"
+    ],
+    [
+     "Sal fina",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Seca el arroz inflado 10 minutos a 100 °C y deja enfriar; tuesta la almendra a 160 °C unos 10 minutos y pícala gruesa.",
+    "Tempera el chocolate con la manteca: funde a 45 °C, baja a 27 °C y sube a 29-30 °C.",
+    "Mezcla el arroz, la almendra y la sal con el chocolate con espátula, sin romper el cereal.",
+    "Rellena los moldes forrados con papel, golpea suave y reposa 30 minutos a 16-18 °C; luego 1 hora en frío a 12-14 °C.",
+    "Desmolda, envuelve en papel y deja reposar un día a 18 °C antes de cortar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chocolate y crujiente",
+    "ratio": "70 : 30 en peso",
+    "note": "Más cereal da más aire pero menos cohesión."
+   },
+   {
+    "use": "Arroz inflado",
+    "ratio": "25 % del peso del chocolate",
+    "note": "Más no se baña bien."
+   },
+   {
+    "use": "Fruto seco",
+    "ratio": "15-20 % del peso del chocolate",
+    "note": "Almendra, avellana o pistacho."
+   },
+   {
+    "use": "Manteca extra",
+    "ratio": "4 % del peso del chocolate",
+    "note": "Hace la masa más fluida para mezclar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "turrones-y-pralines",
+    "name": "Turrones y pralinés",
+    "note": "Otras elaboraciones con almendra tostada."
+   },
+   {
+    "id": "tabletas-de-chocolate",
+    "name": "Tabletas de chocolate",
+    "note": "Moldeado y presentación."
+   },
+   {
+    "id": "helado-de-turron",
+    "name": "Helado de turrón",
+    "note": "Para aprovechar los recortes."
+   },
+   {
+    "id": null,
+    "name": "Con chocolate negro o blanco",
+    "note": "El negro es menos dulce; el blanco pide más sal."
+   }
+  ],
+  "keys": [
+   "El arroz inflado debe estar seco y crujiente: se humedece en minutos.",
+   "Templa el chocolate: sin templar queda blando y con manchas.",
+   "Mezcla suave para no quebrar el cereal.",
+   "La almendra tostada y picada gruesa da más sabor que la molida.",
+   "Deja reposar un día antes de cortar: así corta limpio.",
+   "Alérgenos: leche, almendra y posibles trazas de otros frutos secos; el arroz inflado puede llevar malta de cebada (gluten). Avísalo en carta."
+  ],
+  "errors": [
+   {
+    "p": "Se desmigaja al cortar",
+    "fix": "Poco chocolate o poco reposo. Sube el chocolate un 10 % y deja 24 horas."
+   },
+   {
+    "p": "Cereal blando",
+    "fix": "Humedad. Seca el arroz y guarda en bote hermético."
+   },
+   {
+    "p": "Manchas blancas",
+    "fix": "Mal templado o enfriado muy rápido. Vuelve a templar y cristaliza a 16-18 °C."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Cambia a negro de 55 % o añade sal y más almendra."
+   }
+  ],
+  "history": "El turrón de chocolate crujiente es una variante moderna que acompaña en Navidad a los turrones tradicionales de almendra y miel. Es muy habitual en España.",
+  "uses": [
+   "Turrones de Navidad",
+   "Regalo",
+   "Trozos para helado",
+   "Postre de fin de menú"
+  ],
+  "keep": "En papel o caja hermética, en lugar fresco y seco, 2 meses. Evita nevera con humedad.",
+  "pro": "Corta con cuchillo de sierra caliente. Para producción, moldea en bandeja de 40 x 60 cm de 1,5 cm y corta en barras: unos 2,5-3 kg de masa por bandeja.",
+  "related": [
+   "chocolate-y-templado",
+   "tabletas-de-chocolate",
+   "turrones-y-pralines",
+   "helado-de-turron",
+   "crujientes-de-cereal-y-semillas",
+   "frutos-secos"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "fondue-de-chocolate",
+  "name": "Fondue de chocolate",
+  "name_en": "Chocolate fondue",
+  "aka": [
+   "fondue de chocolate para postre",
+   "chocolate para mojar",
+   "fondue dulce",
+   "chocolate fondue"
+  ],
+  "summary": "Chocolate fundido con nata para mojar fruta, bizcocho y galleta, mantenido a 45-50 °C en la mesa.",
+  "what": "Es una ganache fluida servida templada, no un chocolate puro fundido. La nata da fluidez y evita que el chocolate se espese en el mantenimiento. La proporción depende del tipo de chocolate: el negro admite más nata, el con leche y el blanco menos. La temperatura de servicio es el punto clave. Se apoya en [[ganache]] y se acompaña con [[fruta-asada]] o bizcochos.",
+  "base": {
+   "for": "4 personas (unos 480 g)",
+   "items": [
+    [
+     "Chocolate negro 55-60 %",
+     "250 g"
+    ],
+    [
+     "Nata 35 %",
+     "200 ml"
+    ],
+    [
+     "Mantequilla",
+     "15 g"
+    ],
+    [
+     "Licor (ron, naranja o avellana), opcional",
+     "20 ml"
+    ],
+    [
+     "Sal",
+     "1 pizca"
+    ]
+   ],
+   "steps": [
+    "Calienta la nata a 80 °C sin que hierva.",
+    "Retira y vierte sobre el chocolate picado; espera 1 minuto y remueve desde el centro.",
+    "Añade la mantequilla y el licor, y túrmix suave si quedan grumos.",
+    "Pasa al recipiente de servicio caliente, con vela o calentador a baja potencia.",
+    "Mantén a 45-50 °C y remueve de vez en cuando."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chocolate negro 55-60 %",
+    "ratio": "100 g por 80 ml de nata",
+    "note": "Textura fluida que cubre sin chorrear."
+   },
+   {
+    "use": "Chocolate con leche",
+    "ratio": "100 g por 60 ml de nata",
+    "note": "Cuaja menos que el negro."
+   },
+   {
+    "use": "Chocolate blanco",
+    "ratio": "100 g por 50 ml de nata",
+    "note": "Muy dulce: refuerza con zumo cítrico."
+   },
+   {
+    "use": "Temperatura de mesa",
+    "ratio": "45-50 °C",
+    "note": "A más de 55 °C se espesa y suelta grasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "ganache",
+    "name": "Ganache",
+    "note": "La base del fondue."
+   },
+   {
+    "id": "chocolate-a-la-taza",
+    "name": "Chocolate a la taza",
+    "note": "Más espeso y sin nata."
+   },
+   {
+    "id": null,
+    "name": "Fondue con fruta asada",
+    "note": "Acompañar con fruta a la brasa."
+   }
+  ],
+  "keys": [
+   "Nunca recalientes por encima de 55 °C: el chocolate se agarrota.",
+   "La nata templada, no hirviendo, para no quemar el chocolate.",
+   "Sirve en vasos individuales o calientaplatos con mínima llama.",
+   "Corta la fruta en trozos del mismo tamaño y sécala bien: el agua espesa el chocolate.",
+   "Pon pinchos individuales y no vuelvas a mojar uno que ya se ha mordido.",
+   "Si lleva licor, avísalo en carta: lleva alcohol."
+  ],
+  "errors": [
+   {
+    "p": "Se espesa en la mesa",
+    "fix": "Fuego fuerte o se secó. Añade un chorro de nata caliente y remueve."
+   },
+   {
+    "p": "Se corta y suelta grasa",
+    "fix": "Sobrecalentado. Retira del fuego, añade 20 ml de nata templada y emulsiona."
+   },
+   {
+    "p": "Demasiado líquido",
+    "fix": "Poco chocolate. Añade 30 g de chocolate fundido."
+   },
+   {
+    "p": "Frío en la mesa",
+    "fix": "Usa recipiente grueso y precalentado."
+   }
+  ],
+  "history": "El fondue de chocolate es un postre de la segunda mitad del siglo XX que toma el nombre del fondue de queso suizo. Se popularizó en restaurantes y bodas.",
+  "uses": [
+   "Postre de mesa",
+   "Con fruta fresca o asada",
+   "Bizcocho y galletas",
+   "Churros y nubes",
+   "Fin de menú compartido"
+  ],
+  "keep": "Lo que no ha salido a mesa, en nevera con film a piel, 3 días; vuelve a calentar a 45 °C una sola vez. Lo que ha estado en la mesa, tibio y con pinchos, se descarta.",
+  "pro": "Prepara la ganache y regenera al baño maría en pase. Mantén 3 litros en baño de 50 °C con termómetro y no lo dejes en mesa más de 2 horas. Sirve con fruta a la brasa, bizcocho, nube y galleta salada.",
+  "related": [
+   "ganache",
+   "fruta-asada",
+   "chocolate-a-la-taza",
+   "postres-de-chocolate",
+   "bizcochos"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "crujientes-de-chocolate-y-feuilletine",
+  "name": "Crujientes de chocolate y feuilletine",
+  "name_en": "Chocolate crunch and feuilletine layers",
+  "aka": [
+   "feuilletine",
+   "crujiente de praliné",
+   "crocante de chocolate",
+   "base crujiente para entremets",
+   "crunchy praline layer"
+  ],
+  "summary": "Capa crujiente de praliné, chocolate y hojuelas de barquillo para dar textura bajo mousses, cremas y glaseados.",
+  "what": "La feuilletine son hojuelas finas y secas de barquillo o crepe, que se mezclan con praliné y chocolate para hacer una capa crujiente. La grasa del praliné y del chocolate rodea al cereal y lo protege de la humedad. Se coloca como base o como capa interior de pasteles de capas y de entremets. Se trabaja junto a [[turrones-y-pralines]] y [[tarta-opera-y-entremets]].",
+  "base": {
+   "for": "Una base de 20 x 20 cm y 8 mm de grosor (unos 330 g)",
+   "items": [
+    [
+     "Praliné de avellana o almendra",
+     "150 g"
+    ],
+    [
+     "Chocolate con leche 35-40 %",
+     "75 g"
+    ],
+    [
+     "Feuilletine",
+     "100 g"
+    ],
+    [
+     "Sal fina",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Funde el chocolate a 40 °C sin que pase de ahí.",
+    "Mezcla con el praliné y la sal hasta que quede lisa; temperatura final 30-32 °C.",
+    "Añade la feuilletine en dos veces con espátula, sin romperla.",
+    "Extiende entre dos papeles con rodillo a 8 mm o en un aro de 20 cm.",
+    "Enfría 15 minutos y corta o encaja en el pastel."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Praliné : chocolate : feuilletine",
+    "ratio": "2 : 1 : 1,3",
+    "note": "La proporción de la base de esta ficha."
+   },
+   {
+    "use": "Capa más crujiente",
+    "ratio": "Hasta 1,6 de feuilletine",
+    "note": "Pierde cohesión."
+   },
+   {
+    "use": "Capa más cremosa",
+    "ratio": "Hasta 1 de feuilletine",
+    "note": "Más suave al corte."
+   },
+   {
+    "use": "Grosor",
+    "ratio": "5-8 mm",
+    "note": "Más fino para mousses, más grueso para tartas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "turrones-y-pralines",
+    "name": "Praliné",
+    "note": "Pasta de frutos secos caramelizados."
+   },
+   {
+    "id": "tejas-y-crujientes-dulces",
+    "name": "Tejas y crujientes dulces",
+    "note": "Otras texturas crujientes."
+   },
+   {
+    "id": "crujientes-de-cereal-y-semillas",
+    "name": "Cereal y semillas",
+    "note": "Cuando no hay feuilletine."
+   },
+   {
+    "id": null,
+    "name": "Con chocolate blanco o negro",
+    "note": "El negro es menos dulce."
+   }
+  ],
+  "keys": [
+   "Si la mezcla está caliente, el cereal se ablanda: no pases de 32 °C.",
+   "La grasa es la barrera: no la sustituyas por nata ni agua.",
+   "Encaja la capa antes de verter el mousse: el cereal se ablanda al contacto con líquido.",
+   "Sala la mezcla: hace que el praliné suene a fruto seco tostado.",
+   "Guarda la feuilletine en bote hermético: es muy higroscópica.",
+   "Alérgenos: frutos secos del praliné, leche y gluten de la feuilletine. Avísalo en carta."
+  ],
+  "errors": [
+   {
+    "p": "Capa blanda",
+    "fix": "Humedad. Seca la feuilletine 5 minutos a 100 °C y reduce el tiempo de contacto con el mousse."
+   },
+   {
+    "p": "Capa dura como piedra",
+    "fix": "Demasiado chocolate o presión excesiva. Sube el praliné un 10 % y no aprietes al extender."
+   },
+   {
+    "p": "Se rompe al cortar",
+    "fix": "Poca grasa. Añade 10 g de manteca de cacao fundida."
+   },
+   {
+    "p": "Grasa en superficie",
+    "fix": "Praliné separado. Mezcla antes de usar y mantén a 30 °C."
+   }
+  ],
+  "history": "La feuilletine se obtiene de crepes finas tostadas y troceadas, y su nombre es francés. Su uso con praliné como base crujiente se ha extendido en el pastel de capas contemporáneo.",
+  "uses": [
+   "Base de entremets",
+   "Capa interior de tarta",
+   "Postre en vaso",
+   "Bombón con crujiente",
+   "Helado con crujiente"
+  ],
+  "keep": "La capa terminada, tapada, 5 días en nevera; en seco y con grasa mantiene el crujiente. La mezcla de praliné y chocolate sin feuilletine dura 2 semanas en frío.",
+  "pro": "Prepara láminas de la medida de tus aros, congela entre papeles y encájalas cuando montes. Evita montar con más de 12 horas de antelación.",
+  "related": [
+   "turrones-y-pralines",
+   "tarta-opera-y-entremets",
+   "tejas-y-crujientes-dulces",
+   "crujientes-de-cereal-y-semillas",
+   "mousses-y-cremosos",
+   "montaje-y-cobertura-de-tartas"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "cacao-en-polvo-natural-y-alcalinizado",
+  "name": "Cacao en polvo natural y alcalinizado",
+  "name_en": "Natural and Dutch-process cocoa powder",
+  "aka": [
+   "cacao natural",
+   "cacao alcalinizado",
+   "cacao holandés",
+   "dutch cocoa",
+   "cacao desgrasado",
+   "cacao puro en polvo"
+  ],
+  "summary": "Qué cambia entre el cacao en polvo natural y el alcalinizado: color, acidez, sabor y cómo ajustar el impulsor en masas.",
+  "what": "Ambos salen de prensar la pasta de cacao y moler la torta resultante. El alcalinizado se trata además con una base suave que sube el pH, oscurece el color y redondea el sabor. El natural es más ácido, de color pardo rojizo claro, con sabor afrutado y más vivo. Elegir uno u otro cambia el color de la masa y la reacción con el bicarbonato. Se complementa con [[vainilla-y-cacao]] y [[chocolate-a-la-taza]].",
+  "base": {
+   "for": "1 bizcocho de chocolate en molde de 20 cm",
+   "items": [
+    [
+     "Harina de repostería",
+     "120 g"
+    ],
+    [
+     "Cacao en polvo (natural)",
+     "40 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Huevos",
+     "100 g"
+    ],
+    [
+     "Leche entera",
+     "120 ml"
+    ],
+    [
+     "Aceite de girasol suave",
+     "60 g"
+    ],
+    [
+     "Bicarbonato",
+     "2 g"
+    ],
+    [
+     "Levadura química",
+     "3 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ]
+   ],
+   "steps": [
+    "Tamiza harina, cacao, bicarbonato, levadura y sal.",
+    "Bate los huevos con el azúcar, añade la leche y el aceite.",
+    "Mezcla con los secos justo hasta integrar.",
+    "Hornea a 175 °C 30-35 minutos en molde de 20 cm.",
+    "Para alcalinizado, quita el bicarbonato y usa 6 g de levadura química."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Bizcocho",
+    "ratio": "30-35 g de cacao por 100 g de harina",
+    "note": "Más cacao seca la masa: compénsalo con grasa o líquido."
+   },
+   {
+    "use": "Bicarbonato con natural",
+    "ratio": "2 g por 40 g de cacao",
+    "note": "Neutraliza la acidez del cacao."
+   },
+   {
+    "use": "Alcalinizado",
+    "ratio": "Sin bicarbonato, 6 g de levadura",
+    "note": "Reacciona poco con ácidos."
+   },
+   {
+    "use": "Chocolate caliente",
+    "ratio": "15-20 g por 250 ml de leche",
+    "note": "Con azúcar al gusto."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vainilla-y-cacao",
+    "name": "Vainilla y cacao",
+    "note": "Cómo combinan los aromas."
+   },
+   {
+    "id": "cookies-de-chocolate",
+    "name": "Cookies de chocolate",
+    "note": "El alcalinizado da el color intenso."
+   },
+   {
+    "id": "helado-de-chocolate",
+    "name": "Helado de chocolate",
+    "note": "El alcalinizado oscurece y suaviza."
+   },
+   {
+    "id": null,
+    "name": "Cacao desgrasado y cacao graso",
+    "note": "Cacao de 10-12 % de grasa o de 20-22 % para repostería de calidad."
+   }
+  ],
+  "keys": [
+   "El alcalinizado es más oscuro y suave; el natural, más claro y afrutado.",
+   "El natural reacciona con el bicarbonato; el alcalinizado apenas: ajusta el impulsor.",
+   "El cacao necesita grasa y calor para soltar el aroma: disuélvelo en líquido caliente.",
+   "Tamiza siempre: forma grumos.",
+   "Prueba lado a lado antes de cambiar el cacao de una receta."
+  ],
+  "errors": [
+   {
+    "p": "Bizcocho que no sube",
+    "fix": "Se usó alcalinizado con solo bicarbonato. Sube la levadura química."
+   },
+   {
+    "p": "Sabor metálico",
+    "fix": "Demasiado bicarbonato con cacao natural. Baja la dosis."
+   },
+   {
+    "p": "Color apagado",
+    "fix": "Cacao natural en una masa poco ácida. Cambia a alcalinizado."
+   },
+   {
+    "p": "Grumos en la masa",
+    "fix": "No se tamizó. Disuelve el cacao en leche tibia antes."
+   }
+  ],
+  "history": "El procedimiento de prensar la pasta de cacao para separar la manteca, y de tratar el polvo con álcali, se desarrolló en los Países Bajos en el siglo XIX. De ahí el nombre de cacao holandés para el alcalinizado.",
+  "uses": [
+   "Bizcochos y brownies",
+   "Chocolate caliente",
+   "Helados y cremosos",
+   "Polvo para espolvorear",
+   "Masa de galletas"
+  ],
+  "keep": "En bote hermético, seco y oscuro, a menos de 20 °C: 12-18 meses.",
+  "pro": "Ten un cacao alcalinizado de color intenso para postres y uno natural para las masas con ácidos como suero o yogur. Etiqueta cuál es en la ficha técnica y no los mezcles sin probar.",
+  "related": [
+   "vainilla-y-cacao",
+   "chocolate-a-la-taza",
+   "bizcochos",
+   "helado-de-chocolate",
+   "cookies-de-chocolate",
+   "bizcochos-humedos"
+  ]
+ },
+ {
+  "cat": "dulce",
+  "group": "Chocolate",
+  "id": "chocolate-con-sal-y-snacks",
+  "name": "Chocolate con sal y snacks",
+  "name_en": "Salted chocolate with snacks",
+  "aka": [
+   "chocolate con sal",
+   "chocolate con pretzels",
+   "chocolate con patatas fritas",
+   "chocolate salado",
+   "bark de chocolate",
+   "salted chocolate bark"
+  ],
+  "summary": "Tableta o lascas de chocolate con contraste salado y crujiente: pretzels, patata, cacahuete, almendra marcona y flor de sal.",
+  "what": "El contraste de salado con chocolate funciona porque la sal reduce el amargor y realza el cacao, y la textura crujiente rompe el dulce. Se hace extendiendo chocolate templado en una bandeja y cubriéndolo de snacks y sal antes de que cuaje. Es una elaboración de entrada de postre o de petit four, de preparación rápida y muy flexible. Se apoya en [[chocolate-y-templado]], [[sal-y-flor-de-sal]] y [[aperitivos-y-snacks]].",
+  "base": {
+   "for": "Unas 12 lascas (bandeja de 20 x 20 cm)",
+   "items": [
+    [
+     "Chocolate negro 60 %, templado",
+     "300 g"
+    ],
+    [
+     "Pretzels rotos",
+     "30 g"
+    ],
+    [
+     "Cacahuete tostado y salado",
+     "30 g"
+    ],
+    [
+     "Patata frita fina rota",
+     "15 g"
+    ],
+    [
+     "Almendra marcona tostada",
+     "20 g"
+    ],
+    [
+     "Sal en escamas",
+     "2 g"
+    ]
+   ],
+   "steps": [
+    "Seca los pretzels y la patata 5 minutos a 100 °C; deja enfriar.",
+    "Tempera el chocolate: funde a 45 °C, baja a 27 °C y sube a 31-32 °C.",
+    "Extiende en una bandeja forrada con papel a 5-6 mm.",
+    "Reparte los snacks y presiona un poco para que se agarren; esparce la sal.",
+    "Cristaliza 20 minutos a 16-18 °C y rompe en lascas irregulares."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Snacks sobre chocolate",
+    "ratio": "25-35 % del peso del chocolate",
+    "note": "Más no se sostiene."
+   },
+   {
+    "use": "Sal en escamas",
+    "ratio": "0,5-1 % del peso del chocolate",
+    "note": "Para el acabado, no para mezclar."
+   },
+   {
+    "use": "Grosor de la lasca",
+    "ratio": "5-6 mm",
+    "note": "Se parte con chasquido."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tabletas-de-chocolate",
+    "name": "Tabletas de chocolate",
+    "note": "En formato tableta."
+   },
+   {
+    "id": "pretzels",
+    "name": "Pretzels",
+    "note": "Cómo se hacen."
+   },
+   {
+    "id": "frutos-secos",
+    "name": "Frutos secos",
+    "note": "Elegir y tostar."
+   },
+   {
+    "id": null,
+    "name": "Con aceituna deshidratada o tomate seco",
+    "note": "Versión mediterránea para platos salados."
+   }
+  ],
+  "keys": [
+   "Sala por encima del chocolate: dentro no se nota.",
+   "Seca los snacks: la humedad hace manchas y los ablanda.",
+   "Templa para que chasquee.",
+   "Sé selectivo: dos o tres crujientes distintos, no diez.",
+   "Pesa la sal y el snack; el equilibrio es fino.",
+   "Alérgenos: gluten, cacahuete, frutos secos y leche si la hay. Avísalo en carta."
+  ],
+  "errors": [
+   {
+    "p": "Los snacks se caen",
+    "fix": "El chocolate ya había cuajado. Reparte antes de que pierda el brillo."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Sal en el snack y encima. Reduce uno de los dos."
+   },
+   {
+    "p": "Manchas blancas",
+    "fix": "Sin templar o frío extremo. Vuelve a templar."
+   },
+   {
+    "p": "Snacks blandos",
+    "fix": "Humedad. Seca y añade al último momento."
+   }
+  ],
+  "history": "La combinación de chocolate y sal es habitual en la repostería contemporánea; el chocolate con cacahuete salado y con pretzels aparece en la confitería de muchos países.",
+  "uses": [
+   "Petit four",
+   "Fin de menú",
+   "Snack de bar de copas",
+   "Regalo",
+   "Guarnición de helado"
+  ],
+  "keep": "En caja hermética, 3 semanas en lugar fresco y seco; sin nevera, para evitar humedad.",
+  "pro": "Prepara bandejas grandes de 40 x 60 cm y corta con cuchillo grande. Marca alérgenos: gluten, cacahuete, frutos secos y leche si la hay.",
+  "related": [
+   "chocolate-y-templado",
+   "sal-y-flor-de-sal",
+   "aperitivos-y-snacks",
+   "pretzels",
+   "frutos-secos",
+   "tabletas-de-chocolate"
+  ]
  }
 ]

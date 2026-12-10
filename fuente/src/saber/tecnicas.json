@@ -48559,5 +48559,2939 @@
    "coccion-de-pasta-y-noquis",
    "verduras-de-verano-a-la-plancha"
   ]
+ },
+ {
+  "id": "katsu-sando",
+  "name": "Katsu sando",
+  "name_en": "Katsu sando (breaded pork cutlet sandwich)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "fritura",
+  "aka": [
+   "katsusando",
+   "katsu sandwich",
+   "sándwich de chuleta empanada japonés",
+   "cutlet sandwich"
+  ],
+  "summary": "Bocadillo de chuleta de cerdo empanada en panko, jugosa y crujiente, con salsa agridulce, col fina y pan de molde blando.",
+  "what": "Es una chuleta de lomo de cerdo empanada y frita, como en el [[tonkatsu-y-karaage|tonkatsu]], metida entre dos rebanadas de pan de molde blando y sin corteza. El contraste lo es todo: costra de panko crujiente, carne tierna, salsa dulce y ácida, y un pan que cede sin romperse. El pan natural es el [[pan-de-leche-japones]]; si no lo tienes, sirve un pan de molde de miga fina.",
+  "base": {
+   "for": "4 bocadillos (8 rebanadas)",
+   "items": [
+    [
+     "Lomo de cerdo en 4 chuletas de 2 cm (unos 130 g cada una)",
+     "520 g"
+    ],
+    [
+     "Sal fina",
+     "4 g"
+    ],
+    [
+     "Harina de trigo",
+     "40 g"
+    ],
+    [
+     "Huevo batido",
+     "100 g (2 huevos)"
+    ],
+    [
+     "Panko",
+     "120 g"
+    ],
+    [
+     "Aceite de girasol para freír",
+     "1,5 l"
+    ],
+    [
+     "Ketchup",
+     "60 g"
+    ],
+    [
+     "Salsa inglesa (worcestershire)",
+     "40 g"
+    ],
+    [
+     "Salsa de soja",
+     "15 g"
+    ],
+    [
+     "Azúcar",
+     "10 g"
+    ],
+    [
+     "Mostaza suave",
+     "10 g"
+    ],
+    [
+     "Mantequilla blanda",
+     "20 g"
+    ],
+    [
+     "Col blanca muy fina",
+     "120 g"
+    ],
+    [
+     "Pan de leche, rebanadas de 1,5 cm sin corteza",
+     "8"
+    ]
+   ],
+   "steps": [
+    "Mezcla ketchup, salsa inglesa, soja y azúcar; calienta 2 minutos para disolver y enfría. Es la salsa de katsu.",
+    "Corta los bordes de grasa de cada chuleta en dos o tres puntos para que no se encoja. Sala con 1 g por pieza y deja 10 minutos.",
+    "Pasa por harina (10 g por pieza, sacudiendo), huevo (25 g) y panko (30 g). Presiona el panko con la palma y deja reposar 5 minutos en rejilla.",
+    "Fríe a 170 °C durante 4-5 minutos, dándole la vuelta a la mitad. El centro debe llegar a 63 °C como mínimo. Escurre en rejilla 3 minutos: la costra se tiene que oír al cortar.",
+    "Unta el pan con mantequilla y mostaza por una cara. Pon col, la chuleta pasada por la salsa de katsu, más salsa y la otra rebanada.",
+    "Prensa 1 minuto con papel, corta en 3 rectángulos con cuchillo de sierra y sirve de inmediato."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa de katsu",
+    "ratio": "6 ketchup : 4 salsa inglesa : 1,5 soja : 1 azúcar",
+    "note": "Con las cantidades de la base salen unos 125 g, suficiente para 4 bocadillos."
+   },
+   {
+    "use": "Empanado por pieza",
+    "ratio": "10 g de harina, 25 g de huevo, 30 g de panko",
+    "note": "Si pones más harina la costra se despega."
+   },
+   {
+    "use": "Fritura",
+    "ratio": "170 °C, 4-5 minutos en chuleta de 2 cm",
+    "note": "Más grosor, menos temperatura."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tonkatsu-y-karaage",
+    "name": "Tonkatsu",
+    "note": "La misma chuleta servida en plato, con col y arroz."
+   },
+   {
+    "id": null,
+    "name": "Ebi katsu sando",
+    "note": "Con gambas empanadas en lugar de cerdo."
+   },
+   {
+    "id": null,
+    "name": "Katsu de solomillo",
+    "note": "Más tierno y magro, se hace más corto, unos 3 minutos."
+   }
+  ],
+  "keys": [
+   "Chuleta de 2 cm de lomo con un borde de grasa: el magro sin grasa sale seco.",
+   "El panko se presiona, no se espolvorea; reposa antes de freír para que se asiente.",
+   "Rejilla siempre, nunca papel absorbente: el vapor reblandece la costra.",
+   "Pan blando y mantequilla untada: hace de barrera frente a la humedad de la salsa."
+  ],
+  "errors": [
+   {
+    "p": "Costra que se cae",
+    "fix": "Chuleta húmeda o demasiada harina. Seca con paño, harina fina y reposa el empanado."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Fritura larga o chuleta fina. Saca a 63 °C en el centro; el reposo la termina."
+   },
+   {
+    "p": "Pan empapado",
+    "fix": "Salsa en exceso o chuleta caliente de vapor. Escurre, unta mantequilla y monta al momento."
+   }
+  ],
+  "history": "El tonkatsu es una versión japonesa de la chuleta empanada europea, nacida en el siglo XIX y adaptada con panko. El bocadillo es una forma práctica de llevarlo y se vende como comida de estación y en tiendas de barrio.",
+  "uses": [
+   "Bocadillo de carta de mediodía",
+   "Aperitivo en rectángulos pequeños",
+   "Menú para llevar"
+  ],
+  "keep": "La chuleta frita se come en el momento. Se puede empanar con 4 horas de antelación en frío, sin tapar. El bocadillo montado aguanta 30 minutos envuelto; en nevera la costra se ablanda.",
+  "pro": "Chuletas empanadas en bandeja con rejilla, fritura en dos tandas y el pan ya untado. En brasa no sirve: la costra la da la fritura. Un minuto en horno a 220 °C recupera el crujiente. Alérgenos: gluten, huevo, soja, mostaza, lácteos, pescado (anchoa).",
+  "related": [
+   "tonkatsu-y-karaage",
+   "pan-de-leche-japones",
+   "rebozados-y-empanados",
+   "fritura",
+   "soja-y-derivados"
+  ]
+ },
+ {
+  "id": "nikujaga",
+  "name": "Nikujaga",
+  "name_en": "Nikujaga (Japanese beef and potato stew)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "guiso",
+  "aka": [
+   "niku jaga",
+   "guiso japonés de carne y patata",
+   "carne con patatas japonés"
+  ],
+  "summary": "Guiso casero japonés de ternera fina, patata y cebolla en un caldo dulce y salado de soja, mirin y dashi.",
+  "what": "Es un plato familiar de olla: ternera en láminas finas, patata, cebolla y zanahoria cocidas en dashi con soja, mirin, sake y un poco de azúcar. No es un estofado largo: la carne es fina, el líquido es poco y la cocción dura unos veinte minutos. Se come con arroz como parte de un menú casero. Funciona como pariente japonés del guiso de patatas con carne, con un sabor más limpio y dulce que el mediterráneo.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Ternera en láminas finas (aleta o falda)",
+     "300 g"
+    ],
+    [
+     "Patata que no se deshaga, en trozos de 3 cm",
+     "600 g"
+    ],
+    [
+     "Cebolla en gajos",
+     "300 g"
+    ],
+    [
+     "Zanahoria en rodajas gruesas",
+     "150 g"
+    ],
+    [
+     "Shirataki escurrido (opcional)",
+     "150 g"
+    ],
+    [
+     "Aceite neutro",
+     "20 ml"
+    ],
+    [
+     "Dashi",
+     "500 ml"
+    ],
+    [
+     "Salsa de soja",
+     "60 ml"
+    ],
+    [
+     "Mirin",
+     "45 ml"
+    ],
+    [
+     "Sake",
+     "45 ml"
+    ],
+    [
+     "Azúcar",
+     "15 g"
+    ],
+    [
+     "Judías verdes escaldadas",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Sofríe la cebolla en el aceite 3 minutos sin dorar y añade la ternera, removiendo hasta que pierda el color rosa.",
+    "Añade patata, zanahoria y shirataki. Mezcla un minuto.",
+    "Vierte el dashi, el sake y el azúcar. Al hervir, espuma y baja el fuego.",
+    "Tapa con tapa directa sobre el contenido (otoshibuta, o un papel con agujeros) y cuece 8 minutos.",
+    "Añade la soja y el mirin y cuece otros 10-12 minutos hasta que la patata se pinche sin romperse y el líquido haya bajado a la mitad.",
+    "Apaga, tapa y deja reposar 15 minutos para que la patata chupe el caldo. Sirve con las judías por encima."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Líquido de cocción",
+    "ratio": "500 ml de dashi, 60 ml de soja, 45 ml de mirin y 45 ml de sake",
+    "note": "Unos 650 ml para unos 1,5 kg de sólidos: el líquido llega a media altura y se reduce a la mitad."
+   },
+   {
+    "use": "Carne y patata",
+    "ratio": "1 de carne por 2 de patata",
+    "note": "El plato es de patata con sabor a carne."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "18-20 minutos en total",
+    "note": "Más tiempo y la patata se deshace."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con cerdo",
+    "note": "Cerdo laminado en lugar de ternera; es habitual en zonas del este de Japón."
+   },
+   {
+    "id": "curry-japones",
+    "name": "Curry japonés",
+    "note": "Con los restos y un roux se hace un curry rápido."
+   },
+   {
+    "id": "dashi",
+    "name": "Dashi de kombu y bonito",
+    "note": "Un caldo ligero y bien hecho marca la diferencia."
+   }
+  ],
+  "keys": [
+   "Carne en lámina fina para que el guiso esté listo en 20 minutos.",
+   "Patata de pulpa firme, cortada grande y con los bordes redondeados para que no se desmoronen.",
+   "El azúcar y el sake entran con el dashi; la soja y el mirin, a los 8 minutos, para que el líquido no se pase de sal al reducir.",
+   "Reposo con tapa: el sabor entra mientras el guiso se enfría.",
+   "Tapa directa para cocer con poco líquido."
+  ],
+  "errors": [
+   {
+    "p": "Patata deshecha",
+    "fix": "Hervor fuerte o patata harinosa. Baja el fuego, usa patata firme y corta grande."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Se redujo en exceso. Añade dashi sin sal y deja el líquido a la mitad, no menos."
+   },
+   {
+    "p": "Carne dura",
+    "fix": "Cocción larga en una carne fina. Retírala si hace falta y devuélvela al final."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Dashi flojo. Hazlo bien y añade un chorro de sake."
+   }
+  ],
+  "history": "Es cocina casera de todos los días en Japón. Se hace con ternera o con cerdo según la zona, y cada casa ajusta el dulzor.",
+  "uses": [
+   "Plato de menú de mediodía",
+   "Guarnición de arroz",
+   "Plato casero de temporada fría"
+  ],
+  "keep": "Mejora al día siguiente. Enfría en el abatidor y guarda hasta 3 días en nevera. Recalienta a fuego suave con un chorro de dashi; no hiervas fuerte.",
+  "pro": "Se hace en olla grande con tapa directa; se mantiene caliente en baño maría y se sirve en cuenco con arroz [[arroz-japones-y-al-vapor|japonés]]. Cocer la patata aparte al vapor da mayor control en servicio. Alérgenos: soja, gluten (soja y mirin), pescado (dashi con bonito).",
+  "related": [
+   "dashi",
+   "soja-y-derivados",
+   "arroz-japones-y-al-vapor",
+   "curry-japones",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "chawanmushi",
+  "name": "Chawanmushi",
+  "name_en": "Chawanmushi (savoury steamed egg custard)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "vapor",
+  "aka": [
+   "flan japonés de huevo",
+   "natilla salada japonesa",
+   "steamed egg custard",
+   "茶碗蒸し"
+  ],
+  "summary": "Flan salado japonés de huevo y dashi cocido al vapor suave, con relleno escondido y textura de seda.",
+  "what": "Es una crema de huevo muy ligera, hecha con tres partes de dashi por una de huevo, que se cuece al vapor en taza hasta que cuaja sin burbujas. Dentro lleva pollo, gamba, setas o pasta de pescado, y se toma caliente con cuchara. La textura es lo que se juzga: lisa, temblorosa y sin agujeros. Aprovecha bien el [[dashi]] y los [[puntos-del-huevo|puntos del huevo]].",
+  "base": {
+   "for": "6 tazas de 120 ml",
+   "items": [
+    [
+     "Huevos (sin batir demasiado)",
+     "150 g (3 huevos)"
+    ],
+    [
+     "Dashi frío",
+     "450 ml"
+    ],
+    [
+     "Salsa de soja clara",
+     "10 ml"
+    ],
+    [
+     "Mirin",
+     "10 ml"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ],
+    [
+     "Gambas peladas",
+     "6"
+    ],
+    [
+     "Setas shiitake en láminas",
+     "60 g"
+    ],
+    [
+     "Pollo en dados pequeños, marinado 5 minutos en 5 ml de soja",
+     "60 g"
+    ],
+    [
+     "Hojas de mitsuba o perejil, y raspadura de cítrico",
+     "para decorar"
+    ]
+   ],
+   "steps": [
+    "Mezcla el dashi frío con soja, mirin y sal. Casca los huevos y bátelos con palillos o tenedor sin montar espuma.",
+    "Une huevo y dashi, remueve y cuela dos veces por colador fino para romper las chalazas.",
+    "Reparte el relleno crudo o apenas escaldado en las tazas y vierte 100 ml de mezcla en cada una. Retira las burbujas con un soplete o con la punta de un cuchillo.",
+    "Tapa cada taza con film o con su tapa. Cuece en vapor a 85-90 °C durante 12-15 minutos. Si usas olla, deja la tapa entreabierta con un paño para que el vapor no pase de 90 °C.",
+    "Comprueba pinchando: el líquido que sale debe ser claro, no turbio, y el pollo del relleno debe llegar a 74 °C. Retira a los 12 minutos si el relleno es pequeño.",
+    "Sirve de inmediato; al centro se le puede poner un poco de salsa de dashi ligada con almidón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Huevo y dashi",
+    "ratio": "1 de huevo por 3 de dashi en volumen",
+    "note": "Con 1 : 2 queda firme; con 1 : 4 es casi líquido."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "85-90 °C, 12-15 minutos",
+    "note": "Por encima de 95 °C se forman agujeros."
+   },
+   {
+    "use": "Salsa de acompañamiento",
+    "ratio": "200 ml de dashi + 10 ml de soja + 5 g de almidón",
+    "note": "Se liga en caliente y queda ligera; se pone por encima."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Chawanmushi frío",
+    "note": "Se sirve templado o frío en verano, con una proporción algo más cercana a 1 : 2,5 para que cuaje firme."
+   },
+   {
+    "id": "puntos-del-huevo",
+    "name": "Huevo al vapor",
+    "note": "Técnica de punto del huevo con fundamento común."
+   }
+  ],
+  "keys": [
+   "Cuela la mezcla dos veces: sin eso hay grumos y marcas.",
+   "El vapor suave es la clave: 85-90 °C, tapa entreabierta.",
+   "Dashi frío al mezclar; el caliente cuece el huevo antes de tiempo.",
+   "Rellenos pequeños y ya aliñados para que no suelten agua.",
+   "Termina cuando tiembla en el centro, sin onda."
+  ],
+  "errors": [
+   {
+    "p": "Agujeros o textura esponjosa",
+    "fix": "Vapor demasiado fuerte. Baja a 85-90 °C y tapa entreabierta."
+   },
+   {
+    "p": "Líquido en el fondo",
+    "fix": "Cocción corta o mucho relleno húmedo. Seca el relleno y alarga 2 minutos."
+   },
+   {
+    "p": "Sabor a huevo y poco más",
+    "fix": "Dashi flojo. Hazlo bien concentrado y no pases del 1 : 3."
+   },
+   {
+    "p": "Capa de espuma",
+    "fix": "Se batió con ímpetu. Bate con palillos y retira la espuma con la cuchara."
+   }
+  ],
+  "history": "Es un plato japonés cuyo nombre alude a la taza en la que se cuece al vapor. Se come en menús formales y en casa, y se ha adaptado en restaurantes de todo el mundo con rellenos locales.",
+  "uses": [
+   "Entrante caliente",
+   "Plato de menú degustación",
+   "Acompañamiento de pescado",
+   "Base para erizo, trufa o marisco"
+  ],
+  "keep": "Se hace al momento. La mezcla de huevo y dashi aguanta 24 horas en frío (4 °C o menos) tapada. Las tazas cocidas se sirven enseguida; como mucho, 1 hora tapadas a 63 °C o más. Regenera una sola vez, 3 minutos al vapor suave.",
+  "pro": "Tazas rellenas y la mezcla colada en jarra con pico; en servicio entra en horno de vapor a 85 °C en bandejas. Se puede cocer en una olla con agua a 85 °C controlada con termómetro. Alérgenos: huevo, pescado, crustáceos, soja, gluten.",
+  "related": [
+   "dashi",
+   "puntos-del-huevo",
+   "huevos",
+   "soja-y-derivados",
+   "tortilla-y-huevos-de-brunch"
+  ]
+ },
+ {
+  "id": "yakisoba",
+  "name": "Yakisoba",
+  "name_en": "Yakisoba (Japanese stir-fried noodles)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "salteado",
+  "aka": [
+   "fideos salteados japoneses",
+   "焼きそば",
+   "fideos yakisoba"
+  ],
+  "summary": "Fideos de trigo salteados en wok con cerdo, col y zanahoria, aliñados con una salsa espesa dulce y especiada y servidos con jengibre encurtido.",
+  "what": "Es un salteado japonés de fideos de trigo ondulados, parecidos a los de ramen pero sin caldo. Se hace en wok o plancha muy caliente con cerdo, col, cebolla y zanahoria; al final se añade una salsa tipo worcestershire, algo dulce y espesa. Se sirve con aonori, jengibre rojo y a veces mayonesa. Se trabaja con la técnica de [[salteado-y-wok]]: poca cantidad por tanda, fuego fuerte y todo cortado antes.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Fideos de trigo frescos precocidos",
+     "600 g"
+    ],
+    [
+     "Panceta o paleta de cerdo en láminas finas",
+     "200 g"
+    ],
+    [
+     "Col blanca en tiras",
+     "300 g"
+    ],
+    [
+     "Zanahoria en tiras finas",
+     "80 g"
+    ],
+    [
+     "Cebolla en pluma",
+     "100 g"
+    ],
+    [
+     "Brotes de soja",
+     "100 g"
+    ],
+    [
+     "Aceite neutro",
+     "60 ml"
+    ],
+    [
+     "Salsa inglesa",
+     "60 ml"
+    ],
+    [
+     "Ketchup",
+     "30 ml"
+    ],
+    [
+     "Salsa de soja",
+     "20 ml"
+    ],
+    [
+     "Salsa de ostras",
+     "20 ml"
+    ],
+    [
+     "Azúcar",
+     "10 g"
+    ],
+    [
+     "Aonori y jengibre rojo encurtido",
+     "para servir"
+    ]
+   ],
+   "steps": [
+    "Mezcla las cuatro salsas con el azúcar. Reserva. Afloja los fideos en agua tibia 30 segundos y escúrrelos.",
+    "Calienta el wok hasta que humee. Trabaja en dos tandas de 2 raciones. En cada tanda pon 15 ml de aceite y saltea la mitad del cerdo (100 g) 1 minuto hasta que se dore y esté hecho; retira.",
+    "Con otros 15 ml de aceite, saltea la mitad de zanahoria, cebolla y col 2 minutos a fuego máximo para que se chamusquen sin soltar agua.",
+    "Añade la mitad de los fideos (300 g) y el cerdo. Con 40 ml de agua, sepáralos con dos palas durante 1-2 minutos.",
+    "Vierte la mitad de la salsa (65 ml) por el borde del wok y saltea 1 minuto más para que se caramelice un poco.",
+    "Añade la mitad de los brotes al final, sirve con aonori y jengibre rojo y repite con la segunda tanda."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa",
+    "ratio": "130 ml por 600 g de fideos",
+    "note": "Unos 22 ml por cada 100 g de fideos."
+   },
+   {
+    "use": "Verdura y fideo",
+    "ratio": "1 de verdura por 1 de fideos",
+    "note": "Con las cantidades de la base, unos 580 g de verdura por 600 g de fideos. Más verdura, más agua en el wok."
+   },
+   {
+    "use": "Tanda de wok",
+    "ratio": "2 raciones por vez (300 g de fideos)",
+    "note": "Más cantidad baja la temperatura. La receta de 4 se hace en dos tandas, con la mitad de cada ingrediente (65 ml de salsa y 30 ml de aceite por tanda)."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Yakisoba pan",
+    "note": "El mismo salteado dentro de un pan blando, típico de bar."
+   },
+   {
+    "id": null,
+    "name": "Con marisco",
+    "note": "Gamba y calamar en lugar de cerdo; entran en el último minuto."
+   },
+   {
+    "id": "fideos-asiaticos",
+    "name": "Otros fideos",
+    "note": "Los fideos de huevo aguantan bien si no hay frescos."
+   }
+  ],
+  "keys": [
+   "Wok casi humeando y tandas pequeñas: sin eso se cuece y no se saltea.",
+   "Cortes parecidos para que todo cueza a la vez.",
+   "La salsa va al final, por el borde, y se queda 1 minuto.",
+   "Fideos sueltos antes de entrar: se aflojan en agua tibia.",
+   "Poca agua, solo para separar."
+  ],
+  "errors": [
+   {
+    "p": "Fideos pegados o rotos",
+    "fix": "Fideos fríos o mal separados. Aflójalos antes en agua tibia y trabaja con dos palas."
+   },
+   {
+    "p": "Verdura aguada",
+    "fix": "Wok frío o demasiada cantidad. Sube el fuego y saltea en dos veces."
+   },
+   {
+    "p": "Salsa pegajosa",
+    "fix": "Demasiada salsa o poca agua. Ajusta con 20 ml de agua al final."
+   },
+   {
+    "p": "Sabor sin profundidad",
+    "fix": "Faltó dorar el cerdo. Hazlo primero y apártalo."
+   }
+  ],
+  "history": "Es un plato japonés de fideos salteados de influencia china que se hizo popular como comida callejera y de fiestas. La salsa espesa y dulce es propia de Japón.",
+  "uses": [
+   "Plato de wok en carta",
+   "Comida de feria",
+   "Guarnición en bocadillo",
+   "Plato rápido de menú"
+  ],
+  "keep": "Mejor al momento. Cocido, enfría rápido y guarda 2 días en frío en recipiente cerrado; recalienta en sartén con 20 ml de agua, hasta 75 °C en el centro.",
+  "pro": "Mise en place completa en cubetas y fideos aflojados. Con un fuego fuerte de wok o con la plancha bien caliente, cada ración tarda 4 minutos. Alérgenos: gluten, soja, pescado (anchoa), moluscos (salsa de ostras), huevo si lleva mayonesa.",
+  "related": [
+   "salteado-y-wok",
+   "fideos-asiaticos",
+   "soja-y-derivados",
+   "tonkatsu-y-karaage",
+   "cerdo-de-capa-blanca"
+  ]
+ },
+ {
+  "id": "curry-japones",
+  "name": "Curry japonés",
+  "name_en": "Japanese curry",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "guiso",
+  "aka": [
+   "kare",
+   "kare raisu",
+   "curry rice",
+   "curry de bloques japonés",
+   "カレー"
+  ],
+  "summary": "Guiso espeso de carne y verduras ligado con un roux especiado, suave y algo dulce, servido sobre arroz japonés.",
+  "what": "Es un guiso de carne, cebolla, zanahoria y patata ligado con un roux de mantequilla, harina y curry en polvo. Su sabor es más dulce, redondo y menos picante que el de la India o Tailandia, con un fondo de cebolla caramelizada, manzana o miel. Se sirve sobre arroz [[arroz-japones-y-al-vapor|japonés]] y se acompaña de encurtidos. El [[roux]] casero se hace con la técnica de siempre; lo que cambia son las especias.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Paleta de ternera en dados de 3 cm",
+     "600 g"
+    ],
+    [
+     "Cebolla en pluma fina",
+     "500 g"
+    ],
+    [
+     "Zanahoria en trozos",
+     "200 g"
+    ],
+    [
+     "Patata en trozos de 4 cm",
+     "400 g"
+    ],
+    [
+     "Aceite",
+     "30 ml"
+    ],
+    [
+     "Agua o caldo ligero",
+     "1,2 l"
+    ],
+    [
+     "Manzana rallada",
+     "80 g"
+    ],
+    [
+     "Concentrado de tomate",
+     "20 g"
+    ],
+    [
+     "Salsa de soja",
+     "15 ml"
+    ],
+    [
+     "Miel",
+     "10 g"
+    ],
+    [
+     "Mantequilla (para el roux)",
+     "50 g"
+    ],
+    [
+     "Harina (para el roux)",
+     "50 g"
+    ],
+    [
+     "Curry en polvo",
+     "15 g"
+    ],
+    [
+     "Garam masala",
+     "5 g"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Dora la carne sazonada en el aceite y retira. Con la misma grasa cocina la cebolla 25 minutos hasta que esté bien dorada y dulce.",
+    "Añade el concentrado de tomate, 2 minutos, y la carne. Cubre con el agua y cuece a fuego suave 75 minutos.",
+    "Añade la zanahoria; 15 minutos después, la patata. Cuece 20 minutos más.",
+    "Roux: derrite la mantequilla, añade la harina y cocina 5 minutos hasta color avellana. Agrega el curry y el garam masala 1 minuto.",
+    "Disuelve el roux con un cazo de caldo caliente y devuélvelo a la olla. Añade manzana, soja y miel. Cuece 10 minutos hasta que espese.",
+    "Rectifica de sal. Sirve sobre arroz, con encurtidos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Roux",
+    "ratio": "1 g de roux por 12 ml de caldo",
+    "note": "Unos 85 g de roux por litro; sale una salsa espesa de cuchara."
+   },
+   {
+    "use": "Cebolla",
+    "ratio": "1 de cebolla por 1,2 de carne",
+    "note": "La cebolla es el cuerpo y el dulzor."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "Carne 75 min sola, zanahoria 35, patata 20, y 10 más con el roux",
+    "note": "La carne acumula unos 110 minutos antes del roux; la paleta es la pieza para cocer largo."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Katsu curry",
+    "note": "Con chuleta empanada encima, como en [[tonkatsu-y-karaage]]."
+   },
+   {
+    "id": "curry-y-guisos-especiados",
+    "name": "Curry con pasta casera",
+    "note": "Se sustituye el curry en polvo por una pasta de especias."
+   },
+   {
+    "id": null,
+    "name": "Curry de pollo y verduras",
+    "note": "Muslo en 25 minutos, calabaza o berenjena."
+   }
+  ],
+  "keys": [
+   "Cebolla dorada despacio: es lo que da el sabor japonés.",
+   "Roux oscurecido hasta color avellana, con las especias al final para que no se amarguen.",
+   "Patata al final para que no se deshaga.",
+   "Disolver el roux con caldo antes de volver a la olla, sin grumos.",
+   "El día siguiente es mejor."
+  ],
+  "errors": [
+   {
+    "p": "Grumos de harina",
+    "fix": "El roux entró seco. Disuélvelo con caldo caliente y bate."
+   },
+   {
+    "p": "Sabor a harina",
+    "fix": "Poco tiempo de cocción. Cuece 10 minutos más una vez ligado."
+   },
+   {
+    "p": "Amargo",
+    "fix": "Especias quemadas. Añádelas fuera del fuego fuerte y en el roux tibio."
+   },
+   {
+    "p": "Salsa pegada al fondo",
+    "fix": "Fuego alto con la salsa espesa. Remueve y baja la llama."
+   }
+  ],
+  "history": "Llegó a Japón a finales del siglo XIX a través de la cocina británica, que ya traía influencia india, y se convirtió en un plato cotidiano muy popular, también en versión de bloque de roux instantáneo.",
+  "uses": [
+   "Plato único con arroz",
+   "Menú del día",
+   "Katsu curry",
+   "Relleno de pan frito"
+  ],
+  "keep": "Enfría en abatidor. 4 días en nevera o 3 meses congelado (mejor sin patata). Recalienta suave removiendo con un poco de agua.",
+  "pro": "Gran tanda de salsa base sin patata y se congela por raciones; la patata se cuece aparte al servicio. Se mantiene a 63 °C o más durante el servicio. Alérgenos: gluten (harina), lácteos (mantequilla), soja y apio o mostaza según el curry en polvo.",
+  "related": [
+   "roux",
+   "arroz-japones-y-al-vapor",
+   "tonkatsu-y-karaage",
+   "curry-y-guisos-especiados",
+   "especias"
+  ]
+ },
+ {
+  "id": "sukiyaki-y-shabu-shabu",
+  "name": "Sukiyaki y shabu-shabu",
+  "name_en": "Sukiyaki and shabu-shabu (tabletop simmered beef dishes)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "hervido",
+  "aka": [
+   "sukiyaki",
+   "shabu shabu",
+   "nabe de ternera",
+   "olla japonesa de mesa"
+  ],
+  "summary": "Dos cocciones de mesa japonesas: sukiyaki, ternera y verduras cocidas en salsa dulce de soja; shabu-shabu, carne laminada pasada por caldo.",
+  "what": "Son dos platos de olla que se terminan en la mesa. El sukiyaki cuece la carne y las verduras en una salsa dulce y salada, y se moja en huevo batido. El shabu-shabu pasa la carne en láminas muy finas por un caldo de kombu unos segundos y se moja en ponzu o salsa de sésamo. No son un [[hot-pot]] chino: aquí hay pocos ingredientes, de calidad, y la salsa suave, el huevo o el ponzu ponen el sabor; en el hot-pot el caldo es potente y se cuece de todo. Para la salsa de sésamo, mira la [[goma-dare-y-salsas-de-sesamo]]; el caldo parte del [[dashi]].",
+  "base": {
+   "for": "4 personas (sukiyaki)",
+   "items": [
+    [
+     "Ternera marmoleada en láminas de 2 mm",
+     "500 g"
+    ],
+    [
+     "Tofu firme en cubos de 3 cm",
+     "300 g"
+    ],
+    [
+     "Puerro o cebolleta en trozos de 4 cm",
+     "200 g"
+    ],
+    [
+     "Setas shiitake",
+     "120 g"
+    ],
+    [
+     "Hojas de crisantemo o espinaca",
+     "100 g"
+    ],
+    [
+     "Fideos shirataki escurridos",
+     "200 g"
+    ],
+    [
+     "Salsa de soja",
+     "100 ml"
+    ],
+    [
+     "Mirin",
+     "100 ml"
+    ],
+    [
+     "Sake",
+     "100 ml"
+    ],
+    [
+     "Azúcar",
+     "40 g"
+    ],
+    [
+     "Dashi",
+     "100 ml"
+    ],
+    [
+     "Huevos pasteurizados para mojar, uno por persona (en restaurante, nunca crudos sin pasteurizar)",
+     "4"
+    ]
+   ],
+   "steps": [
+    "Mezcla soja, mirin, sake, azúcar y dashi en un cazo, hierve 1 minuto y reserva: es la salsa del sukiyaki.",
+    "Calienta una cazuela ancha y de hierro a fuego medio. Unta con grasa de la carne y sella unas láminas 30 segundos.",
+    "Añade unos 100 ml de salsa y, alrededor, el puerro, las setas, el tofu y el shirataki. Cuece 8 minutos con fuego suave y repón salsa o dashi según evapore.",
+    "Cada comensal toma carne y verdura del centro y la moja en su huevo batido.",
+    "Para el shabu-shabu: 1,5 l de agua con 10 g de kombu a 70 °C; retira el alga y mantén a hervor muy suave (90-95 °C). Cuece verduras y tofu, y la carne aparte.",
+    "Pasa la carne en láminas de 1-2 mm unos 5-10 segundos hasta que pierda el color rosa. El cerdo, 30-40 segundos hasta que no quede rosa. Moja en ponzu o salsa de sésamo."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa de sukiyaki",
+    "ratio": "1 soja : 1 mirin : 1 sake : 0,4 azúcar",
+    "note": "Con 100 ml de dashi salen unos 420 ml de salsa para 4 personas; se diluye si queda fuerte."
+   },
+   {
+    "use": "Caldo de shabu-shabu",
+    "ratio": "1,5 l de agua por 10 g de kombu",
+    "note": "Sin sal; el sabor lo pone la salsa de mojar."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Shabu de cerdo",
+    "note": "Cerdo laminado, cocido siempre hasta quedar sin rosa."
+   },
+   {
+    "id": "goma-dare-y-salsas-de-sesamo",
+    "name": "Con goma dare",
+    "note": "Salsa de sésamo para mojar en shabu-shabu."
+   }
+  ],
+  "keys": [
+   "Fuego suave en la mesa: si hierve a fuego fuerte, la carne se pone dura.",
+   "Huevo crudo para mojar: en restaurante, siempre pasteurizado y refrigerado; avisa a embarazadas, niños y mayores.",
+   "Huevo crudo para mojar: en restaurante, siempre pasteurizado y refrigerado; avisa a embarazadas, niños, mayores e inmunodeprimidos o sirve sin huevo."
+  ],
+  "errors": [
+   {
+    "p": "Carne gris y dura",
+    "fix": "Caldo en hervor fuerte o carne gruesa. Mantén a hervor muy suave y usa láminas de 2 mm."
+   },
+   {
+    "p": "Salsa salada y espesa",
+    "fix": "Evaporó mucho. Añade dashi o agua caliente a la salsa."
+   },
+   {
+    "p": "Verduras pasadas",
+    "fix": "Todo entró junto. Escalona por dureza."
+   }
+  ],
+  "history": "El sukiyaki está unido al consumo de carne de vacuno que se normalizó en Japón con la era Meiji. El shabu-shabu es una versión más ligera de las ollas de mesa, popular en el siglo XX.",
+  "uses": [
+   "Menú de mesa para compartir"
+  ],
+  "keep": "Se hace al momento. Los caldos sobrantes se cuelan, se hierven y se guardan 2 días en frío; la salsa base hervida aguanta 1 semana.",
+  "pro": "Se montan bandejas con la carne ya laminada y fría y las verduras cortadas. El fuego de mesa necesita un hornillo de inducción con control fino. Todo lo que toque carne cruda se separa de los palillos de comer. Alérgenos: huevo, soja, gluten, sésamo, pescado (dashi).",
+  "related": [
+   "dashi",
+   "goma-dare-y-salsas-de-sesamo",
+   "soja-y-derivados",
+   "wagyu-y-vacuno-marmoleado",
+   "caldo-claro-chino"
+  ]
+ },
+ {
+  "id": "tamagoyaki",
+  "name": "Tamagoyaki",
+  "name_en": "Tamagoyaki (Japanese rolled omelette)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "plancha",
+  "aka": [
+   "tamago yaki",
+   "tortilla japonesa enrollada",
+   "dashimaki tamago",
+   "玉子焼き"
+  ],
+  "summary": "Tortilla japonesa hecha en capas finas que se enrollan una sobre otra en sartén rectangular, con dashi y un punto dulce.",
+  "what": "Es una tortilla en forma de tronco rectangular: se vierte una capa fina de huevo, se enrolla casi cuajada y se añade otra capa sobre el rollo, hasta tener cuatro o cinco. Lleva [[dashi]], algo de mirin y azúcar. El resultado es jugoso, con sección de capas y dorado muy ligero. Se come en bento, en desayuno y sobre arroz, y en sushi como nigiri. Se parece a la [[tortilla-y-huevos-de-brunch|tortilla francesa]] en el control del cuajado, pero aquí se enrolla varias veces.",
+  "base": {
+   "for": "1 tamagoyaki de unas 3 raciones (6 huevos)",
+   "items": [
+    [
+     "Huevos",
+     "300 g (6 huevos)"
+    ],
+    [
+     "Dashi frío",
+     "60 ml"
+    ],
+    [
+     "Mirin",
+     "15 ml"
+    ],
+    [
+     "Salsa de soja clara",
+     "5 ml"
+    ],
+    [
+     "Azúcar",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "1 g"
+    ],
+    [
+     "Aceite neutro para engrasar",
+     "15 ml"
+    ],
+    [
+     "Daikon rallado para servir",
+     "60 g"
+    ]
+   ],
+   "steps": [
+    "Bate los huevos con palillos, sin espuma, con dashi, mirin, soja, azúcar y sal. Cuela por colador fino.",
+    "Calienta la sartén rectangular a fuego medio-bajo. Pásale un papel con aceite.",
+    "Vierte un cazo (unos 80 ml). Pincha las burbujas y, cuando esté casi cuajada pero húmeda por arriba, enróllala hacia ti con palillos o espátula.",
+    "Empuja el rollo al extremo, engrasa el hueco y vierte otra capa levantando el rollo para que se meta debajo. Enrolla de nuevo.",
+    "Repite hasta acabar la mezcla, unas 4-5 capas. Dora ligeramente todas las caras, 1 minuto en total.",
+    "Pasa a una esterilla o paño, presiona suave y deja 3 minutos para que se asiente. Corta en trozos de 2 cm con cuchillo de sierra y sirve con daikon rallado y unas gotas de soja."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Huevo y dashi",
+    "ratio": "5 de huevo por 1 de dashi en peso (300 g : 60 ml)",
+    "note": "Hasta 2 : 1 sale más jugoso y más difícil de enrollar."
+   },
+   {
+    "use": "Dulzor",
+    "ratio": "5 g de azúcar por cada 100 g de huevo",
+    "note": "Con las cantidades de la base son 15 g para 300 g."
+   },
+   {
+    "use": "Capas",
+    "ratio": "80 ml por capa",
+    "note": "La mezcla total (unos 395 ml) da unas 5 capas en sartén de 15 x 18 cm."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Dashimaki",
+    "note": "Más dashi, menos azúcar, textura más húmeda; se corta y se sirve con soja."
+   },
+   {
+    "id": null,
+    "name": "Para sushi",
+    "note": "Más azúcar y una pizca de almidón para sostener el corte."
+   }
+  ],
+  "keys": [
+   "Fuego medio-bajo: si se dora rápido, se pone dura y no se enrolla.",
+   "Cada capa se enrolla cuando todavía está húmeda por arriba; la siguiente la pega.",
+   "Cuela la mezcla y retira las burbujas para una superficie lisa.",
+   "Más dashi significa más jugoso, pero necesita práctica con el enrollado."
+  ],
+  "errors": [
+   {
+    "p": "Se rompe al enrollar",
+    "fix": "Capa demasiado cuajada o sartén sin engrasar. Enrolla antes y engrasa entre capa y capa."
+   },
+   {
+    "p": "Dorado oscuro y seco",
+    "fix": "Fuego alto. Baja el fuego y saca la sartén del calor entre capas."
+   },
+   {
+    "p": "Suelta agua al cortar",
+    "fix": "Mucho dashi o corte sin reposo. Deja 3 minutos presionada y corta con cuchillo afilado."
+   },
+   {
+    "p": "Agujeros por dentro",
+    "fix": "Burbujas sin pinchar. Pínchalas con la punta del palillo antes de enrollar."
+   }
+  ],
+  "history": "Es un plato casero japonés muy extendido, presente en el bento y en los desayunos. En sushi se sirve como nigiri y en muchos locales se valora como prueba de oficio.",
+  "uses": [
+   "Bento",
+   "Desayuno japonés",
+   "Nigiri de tamago"
+  ],
+  "keep": "Se puede hacer con 1 día de antelación y guardar entera en frío (4 °C o menos), cubierta. Se come tibia o a temperatura ambiente, no más de 2 horas fuera de frío; para regenerarla, 30 segundos en sartén seca o vapor suave. Las mezclas con mucho dashi se hacen y se comen el mismo día.",
+  "pro": "Sartén rectangular dedicada, de cobre o hierro, y una mezcla colada en jarra con pico. En servicio, un cocinero hace varios rollos en serie y los mantiene tapados a 63 °C o más no más de 1 hora, o los enfría y sirve fríos; en restauración se usa huevo pasteurizado. En la brasa, solo para el daikon o el pan que lo acompaña. Alérgenos: huevo, pescado, soja, gluten.",
+  "related": [
+   "dashi",
+   "tortilla-y-huevos-de-brunch",
+   "puntos-del-huevo",
+   "huevos",
+   "sushi-y-sashimi"
+  ]
+ },
+ {
+  "id": "onigiri",
+  "name": "Onigiri",
+  "name_en": "Onigiri (Japanese rice ball)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "vapor",
+  "aka": [
+   "omusubi",
+   "bola de arroz japonesa",
+   "triángulo de arroz",
+   "おにぎり"
+  ],
+  "summary": "Bola o triángulo de arroz japonés cocido con relleno central, sal en las manos y una tira de alga nori.",
+  "what": "Es arroz blanco japonés recién cocido, moldeado con las manos mojadas en agua salada, con un relleno en el centro y alga nori alrededor. Es comida de mano, de bento y de tienda de barrio. El grano debe quedar entero y unido sin apretar: si se aplasta, la bola se vuelve dura. Parte del [[arroz-japones-y-al-vapor]] bien cocido y todavía tibio; con arroz frío no se pega.",
+  "base": {
+   "for": "8 onigiri de unos 100 g",
+   "items": [
+    [
+     "Arroz japonés cocido tibio",
+     "800 g (unos 360 g de arroz en crudo)"
+    ],
+    [
+     "Sal fina para las manos",
+     "6 g"
+    ],
+    [
+     "Agua para mojar las manos",
+     "100 ml"
+    ],
+    [
+     "Salmón cocido y desmigado, sazonado (para 3 piezas)",
+     "40 g"
+    ],
+    [
+     "Ciruela umeboshi sin hueso, troceada (para 2 piezas)",
+     "2 piezas"
+    ],
+    [
+     "Atún en conserva escurrido con mayonesa (para 3 piezas)",
+     "30 g"
+    ],
+    [
+     "Nori en tiras de 3 x 10 cm",
+     "8 tiras"
+    ],
+    [
+     "Sésamo tostado",
+     "10 g"
+    ]
+   ],
+   "steps": [
+    "Cuece el arroz y ábrelo en una bandeja para que baje a unos 50-60 °C, lo justo para manejarlo, y moldea enseguida.",
+    "Prepara los rellenos: salmón cocido a 70 °C en el centro y desmigado; umeboshi picada; atún con mayonesa.",
+    "Moja las manos en agua, pon una pizca de sal (0,75 g por onigiri) y toma 100 g de arroz.",
+    "Hunde 1 cucharadita de relleno (10-15 g) en el centro y cierra el arroz alrededor.",
+    "Modela con tres o cuatro apretones suaves en bola, cilindro o triángulo; no aplastes.",
+    "Envuelve con el nori justo antes de servir o aparte, para que no se ablande. Pasa por sésamo si lo llevas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Peso por pieza",
+    "ratio": "90-110 g de arroz + 10-15 g de relleno",
+    "note": "Con 800 g salen 8 piezas."
+   },
+   {
+    "use": "Sal",
+    "ratio": "0,7-0,8 % del arroz cocido",
+    "note": "6 g para 800 g de arroz."
+   },
+   {
+    "use": "Cocción del arroz",
+    "ratio": "1 de arroz por 1,1-1,2 de agua",
+    "note": "Rinde unas 2,2 veces su peso crudo."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Yaki onigiri",
+    "note": "Se dora en plancha o brasa con soja; ideal para un servicio de brasa."
+   },
+   {
+    "id": null,
+    "name": "Con arroz mezclado",
+    "note": "Arroz cocido con kombu o edamame, o integral, formando la bola."
+   },
+   {
+    "id": null,
+    "name": "Para llevar",
+    "note": "Con relleno bien cocido y sin mayonesa, para aguantar horas."
+   }
+  ],
+  "keys": [
+   "Arroz tibio y bien cocido: frío no pega, caliente quema.",
+   "Manos mojadas con agua salada, no sal en masa.",
+   "Presión justa: forma y no pasta.",
+   "Relleno poco húmedo y sazonado; la humedad rompe la bola.",
+   "El alga se añade al final o se envuelve aparte."
+  ],
+  "errors": [
+   {
+    "p": "Se deshace",
+    "fix": "Arroz frío o pegajoso. Usa arroz tibio y aprieta más al cerrar."
+   },
+   {
+    "p": "Bola dura y pastosa",
+    "fix": "Exceso de presión. Usa tres apretones suaves."
+   },
+   {
+    "p": "Nori blando y gomoso",
+    "fix": "Envuelto mucho antes. Envuelve al momento o vende el alga aparte."
+   },
+   {
+    "p": "Sabor insulso",
+    "fix": "Poca sal en las manos o relleno soso. Sazona el relleno fuerte."
+   }
+  ],
+  "history": "Es una de las formas más antiguas de llevar arroz en Japón y sigue siendo comida cotidiana. Se dice que el relleno clásico de ciruela encurtida ayudaba a conservar mejor la bola.",
+  "uses": [
+   "Bento",
+   "Aperitivo en carta",
+   "Picoteo para llevar",
+   "Acompañamiento de sopas"
+  ],
+  "keep": "Arroz cocido y Bacillus cereus: las bolas no pasan de 2 horas a temperatura ambiente, contando moldeado y servicio. Si no se venden, enfría rápido en bandeja baja y guarda a 4 °C o menos hasta 24 horas, aunque el arroz se endurece; regenera una sola vez (20 segundos al microondas o plancha, 75 °C en el centro) y tira lo que sobre. Si el relleno es pescado crudo o marinado (salmón, ikura), debe haber estado congelado a -20 °C al menos 24 horas por el anisakis, y el onigiri se vende al momento, no para llevar.",
+  "pro": "El arroz se cuece en lotes y se mantiene tapado a 63 °C o más, no más de 2 horas. Pesa cada porción con báscula y moldea en serie. Con fuego de brasa, el yaki onigiri a 200 °C con glaseado de soja da corteza y aroma en 3 minutos por lado. Alérgenos: pescado, huevo (mayonesa), sésamo y soja o gluten si se glasea.",
+  "related": [
+   "arroz-japones-y-al-vapor",
+   "algas",
+   "teriyaki-y-glaseados-de-soja",
+   "sushi-y-sashimi",
+   "soja-y-derivados"
+  ]
+ },
+ {
+  "id": "pato-laqueado",
+  "name": "Pato laqueado",
+  "name_en": "Peking-style lacquered duck",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "asado",
+  "aka": [
+   "pato pekinés",
+   "pato a la pekinesa",
+   "pato de Pekín",
+   "peking duck",
+   "北京烤鸭"
+  ],
+  "summary": "Pato entero con la piel preparada, escaldada, laqueada con maltosa o miel, secada al aire y asada hasta piel fina y crujiente.",
+  "what": "Es un pato asado cuya piel se separa de la carne con aire, se escalda, se pincela con un líquido dulce-ácido y se seca en frío durante horas. Al asarlo, la piel queda fina y crujiente y la carne jugosa. Se trincha en la sala y se come en crepes con cebolleta, pepino y salsa dulce de soja fermentada. Es un plato de Pekín conocido en todo el mundo. Elige pieza con [[pato]] y [[pato-mulard]], y mira el [[lacado-de-carnes]] para el barnizado.",
+  "base": {
+   "for": "1 pato de 2,2-2,5 kg (4-6 raciones)",
+   "items": [
+    [
+     "Pato entero, vaciado y limpio",
+     "2,3 kg"
+    ],
+    [
+     "Agua para escaldar",
+     "3 l"
+    ],
+    [
+     "Miel o maltosa",
+     "60 g"
+    ],
+    [
+     "Vinagre de arroz",
+     "40 ml"
+    ],
+    [
+     "Agua para el lacado",
+     "150 ml"
+    ],
+    [
+     "Sal gruesa",
+     "12 g"
+    ],
+    [
+     "Cinco especias",
+     "2 g"
+    ],
+    [
+     "Jengibre y cebolleta para el interior",
+     "60 g"
+    ],
+    [
+     "Crepes finas",
+     "16"
+    ],
+    [
+     "Cebolleta en tiras, pepino en bastones y salsa dulce de soja",
+     "para servir"
+    ]
+   ],
+   "steps": [
+    "Seca el pato por fuera y por dentro. Frota el interior con sal y cinco especias y pon dentro jengibre y cebolleta.",
+    "Separa la piel de la carne con aire, con una bomba o compresor de uso alimentario (nunca soplando con la boca), en la pechuga y los muslos; cuélgalo por el cuello.",
+    "Escalda con agua casi hirviendo (95 °C) vertida por toda la piel durante 1 minuto, para tensar la piel. Seca y deja escurrir.",
+    "Mezcla miel, vinagre y agua en un cazo, calienta 1 minuto y pincela la piel dos veces, 15 minutos entre capas.",
+    "Cuelga el pato en frío, 12-24 horas, con ventilador o en cámara seca, hasta que la piel suene a papel.",
+    "Asa a 160 °C durante unos 35 minutos, sube a 220 °C y termina 15-20 minutos, girándolo, hasta que la piel esté caoba; son tiempos de orientación, cada horno es distinto. Manda la sonda: el muslo debe llegar a 82-85 °C en el centro.",
+    "Reposa 15 minutos y trincha; la piel con una capa fina de carne va primero en crepe."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Laca",
+    "ratio": "60 g de miel : 40 ml de vinagre : 150 ml de agua",
+    "note": "Se disuelve caliente; sube o baja el dulce según el color que busques."
+   },
+   {
+    "use": "Secado",
+    "ratio": "12-24 horas en frío a 2-4 °C",
+    "note": "Menos de 8 horas deja la piel gomosa."
+   },
+   {
+    "use": "Asado",
+    "ratio": "160 °C 35 minutos + 220 °C 15-20 minutos",
+    "note": "Para un pato de 2,3 kg; orientación según tu horno. El punto lo da la sonda en el muslo, 82-85 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Pechuga de pato lacada",
+    "note": "Solo pechuga con piel, escaldada y asada; más rápido para carta."
+   },
+   {
+    "id": "lacado-de-carnes",
+    "name": "Lacado de carnes",
+    "note": "Otras piezas con la misma técnica de barniz y secado."
+   }
+  ],
+  "keys": [
+   "El secado es lo que da el crujiente: la piel tiene que estar seca como pergamino.",
+   "La piel se separa de la carne con aire; si no, queda grasa debajo.",
+   "El escaldado tensa la piel y ayuda a que se desprenda la grasa.",
+   "Asado con aire seco circulando; con vapor la piel se ablanda."
+  ],
+  "errors": [
+   {
+    "p": "Piel gomosa y pálida",
+    "fix": "Poco secado o horno húmedo. Seca 12 horas con ventilador y hornea sin vapor."
+   },
+   {
+    "p": "Piel quemada",
+    "fix": "Demasiada laca o horno muy alto desde el principio. Pincela fino y sube la temperatura al final."
+   }
+  ],
+  "history": "El pato laqueado es un plato de Pekín que se hizo emblema de la cocina china y se asocia a la corte imperial. Se asa tradicionalmente en hornos de leña, colgado o sobre soporte, con aire seco.",
+  "uses": [
+   "Plato para compartir en sala",
+   "Menú especial"
+  ],
+  "keep": "El pato asado se come caliente. El sobrante se separa de la piel y se guarda en frío 3 días; regenera una sola vez, la carne con sus jugos hasta 75 °C y la piel en horno a 200 °C 5 minutos.",
+  "pro": "En carta se preparan los patos con 24 horas de antelación y se asan por tandas. Con el josper controla el humo: la laca se quema pronto. Alérgenos: gluten, soja, sésamo.",
+  "related": [
+   "pato",
+   "pato-mulard",
+   "lacado-de-carnes",
+   "jugo-de-pato",
+   "dumplings-y-masas-al-vapor"
+  ]
+ },
+ {
+  "id": "kung-pao",
+  "name": "Kung pao",
+  "name_en": "Kung pao chicken (gong bao)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "salteado",
+  "aka": [
+   "gong bao",
+   "gongbao",
+   "pollo kung pao",
+   "宫保鸡丁",
+   "pollo gong bao"
+  ],
+  "summary": "Pollo en dados salteado a fuego fuerte con chiles secos, pimienta de Sichuan, cacahuete y una salsa agridulce con vinagre negro.",
+  "what": "Es un salteado de Sichuan de pollo en dados con chiles secos, pimienta de Sichuan, cebolleta y cacahuetes, con una salsa breve de vinagre negro, soja y azúcar. El sabor es picante, ligeramente anestésico por la pimienta, ácido y dulce a la vez. Se hace en pocos minutos en el wok; lo difícil es el orden. Se trabaja con [[salteado-y-wok]] y la [[pimientas|pimienta]] de Sichuan se infusiona en aceite, no se quema.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Muslo de pollo deshuesado en dados de 2 cm",
+     "500 g"
+    ],
+    [
+     "Soja clara para marinar",
+     "15 ml"
+    ],
+    [
+     "Vino shaoxing para marinar",
+     "15 ml"
+    ],
+    [
+     "Maicena para marinar",
+     "10 g"
+    ],
+    [
+     "Chiles secos enteros, sin pepitas",
+     "15 g"
+    ],
+    [
+     "Pimienta de Sichuan entera",
+     "3 g"
+    ],
+    [
+     "Cacahuetes tostados",
+     "60 g"
+    ],
+    [
+     "Cebolleta en trozos de 2 cm",
+     "80 g"
+    ],
+    [
+     "Ajo laminado",
+     "10 g"
+    ],
+    [
+     "Jengibre en láminas finas",
+     "10 g"
+    ],
+    [
+     "Aceite neutro",
+     "50 ml"
+    ],
+    [
+     "Vinagre negro",
+     "30 ml"
+    ],
+    [
+     "Soja clara para la salsa",
+     "20 ml"
+    ],
+    [
+     "Azúcar",
+     "15 g"
+    ],
+    [
+     "Maicena para la salsa",
+     "6 g"
+    ],
+    [
+     "Agua",
+     "30 ml"
+    ]
+   ],
+   "steps": [
+    "Marina el pollo 15 minutos con soja, vino y 10 g de maicena. Mezcla en un cuenco vinagre, soja, azúcar, maicena y agua.",
+    "Calienta 50 ml de aceite en el wok a fuego medio y fríe los chiles y la pimienta 20-30 segundos hasta que oscurezcan un poco, sin que se quemen. Retíralos con una espumadera y reserva el aceite.",
+    "Sube el fuego, sella el pollo 2-3 minutos separando los dados, hasta que esté dorado y cocido por dentro a 74 °C.",
+    "Añade ajo y jengibre 10 segundos, devuelve los chiles y las cebolletas, remueve 20 segundos.",
+    "Vierte la salsa; hierve 20-30 segundos hasta que cubra y brille. Añade los cacahuetes fuera del fuego y sirve de inmediato."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa",
+    "ratio": "3 vinagre negro : 2 soja : 1,5 azúcar : 0,6 maicena",
+    "note": "Con las cantidades de la base salen unos 100 ml de salsa; si queda fuerte, rebaja con agua."
+   },
+   {
+    "use": "Pollo y cacahuete",
+    "ratio": "8 de pollo por 1 de cacahuete",
+    "note": "500 g de pollo, 60 g de cacahuete."
+   },
+   {
+    "use": "Chile y pimienta",
+    "ratio": "5 de chile por 1 de pimienta",
+    "note": "Más pimienta da más entumecimiento, no más picante."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con gambas",
+    "note": "Se sellan 1 minuto y se añaden al final."
+   },
+   {
+    "id": null,
+    "name": "Versión sin pimienta",
+    "note": "Al estilo de otras regiones, solo con chile y más dulce."
+   },
+   {
+    "id": "mapo-tofu",
+    "name": "Mapo tofu",
+    "note": "Otro clásico de Sichuan con pimienta y pasta de chile."
+   }
+  ],
+  "keys": [
+   "Pimienta y chile en aceite tibio, no caliente: si se queman amargan.",
+   "Marinar con maicena protege el pollo en el wok.",
+   "La salsa se mezcla antes: no hay tiempo para medir en el wok.",
+   "Cacahuete fuera del fuego para que siga crujiendo.",
+   "Tandas de 2 raciones si el fuego es doméstico."
+  ],
+  "errors": [
+   {
+    "p": "Amargor",
+    "fix": "Chiles o pimienta quemados. Infusiona en aceite tibio y retira al oscurecer."
+   },
+   {
+    "p": "Pollo gris y seco",
+    "fix": "Dados fríos, mucho tiempo. Seca el pollo, sella fuerte y no pases de 3 minutos."
+   },
+   {
+    "p": "Salsa pegajosa",
+    "fix": "Exceso de maicena. Añade 1 cucharada de agua y baja el fuego."
+   },
+   {
+    "p": "Cacahuete blando",
+    "fix": "Entró antes de tiempo. Añádelo al final."
+   }
+  ],
+  "history": "Es un plato clásico de Sichuan. Según la tradición, su nombre se relaciona con un alto funcionario de época Qing vinculado a esa provincia, pero conviene contarlo con cautela como tradición, no como dato cerrado. La versión occidental suele ser más dulce y con verdura.",
+  "uses": [
+   "Plato de wok en carta",
+   "Menú de cocina asiática",
+   "Con arroz al vapor"
+  ],
+  "keep": "Mejor al momento. La salsa mezclada y el pollo marinado aguantan 1 día en frío. El plato terminado se guarda 1 día; el cacahuete se pone aparte.",
+  "pro": "Mise en place en cubetas para cada tanda, con salsa en jarra. En un servicio sin wok potente se trabaja en dos sartenes grandes. Los chiles se infusionan antes y se retiran a un cuenco. Alérgenos: cacahuete (aviso claro en carta), soja, gluten (soja y shaoxing) y sulfitos.",
+  "related": [
+   "salteado-y-wok",
+   "pimientas",
+   "chiles-secos-y-frescos",
+   "mapo-tofu",
+   "arroz-japones-y-al-vapor"
+  ]
+ },
+ {
+  "id": "char-siu",
+  "name": "Char siu",
+  "name_en": "Char siu (Cantonese barbecued pork)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "asado",
+  "aka": [
+   "cha siu",
+   "char siu cantonés",
+   "cerdo asado cantonés",
+   "cerdo lacado cantonés",
+   "叉烧"
+  ],
+  "summary": "Tiras de cerdo marinadas en soja, hoisin, miel y cinco especias, asadas y lacadas hasta quedar brillantes y caramelizadas por fuera.",
+  "what": "Es cerdo asado al estilo cantonés: tiras de paleta o cuello marinadas con una mezcla dulce y salada, que se asan colgadas o en rejilla y se pincelan con miel varias veces. El resultado es jugoso, con bordes oscuros y brillantes y un sabor dulce, a especias y a soja. Se come en lonchas con arroz, en bollos al vapor y en fideos. Es un [[lacado-de-carnes]] que se adapta muy bien a la brasa, siempre con calor indirecto, porque el azúcar quema pronto.",
+  "base": {
+   "for": "1 kg de cerdo (6-8 raciones)",
+   "items": [
+    [
+     "Paleta o cuello de cerdo en tiras de 4 cm de grosor",
+     "1 kg"
+    ],
+    [
+     "Sal",
+     "4 g"
+    ],
+    [
+     "Salsa hoisin",
+     "60 g"
+    ],
+    [
+     "Miel para la marinada",
+     "40 g"
+    ],
+    [
+     "Vino shaoxing",
+     "40 ml"
+    ],
+    [
+     "Azúcar",
+     "30 g"
+    ],
+    [
+     "Ajo machacado",
+     "15 g"
+    ],
+    [
+     "Cinco especias",
+     "2 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Miel y agua para el lacado",
+     "60 g + 30 ml"
+    ]
+   ],
+   "steps": [
+    "Mezcla soja, hoisin, miel, shaoxing, azúcar, ajo, cinco especias y sal hasta disolver. Es la marinada.",
+    "Mete el cerdo en bolsa con la marinada, saca el aire y deja 12-24 horas en frío, dándole la vuelta una vez.",
+    "Precalienta el horno a unos 200 °C (orientación, según tu equipo). Escurre las tiras y ponlas en rejilla sobre bandeja con 1 cm de agua para que no se quemen los jugos.",
+    "Asa 25 minutos. Gira y pincela con la miel diluida en agua.",
+    "Sigue 10-15 minutos más, lacando cada 5, hasta que el centro marque 72-75 °C (sonda) y los bordes estén caramelizados. Si la quieres más tierna y deshebrable, sigue hasta 85-90 °C con tapa de papel para que no se queme.",
+    "Reposa 10 minutos y corta en lonchas de 5 mm a contrafibra. Brilla con una última capa de miel."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Marinada",
+    "ratio": "250 g de marinada por 1 kg de cerdo",
+    "note": "Son unos 250 g con las cantidades de la base; se escurre antes de asar."
+   },
+   {
+    "use": "Tiempo",
+    "ratio": "12-24 horas",
+    "note": "Menos de 6 horas queda sin penetrar."
+   },
+   {
+    "use": "Asado",
+    "ratio": "200 °C, 35-40 minutos",
+    "note": "Orientación según tu horno; tiras de 4 cm, centro a 72-75 °C con sonda."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Char siu de panceta",
+    "note": "Más grasa y lacado más largo; cocido más lento."
+   },
+   {
+    "id": "lacado-de-carnes",
+    "name": "Lacado de carnes",
+    "note": "Otras carnes con el mismo barniz."
+   },
+   {
+    "id": null,
+    "name": "Para bao",
+    "note": "Picado y ligado con salsa, relleno de bollos al vapor."
+   }
+  ],
+  "keys": [
+   "Paleta o cuello con algo de grasa: el lomo se seca.",
+   "Marinada larga y bolsa cerrada para que se meta en la carne.",
+   "Lacar al final, con capas finas; el azúcar se quema pronto.",
+   "Agua en la bandeja evita humo y mantiene jugosa la pieza.",
+   "Cortar a contrafibra tras el reposo."
+  ],
+  "errors": [
+   {
+    "p": "Exterior quemado",
+    "fix": "Azúcar demasiado pronto o fuego alto. Asa primero y lacas al final, o pasa a calor indirecto."
+   },
+   {
+    "p": "Carne seca",
+    "fix": "Pieza magra o exceso de horno. Usa cuello y retira a 72-75 °C."
+   },
+   {
+    "p": "Sabor plano por dentro",
+    "fix": "Marinada corta. Deja 12 horas como mínimo."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Marinada sin escurrir. Escurre bien y reduce la soja."
+   }
+  ],
+  "history": "Es un asado de la cocina cantonesa, característico de las tiendas de carne asada de Cantón y Hong Kong. El nombre se suele traducir como «asado en horquilla» o pincho, por cómo se colgaban las tiras.",
+  "uses": [
+   "Arroz con char siu",
+   "Bollos al vapor (bao)",
+   "Fideos y sopas",
+   "Tapa fría en lonchas"
+  ],
+  "keep": "Asado y enfriado se guarda 4 días en frío o 2 meses congelado. Regenera en horno a 180 °C 8 minutos, con un poco de miel para devolver el brillo.",
+  "pro": "Marinada en bolsa al vacío por tandas el día antes. En servicio, asa en horno de convección y termina en la brasa a calor indirecto 2 minutos por lado. Mantén lonchas tapadas a 63 °C o más no más de 30 minutos. Alérgenos: soja, gluten (soja y hoisin), sulfitos (shaoxing) y sésamo según el hoisin.",
+  "related": [
+   "lacado-de-carnes",
+   "cerdo-iberico",
+   "salteado-y-wok",
+   "dumplings-y-masas-al-vapor",
+   "especias"
+  ]
+ },
+ {
+  "id": "hot-pot",
+  "name": "Hot pot",
+  "name_en": "Chinese hot pot",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "hervido",
+  "aka": [
+   "huoguo",
+   "olla china",
+   "fondue china",
+   "火锅",
+   "olla de mesa china"
+  ],
+  "summary": "Olla china de caldo hirviente en la mesa donde cada comensal cuece láminas de carne, verduras y fideos y los moja en salsas.",
+  "what": "Es una olla de caldo que se mantiene en ebullición suave en el centro de la mesa. Se sirve con muchos ingredientes crudos, cortados finos, y cada uno cuece los suyos unos segundos o minutos. El caldo puede ser claro, de huesos y jengibre, o picante, con aceite de chile y pimienta de Sichuan. Cada comensal prepara su salsa de sésamo, ajo, vinagre y cilantro. Se diferencia del [[sukiyaki-y-shabu-shabu|sukiyaki y shabu-shabu]] japoneses en que el caldo es potente y se cuece de todo, también casquería y fideos. Para el caldo base mira [[caldo-claro-chino]] y para el picante la [[salsa-xo-y-aceites-de-chile]].",
+  "base": {
+   "for": "4 personas",
+   "items": [
+    [
+     "Caldo claro de pollo o cerdo",
+     "2 l"
+    ],
+    [
+     "Jengibre en rodajas",
+     "30 g"
+    ],
+    [
+     "Cebolleta",
+     "60 g"
+    ],
+    [
+     "Aceite neutro (caldo picante)",
+     "100 ml"
+    ],
+    [
+     "Pasta de judía picante (doubanjiang)",
+     "60 g"
+    ],
+    [
+     "Chiles secos",
+     "20 g"
+    ],
+    [
+     "Pimienta de Sichuan",
+     "6 g"
+    ],
+    [
+     "Ternera o cordero en láminas de 2 mm",
+     "500 g"
+    ],
+    [
+     "Tofu firme y setas",
+     "400 g"
+    ],
+    [
+     "Hojas verdes (pak choi, espinaca)",
+     "400 g"
+    ],
+    [
+     "Fideos de boniato remojados",
+     "100 g"
+    ],
+    [
+     "Pasta de sésamo, ajo, soja, vinagre negro y cilantro",
+     "para las salsas"
+    ]
+   ],
+   "steps": [
+    "Prepara el caldo claro con jengibre y cebolleta; hierve 5 minutos y mantenlo a fuego medio. Para la versión picante, fríe en 100 ml de aceite la pasta de judía, chiles y pimienta 3 minutos a fuego medio, añade los 2 l de caldo con su jengibre y cebolleta; hierve 15 minutos.",
+    "Pon la olla en el centro con un hornillo regulable; el caldo debe hervir con suavidad.",
+    "Dispón carne, tofu, setas y hojas en platos; los fideos van los últimos.",
+    "Cuece cada pieza hasta que esté hecha: láminas finas de ternera o cordero, 20-30 segundos; setas, 3 minutos; tofu, 2 minutos; hojas, 1 minuto. Cerdo, pollo y casquería, sin rastro rosa en el centro (2 minutos o más).",
+    "Cada comensal mezcla su salsa de sésamo y moja.",
+    "Repón caldo caliente a medida que baja. Termina con los fideos en el caldo ya concentrado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Caldo por persona",
+    "ratio": "500 ml de caldo por comensal",
+    "note": "2 l para 4 personas, con reposición."
+   },
+   {
+    "use": "Producto por persona",
+    "ratio": "300-350 g entre carne, verdura y tofu",
+    "note": "Con las cantidades de la base salen unos 325 g por persona, 125 g de carne."
+   },
+   {
+    "use": "Salsa de sésamo",
+    "ratio": "2 pasta de sésamo : 1 soja : 1 vinagre negro",
+    "note": "Se diluye con caldo o agua al gusto."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Mandarín y yuanyang",
+    "note": "Olla con dos zonas, caldo claro y caldo picante."
+   },
+   {
+    "id": "sukiyaki-y-shabu-shabu",
+    "name": "Shabu-shabu",
+    "note": "Versión japonesa, más ligera, con ponzu."
+   }
+  ],
+  "keys": [
+   "El caldo debe estar siempre hirviendo: si baja, la carne se cuece sin sellar.",
+   "Orden: carne y tofu primero, verdura de hoja y fideos al final.",
+   "Cada uno su salsa y su plato de pinchar; utensilios de crudo separados de los de comer."
+  ],
+  "errors": [
+   {
+    "p": "Caldo turbio y espumoso",
+    "fix": "Demasiada carne a la vez. Cuece por tandas y espuma."
+   },
+   {
+    "p": "Carne dura",
+    "fix": "Láminas gruesas o tiempo excesivo. Corta a 2 mm y retira a los 20-30 segundos."
+   },
+   {
+    "p": "Caldo salado",
+    "fix": "Evaporó y se concentró. Añade agua caliente o caldo sin sal."
+   }
+  ],
+  "history": "Es una forma de comer muy antigua en China, con variantes regionales: la de Chongqing y Sichuan es picante, y la de Pekín se hace en olla de cobre con caldo claro y carne de cordero. Se ha extendido a todo el mundo.",
+  "uses": [
+   "Cena de mesa grande",
+   "Plato para compartir"
+  ],
+  "keep": "El caldo base se hace con 2 días de antelación y se guarda frío. La carne laminada se guarda 24 horas en frío o se congela. El caldo usado no se reutiliza al día siguiente.",
+  "pro": "Se montan mesas con hornillos de inducción y se emplatan las láminas en bandeja fría. La higiene es clave: carne cruda en pinzas propias, platos separados y caldo siempre en hervor. En un menú de brasa, puedes ofrecer una versión corta con caldo claro. Alérgenos: sésamo, soja, cacahuete, gluten.",
+  "related": [
+   "caldo-claro-chino",
+   "salsa-xo-y-aceites-de-chile",
+   "sukiyaki-y-shabu-shabu",
+   "pimientas",
+   "fideos-asiaticos"
+  ]
+ },
+ {
+  "id": "congee",
+  "name": "Congee",
+  "name_en": "Congee (rice porridge)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "hervido",
+  "aka": [
+   "jook",
+   "zhou",
+   "arroz caldoso chino",
+   "gachas de arroz asiáticas",
+   "粥",
+   "bubur"
+  ],
+  "summary": "Gachas de arroz cocidas despacio en mucha agua o caldo, suaves y cremosas, que se sirven con acompañamientos salados.",
+  "what": "Es arroz cocido en 8 a 12 veces su volumen de líquido hasta que los granos se abren y el conjunto queda cremoso. En China, y en buena parte de Asia, se come en el desayuno, en la cena ligera y como comida de convalecencia. Se sirve muy caliente con cebolleta, jengibre, aceite de sésamo, huevo y fritos. La base es neutra; el sabor lo ponen los acompañamientos. La cocción se parece a la de un [[arroz-con-leche-y-natillas|arroz con leche]], pero salada.",
+  "base": {
+   "for": "4 raciones (1,2 l)",
+   "items": [
+    [
+     "Arroz de grano medio, lavado",
+     "120 g"
+    ],
+    [
+     "Caldo de pollo o agua",
+     "1,4 l"
+    ],
+    [
+     "Jengibre en rodajas",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "6 g"
+    ],
+    [
+     "Muslo de pollo deshuesado (opcional)",
+     "150 g"
+    ],
+    [
+     "Cebolleta, cilantro y jengibre fino",
+     "para servir"
+    ],
+    [
+     "Aceite de sésamo y soja clara",
+     "20 ml + 20 ml"
+    ],
+    [
+     "Cacahuetes tostados",
+     "30 g"
+    ],
+    [
+     "Huevo curado o frito",
+     "4"
+    ]
+   ],
+   "steps": [
+    "Lava el arroz hasta que el agua salga casi clara y escúrrelo. Si quieres una gacha más rápida, congélalo 1 hora o remójalo 30 minutos.",
+    "Pon el arroz con el caldo, el jengibre y 3 g de sal. Hierve y baja a fuego suave. Remueve cada 10 minutos para que no se pegue.",
+    "Cuece 60-75 minutos con la tapa entreabierta. A los 40 minutos, añade el pollo en dados si lo usas.",
+    "Cuando el arroz se haya abierto y la mezcla esté sedosa, ajusta de sal. Si espesa, añade caldo caliente.",
+    "Sirve en cuencos calientes con cebolleta, cilantro, jengibre, aceite de sésamo, soja y los cacahuetes."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Textura espesa",
+    "ratio": "1 de arroz por 8 de líquido",
+    "note": "Consistencia de crema espesa."
+   },
+   {
+    "use": "Textura clásica",
+    "ratio": "1 de arroz por 10-12 de líquido",
+    "note": "Con 120 g y 1,4 l, relación 1 : 11,7; cremosa y fluida."
+   },
+   {
+    "use": "Sal",
+    "ratio": "0,4-0,5 % del peso total",
+    "note": "Los acompañamientos aportan más sal."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Congee de pescado",
+    "note": "Láminas finas de pescado blanco en el cuenco, cocidas por el congee muy caliente (que lleguen a 70 °C o más). Si queda poco hecho, el pescado debe haberse congelado a -20 °C al menos 24 horas por el anisakis."
+   },
+   {
+    "id": null,
+    "name": "Cantonés con huevo curado y cerdo",
+    "note": "Con huevo de pato curado y cerdo; muy típico de Hong Kong."
+   },
+   {
+    "id": null,
+    "name": "Bubur",
+    "note": "Versión del sudeste asiático, con caldo de pollo, cebolla frita y cacahuete."
+   }
+  ],
+  "keys": [
+   "Mucha agua y fuego suave: sin prisa el grano se abre.",
+   "Congelar o romper el arroz acelera la cocción.",
+   "Remover del fondo para que no se agarre.",
+   "Sazona bien al final; la gacha enfría y se espesa.",
+   "El acompañamiento es lo que lo hace un plato."
+  ],
+  "errors": [
+   {
+    "p": "Se pega al fondo",
+    "fix": "Fuego alto o poco removido. Baja el fuego, usa olla de fondo grueso y remueve."
+   },
+   {
+    "p": "Aguado y con granos duros",
+    "fix": "Poco tiempo. Sigue cociendo tapado hasta que el grano se abra."
+   },
+   {
+    "p": "Insípido",
+    "fix": "Agua en lugar de caldo y poca sal. Usa caldo y acompañamientos."
+   },
+   {
+    "p": "Demasiado espeso",
+    "fix": "Se evaporó. Añade caldo o agua caliente al servir."
+   }
+  ],
+  "history": "Es una de las comidas más antiguas y extendidas de Asia, con variantes en China, Corea, Japón, Tailandia y Filipinas. Se hace con el arroz más sencillo y se adapta a cada región.",
+  "uses": [
+   "Desayuno",
+   "Cena ligera",
+   "Comida de convalecencia",
+   "Entrante de menú degustación"
+  ],
+  "keep": "Arroz cocido y Bacillus cereus: enfría con rapidez en bandejas bajas y guarda a 4 °C o menos hasta 3 días; no pasa de 2 horas a temperatura ambiente. Regenera una sola vez con caldo caliente o agua, removiendo, hasta 85 °C o más, y tira lo que sobre. Congelada se separa un poco.",
+  "pro": "Una olla grande se mantiene a 65 °C o más, tapada, en el pase, no más de 2 horas, y se afloja con caldo al servir. Mise en place de acompañamientos en cubetas pequeñas. Sirve de base para platos con pescado: con pescado crudo o poco hecho, aviso de anisakis y pescado previamente congelado. Alérgenos: cacahuete, sésamo, soja, gluten (soja), huevo.",
+  "related": [
+   "arroz-por-variedades",
+   "arroz-con-leche-y-natillas",
+   "caldo-de-gallina",
+   "huevos",
+   "caldo-de-pollo-con-jengibre"
+  ]
+ },
+ {
+  "id": "dan-dan",
+  "name": "Dan dan noodles",
+  "name_en": "Dan dan noodles (Sichuan spicy noodles)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "salteado",
+  "aka": [
+   "dandan",
+   "dan dan mian",
+   "fideos dan dan",
+   "fideos de Sichuan picantes",
+   "担担面"
+  ],
+  "summary": "Fideos de trigo con salsa picante de aceite de chile, sésamo y pimienta de Sichuan, y cerdo picado salteado con verdura encurtida.",
+  "what": "Es un plato callejero de Sichuan: fideos con una salsa concentrada en el fondo del cuenco, cerdo picado saltado y verdura encurtida. Se mezcla todo antes de comer. El nombre viene de la pértiga con que los vendedores ambulantes llevaban la comida. Mezcla picante, entumecimiento de la pimienta, sésamo tostado y vinagre. La salsa se hace en frío y se diluye con un poco del agua de cocción. Mira la [[salsa-xo-y-aceites-de-chile|salsa de aceite de chile]] y la [[pimientas|pimienta de Sichuan]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Fideos de trigo frescos (o unos 250 g secos)",
+     "400 g"
+    ],
+    [
+     "Cerdo picado",
+     "200 g"
+    ],
+    [
+     "Verdura encurtida de Sichuan (ya cai) picada",
+     "40 g"
+    ],
+    [
+     "Aceite neutro",
+     "20 ml"
+    ],
+    [
+     "Salsa de soja clara",
+     "20 ml"
+    ],
+    [
+     "Pasta de sésamo",
+     "60 g"
+    ],
+    [
+     "Salsa de soja para la base",
+     "60 ml"
+    ],
+    [
+     "Aceite de chile con sedimento",
+     "80 ml"
+    ],
+    [
+     "Vinagre negro",
+     "30 ml"
+    ],
+    [
+     "Azúcar",
+     "10 g"
+    ],
+    [
+     "Pimienta de Sichuan tostada y molida",
+     "3 g"
+    ],
+    [
+     "Ajo rallado",
+     "15 g"
+    ],
+    [
+     "Agua de cocción de los fideos",
+     "80 ml"
+    ],
+    [
+     "Cacahuetes tostados y cebolleta",
+     "40 g y 40 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla pasta de sésamo, 60 ml de soja, aceite de chile, vinagre, azúcar, pimienta y ajo hasta que ligue. Divide entre cuatro cuencos.",
+    "Saltea el cerdo en 20 ml de aceite a fuego fuerte 3-4 minutos, hasta que suelte la grasa y se dore. Añade la verdura encurtida y 20 ml de soja y cocina 1 minuto más.",
+    "Cuece los fideos al dente (3-5 minutos según tipo). Reserva 80 ml del agua de cocción.",
+    "Reparte unos 20 ml de agua en cada cuenco, remueve para aflojar la salsa y añade los fideos escurridos.",
+    "Corona con el cerdo, los cacahuetes y la cebolleta y mezcla justo antes de comer."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa por cuenco",
+    "ratio": "Unos 65 g de salsa por 100 g de fideos",
+    "note": "Con la base, unos 260 g de salsa para 400 g de fideos; con el agua de cocción queda fluida."
+   },
+   {
+    "use": "Cerdo",
+    "ratio": "50 g por ración",
+    "note": "Más cerdo lo hace un plato de carne, no de fideos."
+   },
+   {
+    "use": "Picante",
+    "ratio": "20 ml de aceite de chile por ración",
+    "note": "Ajusta según el aceite; con más pimienta aumenta el efecto anestésico."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Sin carne",
+    "note": "Con setas picadas, nueces o frutos secos y verdura encurtida."
+   },
+   {
+    "id": null,
+    "name": "Con caldo",
+    "note": "Se añade caldo de pollo caliente al cuenco; versión más suave."
+   },
+   {
+    "id": "fideos-asiaticos",
+    "name": "Fideos asiáticos",
+    "note": "Otros fideos de trigo que sirven si no hay frescos."
+   }
+  ],
+  "keys": [
+   "La salsa se mezcla en frío en el cuenco, no se cuece.",
+   "El agua de cocción afloja y liga la salsa a los fideos.",
+   "Cerdo bien dorado hasta soltar la grasa, para que sea crujiente.",
+   "Pimienta de Sichuan tostada y molida al momento.",
+   "Sirve y mezcla de inmediato: los fideos se pegan en la salsa."
+  ],
+  "errors": [
+   {
+    "p": "Salsa pastosa",
+    "fix": "Demasiada pasta de sésamo o sin agua. Añade el agua de cocción poco a poco."
+   },
+   {
+    "p": "Fideos pasados y pegados",
+    "fix": "Cocción larga. Cuece al dente y escurre sin enjuagar."
+   },
+   {
+    "p": "Amargo",
+    "fix": "Pimienta tostada de más o sésamo quemado. Tuesta a fuego suave."
+   },
+   {
+    "p": "Cerdo seco",
+    "fix": "Cocción prolongada sin grasa. Usa cerdo con 20 % de grasa."
+   }
+  ],
+  "history": "Es un plato de Sichuan que debe su nombre a la pértiga que cargaban los vendedores ambulantes. Con los años se ha adaptado en muchos países, a veces con salsa de cacahuete y menos picante.",
+  "uses": [
+   "Plato único de mediodía",
+   "Entrada de cocina asiática",
+   "Ración pequeña de picoteo"
+  ],
+  "keep": "La salsa base se guarda 1 semana en frío (4 °C o menos), bien tapada; el ajo crudo en aceite no se deja a temperatura ambiente. El cerdo salteado, 3 días. Los fideos se cuecen al momento.",
+  "pro": "Salsa preparada en lote, cerdo guardado en frío y fideos en cocción rápida con cesta. En 2 minutos se monta cada cuenco. Se sirve en cuenco caliente para que no se enfríe la mezcla. Alérgenos: gluten, sésamo, cacahuete, soja.",
+  "related": [
+   "fideos-asiaticos",
+   "salsa-xo-y-aceites-de-chile",
+   "pimientas",
+   "sesamo",
+   "salteado-y-wok"
+  ]
+ },
+ {
+  "id": "japchae",
+  "name": "Japchae",
+  "name_en": "Japchae (Korean glass noodle stir-fry)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "salteado",
+  "aka": [
+   "chapchae",
+   "fideos de boniato salteados",
+   "fideos coreanos de cristal",
+   "잡채"
+  ],
+  "summary": "Fideos de boniato salteados con verduras, setas y carne, aliñados con soja, azúcar y aceite de sésamo; se sirve templado o a temperatura ambiente.",
+  "what": "Es un salteado coreano de fideos transparentes de fécula de boniato (dangmyeon) con tiras de verduras y carne, aliñado con soja y aceite de sésamo. Cada ingrediente se saltea por separado para conservar su color y su punto, y se mezcla al final. Es plato de fiestas y de acompañamiento. Los fideos son elásticos y algo resbaladizos; deben quedar mordibles. Parte de los [[fideos-asiaticos]] y del [[sesamo]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Fideos de boniato secos",
+     "200 g"
+    ],
+    [
+     "Ternera en tiras finas",
+     "120 g"
+    ],
+    [
+     "Espinacas",
+     "150 g"
+    ],
+    [
+     "Zanahoria en juliana",
+     "80 g"
+    ],
+    [
+     "Cebolla en pluma",
+     "100 g"
+    ],
+    [
+     "Pimiento rojo en tiras",
+     "80 g"
+    ],
+    [
+     "Shiitake en láminas",
+     "80 g"
+    ],
+    [
+     "Aceite neutro",
+     "40 ml"
+    ],
+    [
+     "Salsa de soja",
+     "45 ml"
+    ],
+    [
+     "Azúcar",
+     "20 g"
+    ],
+    [
+     "Aceite de sésamo",
+     "20 ml"
+    ],
+    [
+     "Ajo picado",
+     "8 g"
+    ],
+    [
+     "Sésamo tostado",
+     "10 g"
+    ],
+    [
+     "Sal",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cuece los fideos 6-7 minutos en agua hirviendo, hasta que estén blandos pero con mordida. Escúrrelos, enjuágalos en agua fría y córtalos a 20 cm.",
+    "Mezcla 45 ml de soja, 20 g de azúcar, 10 ml de aceite de sésamo y el ajo. Marina la ternera con un tercio y reserva el resto para los fideos.",
+    "Escalda las espinacas 20 segundos, enfría, escurre y sazona con sal y unas gotas de sésamo.",
+    "Saltea por separado cebolla, zanahoria, pimiento y setas en el wok con 5 ml de aceite cada una, 1-2 minutos a fuego fuerte, y sazona con una pizca de sal. Saltea la ternera 2-3 minutos.",
+    "Calienta los fideos 1 minuto en el wok con el aliño reservado y 10 ml de aceite de sésamo. Mezcla con las verduras y la carne.",
+    "Termina con sésamo tostado y sirve templado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fideos y relleno",
+    "ratio": "1 de fideo seco por 3 de relleno",
+    "note": "Con 200 g de fideos, unos 610 g de verdura y carne."
+   },
+   {
+    "use": "Aliño",
+    "ratio": "22 ml de soja y 10 g de azúcar por cada 100 g de fideos secos",
+    "note": "Un tercio va a la carne y el resto a los fideos."
+   },
+   {
+    "use": "Cocción de fideos",
+    "ratio": "6-7 minutos",
+    "note": "Secos, sin remojo previo."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Vegetariano",
+    "note": "Con setas y tofu salteado en lugar de ternera."
+   },
+   {
+    "id": null,
+    "name": "Con marisco",
+    "note": "Gambas o calamar salteados al final."
+   },
+   {
+    "id": "bibimbap",
+    "name": "Bibimbap",
+    "note": "Otro plato coreano que aprovecha verduras salteadas por separado."
+   }
+  ],
+  "keys": [
+   "Verduras salteadas por separado: cada una tiene su color y su tiempo.",
+   "Fideos enjuagados y cortados para que no se enreden.",
+   "Aliño en dos tiempos, en la carne y en los fideos.",
+   "Sésamo tostado al final para perfumar.",
+   "Se come templado, no hirviendo."
+  ],
+  "errors": [
+   {
+    "p": "Fideos pegajosos",
+    "fix": "Sin enjuagar o sin aceite. Enjuaga y mezcla con una cucharada de aceite de sésamo."
+   },
+   {
+    "p": "Verdura aguada",
+    "fix": "Sartén fría. Fuego fuerte y tandas pequeñas."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Azúcar de más. Ajusta con unas gotas de soja."
+   },
+   {
+    "p": "Fideos duros",
+    "fix": "Cocción corta. Calienta 1 minuto en el wok con 20 ml de agua."
+   }
+  ],
+  "history": "Es un plato de la cocina coreana de fiesta y de banquete. Se suele contar que se hacía antes solo con verduras y que los fideos de boniato llegaron más tarde, ya en época reciente.",
+  "uses": [
+   "Acompañamiento de fiesta",
+   "Banchan templado",
+   "Plato vegetariano de carta"
+  ],
+  "keep": "Se come templado el mismo día y no más de 2 horas fuera de frío. Guardado 2 días en frío en recipiente cerrado; regenera 1 minuto en sartén con unas gotas de agua y de aceite de sésamo.",
+  "pro": "Verduras salteadas y enfriadas por separado, fideos cocidos y aceitados; se mezcla y regenera en el wok por ración en 2 minutos. Mantén tapado, no lo dejes en baño maría. Alérgenos: soja, gluten (soja), sésamo.",
+  "related": [
+   "fideos-asiaticos",
+   "sesamo",
+   "bibimbap",
+   "salteado-y-wok",
+   "soja-y-derivados"
+  ]
+ },
+ {
+  "id": "tteokbokki",
+  "name": "Tteokbokki",
+  "name_en": "Tteokbokki (spicy Korean rice cakes)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "guiso",
+  "aka": [
+   "topokki",
+   "ddukbokki",
+   "pasteles de arroz coreanos picantes",
+   "떡볶이"
+  ],
+  "summary": "Cilindros de pasta de arroz cocidos en una salsa roja de gochujang, caldo y azúcar, hasta que la salsa los cubre y espesa.",
+  "what": "Es un plato callejero coreano de tteok, pasta de arroz cocida en forma de cilindros, en una salsa picante y dulce de gochujang. Lleva pasta de pescado, cebolleta y a veces huevo cocido. Se trabaja como un guiso corto: la salsa debe reducirse hasta ser densa y brillante, y los tteok quedan blandos y elásticos. El gochujang es una [[pastas-fermentadas-de-asia|pasta fermentada]] dulce y picante. El caldo es de kombu y anchoa seca, parecido al [[dashi]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Tteok cilíndrico (si es duro, remojado 20 minutos)",
+     "500 g"
+    ],
+    [
+     "Pasta de pescado en láminas",
+     "150 g"
+    ],
+    [
+     "Caldo de kombu y anchoa seca",
+     "600 ml"
+    ],
+    [
+     "Gochujang",
+     "40 g"
+    ],
+    [
+     "Gochugaru (chile en copos)",
+     "10 g"
+    ],
+    [
+     "Salsa de soja",
+     "15 ml"
+    ],
+    [
+     "Azúcar",
+     "25 g"
+    ],
+    [
+     "Ajo picado",
+     "10 g"
+    ],
+    [
+     "Cebolleta en trozos de 4 cm",
+     "60 g"
+    ],
+    [
+     "Huevos cocidos",
+     "4"
+    ],
+    [
+     "Aceite de sésamo y sésamo tostado",
+     "para terminar"
+    ]
+   ],
+   "steps": [
+    "Pon el caldo en una sartén ancha con gochujang, gochugaru, soja, azúcar y ajo; remueve hasta disolver y lleva a ebullición.",
+    "Añade los tteok (si estaban duros, remojados) y cuece a fuego medio 8 minutos, removiendo para que no se peguen.",
+    "Incorpora la pasta de pescado y cuece 3-4 minutos más, hasta que la salsa reduzca a la mitad.",
+    "Añade la cebolleta y los huevos cortados por la mitad y cuece 1 minuto.",
+    "Termina con aceite de sésamo y sésamo. Sirve de inmediato; la salsa espesa al enfriar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa",
+    "ratio": "1 de tteok por 1,2 de caldo",
+    "note": "500 g con 600 ml, antes de reducir; el almidón del arroz espesa."
+   },
+   {
+    "use": "Picante y dulce",
+    "ratio": "40 g de gochujang : 10 g de gochugaru : 25 g de azúcar",
+    "note": "Menos azúcar y el picante se nota más; más gochugaru lo hace más rojo y seco."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "12-15 minutos",
+    "note": "Los tteok congelados necesitan 3 minutos más."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Gungjung tteokbokki",
+    "note": "Versión de corte con soja, sin picante, con carne y verduras."
+   },
+   {
+    "id": null,
+    "name": "Rabokki",
+    "note": "Con fideos de ramen cocidos en la misma salsa."
+   },
+   {
+    "id": null,
+    "name": "Con queso",
+    "note": "Mozzarella fundida por encima, muy popular."
+   }
+  ],
+  "keys": [
+   "Caldo de kombu y anchoa: el agua sola da un plato plano.",
+   "Remover a menudo: el almidón se pega al fondo.",
+   "Tteok blandos pero con elasticidad; si están duros, remojar.",
+   "La salsa se reduce hasta cubrir el dorso de la cuchara.",
+   "Sirve caliente: se endurece al enfriarse."
+  ],
+  "errors": [
+   {
+    "p": "Tteok duros por dentro",
+    "fix": "Cocción corta o producto frío. Remoja antes y cuece 3 minutos más."
+   },
+   {
+    "p": "Salsa pegada y quemada",
+    "fix": "Fuego fuerte sin remover. Baja y añade 50 ml de caldo."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Azúcar de más. Equilibra con unas gotas de soja y de vinagre."
+   },
+   {
+    "p": "Salsa líquida",
+    "fix": "Poco tiempo. Reduce y deja reposar un minuto."
+   }
+  ],
+  "history": "Existe una versión de corte con soja y sin picante. La versión roja, con gochujang, se hizo popular en Seúl en el siglo XX y es la que se vende hoy en la calle y en tiendas.",
+  "uses": [
+   "Comida callejera",
+   "Plato de picoteo",
+   "Acompañamiento de comida coreana",
+   "Final de barbacoa coreana"
+  ],
+  "keep": "Se come caliente. El tteok es arroz cocido: enfría rápido, no lo dejes más de 2 horas a temperatura ambiente y regenera una sola vez. Se guarda 2 días en frío, pero los tteok se endurecen: recalienta con 50-100 ml de agua o caldo. Los tteok crudos se guardan en su envase en frío, o congelados.",
+  "pro": "Salsa base en lotes; los tteok se cuecen por raciones en sartén ancha. Con la brasa, sirve como acompañamiento de carnes de estilo coreano, como las de [[bulgogi-y-barbacoa-coreana]]. Alérgenos: pescado (anchoa y pasta de pescado), huevo, soja, gluten (gochujang y pasta de pescado) y sésamo.",
+  "related": [
+   "pastas-fermentadas-de-asia",
+   "dashi",
+   "kimchi",
+   "bulgogi-y-barbacoa-coreana",
+   "chiles-secos-y-frescos"
+  ]
+ },
+ {
+  "id": "ochazuke",
+  "name": "Ochazuke",
+  "name_en": "Ochazuke (rice with tea or dashi)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "infusion",
+  "aka": [
+   "chazuke",
+   "arroz con té japonés",
+   "arroz con dashi",
+   "お茶漬け"
+  ],
+  "summary": "Arroz japonés cocido al que se vierte té o dashi caliente, con salmón, ciruela encurtida y alga como final ligero de una comida.",
+  "what": "Es un cuenco de arroz cocido sobre el que se vierte té verde o dashi muy caliente, con guarniciones saladas. Se come con cuchara o palillos y es un plato casero y de final de comida en izakayas. Es ligero, reconfortante y se hace con sobras de arroz. Su valor está en el equilibrio: líquido muy suave, sal justa y un toque aromático. Parte del [[arroz-japones-y-al-vapor]] y del [[dashi]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Arroz japonés cocido",
+     "600 g (150 g por ración)"
+    ],
+    [
+     "Té sencha o hojicha, infusionado",
+     "800 ml"
+    ],
+    [
+     "Salmón salado asado, en lascas",
+     "120 g"
+    ],
+    [
+     "Umeboshi sin hueso",
+     "2"
+    ],
+    [
+     "Nori en tiras finas",
+     "1 hoja"
+    ],
+    [
+     "Arare o arroz inflado",
+     "20 g"
+    ],
+    [
+     "Wasabi fresco",
+     "al gusto"
+    ],
+    [
+     "Sésamo tostado",
+     "8 g"
+    ],
+    [
+     "Sal o soja clara",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Si el arroz está frío o seco, caliéntalo 1 minuto en vapor hasta 75 °C en el centro, o enjuágalo con agua caliente para soltar el almidón.",
+    "Infusiona el té a 80 °C durante 1 minuto con 4 g de hoja por 200 ml. Cuélalo y mantenlo caliente; sazona con sal o 3 ml de soja por ración.",
+    "Reparte 150 g de arroz en cuencos calientes. Pon encima el salmón, la ciruela en trozos, el nori, el arare y el sésamo.",
+    "Vierte 200 ml de té o dashi muy caliente por el borde, sin cubrir del todo la guarnición.",
+    "Sirve con wasabi aparte y come enseguida, antes de que el arroz se deshaga."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Líquido",
+    "ratio": "1 de arroz por 1,3 de líquido",
+    "note": "150 g de arroz por 200 ml."
+   },
+   {
+    "use": "Té",
+    "ratio": "4 g de hoja por 200 ml a 80 °C",
+    "note": "Sencha da frescor; hojicha, un tostado suave."
+   },
+   {
+    "use": "Sal",
+    "ratio": "0,5 % del líquido",
+    "note": "Los encurtidos y el salmón aportan sal."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Dashi chazuke",
+    "note": "Con dashi caliente en lugar de té, más redondo."
+   },
+   {
+    "id": null,
+    "name": "Con pescado crudo",
+    "note": "Lonchas finas de dorada o atún que se cocinan con el líquido; muy popular. Pescado crudo: congelado antes a -20 °C al menos 24 horas por el anisakis."
+   },
+   {
+    "id": "sopa-de-miso",
+    "name": "Sopa de miso",
+    "note": "El otro final habitual de comida japonesa ligera."
+   }
+  ],
+  "keys": [
+   "Arroz caliente y suelto: el almidón enturbia el líquido.",
+   "Líquido a unos 80 °C: más caliente amarga el té.",
+   "La guarnición va encima, no mezclada.",
+   "Sal justa: encurtidos y salmón ya salan.",
+   "Come rápido; en 5 minutos se vuelve papilla."
+  ],
+  "errors": [
+   {
+    "p": "Té amargo",
+    "fix": "Agua demasiado caliente o infusión larga. Usa 80 °C y 1 minuto."
+   },
+   {
+    "p": "Arroz pastoso",
+    "fix": "Arroz frío con almidón. Caliéntalo y enjuágalo antes."
+   },
+   {
+    "p": "Plano de sabor",
+    "fix": "Falta sal y aroma. Añade soja o sal y wasabi."
+   },
+   {
+    "p": "Guarnición mojada",
+    "fix": "Se cubrió del todo. Vierte por el borde."
+   }
+  ],
+  "history": "Es un plato casero japonés muy sencillo, que aprovecha el arroz sobrante. En muchos locales se sirve al final de la comida como cierre ligero.",
+  "uses": [
+   "Final de menú japonés",
+   "Desayuno ligero",
+   "Ración pequeña tras carnes a la brasa"
+  ],
+  "keep": "Los componentes se guardan por separado. El arroz cocido se enfría rápido, no pasa de 2 horas a temperatura ambiente, se guarda 1 día en frío y se regenera una sola vez; el salmón 2 días, el líquido 1 día. El plato montado se come al momento.",
+  "pro": "Mise en place en cubetas y té en termo a 80 °C. Sirve en cuenco pequeño en 30 segundos. Tras un menú de brasa, aporta un cierre ligero. Alérgenos: pescado, soja, sésamo y gluten (soja, arare). Si lleva pescado crudo, aviso de anisakis.",
+  "related": [
+   "arroz-japones-y-al-vapor",
+   "dashi",
+   "algas",
+   "sopa-de-miso",
+   "cafe-y-te-en-cocina"
+  ]
+ },
+ {
+  "id": "larb",
+  "name": "Larb",
+  "name_en": "Larb (Lao and Thai minced meat salad)",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "salteado",
+  "aka": [
+   "laab",
+   "lap",
+   "larb moo",
+   "ensalada de carne picada tailandesa",
+   "ลาบ"
+  ],
+  "summary": "Ensalada de carne picada cocida con lima, salsa de pescado, arroz tostado molido, chile y mucha hierba fresca.",
+  "what": "Es una ensalada de carne picada, típica de Laos y del noreste de Tailandia. La carne se cuece con un poco de agua o caldo y se aliña aún tibia con lima, salsa de pescado, chile, chalota y hierbas frescas. Lo que la define es el arroz glutinoso tostado y molido (khao khua), que da aroma a nuez y absorbe jugos. Es uno de los platos emblemáticos de Laos. Se come con arroz glutinoso y hojas de lechuga. Mira [[nuoc-cham-y-nam-jim]] para el equilibrio del aliño.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Cerdo picado con algo de grasa",
+     "400 g"
+    ],
+    [
+     "Agua o caldo",
+     "60 ml"
+    ],
+    [
+     "Arroz glutinoso tostado y molido",
+     "15 g"
+    ],
+    [
+     "Zumo de lima",
+     "50 ml"
+    ],
+    [
+     "Salsa de pescado",
+     "35 ml"
+    ],
+    [
+     "Chile seco en copos",
+     "6 g"
+    ],
+    [
+     "Chalota en láminas",
+     "60 g"
+    ],
+    [
+     "Cebolleta",
+     "30 g"
+    ],
+    [
+     "Menta y cilantro",
+     "30 g"
+    ],
+    [
+     "Azúcar",
+     "3 g"
+    ],
+    [
+     "Lechuga y pepino para servir",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Tuesta unos 16 g de arroz glutinoso en seco a fuego medio, 5-7 minutos, hasta que esté dorado; muele a polvo grueso en mortero. Salen unos 15 g.",
+    "Pon el cerdo con el agua en sartén fría y cuece a fuego medio 6-8 minutos, deshaciendo, hasta que no quede rosa y llegue a 72-74 °C. La carne siempre va cocinada.",
+    "Retira del fuego y deja que baje a tibio. Escurre el exceso de grasa.",
+    "Aliña con lima, salsa de pescado, chile y azúcar. Añade el arroz tostado, la chalota y la cebolleta.",
+    "Termina con menta y cilantro justo antes de servir. Sirve tibio con lechuga, pepino y arroz glutinoso."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Aliño",
+    "ratio": "3 lima : 2 salsa de pescado",
+    "note": "50 ml de lima y 35 ml de salsa de pescado para 400 g de carne."
+   },
+   {
+    "use": "Arroz tostado",
+    "ratio": "4 % del peso de la carne",
+    "note": "15 g por 400 g; ajusta según jugosidad."
+   },
+   {
+    "use": "Hierbas",
+    "ratio": "1 de hierbas por 13 de carne",
+    "note": "30 g de menta y cilantro por 400 g de carne; se añaden crudas y al final."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Larb de pollo o pato",
+    "note": "Pato con piel muy tostada; pollo con más lima."
+   },
+   {
+    "id": null,
+    "name": "Larb de pescado",
+    "note": "Con pescado blanco cocido y desmigado."
+   },
+   {
+    "id": null,
+    "name": "Larb crudo",
+    "note": "Existe en la cocina tradicional con carne cruda, pero no se sirve así aquí: la carne va siempre cocinada."
+   }
+  ],
+  "keys": [
+   "Carne cocida hasta 72-74 °C y sin pasarse, para que quede jugosa.",
+   "Aliñar tibio: el calor abre el sabor, el frío se queda plano.",
+   "El arroz tostado es lo que define el plato: dorado, no oscuro.",
+   "Hierbas y lima, al final.",
+   "Equilibrio: ácido, salado, picante y un fondo dulce."
+  ],
+  "errors": [
+   {
+    "p": "Carne seca y compacta",
+    "fix": "Poca grasa o cocida de más. Usa carne con 20 % de grasa y añade agua."
+   },
+   {
+    "p": "Mucha agua en el plato",
+    "fix": "Sin escurrir. Escurre antes de aliñar."
+   },
+   {
+    "p": "Ácido en exceso",
+    "fix": "Lima de más. Compensa con salsa de pescado y 3 g de azúcar."
+   },
+   {
+    "p": "Falta aroma",
+    "fix": "Arroz sin tostar. Tuesta hasta dorado y muele al momento."
+   }
+  ],
+  "history": "Es un plato tradicional de Laos y del noreste de Tailandia, a menudo asociado a las celebraciones. Cambia según la carne y la zona.",
+  "uses": [
+   "Entrante de cocina tailandesa",
+   "Plato de picoteo",
+   "Relleno de hojas de lechuga"
+  ],
+  "keep": "Se come en el momento. La carne cocida se enfría rápido y se guarda 1 día en frío; se calienta a 74 °C antes de aliñar. El arroz tostado molido aguanta 1 semana en bote cerrado.",
+  "pro": "Carne cocida, escurrida y enfriada con antelación; antes de servir se recalienta a 74 °C. Aliño y hierbas en jarra. Se mezcla por ración con arroz tostado recién molido. Pollo y pato, a 74 °C. Con brasa, funciona con carne de pato o cordero asada y picada. Alérgenos: pescado (salsa de pescado).",
+  "related": [
+   "nuoc-cham-y-nam-jim",
+   "hierbas-frescas",
+   "menta-y-hierbabuena",
+   "arroz-por-variedades",
+   "chiles-secos-y-frescos"
+  ]
+ },
+ {
+  "id": "massaman",
+  "name": "Massaman",
+  "name_en": "Massaman curry",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "guiso",
+  "aka": [
+   "massaman curry",
+   "matsaman",
+   "curry massaman",
+   "แกงมัสมั่น"
+  ],
+  "summary": "Curry tailandés suave y aromático de coco con especias de fuente musulmana, carne, patata y cacahuete, dulce y ácido a la vez.",
+  "what": "Es un curry espeso de leche de coco con una pasta que lleva especias secas como cardamomo, canela, comino y clavo, además de chiles, galanga y ajo. Se cuece con carne, patata y cebolla, y se completa con cacahuete, tamarindo y azúcar de palma. Es más dulce y menos picante que otros currys tailandeses. Hace referencia a la influencia de cocinas musulmanas del sur y del sur de Asia en Tailandia. La pasta puede ser la [[pasta-de-curry-casera]], y el método parte del [[curry-y-guisos-especiados]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Paletilla de ternera o cordero en trozos de 3 cm",
+     "600 g"
+    ],
+    [
+     "Crema de coco (parte espesa)",
+     "200 ml"
+    ],
+    [
+     "Leche de coco",
+     "400 ml"
+    ],
+    [
+     "Pasta de massaman",
+     "60 g"
+    ],
+    [
+     "Patata en trozos de 3 cm",
+     "300 g"
+    ],
+    [
+     "Cebolla en gajos",
+     "150 g"
+    ],
+    [
+     "Cacahuetes tostados",
+     "60 g"
+    ],
+    [
+     "Salsa de pescado",
+     "30 ml"
+    ],
+    [
+     "Azúcar de palma",
+     "30 g"
+    ],
+    [
+     "Pulpa de tamarindo",
+     "20 g"
+    ],
+    [
+     "Canela en rama y cardamomo",
+     "1 rama y 3 vainas"
+    ]
+   ],
+   "steps": [
+    "Calienta la crema de coco a fuego medio hasta que se separe el aceite, unos 5 minutos. Fríe la pasta 3-4 minutos hasta que huela intenso.",
+    "Añade la carne, remueve 3 minutos y cubre con la leche de coco, la canela y el cardamomo.",
+    "Cuece a fuego suave 90-120 minutos (si es ternera) hasta que esté tierna; si es pollo, 30 minutos.",
+    "Añade la patata, la cebolla y los cacahuetes y cuece 20 minutos más.",
+    "Sazona con salsa de pescado, azúcar de palma y tamarindo; prueba y ajusta. Reposa 10 minutos y sirve con arroz."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pasta",
+    "ratio": "60 g por 600 g de carne",
+    "note": "10 % del peso de la carne; si la pasta es suave, sube a 80 g."
+   },
+   {
+    "use": "Coco",
+    "ratio": "1 de crema por 2 de leche",
+    "note": "200 ml de crema para freír la pasta y 400 ml de leche para cocer."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "90-120 minutos de ternera + 20 de patata",
+    "note": "Pollo, 30 + 20 minutos."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Massaman de pollo",
+    "note": "Muslo en 30-35 minutos, más ligero."
+   },
+   {
+    "id": null,
+    "name": "Massaman vegetal",
+    "note": "Con tofu frito, boniato y calabaza."
+   },
+   {
+    "id": null,
+    "name": "Con cordero",
+    "note": "Paletilla o cuello; encaja con las especias."
+   }
+  ],
+  "keys": [
+   "Fríe la pasta en la crema de coco hasta que se separe el aceite.",
+   "Cocción lenta para que la carne se afloje y el coco no se corte.",
+   "Equilibrio final entre sal, dulce y ácido con tamarindo.",
+   "Patata al final para que no se deshaga.",
+   "Reposo corto: el sabor se asienta y espesa."
+  ],
+  "errors": [
+   {
+    "p": "Salsa cortada",
+    "fix": "Hervor fuerte. Baja el fuego y bate con un chorro de leche de coco."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Pasta poco frita. Fríela más tiempo en la crema."
+   },
+   {
+    "p": "Demasiado dulce",
+    "fix": "Azúcar de más. Equilibra con tamarindo y salsa de pescado."
+   },
+   {
+    "p": "Patata deshecha",
+    "fix": "Entró muy pronto. Añádela 20 minutos antes del final."
+   }
+  ],
+  "history": "Es un curry de Tailandia con raíces en las especias que llegaron por el comercio y por comunidades de cultura musulmana. Suele estar entre los platos tailandeses más conocidos fuera del país.",
+  "uses": [
+   "Plato único con arroz",
+   "Menú de cocina tailandesa",
+   "Cordero a la brasa con salsa massaman"
+  ],
+  "keep": "Mejora al día siguiente. Enfría en abatidor, 4 días en frío o 3 meses congelado (mejor sin patata). Recalienta suave, removiendo, y ajusta con un poco de leche de coco.",
+  "pro": "Gran tanda de base de carne y salsa; la patata y el cacahuete se añaden al regenerar. Una carne asada a la brasa se puede terminar en la salsa 5 minutos para aportar humo. Alérgenos: cacahuete (aviso claro en carta), pescado (salsa de pescado), crustáceos (la pasta suele llevar pasta de gambas) y coco.",
+  "related": [
+   "pasta-de-curry-casera",
+   "curry-y-guisos-especiados",
+   "coco",
+   "salsa-de-cacahuete-y-satay",
+   "especias"
+  ]
+ },
+ {
+  "id": "butter-chicken",
+  "name": "Butter chicken",
+  "name_en": "Butter chicken (murgh makhani)",
+  "cat": "tecnicas",
+  "group": "Cocina de la India",
+  "technique": "asado",
+  "aka": [
+   "murgh makhani",
+   "pollo a la mantequilla",
+   "pollo makhani",
+   "मुर्ग मखनी"
+  ],
+  "summary": "Trozos de pollo marinados en yogur y especias, asados con fuego fuerte y terminados en una salsa de tomate, mantequilla y nata.",
+  "what": "Es un plato del norte de la India: pollo marinado en yogur y especias y asado hasta chamuscar, que se cuece unos minutos en una salsa sedosa de tomate, mantequilla y nata. Suele atribuirse a un restaurante de Delhi de mediados del siglo XX, aprovechando el pollo de tandoor. El sabor es suave, dulce-ácido y con humo. El asado sigue la lógica de [[tandoor-y-asados-especiados]]; lo que lo define es la salsa. Se acompaña con arroz o pan plano.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Muslo de pollo deshuesado en trozos de 4 cm",
+     "800 g"
+    ],
+    [
+     "Yogur natural entero",
+     "100 g"
+    ],
+    [
+     "Pasta de ajo y jengibre",
+     "20 g"
+    ],
+    [
+     "Chile de Cachemira molido",
+     "8 g"
+    ],
+    [
+     "Garam masala",
+     "4 g"
+    ],
+    [
+     "Zumo de limón",
+     "15 ml"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Tomate triturado",
+     "600 g"
+    ],
+    [
+     "Mantequilla",
+     "60 g"
+    ],
+    [
+     "Cebolla fina",
+     "100 g"
+    ],
+    [
+     "Nata para cocinar",
+     "100 ml"
+    ],
+    [
+     "Fenogreco seco (kasuri methi)",
+     "2 g"
+    ],
+    [
+     "Azúcar",
+     "10 g"
+    ],
+    [
+     "Garam masala para la salsa",
+     "3 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla yogur, ajo-jengibre, chile, 4 g de garam masala, limón y sal. Marina el pollo de 4 a 24 horas en frío.",
+    "Asa el pollo a la brasa o a 250 °C en horno bien caliente 10-12 minutos, hasta que tenga bordes chamuscados y el centro llegue a 74 °C.",
+    "Funde 30 g de mantequilla y cocina la cebolla 8 minutos sin dorar. Añade el tomate y cuece 20 minutos hasta reducir un tercio. Tritura y cuela.",
+    "Vuelve a la olla, añade el resto de la mantequilla, el azúcar y el garam masala. Cuece 5 minutos más.",
+    "Incorpora la nata y el fenogreco desmenuzado entre las manos. Añade el pollo y cuece 5 minutos a fuego suave. Ajusta de sal y sirve."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salsa y pollo",
+    "ratio": "1 de tomate por 1,3 de pollo",
+    "note": "600 g de tomate para 800 g de pollo; la salsa terminada, sin pollo, queda en unos 650 g."
+   },
+   {
+    "use": "Marinada",
+    "ratio": "150 g de marinada por 800 g de pollo",
+    "note": "Es la suma de las cantidades de la base: unos 155 g, de yogur, pasta de ajo y jengibre, especias, limón y sal."
+   },
+   {
+    "use": "Grasa de la salsa",
+    "ratio": "60 g de mantequilla y 100 ml de nata por 600 g de tomate",
+    "note": "Más nata lo hace más suave, menos ácido."
+   }
+  ],
+  "variants": [
+   {
+    "id": null,
+    "name": "Con pollo a la parrilla",
+    "note": "El pollo se hace en parrilla o brasa; la versión más fácil de servicio."
+   },
+   {
+    "id": null,
+    "name": "Paneer makhani",
+    "note": "El mismo plato con paneer en lugar de pollo."
+   },
+   {
+    "id": null,
+    "name": "Salsa makhani",
+    "note": "Base para otras carnes y verduras."
+   }
+  ],
+  "keys": [
+   "El chamuscado del pollo aporta el sabor ahumado.",
+   "Marinada con yogur y ácido: ablanda y sazona.",
+   "Salsa colada para que sea sedosa.",
+   "El fenogreco seco se añade al final y se desmenuza entre las manos.",
+   "El pollo solo se calienta en la salsa; si se cuece más se seca."
+  ],
+  "errors": [
+   {
+    "p": "Pollo seco",
+    "fix": "Asado largo. Retira a 74 °C y termina en la salsa 5 minutos."
+   },
+   {
+    "p": "Salsa ácida",
+    "fix": "Tomate poco cocido. Cuece 20 minutos y corrige con azúcar y nata."
+   },
+   {
+    "p": "Salsa cortada",
+    "fix": "Nata añadida con hervor fuerte. Baja el fuego y añade la nata al final."
+   },
+   {
+    "p": "Falta humo",
+    "fix": "Asado flojo. Sube el calor y busca bordes chamuscados."
+   }
+  ],
+  "history": "Es un plato de la cocina punjabi que suele asociarse a un restaurante de Delhi de mediados del siglo XX; los detalles del origen se cuentan de formas distintas. Hoy es uno de los platos indios más conocidos en el mundo.",
+  "uses": [
+   "Plato de carta con arroz o pan",
+   "Menú de cocina india",
+   "Ración de brasa con salsa"
+  ],
+  "keep": "Enfría en abatidor. La salsa aguanta 4 días en frío o 3 meses congelada; el pollo asado, 2 días. Recalienta la salsa suave, sin que hierva, y añade el pollo al final.",
+  "pro": "El pollo se asa por tandas a la brasa o en josper y se enfría; la salsa se prepara en lote. En servicio se juntan en sartén por ración en 4 minutos. Mantén la salsa a 65 °C. Alérgenos: lácteos (yogur, mantequilla, nata), fenogreco y especias.",
+  "related": [
+   "tandoor-y-asados-especiados",
+   "curry-y-guisos-especiados",
+   "leche-nata-y-mantequilla",
+   "tomate",
+   "pollo-y-aves"
+  ]
  }
 ]

@@ -18490,5 +18490,2565 @@
    "giardiniera",
    "pasteurizacion-y-esterilizacion"
   ]
+ },
+ {
+  "id": "chucrut-casero",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Chucrut casero",
+  "name_en": "Homemade sauerkraut",
+  "aka": [
+   "sauerkraut",
+   "choucroute",
+   "col fermentada",
+   "repollo fermentado",
+   "col agria"
+  ],
+  "summary": "Col blanca fermentada con un 2 % de sal: ácida, crujiente y estable en frío, para acompañar carnes de brasa, embutidos y bocadillos.",
+  "what": "Col fina, sal y su propio jugo. Las bacterias lácticas que trae la hoja bajan el pH y, con la sal y sin aire, nada más prospera en el tarro. Es la versión más fácil y segura de [[fermentacion-lactica]] porque la col suelta su propio líquido y no hace falta salmuera. Todo depende de pesar bien la sal y de que la col no toque el aire.",
+  "base": {
+   "for": "1 kg de col neta (un tarro de 1,5 l)",
+   "items": [
+    [
+     "Col blanca limpia, sin corazón ni hojas externas",
+     "1 kg"
+    ],
+    [
+     "Sal sin yodo",
+     "20 g (2 %)"
+    ],
+    [
+     "Semillas de alcaravea o bayas de enebro (opcional)",
+     "2 g"
+    ],
+    [
+     "Hoja externa de col o disco de plástico alimentario",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Corta la col en juliana de 2 mm y pésala ya limpia. Calcula la sal sobre ese peso.",
+    "Mézclala con la sal en un barreño y masajea 8-10 minutos hasta que suelte líquido y se vuelva brillante y blanda.",
+    "Mete la col en el tarro por capas y apriétala con el puño para que el jugo suba. Debe quedar 2-3 cm de líquido por encima.",
+    "Tapa con una hoja de col y pon encima un peso que mantenga todo sumergido. Deja 3 cm libres hasta el borde.",
+    "Fermenta a 18-20 °C, a la sombra y sobre un plato por si rebosa. Quita el aire a diario apretando la col si se levanta.",
+    "Prueba a los 7 días. A 18-20 °C está bien entre 2 y 4 semanas. Cuando tenga la acidez que quieres, cierra y pasa a frío (3-5 °C)."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chucrut estándar",
+    "ratio": "20 g de sal por kg de col (2 %)",
+    "note": "Rango válido 1,8-2,5 %; por debajo de 1,8 % se ablanda y es arriesgado."
+   },
+   {
+    "use": "Con zanahoria, manzana o remolacha",
+    "ratio": "2-2,2 % sobre el peso total",
+    "note": "La fruta y la raíz aportan azúcar: suma el peso para el cálculo."
+   },
+   {
+    "use": "Acidez final",
+    "ratio": "pH 3,4-3,8",
+    "note": "4,2 o menos es lo deseable; entre 4,2 y 4,6 espera unos días; por encima de 4,6 a las 4 semanas, se tira."
+   }
+  ],
+  "variants": [
+   {
+    "id": "kimchi",
+    "name": "Kimchi",
+    "note": "Otra col fermentada, con chile, ajo y salsa de pescado."
+   },
+   {
+    "id": "verduras-fermentadas-mixtas",
+    "name": "Verduras fermentadas mixtas",
+    "note": "La misma lógica, con varias verduras y salmuera."
+   },
+   {
+    "id": null,
+    "name": "Col lombarda fermentada",
+    "note": "Se hace igual y tiñe el líquido de rosa fuerte; buen contraste en el plato."
+   }
+  ],
+  "keys": [
+   "Pesa siempre: 2 % de sal sobre la col limpia, no a ojo.",
+   "Todo bajo el líquido: lo que asoma se estropea y es la causa más común de moho.",
+   "Moho de color en la superficie: se tira todo, sin rascar.",
+   "Película blanca, lisa y plana sobre el jugo: es levadura inofensiva (kahm); se retira con cuchara limpia.",
+   "Tarro hermético: abre a diario o usa tapa con válvula."
+  ],
+  "errors": [
+   {
+    "p": "Col blanda y sin crujiente",
+    "fix": "Poca sal, demasiado calor o corte muy fino. Baja a 18 °C, sube la sal a 2,2 % y no pases de 2 mm."
+   },
+   {
+    "p": "Sale poco jugo",
+    "fix": "Col vieja o poco masajeada. Masajea más y, si hace falta, añade salmuera al 2 % (20 g de sal por litro) hasta cubrir."
+   },
+   {
+    "p": "Huele a podrido o a azufre intenso",
+    "fix": "No es ácido láctico limpio: con olor a podrido o baba, se tira."
+   }
+  ],
+  "history": "La col fermentada es tradicional en Centroeuropa y en el este y norte de Europa, y en Alsacia es la base de una receta con carnes y embutidos. Se conserva meses sin frío.",
+  "uses": [
+   "Guarnición de costillas, panceta y embutidos a la brasa",
+   "Bocadillos y sándwiches calientes",
+   "Base de guisos y de sopas",
+   "Acidez crujiente en ensaladas tibias"
+  ],
+  "keep": "En frío y bien sumergido, 3-4 meses. Para calentar, 10-15 minutos a fuego suave sin hervir fuerte; cocido pierde los fermentos vivos.",
+  "pro": "Fermenta por lotes de 5-10 kg en cubos de 10 l con tapa y válvula, con etiqueta de fecha y peso de sal.",
+  "related": [
+   "fermentacion-lactica",
+   "salmuera",
+   "kimchi",
+   "coles-y-brasicas",
+   "ph-y-acidez",
+   "microbios-de-la-fermentacion"
+  ]
+ },
+ {
+  "id": "pepinillos-en-salmuera-lactica",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Pepinillos en salmuera láctica",
+  "name_en": "Fermented pickles (lacto-fermented gherkins)",
+  "aka": [
+   "pepinillos fermentados",
+   "pepinillos agrios",
+   "encurtidos de pepino fermentados",
+   "pepinillos al eneldo",
+   "sour pickles",
+   "half-sour"
+  ],
+  "summary": "Pepinos pequeños fermentados en salmuera con ajo, eneldo y hojas de parra: crujientes, ácidos y sin vinagre.",
+  "what": "Pepinillos enteros en salmuera salada donde fermentan las bacterias lácticas, sin vinagre ni calor. Es distinto del [[encurtidos-rapidos|encurtido rápido]]: aquí la acidez nace del propio pepino y tarda días. Lo que lo hace crujiente es la sal correcta, el pepino fresquísimo, un corte en el extremo y los taninos de una hoja de parra.",
+  "base": {
+   "for": "1 tarro de 1,5 l (aprox. 1 kg de pepinillos)",
+   "items": [
+    [
+     "Pepinillos de 6-9 cm, firmes y recién cogidos",
+     "1 kg"
+    ],
+    [
+     "Agua sin cloro",
+     "700 ml"
+    ],
+    [
+     "Sal sin yodo (5 % sobre el agua)",
+     "35 g"
+    ],
+    [
+     "Ajo pelado",
+     "4 dientes"
+    ],
+    [
+     "Eneldo con flor",
+     "2 ramas"
+    ],
+    [
+     "Hojas de parra limpias",
+     "3"
+    ],
+    [
+     "Pimienta en grano y semillas de mostaza",
+     "1 cdta de cada"
+    ]
+   ],
+   "steps": [
+    "Lava los pepinillos y corta 2 mm del extremo de la flor (el opuesto al rabillo). Ahí están las enzimas que ablandan.",
+    "Disuelve la sal en el agua para tener la salmuera al 5 %.",
+    "Pon en el fondo una hoja de parra, el ajo, el eneldo y las especias. Mete los pepinillos de pie, bien apretados.",
+    "Cubre con salmuera hasta 2 cm por encima. Pon otra hoja de parra encima y un peso para que no suba nada.",
+    "Fermenta a 18-20 °C en sombra. Verás burbujas en 2-3 días y el líquido se enturbia: es normal.",
+    "Prueba al 5.º día. A 18-20 °C estarán a medias a los 5-6 días y bien ácidos a los 8-10. Pasa a frío cuando los quieras."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pepinillos enteros",
+    "ratio": "Salmuera al 5 % sobre el agua (50 g/l)",
+    "note": "Sobre el conjunto de pepino y salmuera queda en torno al 2 % de sal."
+   },
+   {
+    "use": "Mínimo seguro",
+    "ratio": "No menos del 3,5 % en la salmuera",
+    "note": "Por debajo se ablanda y se favorecen microbios dañinos."
+   },
+   {
+    "use": "Medio ácidos (half-sour)",
+    "ratio": "4-6 días a 18-20 °C y luego a frío",
+    "note": "Más frescos y verdes; duran 2-3 semanas en frío."
+   },
+   {
+    "use": "Muy ácidos",
+    "ratio": "8-14 días a 18-20 °C",
+    "note": "Color oliva, muy ácidos; más largos en frío."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cebolla-encurtida",
+    "name": "Cebolla encurtida",
+    "note": "Encurtido rápido con vinagre, no fermentado."
+   },
+   {
+    "id": "verduras-fermentadas-mixtas",
+    "name": "Verduras fermentadas mixtas",
+    "note": "Mismo sistema con zanahoria, coliflor y más."
+   },
+   {
+    "id": null,
+    "name": "Pepinillos con hoja de roble o de cerezo",
+    "note": "Otra fuente de taninos si no hay parra; el efecto en el crujiente es parecido."
+   }
+  ],
+  "keys": [
+   "Pepino fresco, de menos de 24 horas, y pequeño; el grande y viejo sale blando.",
+   "Corta el extremo de la flor, aunque parezca un detalle.",
+   "Los taninos de la hoja de parra mantienen el crujiente: usa hojas limpias y sin tratar.",
+   "Salmuera pesada, no a ojo: 50 g por litro.",
+   "Pasa a frío cuando estén a tu gusto; la fermentación sigue muy despacio.",
+   "Moho de color: tirar todo. Película blanca plana: es levadura, se retira. Tapa hinchada o salmuera que sale a presión: abre despacio y deja salir el gas."
+  ],
+  "errors": [
+   {
+    "p": "Pepinillos huecos o blandos",
+    "fix": "Pepino viejo, sin cortar la flor o demasiado calor. Usa pepino del día y baja a 18 °C."
+   },
+   {
+    "p": "Salmuera muy turbia y espesa, con baba",
+    "fix": "Es normal turbia, pero si huele mal o está viscosa, se desecha todo."
+   },
+   {
+    "p": "Flotan y se secan en la superficie",
+    "fix": "El peso no era suficiente. Los que quedaron al aire, fuera; revisa si hay moho."
+   }
+  ],
+  "history": "Fermentar pepinos en salmuera es una conserva antigua de Europa central y oriental, y de las cocinas judías de Europa del este y de Oriente Medio. El vinagre llegó después y dio los pepinillos comerciales de hoy.",
+  "uses": [
+   "Bocadillos y hamburguesas",
+   "Tabla de embutidos, quesos y paté",
+   "Acompañar pescado frito y carne a la brasa",
+   "Picados en salsas tártara y remoulade",
+   "Salmuera como aliño ácido"
+  ],
+  "keep": "En su salmuera y en frío, 3-4 meses; cuanto más tiempo, más blandos. Cambia la salmuera si se enturbia con olor raro.",
+  "pro": "Haz tarros de 1 a 2 l y no uno grande: si uno falla, pierdes menos. Etiqueta fecha, sal y temperatura.",
+  "related": [
+   "fermentacion-lactica",
+   "salmuera",
+   "encurtidos-rapidos",
+   "pickles-de-servicio",
+   "ph-y-acidez",
+   "chucrut-casero"
+  ]
+ },
+ {
+  "id": "hot-sauce-fermentada",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Salsa picante fermentada",
+  "name_en": "Fermented hot sauce",
+  "aka": [
+   "hot sauce",
+   "salsa de chile fermentada",
+   "salsa de guindilla fermentada",
+   "salsa picante casera",
+   "hot sauce lactofermentada"
+  ],
+  "summary": "Chiles fermentados en salmuera al 3,5 %, triturados con vinagre y colados: picante con profundidad y acidez estable.",
+  "what": "Guindillas con ajo en salmuera durante una o tres semanas, trituradas después con vinagre. La fermentación le da una acidez redonda y un sabor más complejo que el de la salsa de vinagre simple. La seguridad aquí depende de pesar la sal y de comprobar la acidez final, no de la costumbre.",
+  "base": {
+   "for": "Aprox. 700 ml de salsa",
+   "items": [
+    [
+     "Guindillas frescas (cayena, habanero, piri-piri…) sin rabillo",
+     "500 g"
+    ],
+    [
+     "Ajo pelado",
+     "50 g"
+    ],
+    [
+     "Agua sin cloro",
+     "250 ml"
+    ],
+    [
+     "Sal sin yodo (3,5 % sobre 800 g)",
+     "28 g"
+    ],
+    [
+     "Vinagre de manzana o de vino (5-6 % de acidez), al triturar",
+     "100 ml"
+    ]
+   ],
+   "steps": [
+    "Con guantes y gafas si son muy picantes, trocea los chiles gruesos y el ajo; los pequeños pueden ir enteros.",
+    "Disuelve la sal en el agua. Mete los chiles y el ajo en un tarro y cubre con la salmuera; pon peso.",
+    "Fermenta a 20-22 °C entre 7 y 21 días. Cuanto más tiempo, más complejo. Libera gas a diario si el tarro es hermético.",
+    "Escurre y guarda el líquido. Tritura los chiles con 100 ml de vinagre y el líquido necesario hasta una textura de salsa.",
+    "Mide el pH: debe quedar en 4,0 o menos (nunca por encima de 4,6). Si no llega, añade vinagre poco a poco y vuelve a medir.",
+    "Pasa por colador, embotella y guarda en frío."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salmuera de fermentación",
+    "ratio": "3-5 % de sal sobre el peso total de chile y agua",
+    "note": "El 3,5 % es un buen punto de partida."
+   },
+   {
+    "use": "Acidificar al final",
+    "ratio": "15-20 % de vinagre sobre la pasta (100 ml sobre unos 550 g)",
+    "note": "Solo con el vinagre no se garantiza el pH: mide."
+   },
+   {
+    "use": "Salsa espesa",
+    "ratio": "1 parte de líquido de fermentación por 4 de chile",
+    "note": "Se ajusta al triturar."
+   },
+   {
+    "use": "Fermentación",
+    "ratio": "7-21 días a 20-22 °C",
+    "note": "Más lento en frío y rápido con calor."
+   }
+  ],
+  "variants": [
+   {
+    "id": "salsa-xo-y-aceites-de-chile",
+    "name": "Aceites de chile",
+    "note": "Otro sistema de picante, con aceite caliente."
+   },
+   {
+    "id": "chiles-secos-y-frescos",
+    "name": "Chiles secos y frescos",
+    "note": "Elige variedades y picor."
+   },
+   {
+    "id": null,
+    "name": "Con fruta o zanahoria",
+    "note": "Mango, piña o zanahoria suavizan y dan cuerpo; suma su peso a la sal."
+   }
+  ],
+  "keys": [
+   "Pesa la sal: 3,5 % sobre todo el contenido, chile, ajo y agua.",
+   "Mide el pH final con tiras o medidor; 4,0 o menos para conservarla con seguridad.",
+   "Esta salsa se guarda siempre en frío: no es una conserva estable a temperatura ambiente.",
+   "Moho de color o pelusa: se tira. Película blanca lisa: es levadura, se retira.",
+   "Tapa con válvula o abre a diario; un tarro cerrado sin salida puede hincharse y romperse.",
+   "Nunca la conserves en aceite ni a temperatura ambiente: un fermento en aceite es riesgo de botulismo."
+  ],
+  "errors": [
+   {
+    "p": "Sin burbujas tras 5 días",
+    "fix": "Hace frío o el chile está muy seco. Sube a 22 °C, espera unos días y no añadas más sal."
+   },
+   {
+    "p": "Salsa muy picante y sin sabor",
+    "fix": "Poco tiempo o chile verde sin madurar. Alarga y mezcla con fruta."
+   },
+   {
+    "p": "Separa en capas",
+    "fix": "Es normal. Agita, o añade una pizca de goma xantana si quieres estabilidad."
+   },
+   {
+    "p": "Escozor al triturar",
+    "fix": "Gases de capsaicina. Triturar con la tapa puesta y ventilar."
+   }
+  ],
+  "history": "Los chiles fermentados con sal son una práctica antigua en América y otras regiones, y de esa base salen varias salsas picantes tradicionales. El estilo de botella con fermento es hoy muy común en cocinas de autor.",
+  "uses": [
+   "Mesa y acompañamiento de brasa",
+   "Aliños para carne y pollo",
+   "Glaseados y mayonesas picantes",
+   "Marinadas",
+   "Sopas y arroces"
+  ],
+  "keep": "En frío, 3-6 meses con pH de 4,0 o menos. Etiqueta con pH y fecha.",
+  "pro": "Prepara 5-10 kg de chile por fermento, en cubos con peso, y tritura según lo necesites. Una buena salsa se hace con tres tipos de chile: uno aromático, uno picante y uno carnoso. Lleva anotados el pH y la sal.",
+  "related": [
+   "fermentacion-lactica",
+   "chiles-secos-y-frescos",
+   "salsa-xo-y-aceites-de-chile",
+   "ph-y-acidez",
+   "salsas-de-mesa-caseras",
+   "vinagres"
+  ]
+ },
+ {
+  "id": "ajo-fermentado",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Ajo fermentado",
+  "name_en": "Fermented garlic",
+  "aka": [
+   "ajo en salmuera",
+   "ajo en miel fermentado",
+   "miel de ajo",
+   "honey garlic",
+   "ajo lactofermentado"
+  ],
+  "summary": "Dientes de ajo pelados fermentados en salmuera al 3 %: dulces, suaves y sin el picor del crudo. La versión en miel exige medir la acidez.",
+  "what": "Ajo pelado sumergido en salmuera, donde durante semanas pierde agresividad y gana acidez suave y fondo dulce. No es ajo negro (se hace con calor sin fermentar, ver [[alino-de-ajo-negro]]). Hay dos riesgos de botulismo: el ajo en aceite, que aquí no se usa nunca, y el ajo crudo en miel, porque el ajo es poco ácido y suelta agua. Por eso la acidez final debe quedar por debajo de pH 4,6, comprobada con tiras o medidor.",
+  "base": {
+   "for": "Aprox. 400 g (un tarro de 700-750 ml)",
+   "items": [
+    [
+     "Ajo fresco, firme, pelado",
+     "300 g"
+    ],
+    [
+     "Agua sin cloro",
+     "300 ml"
+    ],
+    [
+     "Sal sin yodo (3 % sobre el total de 600 g)",
+     "18 g"
+    ]
+   ],
+   "steps": [
+    "Pela los ajos sin dañarlos. Descarta los que tengan manchas, brotes o zonas blandas.",
+    "Disuelve la sal en el agua.",
+    "Mete los ajos en el tarro sin apretar mucho y cúbrelos con la salmuera, con 2 cm por encima. Pon un peso.",
+    "Deja a 18-20 °C, a la sombra. Abre a diario las dos primeras semanas para dejar salir gas.",
+    "A las 3-4 semanas están en su punto. Mide el pH de la salmuera: 4,2 o menos y siempre por debajo de 4,6. Pasa a frío y deja madurar un mes más si quieres.",
+    "Versión en miel: no cubras ajo crudo con miel. Escurre ajo ya fermentado (pH 4,2 o menos), sécalo y cúbrelo con miel. A la semana mide el pH del líquido que suelte con tiras: si no está por debajo de 4,6, se tira. Siempre en frío."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salmuera de ajo",
+    "ratio": "3 % de sal sobre ajo más agua",
+    "note": "El ajo tiene poco azúcar y necesita el cuidado de la sal justa."
+   },
+   {
+    "use": "Ajo en miel",
+    "ratio": "1 parte de ajo fermentado escurrido por 2 de miel en volumen",
+    "note": "Cubierto del todo, en frío, con pH del líquido por debajo de 4,6."
+   },
+   {
+    "use": "Tiempo",
+    "ratio": "3-4 semanas a 18-20 °C",
+    "note": "Más en frío."
+   },
+   {
+    "use": "Acidez final de la salmuera",
+    "ratio": "pH 4,2 o menos (límite absoluto 4,6)",
+    "note": "Si no llega, se descarta."
+   }
+  ],
+  "variants": [
+   {
+    "id": "alino-de-ajo-negro",
+    "name": "Aliño de ajo negro",
+    "note": "Ajo envejecido con calor, no fermentado."
+   },
+   {
+    "id": "cebolla-y-ajo",
+    "name": "Cebolla y ajo",
+    "note": "Producto y usos generales."
+   },
+   {
+    "id": null,
+    "name": "Ajo en miel",
+    "note": "Solo con ajo ya acidificado y medido, en frío; crudo en miel es riesgo de botulismo."
+   }
+  ],
+  "keys": [
+   "Nunca fermentes ni guardes ajo en aceite: sin acidificar, es un riesgo serio de botulismo, y a temperatura ambiente más.",
+   "Sal pesada: 3 % de ajo más agua.",
+   "Todo el ajo sumergido y con peso.",
+   "Los dientes pueden volverse azules o verdes: es una reacción de pigmentos con la acidez, no es moho ni daña.",
+   "En miel: pH del líquido por debajo de 4,6, siempre en frío; la miel no se da a menores de un año. Moho peludo o color raro, tirar todo.",
+   "Un tarro cerrado sin purga puede hincharse: abre con cuidado."
+  ],
+  "errors": [
+   {
+    "p": "Ajo azul o verdoso",
+    "fix": "Normal y seguro. No es moho; se pierde con el tiempo o con la cocción."
+   },
+   {
+    "p": "Olor sulfuroso fuerte y baba",
+    "fix": "No es ácido limpio. Se tira todo."
+   },
+   {
+    "p": "Dientes blandos y oscuros",
+    "fix": "Ajo viejo o sal insuficiente. Usa ajo muy fresco y pesa la sal."
+   }
+  ],
+  "history": "El ajo curado en miel o en sal se usa desde hace siglos en distintas cocinas. La versión en salmuera es una variante de la fermentación láctica general.",
+  "uses": [
+   "Majados y alioli suave",
+   "Marinadas de carne a la brasa",
+   "Salsas de mantequilla"
+  ],
+  "keep": "En su líquido y en frío, hasta 6 meses con pH de 4,2 o menos. En miel, 1-2 meses en frío. Si el líquido se enturbia con olor raro, se descarta.",
+  "pro": "Tarros pequeños, etiquetados con sal y fecha. Anota el pH final si lo usas en carta.",
+  "related": [
+   "fermentacion-lactica",
+   "cebolla-y-ajo",
+   "salmuera",
+   "alino-de-ajo-negro",
+   "miel-y-azucares",
+   "aceites-aromatizados"
+  ]
+ },
+ {
+  "id": "verduras-fermentadas-mixtas",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Verduras fermentadas mixtas",
+  "name_en": "Mixed fermented vegetables",
+  "aka": [
+   "giardiniera fermentada",
+   "verduras en salmuera",
+   "encurtido mixto fermentado",
+   "fermento de verduras",
+   "tarro de fermento"
+  ],
+  "summary": "Mezcla de zanahoria, coliflor, rábano y pimiento en salmuera láctica: un solo tarro con varios crujientes para el pase.",
+  "what": "Varias verduras fermentadas juntas en una salmuera al 2,5 %. Lo difícil es que cada verdura fermenta a un ritmo: lo duro (zanahoria, nabo) aguanta más y lo tierno (calabacín, hoja) se deshace. Esta ficha da las reglas para mezclar sin que todo salga a medias y sin perder el control de la seguridad.",
+  "base": {
+   "for": "1 tarro de 1,5 l (1 kg en total)",
+   "items": [
+    [
+     "Zanahoria en bastones",
+     "200 g"
+    ],
+    [
+     "Coliflor en ramilletes",
+     "200 g"
+    ],
+    [
+     "Rábano en gajos",
+     "100 g"
+    ],
+    [
+     "Pimiento rojo en tiras",
+     "150 g"
+    ],
+    [
+     "Ajo, hojas de laurel, pimienta",
+     "al gusto"
+    ],
+    [
+     "Agua sin cloro",
+     "350 ml"
+    ],
+    [
+     "Sal sin yodo (2,5 % sobre 1 kg)",
+     "25 g"
+    ]
+   ],
+   "steps": [
+    "Corta todo del mismo grosor, unos 1 cm, para que fermente a la vez.",
+    "Disuelve la sal en el agua. Comprueba que suman 650 g de verdura y 350 ml de agua.",
+    "Mete las verduras en capas con el ajo y las hierbas y apriétalas.",
+    "Cubre con la salmuera y pon peso para que nada quede fuera.",
+    "Fermenta a 18-20 °C. Prueba a los 4 días y sigue entre 5 y 10 días, según la acidez.",
+    "Pasa a frío cuando esté a tu gusto y etiqueta con la fecha."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Verduras mezcladas",
+    "ratio": "2,5 % de sal sobre el peso total",
+    "note": "Rango 2-3 %."
+   },
+   {
+    "use": "Verduras muy duras (nabo, raíces)",
+    "ratio": "3 %",
+    "note": "Fermentan más lento."
+   },
+   {
+    "use": "Verduras tiernas (pepino, judía verde)",
+    "ratio": "2-2,5 % y menos días",
+    "note": "Pasa a frío antes."
+   },
+   {
+    "use": "Acidez final",
+    "ratio": "pH 4,2 o menos",
+    "note": "Medir con tiras o medidor; si no baja de 4,6 en dos semanas, se tira."
+   }
+  ],
+  "variants": [
+   {
+    "id": "chucrut-casero",
+    "name": "Chucrut casero",
+    "note": "Col y sal, sin salmuera."
+   },
+   {
+    "id": "pepinillos-en-salmuera-lactica",
+    "name": "Pepinillos en salmuera láctica",
+    "note": "Un solo ingrediente y hoja de parra."
+   },
+   {
+    "id": "kimchi",
+    "name": "Kimchi",
+    "note": "Verdura con chile, ajo y salsa de pescado."
+   }
+  ],
+  "keys": [
+   "Mezcla verduras de textura y ritmo parecidos; las blandas, mejor aparte.",
+   "Mismo corte, mismo grosor.",
+   "Verdura recién cogida y muy fresca.",
+   "Remolacha tiñe todo de rojo: úsala poca o en tarro aparte.",
+   "Moho de color o pelusa: tirar todo el tarro. Película blanca plana: es levadura, se retira.",
+   "Anota la sal, el peso y el pH de cada tarro."
+  ],
+  "errors": [
+   {
+    "p": "Unas verduras blandas y otras duras",
+    "fix": "Mezcla de ritmos distintos. Corta más fino lo duro y fermenta lo tierno aparte."
+   },
+   {
+    "p": "Salmuera turbia y espesa",
+    "fix": "Es normal turbia; si huele mal o hay baba, se tira."
+   },
+   {
+    "p": "Mal olor a col cocida",
+    "fix": "Puede ser de la coliflor; normal si es limpio. Si es a podrido, se tira."
+   },
+   {
+    "p": "Todo muy salado",
+    "fix": "Pesaste de más. Enjuaga y usa en salsas; pesa la próxima vez."
+   }
+  ],
+  "history": "La mezcla de verduras en salmuera aparece en cocinas de todo el Mediterráneo y Oriente Medio, como los encurtidos para acompañar carnes y arroces. En su versión fermentada es una forma de aprovechar la cosecha.",
+  "uses": [
+   "Acompañar carne y pescado a la brasa",
+   "Tabla de encurtidos",
+   "Ensaladas",
+   "Bocadillos",
+   "Aliños con su salmuera"
+  ],
+  "keep": "En su salmuera y en frío, 2-3 meses. Las verduras tiernas duran menos, 4-6 semanas.",
+  "pro": "Haz tarros por tipo de verdura y mézclalos al servir. Si necesitas el crujiente un día concreto, planifica 10-14 días antes. Con varios tarros, lleva una hoja con fecha, peso, sal y pH.",
+  "related": [
+   "fermentacion-lactica",
+   "salmuera",
+   "chucrut-casero",
+   "pepinillos-en-salmuera-lactica",
+   "pickles-de-servicio",
+   "ph-y-acidez"
+  ]
+ },
+ {
+  "id": "kefir-de-agua",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Kéfir de agua",
+  "name_en": "Water kefir",
+  "aka": [
+   "tibicos",
+   "granos de agua",
+   "kéfir de azúcar",
+   "tibi",
+   "water kefir grains"
+  ],
+  "summary": "Bebida ligera y con burbuja hecha con granos de agua, azúcar y fruta seca: base de refrescos fermentados y de aliños ácidos suaves.",
+  "what": "Los granos de agua son pequeñas masas translúcidas de bacterias y levaduras que fermentan agua azucarada en 24-48 horas. Dan una bebida ligera, algo ácida, con gas y con algo de alcohol (orientativamente entre 0,2 y 2 %, según tiempo y azúcar): no es una bebida sin alcohol. Se reutilizan siempre: se cuelan y se pasan a un nuevo azúcar. A diferencia de la [[kombucha-y-fermentados-de-bebida|kombucha]], no necesitan té.",
+  "base": {
+   "for": "1 l",
+   "items": [
+    [
+     "Agua sin cloro",
+     "1 l"
+    ],
+    [
+     "Azúcar blanco o moreno (6 %)",
+     "60 g"
+    ],
+    [
+     "Granos de kéfir de agua",
+     "50 g"
+    ],
+    [
+     "Higo seco o pasa (minerales)",
+     "1"
+    ],
+    [
+     "Rodaja de limón",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Disuelve el azúcar en el agua a temperatura ambiente. Un agua muy caliente mata los granos.",
+    "Pon los granos, el higo y el limón en un tarro de vidrio de 1,5 l. Cubre con el agua azucarada y tapa con un paño o tapa floja.",
+    "Fermenta 24-48 h a 20-25 °C, a la sombra. Estará listo cuando haya perdido el dulzor y tenga un punto ácido y burbujas finas.",
+    "Cuela con un colador de plástico o de acero. Guarda los granos para la siguiente tanda con agua azucarada nueva.",
+    "Segunda fermentación (opcional): al líquido colado añade 100 ml de zumo, jengibre o fruta. Embotella en botella de presión sin llenar más del 80 % y deja 12-24 h a 20 °C.",
+    "Pasa a frío en cuanto tenga gas y abre con cuidado, con un paño sobre el tapón: la presión puede ser alta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Primera fermentación",
+    "ratio": "50 g de granos y 60 g de azúcar por litro",
+    "note": "24-48 h a 20-25 °C."
+   },
+   {
+    "use": "Segunda fermentación con fruta",
+    "ratio": "100 ml de zumo por litro",
+    "note": "No añadas azúcar extra; 12-24 h en botella cerrada."
+   },
+   {
+    "use": "Descanso de los granos",
+    "ratio": "En agua azucarada en frío",
+    "note": "Hasta 2-3 semanas; vuelve a cambiar el agua."
+   },
+   {
+    "use": "Alcohol",
+    "ratio": "Orientativo: 0,2-2 % vol.",
+    "note": "Sube con más azúcar, más tiempo y segunda fermentación. No es sin alcohol."
+   }
+  ],
+  "variants": [
+   {
+    "id": "limonada-fermentada",
+    "name": "Limonada fermentada",
+    "note": "Con cultivo de jengibre o suero, para refresco."
+   },
+   {
+    "id": "kefir-de-leche",
+    "name": "Kéfir de leche",
+    "note": "Otros granos, otra bebida."
+   },
+   {
+    "id": null,
+    "name": "Kéfir de agua con té",
+    "note": "Se puede usar té suave en vez de agua; los granos se acostumbran."
+   }
+  ],
+  "keys": [
+   "Los granos de agua y los de leche no se intercambian: son cultivos distintos.",
+   "Azúcar de verdad (sacarosa). La miel tiene propiedades antibacterianas que frenan el cultivo.",
+   "Segunda fermentación en botella apta para gas (de cierre mecánico, de cava o de cerveza) y a lo sumo 12-24 h. Una botella normal puede reventar.",
+   "Nunca llenes la botella hasta arriba; deja 3-4 cm.",
+   "Pasa a la cámara en cuanto tenga gas y abre siempre con cuidado, con un paño sobre el tapón y sobre el fregadero.",
+   "Si ves moho peludo de color o los granos huelen a podrido, se tira todo y se empieza otra vez."
+  ],
+  "errors": [
+   {
+    "p": "Granos que no crecen",
+    "fix": "Agua clorada, poco azúcar o sin minerales. Usa agua filtrada y un higo seco."
+   },
+   {
+    "p": "Bebida muy ácida o con olor a vinagre",
+    "fix": "Fermentó demasiado. Acorta a 24 h y cambia más a menudo."
+   },
+   {
+    "p": "Sin burbuja",
+    "fix": "Poco tiempo o frío. Sube a 22-25 °C y alarga la segunda fermentación."
+   },
+   {
+    "p": "Botella que explota",
+    "fix": "Demasiado azúcar o tiempo. Usa botella de presión y refrigera a las 12-24 h."
+   }
+  ],
+  "history": "Los granos de agua se usan en bebidas tradicionales de varios lugares de América y Asia. En Europa se han popularizado como bebida casera y de cocina en las últimas décadas.",
+  "uses": [
+   "Refresco natural",
+   "Base de aliños suaves",
+   "Aguas aromatizadas",
+   "Maridaje de baja graduación (lleva algo de alcohol: no se presenta como sin alcohol)",
+   "Marinada ligera"
+  ],
+  "keep": "El kéfir listo, en frío, 5-7 días. Los granos, en frío con agua azucarada, 2-3 semanas.",
+  "pro": "Mantén una tanda continua de 5-10 l, con tarros etiquetados por día. Enfría una parte para el servicio y deja otra madurando. Con la fruta de temporada puedes hacer refrescos distintos cada semana.",
+  "related": [
+   "kombucha-y-fermentados-de-bebida",
+   "limonada-fermentada",
+   "microbios-de-la-fermentacion",
+   "maridaje-sin-alcohol",
+   "miel-y-azucares",
+   "ph-y-acidez"
+  ]
+ },
+ {
+  "id": "kefir-de-leche",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Kéfir de leche",
+  "name_en": "Milk kefir",
+  "aka": [
+   "kefir",
+   "kéfir",
+   "granos de kéfir",
+   "leche fermentada",
+   "yogur líquido de kéfir"
+  ],
+  "summary": "Leche fermentada con granos de kéfir en 18-24 h: ácida, algo espumosa y con algo de alcohol, para aliños, marinadas y panes.",
+  "what": "Los granos de kéfir son una masa blanca y gomosa de bacterias y levaduras que convierte la leche en una bebida espesa, ácida y ligeramente espumosa. Fermenta a temperatura ambiente y no necesita estufa. Es más ácido y fluido que el yogur, y se usa mucho en cocina para aliños, marinadas y masas. Complementa lo que explica [[lacteos-fermentados]].",
+  "base": {
+   "for": "1 l",
+   "items": [
+    [
+     "Leche entera pasteurizada",
+     "1 l"
+    ],
+    [
+     "Granos de kéfir de leche",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Pon los granos en un tarro de vidrio limpio y cubre con la leche, a temperatura ambiente. Deja 3 cm sin llenar.",
+    "Tapa con un paño o tapa floja. Fermenta a 20-24 °C, a la sombra, entre 18 y 24 horas.",
+    "Remueve con una cuchara de plástico o madera. Cuando espese y se empiece a separar, está listo.",
+    "Cuela con colador de plástico o acero y guarda los granos para la siguiente tanda.",
+    "El líquido colado se enfría. Para más acidez y cuerpo, deja 12 h más en frío con tapa cerrada y ábrelo con cuidado: puede tener gas.",
+    "Los granos van a un tarro con leche nueva; si no los usas ese día, a frío con leche, 1-2 semanas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fermentación diaria",
+    "ratio": "4 % de granos (40 g/l), 18-24 h",
+    "note": "Más granos o más calor, más rápido."
+   },
+   {
+    "use": "Aliño de kéfir",
+    "ratio": "200 g de kéfir, 30 g de aceite, 10 g de limón",
+    "note": "Con hierbas y sal; ver lacteos fermentados."
+   },
+   {
+    "use": "Marinada de aves",
+    "ratio": "Cubrir el pollo con kéfir 4-12 h",
+    "note": "Ablanda por acidez sin deshacer; seca bien antes de la brasa."
+   },
+   {
+    "use": "Queso de kéfir",
+    "ratio": "Colar 12-24 h en un lienzo",
+    "note": "Rinde aproximadamente un tercio del peso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "kefir-de-agua",
+    "name": "Kéfir de agua",
+    "note": "Granos distintos para bebida sin leche."
+   },
+   {
+    "id": "crema-agria-casera",
+    "name": "Crema agria casera",
+    "note": "Nata cultivada, más grasa."
+   },
+   {
+    "id": "leche-nata-y-mantequilla",
+    "name": "Leche, nata y mantequilla",
+    "note": "Producto de base."
+   }
+  ],
+  "keys": [
+   "Leche entera pasteurizada, de calidad; la UHT también sirve.",
+   "Utensilios limpios y no metálicos si el contacto es largo; el colador de acero inoxidable breve no daña.",
+   "Si se separa el suero de la cuajada y huele muy ácido, se pasó: cuela más rápido.",
+   "No pasa de 24 h a más de 24 °C: se vuelve ácido, con sabor agresivo.",
+   "Moho peludo de color, olor a podrido o granos rosas o grises: tirar todo.",
+   "El kéfir contiene algo de alcohol (por lo general menos del 1 %, pero puede subir): no es una bebida sin alcohol."
+  ],
+  "errors": [
+   {
+    "p": "Se separa en cuajada y suero",
+    "fix": "Demasiado tiempo o calor. Cuela antes y mezcla; el suero se puede usar para panes."
+   },
+   {
+    "p": "Sabor a levadura fuerte",
+    "fix": "Muchas levaduras o poco frío. Reduce el tiempo y lava los granos con leche."
+   },
+   {
+    "p": "No espesa",
+    "fix": "Pocos granos o frío. Sube a 22 °C o añade más granos."
+   },
+   {
+    "p": "Granos deshechos o con trozos blandos",
+    "fix": "Normal con el uso; se descartan los muy blandos."
+   }
+  ],
+  "history": "El kéfir se bebe desde hace siglos en regiones del Cáucaso y de Europa del este. Hoy se elabora en casa y en pequeños obradores en casi todo el mundo.",
+  "uses": [
+   "Aliños y salsas frías",
+   "Marinadas de pollo y cordero",
+   "Panes y bizcochos",
+   "Sopas frías",
+   "Queso fresco colado"
+  ],
+  "keep": "El kéfir listo, en frío, 5-7 días. Granos en leche en frío, 1-2 semanas.",
+  "pro": "Una tanda diaria de 2-5 l cubre aliños y marinadas. Etiqueta con fecha y hora. Si no lo usas en una semana, pásalo a pan o a queso colado.",
+  "related": [
+   "lacteos-fermentados",
+   "kefir-de-agua",
+   "crema-agria-casera",
+   "leche-nata-y-mantequilla",
+   "microbios-de-la-fermentacion",
+   "quesos-frescos-y-de-pasta-hilada"
+  ]
+ },
+ {
+  "id": "hidromiel",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Hidromiel",
+  "name_en": "Mead",
+  "aka": [
+   "mead",
+   "vino de miel",
+   "hidromel"
+  ],
+  "summary": "Miel y agua fermentadas con levadura de vino hasta unos 10 grados: bebida alcohólica que también sirve de base de reducciones y glaseados.",
+  "what": "Bebida alcohólica (no es en ningún caso una bebida sin alcohol) hecha con miel diluida y fermentada por levadura. La miel solo tiene azúcares; por eso necesita nutrientes de levadura y paciencia. Es una fermentación alcohólica pura (ver [[microbios-de-la-fermentacion]]) y, bien hecha, da un caldo aromático con notas florales que en cocina sirve para reducir, glasear y aliñar.",
+  "base": {
+   "for": "Aprox. 3,7 l de mosto",
+   "items": [
+    [
+     "Miel de buena calidad",
+     "1 kg"
+    ],
+    [
+     "Agua sin cloro",
+     "3 l"
+    ],
+    [
+     "Levadura seca de vino (según envase)",
+     "4 g"
+    ],
+    [
+     "Nutriente de levadura (según envase)",
+     "3 g"
+    ],
+    [
+     "Desinfectante sin aclarado, para el material",
+     "aparte"
+    ]
+   ],
+   "steps": [
+    "Desinfecta el recipiente, la cuchara y todo lo que toque el mosto. La limpieza es el 80 % del resultado.",
+    "Calienta 1 l de agua a 60 °C, disuelve la miel (sin hervir: pierde aroma) y completa con los 2 l de agua fría.",
+    "Cuando esté a 20-24 °C, añade la levadura rehidratada y la mitad del nutriente. Llena el recipiente a 3/4 con cierre de fermentación.",
+    "Fermenta a 18-22 °C. A los 3 días, añade el resto del nutriente. Verás burbujas durante 2-4 semanas.",
+    "Cuando el cierre apenas burbujee y la densidad dé la misma lectura 3 días seguidos, trasvasa sin arrastrar los posos.",
+    "Madura 2-6 meses en recipiente lleno con cierre. Embotella sin gas cuando esté clara y estable, y guarda en un lugar fresco."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Hidromiel seco",
+    "ratio": "1 kg de miel por 3 l de agua (en torno a 10 % vol.)",
+    "note": "Levadura de vino seca; el grado es aproximado y depende de la miel y de la levadura."
+   },
+   {
+    "use": "Hidromiel semidulce",
+    "ratio": "1,3 kg de miel por 3 l de agua",
+    "note": "Más azúcar de partida (en torno a 12-13 % vol. si fermenta del todo); queda algo de azúcar residual solo si la levadura se agota antes."
+   },
+   {
+    "use": "Hidromiel ligera",
+    "ratio": "700 g de miel por 3 l de agua (en torno a 7 %)",
+    "note": "Más rápida y para beber joven."
+   },
+   {
+    "use": "Levadura",
+    "ratio": "1 g por litro",
+    "note": "Dosis aproximada; sigue también el envase de tu levadura. Nutriente en dos dosis."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vino-de-arroz-casero",
+    "name": "Vino de arroz casero",
+    "note": "Otra fermentación alcohólica para cocina."
+   },
+   {
+    "id": "miel-y-azucares",
+    "name": "Miel y azúcares",
+    "note": "Elige la miel."
+   },
+   {
+    "id": null,
+    "name": "Melomel",
+    "note": "Con fruta; la fruta aporta acidez y color."
+   }
+  ],
+  "keys": [
+   "Higiene total: desinfectante sin aclarado y utensilios limpios.",
+   "La miel no lleva nutrientes: ponlos o la fermentación se atasca y huele a azufre.",
+   "No hervir la miel; con 60 °C basta.",
+   "Embotella solo cuando la densidad sea estable: una botella con azúcar residual y levadura viva puede reventar.",
+   "Temperatura estable de 18-22 °C; más calor da sabores de disolvente.",
+   "Lleva alcohol: no se sirve como bebida sin alcohol y se avisa en la carta. Moho peludo o color rosa: se tira todo."
+  ],
+  "errors": [
+   {
+    "p": "Fermentación parada",
+    "fix": "Falta de nutriente o frío. Sube a 20 °C, airea y añade un poco de levadura nueva."
+   },
+   {
+    "p": "Olor a huevos podridos",
+    "fix": "Falta de nutriente. Airea suavemente y deja reposar."
+   },
+   {
+    "p": "Sabor a alcohol fuerte y áspero",
+    "fix": "Se fermentó muy caliente. Madura más tiempo y baja la temperatura."
+   },
+   {
+    "p": "Botellas que explotan",
+    "fix": "Se embotelló sin estar estable y con gas. Usa botellas aptas, guarda en frío y abre con cuidado, tapando el tapón con un paño."
+   }
+  ],
+  "history": "La miel fermentada es una de las bebidas alcohólicas más antiguas y se encuentra en muchas culturas. La versión moderna de hidromiel con levadura seca y control de temperatura es la que se usa hoy.",
+  "uses": [
+   "Reducción para glasear aves y cerdo a la brasa",
+   "Aliños con vinagre y mostaza",
+   "Salsas de queso de cabra",
+   "Postres con fruta o queso",
+   "Para beber fría"
+  ],
+  "keep": "Embotellada y en lugar fresco, un año o más. Abierta, en frío, 1-2 semanas.",
+  "pro": "Se hace en lotes de 10-20 l con tiempo de maduración. Para cocina conviene mantenerla algo dulce y con acidez media. Lleva registro de densidad y fechas.",
+  "related": [
+   "miel-y-azucares",
+   "microbios-de-la-fermentacion",
+   "vinos-y-licores",
+   "vino-de-arroz-casero",
+   "sidra-y-cerveza-en-cocina",
+   "ph-y-acidez"
+  ]
+ },
+ {
+  "id": "doubanjiang-casero",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Doubanjiang casero",
+  "name_en": "Homemade doubanjiang (fermented broad bean and chile paste)",
+  "aka": [
+   "doubanjiang",
+   "dou ban jiang",
+   "pasta de haba y chile",
+   "pasta picante de haba",
+   "pixian doubanjiang",
+   "salsa de haba fermentada"
+  ],
+  "summary": "Pasta fermentada de haba y chile, salada y picante, para freír en aceite como base de la cocina de Sichuan.",
+  "what": "Pasta de habas fermentadas con chile fresco y mucha sal. La versión más conocida lleva el nombre de Pixian, en Sichuan, y madura en tinajas durante meses o años. Se fríe en aceite hasta que suelta color rojo y aroma. Es uno de los condimentos de [[pastas-fermentadas-de-asia]]. Esta es una versión práctica de cocina, con habas cocidas y koji de arroz comprado (más seguro que dejar que el moho aparezca solo); no pretende ser la receta tradicional de tinaja.",
+  "base": {
+   "for": "Aprox. 1,4 kg",
+   "items": [
+    [
+     "Habas secas peladas, remojadas y cocidas",
+     "600 g"
+    ],
+    [
+     "Koji de arroz",
+     "200 g"
+    ],
+    [
+     "Guindillas frescas rojas picadas",
+     "500 g"
+    ],
+    [
+     "Sal sin yodo",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Remoja las habas 12-16 h y cuécelas hasta que se aplasten con los dedos (45-60 min). Escúrrelas bien y deja que se enfríen a menos de 35 °C.",
+    "Pica las guindillas y mézclalas enseguida con la sal: no las dejes sin sal.",
+    "Mezcla habas, koji y chile salado con guantes limpios, hasta una pasta gruesa. Llena un tarro apretando para sacar el aire.",
+    "Cubre con 1 cm de sal, tapa con papel y deja a 20-25 °C, a la sombra, 2-3 meses (hasta 6 si quieres más oscura).",
+    "Remueve cada semana con cuchara limpia. Retira cualquier capa blanca superficial y vuelve a poner sal si hace falta."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal total",
+    "ratio": "150 g en 1,45 kg (10 %)",
+    "note": "No bajes de este porcentaje."
+   },
+   {
+    "use": "Koji sobre habas",
+    "ratio": "1 parte de koji por 3 de habas cocidas",
+    "note": "Aporta enzimas y sabor."
+   },
+   {
+    "use": "Chile sobre la pasta",
+    "ratio": "1 parte de chile por 1,6 de habas y koji (500 g frente a 800 g)",
+    "note": "Más chile da más picor y más agua: no bajes la sal."
+   },
+   {
+    "use": "Uso en cocina",
+    "ratio": "1 cucharada (15 g) por 2 de aceite",
+    "note": "Freír a fuego medio hasta que el aceite salga rojo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "gochujang-casero",
+    "name": "Gochujang casero",
+    "note": "Pasta coreana con arroz y chile."
+   },
+   {
+    "id": "miso-de-garbanzo-casero",
+    "name": "Miso de garbanzo casero",
+    "note": "Otro fermento con koji y sal."
+   },
+   {
+    "id": null,
+    "name": "Doubanjiang con chile seco",
+    "note": "Con chile seco en polvo, menos agua y más picor."
+   }
+  ],
+  "keys": [
+   "La sal mínima es 10 % del total; esta pasta se conserva sobre todo por la sal.",
+   "Koji comprado, blanco o crema. Moho verde, negro, azul, rosa o naranja en la superficie: tirar todo.",
+   "Todo bajo la capa de sal y con papel en contacto con la pasta.",
+   "El chile fresco aporta agua: no reduzcas la sal para compensar.",
+   "Esta pasta no se pasteuriza: cuando madura, pasa a frío.",
+   "No uses el líquido ni la pasta si huele a podrido."
+  ],
+  "errors": [
+   {
+    "p": "Moho superficial de colores",
+    "fix": "Se descarta toda la pasta; no se rasca."
+   },
+   {
+    "p": "Película blanca lisa",
+    "fix": "Es levadura (kahm). Retírala y añade sal por encima."
+   },
+   {
+    "p": "Sabor muy ácido",
+    "fix": "Fermentó con demasiado calor. Baja la temperatura y alarga."
+   },
+   {
+    "p": "Demasiado líquida",
+    "fix": "Exceso de humedad por el chile. Más habas, menos chile o escurre el chile al picarlo; también se puede reducir friéndola al usarla."
+   }
+  ],
+  "history": "La pasta de haba y chile es un pilar de la cocina de Sichuan y se hace de forma tradicional en tinajas durante mucho tiempo. En cocinas fuera de China se ha convertido en un condimento de autor.",
+  "uses": [
+   "Pescado y tofu con salsa picante",
+   "Caldos y salteados",
+   "Glaseados para pollo y costillas a la brasa",
+   "Mantequillas compuestas",
+   "Marinadas"
+  ],
+  "keep": "En frío, un año o más, siempre cubierta con una capa de sal o de aceite limpio, y sin aire. No la guardes sumergida en aceite a temperatura ambiente (riesgo de botulismo).",
+  "pro": "Haz una tanda de 5 kg al año y deja madurar. Para el servicio, fríe la pasta en aceite y guarda ese aceite rojo. Anota el porcentaje de sal y la fecha de cada tarro.",
+  "related": [
+   "pastas-fermentadas-de-asia",
+   "miso-y-koji",
+   "gochujang-casero",
+   "salsa-de-ajo-y-chile-de-sichuan",
+   "salsa-xo-y-aceites-de-chile",
+   "chiles-secos-y-frescos"
+  ]
+ },
+ {
+  "id": "kvass",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Kvas",
+  "name_en": "Kvass",
+  "aka": [
+   "kvass",
+   "kvas de centeno",
+   "kvas de pan",
+   "bebida de pan de centeno",
+   "quas"
+  ],
+  "summary": "Bebida ligera hecha con pan de centeno tostado, agua y azúcar, fermentada un par de días: acidez suave y malta.",
+  "what": "El kvas es una bebida tradicional de Europa del Este que se hace dejando fermentar una infusión de pan de centeno tostado con un poco de azúcar y levadura. Tiene pocos grados de alcohol (suele quedar entre 0,5 y 1,5 % aproximadamente, y sube si se deja más tiempo) y un sabor entre malta, pan y acidez fresca. En cocina sirve de base de sopas frías y de reducciones. Es un buen aprovechamiento del [[pan-del-dia-y-pan-viejo]].",
+  "base": {
+   "for": "3 l",
+   "items": [
+    [
+     "Pan de centeno duro, en dados",
+     "250 g"
+    ],
+    [
+     "Agua sin cloro",
+     "3 l"
+    ],
+    [
+     "Azúcar (4 % sobre el agua)",
+     "120 g"
+    ],
+    [
+     "Levadura seca de panadería o de cerveza",
+     "1 g"
+    ],
+    [
+     "Pasas",
+     "30 g"
+    ]
+   ],
+   "steps": [
+    "Tuesta el pan a 150-160 °C durante 15-20 min hasta que esté oscuro, sin quemar.",
+    "Cubre el pan con 3 l de agua a 85-90 °C. Tapa y deja infusionar 6-8 h.",
+    "Cuela con lienzo sin apretar. Debe quedar un líquido ambarino; si hay mucho almidón, deja reposar y decanta.",
+    "Con el líquido a menos de 30 °C, añade el azúcar, las pasas y la levadura disuelta en un poco de líquido tibio.",
+    "Fermenta tapado con paño 12-24 h a 20-24 °C hasta que haga espuma y burbujas finas.",
+    "Embotella en botellas de presión sin llenar más del 85 %, con una pasa en cada una. Deja 12-24 h a 20 °C y pasa a frío."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Infusión",
+    "ratio": "80 g de pan por litro de agua",
+    "note": "Más pan, más color y cuerpo."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "4 % del peso del agua (40 g por litro)",
+    "note": "No subas: más azúcar, más gas y más alcohol."
+   },
+   {
+    "use": "Levadura",
+    "ratio": "0,3 g por litro",
+    "note": "Una pizca basta."
+   },
+   {
+    "use": "Sopa fría (okroshka)",
+    "ratio": "250 ml por ración",
+    "note": "Con verdura picada, huevo y hierbas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-centeno",
+    "name": "Pan de centeno",
+    "note": "La base de la bebida."
+   },
+   {
+    "id": "masa-madre",
+    "name": "Masa madre",
+    "note": "Se puede arrancar con masa madre en lugar de levadura."
+   },
+   {
+    "id": null,
+    "name": "Kvas blanco con remolacha",
+    "note": "Variante con remolacha o fruta que tiñe y aporta acidez."
+   }
+  ],
+  "keys": [
+   "Tuesta el pan hasta oscuro sin quemar: aporta color y malta; el quemado amarga.",
+   "No pases de 24 h antes de embotellar: más tiempo, más alcohol y acidez.",
+   "Botella apta para gas (cierre mecánico, cava o cerveza); una botella normal de vidrio puede reventar.",
+   "Pasa a la cámara en cuanto haya presión; abre siempre sobre el fregadero y con un paño sobre el tapón.",
+   "Higiene de recipientes y paño. Si aparece moho peludo de color, se tira todo.",
+   "El kvas casero no es una bebida sin alcohol: no se sirve como tal."
+  ],
+  "errors": [
+   {
+    "p": "Muy ácido o con olor a vinagre",
+    "fix": "Fermentó demasiado. Acorta tiempo y baja la temperatura."
+   },
+   {
+    "p": "Turbio y espeso",
+    "fix": "Almidón del pan. Deja reposar y decanta antes de fermentar."
+   },
+   {
+    "p": "Sin burbuja",
+    "fix": "Frío o poca levadura. Sube a 22 °C y espera 12 h más."
+   },
+   {
+    "p": "Amargo",
+    "fix": "Pan demasiado tostado. Tuesta menos."
+   }
+  ],
+  "history": "El kvas es una bebida tradicional en Rusia y en otros países de Europa del Este, de las más antiguas de la región. Se hace desde hace siglos con pan de centeno y se bebe frío en verano.",
+  "uses": [
+   "Bebida fría",
+   "Base de okroshka",
+   "Reducción para salsas de carne",
+   "Marinada de cerdo",
+   "Aliño con mostaza"
+  ],
+  "keep": "En frío, 1-2 semanas, siempre en botella cerrada. Pierde burbuja con el tiempo.",
+  "pro": "Aprovecha el pan duro de cada día; tuéstalo y congélalo hasta tener 2 kg. Haz tandas de 10 l en cubo alimentario y embotella en frío. Si lo usas para salsa, reduce a la mitad y ajusta con acidez.",
+  "related": [
+   "pan-de-centeno",
+   "pan-del-dia-y-pan-viejo",
+   "masa-madre",
+   "microbios-de-la-fermentacion",
+   "kombucha-y-fermentados-de-bebida",
+   "levaduras-y-gasificantes"
+  ]
+ },
+ {
+  "id": "natto",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Natto",
+  "name_en": "Natto (fermented soybeans)",
+  "aka": [
+   "nattō",
+   "soja fermentada con Bacillus",
+   "habas de soja pegajosas",
+   "soja fermentada japonesa"
+  ],
+  "summary": "Soja cocida y fermentada con Bacillus subtilis a 40 °C durante 20-24 h: hilos pegajosos, olor fuerte y sabor a umami; se come sobre arroz.",
+  "what": "Es soja cocida que fermenta con el bacilo del natto (Bacillus subtilis var. natto). El resultado es una masa con hilos pegajosos, olor amoniacal suave y sabor intenso, muy japonés. Se hace en casa con natto comprado como cultivo. El método depende de la temperatura estable y de la higiene, más que de recetas complicadas. Para otras sojas fermentadas, ver [[miso-y-koji]] y [[soja-y-derivados]]; para el contexto microbiano, [[microbios-de-la-fermentacion]].",
+  "base": {
+   "for": "Aprox. 600 g de natto",
+   "items": [
+    [
+     "Soja seca de grano pequeño",
+     "250 g"
+    ],
+    [
+     "Natto comercial vivo (cultivo)",
+     "5 g"
+    ],
+    [
+     "Agua caliente hervida y templada",
+     "1 cucharada"
+    ]
+   ],
+   "steps": [
+    "Remoja la soja 12-16 h. Escúrrela y cuécela a presión 30-40 min, o al vapor 3 h, hasta que se aplaste fácil con el dedo.",
+    "Escurre y deja que baje a 40-45 °C. Debe seguir tibia al tacto, no hirviendo.",
+    "Disuelve el natto comercial en el agua templada y mézclalo con la soja con cuchara limpia.",
+    "Reparte en recipientes de vidrio o acero previamente hervidos o escaldados con agua a 90 °C, de 3-4 cm de espesor. Tapa con film con agujeros pequeños.",
+    "Incuba a 38-42 °C durante 20-24 h (no pases de 43 °C), con un roner con baño o un horno a 40 °C con termómetro. Comprueba la temperatura de verdad, no confíes en el dial.",
+    "Enfría a 4 °C y madura 24-48 h en frío antes de comer: gana aroma y los hilos se asientan. Congelado dura meses."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cultivo",
+    "ratio": "Aproximadamente 1 % del peso de soja cocida",
+    "note": "5 g sobre unos 600 g de soja cocida; sigue la dosis del cultivo si usas esporas de natto en polvo."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "250 g de soja seca dan unos 600 g cocidos",
+    "note": "La soja seca multiplica su peso por 2-2,5 al cocerse."
+   },
+   {
+    "use": "Incubación",
+    "ratio": "38-42 °C y 20-24 h",
+    "note": "Por debajo de 36 °C sale lento y entra flora indeseable; por encima de 43 °C se frena el bacilo."
+   },
+   {
+    "use": "Aliño",
+    "ratio": "1 parte de natto por 1 de salsa de soja",
+    "note": "Mostaza, cebolleta y huevo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tempeh-y-seitan",
+    "name": "Tempeh",
+    "note": "Soja fermentada con moho, no con bacilo; se corta en lonchas."
+   },
+   {
+    "id": "miso-y-koji",
+    "name": "Miso",
+    "note": "Soja con koji y sal, en pasta."
+   },
+   {
+    "id": null,
+    "name": "Natto de habas o de otras legumbres",
+    "note": "Se hacen igual con otros granos, con resultados variables."
+   }
+  ],
+  "keys": [
+   "La soja debe quedar muy blanda; si está dura, no fermenta bien.",
+   "Mantén 38-42 °C estables con roner o termostato y comprueba con termómetro.",
+   "Higiene: recipientes escaldados, manos limpias y siembra con la soja aún tibia; las esporas del cultivo aguantan el calor, los contaminantes no.",
+   "Olor a amoníaco muy fuerte, a podrido, moho o color anormal: se tira. El olor a amoníaco ligero es normal.",
+   "Los hilos pegajosos se forman al batir con palillos."
+  ],
+  "errors": [
+   {
+    "p": "Sin hilos, seco",
+    "fix": "Poco cultivo o poco calor. Sube a 40 °C y alarga 4-6 h."
+   },
+   {
+    "p": "Olor a amoníaco fuerte",
+    "fix": "Se pasó de tiempo. Acorta a 20 h y enfría antes."
+   },
+   {
+    "p": "Contaminación o baba verde",
+    "fix": "Se descarta; revisa higiene y temperatura."
+   },
+   {
+    "p": "Sabor muy fuerte",
+    "fix": "Madura menos en frío o mezcla con arroz y aliño."
+   }
+  ],
+  "history": "El natto es un alimento tradicional japonés de soja fermentada y se come sobre todo en el desayuno. La elaboración actual usa cultivos seleccionados, mientras que antes se fermentaba con paja de arroz.",
+  "uses": [
+   "Arroz con natto, huevo y cebolleta",
+   "Rollitos de sushi",
+   "Tostas con mostaza y soja",
+   "Sopas de miso",
+   "Salsas y untables ásperos"
+  ],
+  "keep": "En frío, 5-7 días. Congelado en porciones, 2-3 meses; descongela en nevera.",
+  "pro": "Se produce en lotes de 2 kg en bandejas de acero, con incubadora o roner. Etiqueta con la hora de inicio. Para servicio, sirve frío con arroz caliente y un toque ácido.",
+  "related": [
+   "soja-y-derivados",
+   "miso-y-koji",
+   "tempeh-y-seitan",
+   "microbios-de-la-fermentacion",
+   "arroz-japones-y-al-vapor",
+   "pastas-fermentadas-de-asia"
+  ]
+ },
+ {
+  "id": "amazake",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Amazake",
+  "name_en": "Amazake (sweet rice koji drink)",
+  "aka": [
+   "amazake de koji",
+   "bebida dulce de arroz y koji",
+   "arroz dulce japonés"
+  ],
+  "summary": "Arroz cocido y koji mantenidos a 55-60 °C durante 8-10 h: papilla dulce, sin fermentación alcohólica, para beber, endulzar y suavizar aliños.",
+  "what": "Las enzimas del koji rompen el almidón del arroz en azúcares sencillos a 55-60 °C, sin añadir azúcar. Queda una papilla dulce, con notas de arroz y de fruta, que se bebe tibia o fría y que en cocina sirve para endulzar y dar cuerpo a aliños y marinadas. No es una fermentación alcohólica y se diferencia del [[vino-de-arroz-casero]]. Para entender el koji, ver [[miso-y-koji]].",
+  "base": {
+   "for": "Aprox. 900 g",
+   "items": [
+    [
+     "Arroz cocido tierno y húmedo",
+     "300 g"
+    ],
+    [
+     "Koji de arroz seco",
+     "200 g"
+    ],
+    [
+     "Agua a 60 °C",
+     "400 ml"
+    ]
+   ],
+   "steps": [
+    "Cuece el arroz algo más blando de lo normal y déjalo templar a 60 °C.",
+    "Desmenuza el koji con las manos limpias y mézclalo con el arroz.",
+    "Añade el agua a 60 °C y remueve hasta que no haya grumos. Debe quedar a 55-60 °C.",
+    "Mantén esa temperatura 8-10 h, bien tapado (roner con bolsa, horno a 60 °C o termo). Remueve cada 2-3 h.",
+    "Cuando el sabor sea muy dulce, calienta a 80 °C durante 10 min para parar las enzimas.",
+    "Enfría rápido y guarda en frío. Se puede triturar para dejarlo fino."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Amazake base",
+    "ratio": "300 g de arroz cocido, 200 g de koji y 400 ml de agua",
+    "note": "55-60 °C y 8-10 h."
+   },
+   {
+    "use": "Bebida",
+    "ratio": "1 parte de amazake por 1 de agua",
+    "note": "Con jengibre o limón."
+   },
+   {
+    "use": "Aliño",
+    "ratio": "100 g de amazake, 30 ml de vinagre y 50 ml de aceite",
+    "note": "Sal al final."
+   },
+   {
+    "use": "Marinada",
+    "ratio": "100 g por kilo de pescado o aves, 2-4 h",
+    "note": "Seca antes de la brasa: el azúcar quema."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vino-de-arroz-casero",
+    "name": "Vino de arroz casero",
+    "note": "Con levadura china y alcohol."
+   },
+   {
+    "id": "miso-y-koji",
+    "name": "Miso y koji",
+    "note": "Otros usos del koji."
+   },
+   {
+    "id": null,
+    "name": "Shio koji",
+    "note": "Koji con sal; marinada, no es dulce."
+   }
+  ],
+  "keys": [
+   "Mantén 55-60 °C: por encima de 65 °C se inactivan las enzimas; por debajo de 50 °C se estropea.",
+   "No pases de 12 h a esa temperatura o se agria.",
+   "Para el koji usa arroz seco comprado y de buena calidad.",
+   "Calienta a 80 °C al final si lo quieres estable.",
+   "Moho o olor agrio: se tira."
+  ],
+  "errors": [
+   {
+    "p": "Poco dulce",
+    "fix": "Temperatura baja o poco tiempo. Sube a 58 °C y alarga 2-3 h."
+   },
+   {
+    "p": "Agrio",
+    "fix": "Estuvo mucho tiempo bajo 50 °C. Se tira y se repite."
+   },
+   {
+    "p": "Grumoso",
+    "fix": "Arroz poco blando o poco removido. Tritura."
+   },
+   {
+    "p": "Quema en la brasa",
+    "fix": "Mucho azúcar. Seca y pincela solo al final."
+   }
+  ],
+  "history": "El amazake es una bebida tradicional japonesa de arroz y koji y se toma desde hace siglos, tibia en invierno. En cocina moderna se usa como edulcorante y base de aliños.",
+  "uses": [
+   "Aliños y vinagretas",
+   "Marinada ligera de pescado y aves",
+   "Postres y helados",
+   "Bebida templada",
+   "Sustituto de azúcar en salsas"
+  ],
+  "keep": "En frío, 5-7 días. Congelado en porciones, 3 meses.",
+  "pro": "Se hace en lotes de 3-5 kg con roner o baño. Etiqueta hora de inicio y fin, y prueba antes de parar. Para servicio, mantén frío y bien tapado.",
+  "related": [
+   "miso-y-koji",
+   "vino-de-arroz-casero",
+   "arroz-japones-y-al-vapor",
+   "pastas-fermentadas-de-asia",
+   "baja-temperatura",
+   "miel-y-azucares"
+  ]
+ },
+ {
+  "id": "miso-de-garbanzo-casero",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Miso de garbanzo casero",
+  "name_en": "Homemade chickpea miso",
+  "aka": [
+   "miso de garbanzos",
+   "miso sin soja",
+   "garbanzo miso",
+   "miso mediterráneo"
+  ],
+  "summary": "Garbanzo cocido, koji de arroz y sal maduros 3-12 meses: pasta salada y umami, sin soja, para salsas, glaseados y aliños.",
+  "what": "Un miso se hace con legumbre cocida, koji y sal. Con garbanzo sale una pasta clara, dulce y de sabor limpio, que se parece más a un miso blanco que al de soja. Es una forma de aprovechar legumbre mediterránea y aprender [[miso-y-koji]] con otro grano. La sal y la maduración la conservan. Más sobre la legumbre en [[coccion-de-legumbres]] y [[untables-de-legumbre]].",
+  "base": {
+   "for": "Aprox. 1,7 kg",
+   "items": [
+    [
+     "Garbanzos cocidos muy blandos, escurridos",
+     "1 kg"
+    ],
+    [
+     "Koji de arroz seco",
+     "500 g"
+    ],
+    [
+     "Sal sin yodo",
+     "170 g"
+    ],
+    [
+     "Sal para cubrir la superficie",
+     "20 g"
+    ],
+    [
+     "Agua de cocción de los garbanzos",
+     "hasta 100 ml"
+    ]
+   ],
+   "steps": [
+    "Remoja unos 450 g de garbanzos secos 12 h y cuécelos 2 h hasta que se deshagan. Escurre, guarda un poco de agua y deja templar a menos de 35 °C.",
+    "Aplasta los garbanzos con robot o pasapurés hasta una pasta gruesa.",
+    "Mezcla el koji con los 170 g de sal. Incorpora a la pasta y mezcla hasta que quede uniforme; añade agua de cocción solo si está seca.",
+    "Haz bolas y lánzalas al fondo de un recipiente limpio para sacar el aire. Aplana y cubre con film en contacto.",
+    "Cubre con 20 g de sal, pon un peso de 1/3 del peso de la pasta y tapa.",
+    "Madura a 20-25 °C entre 3 meses (claro) y 12 (oscuro). Revisa cada mes que no haya moho de color."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal total",
+    "ratio": "170 g en 1,67 kg (10 %)",
+    "note": "Más sal es más seguro y lento; menos de 8 % es arriesgado."
+   },
+   {
+    "use": "Koji",
+    "ratio": "1 parte por 2 de garbanzo cocido",
+    "note": "Más koji, más dulce y rápido."
+   },
+   {
+    "use": "Peso",
+    "ratio": "1/3 del peso de la pasta",
+    "note": "Para que no entre aire."
+   },
+   {
+    "use": "Uso",
+    "ratio": "15-30 g por 100 ml de salsa",
+    "note": "Fuera del fuego."
+   }
+  ],
+  "variants": [
+   {
+    "id": "miso-y-koji",
+    "name": "Miso y koji",
+    "note": "Base de miso con soja."
+   },
+   {
+    "id": "untables-de-legumbre",
+    "name": "Untables de legumbre",
+    "note": "Usos del garbanzo sin fermentar."
+   },
+   {
+    "id": null,
+    "name": "Miso de otras legumbres",
+    "note": "Con alubia, lenteja o haba; cambia el color y el dulzor."
+   }
+  ],
+  "keys": [
+   "Garbanzo muy blando y templado antes de mezclar, para no matar el koji.",
+   "Sal pesada y repartida; la capa de sal arriba protege.",
+   "Evita el aire con film en contacto y un peso.",
+   "Moho de color (verde, negro, rosa, naranja) o olor a podrido: se tira todo.",
+   "Madura a temperatura estable y a oscuras."
+  ],
+  "errors": [
+   {
+    "p": "Moho de color",
+    "fix": "Se descarta toda la tanda; no se rasca."
+   },
+   {
+    "p": "Líquido oscuro arriba",
+    "fix": "Es el tamari natural. Mézclalo o úsalo."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Úsalo en pequeñas cantidades. No bajes la sal por debajo del 9-10 %: es lo que lo protege durante la maduración."
+   },
+   {
+    "p": "Seco y duro",
+    "fix": "Poca agua de cocción. Añade un poco al mezclar."
+   }
+  ],
+  "history": "El miso es una pasta de soja fermentada con origen en Asia oriental. La versión con garbanzo es una adaptación moderna que se hace en cocinas que trabajan legumbre local o buscan versiones sin soja.",
+  "uses": [
+   "Glaseado de verduras y pescado a la brasa",
+   "Salsas y mantequillas compuestas",
+   "Aliños y vinagretas",
+   "Sopas y cremas",
+   "Untar tostas con aceite"
+  ],
+  "keep": "A temperatura de 4 °C y bien cubierto, un año o más. Se guarda en frío cuando madura.",
+  "pro": "Se prepara en lotes de 5-10 kg en cubos con tapa y se etiqueta con fecha y peso de sal. Cada tarro se abre solo para sacar y se vuelve a cubrir.",
+  "related": [
+   "miso-y-koji",
+   "coccion-de-legumbres",
+   "untables-de-legumbre",
+   "lenteja-y-garbanzo-por-variedades",
+   "dengaku-y-misos-glaseados",
+   "pastas-fermentadas-de-asia"
+  ]
+ },
+ {
+  "id": "salsa-de-soja-casera",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Salsa de soja casera",
+  "name_en": "Homemade soy sauce (shoyu)",
+  "aka": [
+   "shoyu casero",
+   "soja fermentada líquida",
+   "shōyu",
+   "salsa de soja artesanal",
+   "moromi"
+  ],
+  "summary": "Soja cocida y trigo tostado con koji, curados en salmuera 6-12 meses y prensados: un proyecto largo, de sabor mucho más profundo que el de una salsa rápida.",
+  "what": "La salsa de soja se hace en dos fases. Primero se cultiva koji sobre soja cocida y trigo tostado; luego esa masa se mezcla con salmuera y madura meses (el moromi) hasta que se prensa. Sale un líquido salado, oscuro y aromático. La sal protege el moromi: baja el agua disponible, frena a bacterias dañinas y mohos, y deja trabajar a las enzimas del koji y a las levaduras que toleran la sal. Contiene gluten y soja. El koji se explica en [[miso-y-koji]] y el resultado se relaciona con [[soja-y-derivados]].",
+  "base": {
+   "for": "Aprox. 1,3-1,6 l de salsa",
+   "items": [
+    [
+     "Soja seca",
+     "500 g"
+    ],
+    [
+     "Trigo en grano tostado y triturado grueso",
+     "500 g"
+    ],
+    [
+     "Esporas de koji (tane koji)",
+     "1 g"
+    ],
+    [
+     "Sal sin yodo (salmuera al 24 %)",
+     "460 g"
+    ],
+    [
+     "Agua hervida y fría",
+     "1,46 l"
+    ]
+   ],
+   "steps": [
+    "Remoja la soja 12-16 h y cuécela a presión 30-40 min hasta que se aplaste con facilidad. Escurre.",
+    "Tuesta el trigo en seco hasta que huela a pan y tritúralo grueso, sin hacer harina.",
+    "Mezcla soja templada (a 35-40 °C) y trigo. Espolvorea las esporas y reparte bien.",
+    "Incuba a 28-32 °C durante 44-48 h en bandeja con paño húmedo, removiendo a las 20 h. El interior no debe pasar de 40 °C. Se cubre de un moho blanco, luego verde-amarillo suave. Pesa el koji terminado (unos 1,6 kg).",
+    "Disuelve la sal en el agua (salmuera al 24 %, con calor suave si hace falta; enfría antes de mezclar) y mézclala con el koji en un recipiente limpio: por cada 1 kg de koji, 1,2 kg de salmuera (aquí, unos 1,9 kg).",
+    "Madura 6-12 meses a 20-25 °C con tapa floja o paño (suelta gas), removiendo cada semana el primer mes y luego cada mes. Prensa con lienzo, pasteuriza el líquido a 80 °C 10 min y deja reposar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salmuera",
+    "ratio": "24 % de sal (460 g en 1,9 kg)",
+    "note": "Sobre toda la masa, el moromi queda en torno al 13 % de sal (cerca del 18-20 % en la parte líquida, que es lo habitual). No bajes."
+   },
+   {
+    "use": "Koji",
+    "ratio": "1 parte de koji por 1,2 de salmuera",
+    "note": "La masa debe quedar como una papilla espesa."
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "1 kg de koji da 0,8-1 l de líquido",
+    "note": "Según la presión; con 1,6 kg de koji, unos 1,3-1,6 l antes de pasteurizar."
+   },
+   {
+    "use": "Uso",
+    "ratio": "Como la salsa comercial, con prudencia",
+    "note": "Pruébala antes de ajustar sal en un plato."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tare-japonesa",
+    "name": "Tare japonesa",
+    "note": "Salsa de soja base con mirin y caldo."
+   },
+   {
+    "id": "teriyaki-y-glaseados-de-soja",
+    "name": "Teriyaki",
+    "note": "Glaseado con salsa de soja."
+   },
+   {
+    "id": null,
+    "name": "Tamari casero",
+    "note": "Con soja y poco o nada de trigo."
+   }
+  ],
+  "keys": [
+   "Esporas de fuente fiable: no se deja a la intemperie un koji espontáneo.",
+   "Controla la temperatura de la incubación: si pasa de 40 °C, se quema el cultivo y huele a amoníaco.",
+   "Salmuera pesada y completa; el moromi no se hace con menos sal. Pesa el koji y calcula la salmuera sobre ese peso.",
+   "Remueve y airea al principio y luego deja reposar.",
+   "Moho de colores (rosa, naranja, negro) o olor a podrido: se tira todo."
+  ],
+  "errors": [
+   {
+    "p": "Olor a amoníaco en la incubación",
+    "fix": "Se pasó de calor o tiempo. Rehaz con menos espesor."
+   },
+   {
+    "p": "Película blanca en el moromi",
+    "fix": "Es levadura. Retira y remueve."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Poco tiempo. Alarga hasta 12 meses."
+   }
+  ],
+  "history": "La salsa de soja nace en Asia oriental, ligada a las pastas de soja fermentada. En Japón se hace con soja y trigo a partes iguales.",
+  "uses": [
+   "Marinadas de carne a la brasa",
+   "Glaseados y salsas de pescado",
+   "Aliños con limón y aceite",
+   "Caldos y arroces"
+  ],
+  "keep": "Embotellada tras la pasteurización, en frío, 1 año. Una vez abierta, 3 meses en frío.",
+  "pro": "Una tanda de 10 kg de koji al año en cubos, prensada con prensa de vino. Anota fecha, sal y temperatura; huele fuerte, planifica el sitio.",
+  "related": [
+   "miso-y-koji",
+   "soja-y-derivados",
+   "pastas-fermentadas-de-asia",
+   "teriyaki-y-glaseados-de-soja",
+   "tare-japonesa",
+   "umami-y-fondo"
+  ]
+ },
+ {
+  "id": "gochujang-casero",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Gochujang casero",
+  "name_en": "Homemade gochujang",
+  "aka": [
+   "gochujang",
+   "pasta de chile coreana",
+   "pasta fermentada de chile",
+   "pasta picante coreana"
+  ],
+  "summary": "Pasta coreana de chile en polvo y arroz glutinoso sacarificado, en versión práctica con miso de soja en lugar del meju tradicional: dulce, picante y salada, para salsas y marinadas.",
+  "what": "El gochujang tradicional lleva gochugaru (chile coreano en polvo), arroz glutinoso, sal y meju en polvo (bloques de soja fermentada y seca), y madura meses en tinaja. Esta ficha no es esa receta: es una versión práctica de cocina, que sustituye el meju en polvo por miso de soja y sacarifica el arroz con malta de cebada. Se parece en el dulce, el picante y el umami, pero no es auténtico gochujang tradicional. Entra en la familia de [[pastas-fermentadas-de-asia]] y se basa en [[miso-y-koji]].",
+  "base": {
+   "for": "Aprox. 1 kg",
+   "items": [
+    [
+     "Harina de arroz glutinoso",
+     "250 g"
+    ],
+    [
+     "Agua",
+     "700 ml"
+    ],
+    [
+     "Malta de cebada en polvo",
+     "80 g"
+    ],
+    [
+     "Gochugaru (chile coreano en polvo)",
+     "250 g"
+    ],
+    [
+     "Miso de soja",
+     "120 g"
+    ],
+    [
+     "Sal sin yodo",
+     "100 g"
+    ]
+   ],
+   "steps": [
+    "Cuece la harina con el agua a 80 °C hasta que se espese como una crema y deja bajar a 60 °C.",
+    "Añade la malta, remueve y mantén a 58-60 °C 4-6 h hasta que esté dulce y fluida (baño o horno).",
+    "Hierve a fuego suave 30-45 min, removiendo sin parar (se pega), hasta que quede en torno a 600 g; deja templar a 40 °C.",
+    "Mezcla el gochugaru, el miso y la sal con el almíbar. Debe quedar una pasta espesa y rojiza.",
+    "Pasa a un tarro limpio apretando; cubre con 1 cm de sal o film en contacto y tapa floja.",
+    "Madura a 20-25 °C una semana (versión rápida) y después en frío; mejora durante un mes o más."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Sal total",
+    "ratio": "100 g en 1,07 kg (9-10 %)",
+    "note": "No bajes de 8 %. El miso aporta algo más de sal."
+   },
+   {
+    "use": "Arroz y agua",
+    "ratio": "1 parte de harina por 2,8 de agua",
+    "note": "Se cuece y se reduce."
+   },
+   {
+    "use": "Marinada",
+    "ratio": "100 g por kilo de carne, 4-12 h",
+    "note": "Con soja, ajo y azúcar."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "30 g por 100 g de mayonesa",
+    "note": "Con limón."
+   }
+  ],
+  "variants": [
+   {
+    "id": "doubanjiang-casero",
+    "name": "Doubanjiang casero",
+    "note": "Pasta china de haba y chile."
+   },
+   {
+    "id": "pastas-fermentadas-de-asia",
+    "name": "Pastas fermentadas de Asia",
+    "note": "Visión comparada."
+   },
+   {
+    "id": null,
+    "name": "Gochujang con meju en polvo",
+    "note": "La forma tradicional: meju en polvo (meju garu) en lugar del miso, y maduración larga."
+   },
+   {
+    "id": null,
+    "name": "Ssamjang",
+    "note": "Gochujang y doenjang para envolver; mezcla de uso."
+   }
+  ],
+  "keys": [
+   "Mantén 58-60 °C para sacarificar; más caliente, las enzimas mueren.",
+   "Sal pesada y cubierta superior.",
+   "El gochugaru puro es el que aporta color y picor: no lo cambies por pimentón.",
+   "Revisa que no haya moho de color; si aparece, se tira.",
+   "Tapa floja los primeros días: puede fermentar y soltar gas."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado dulce",
+    "fix": "La sacarificación fue larga. Acorta a 4 h."
+   },
+   {
+    "p": "Hincha el tarro",
+    "fix": "Fermenta con levadura. Abre, remueve y pasa a frío."
+   },
+   {
+    "p": "Muy espeso",
+    "fix": "Poco agua. Añade un poco de agua cocida."
+   },
+   {
+    "p": "Moho de color",
+    "fix": "Se tira todo."
+   }
+  ],
+  "history": "El gochujang es una pasta tradicional de la cocina coreana y se hace con chile, arroz glutinoso y una soja fermentada. Su picor es posterior a la llegada del chile a Asia.",
+  "uses": [
+   "Marinadas de costillas y pollo a la brasa",
+   "Glaseado de cerdo",
+   "Salsas y mayonesas picantes",
+   "Guisos y arroces",
+   "Aliños con vinagre y sésamo"
+  ],
+  "keep": "En frío y cubierto, un año. A temperatura ambiente sigue fermentando.",
+  "pro": "Se prepara en lotes de 5 kg y se guarda en tarros pequeños en frío. Para glasear, mezcla con miel o jarabe y aplica al final en la brasa: el azúcar quema.",
+  "related": [
+   "pastas-fermentadas-de-asia",
+   "miso-y-koji",
+   "doubanjiang-casero",
+   "salsa-xo-y-aceites-de-chile",
+   "chiles-secos-y-frescos",
+   "marinada"
+  ]
+ },
+ {
+  "id": "limonada-fermentada",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Limonada fermentada",
+  "name_en": "Fermented lemonade",
+  "aka": [
+   "limonada con burbuja",
+   "limonada probiótica",
+   "ginger bug lemonade",
+   "limonada de cultivo de jengibre",
+   "refresco fermentado de limón"
+  ],
+  "summary": "Zumo de limón, azúcar y agua gasificados de forma natural con un cultivo de jengibre o con granos de agua: refresco seco y vivo, para servir en frío.",
+  "what": "Es un refresco que coge el gas de una fermentación corta. El cultivo (un «ginger bug» de jengibre rallado y azúcar, o el líquido de [[kefir-de-agua]]) transforma parte del azúcar en dióxido de carbono y deja un punto ácido y seco. Lleva algo de alcohol y gas. El control es lo importante: la presión se acumula y hay que parar la fermentación en frío en el momento justo. Principios generales en [[microbios-de-la-fermentacion]] y [[kombucha-y-fermentados-de-bebida]].",
+  "base": {
+   "for": "1 l de limonada",
+   "items": [
+    [
+     "Agua sin cloro",
+     "750 ml"
+    ],
+    [
+     "Zumo de limón colado",
+     "150 ml"
+    ],
+    [
+     "Azúcar",
+     "80 g"
+    ],
+    [
+     "Cultivo de jengibre activo (ginger bug) o kéfir de agua",
+     "100 ml"
+    ],
+    [
+     "Piel de limón sin parte blanca (opcional)",
+     "1 tira"
+    ]
+   ],
+   "steps": [
+    "Para el cultivo de jengibre: en un frasco, 250 ml de agua, 2 cucharadas de jengibre rallado con piel y 2 de azúcar. Cada día, 1 cucharada de cada. A los 4-6 días burbujea y huele a levadura fresca; ya sirve.",
+    "Disuelve el azúcar en el agua a temperatura ambiente y añade el zumo y la piel. No uses agua caliente: mataría el cultivo.",
+    "Cuela 100 ml del cultivo sin los sólidos y mézclalos con el líquido.",
+    "Llena botellas de presión hasta el 80 %, dejando 3-4 cm de aire. Cierra.",
+    "Deja a 20-24 °C entre 24 y 48 h. A las 24 h abre un poco una botella de prueba: si sale gas con fuerza, pasa ya a frío.",
+    "Mete en nevera a 4 °C al menos 6 horas antes de abrir. Abre despacio y sobre el fregadero."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Limonada estándar",
+    "ratio": "150 ml de zumo, 80 g de azúcar y 100 ml de cultivo por litro",
+    "note": "Seca y con gas moderado en 24-48 h."
+   },
+   {
+    "use": "Más dulce",
+    "ratio": "100-110 g de azúcar por litro",
+    "note": "Más gas y más alcohol; vigila el tiempo."
+   },
+   {
+    "use": "Cultivo de jengibre",
+    "ratio": "1 cucharada de jengibre y 1 de azúcar al día",
+    "note": "4-6 días hasta que burbujee."
+   },
+   {
+    "use": "Alcohol final",
+    "ratio": "Entre 0,5 y 2 % vol. aproximadamente",
+    "note": "Es una bebida con alcohol: no se presenta ni se vende como sin alcohol."
+   }
+  ],
+  "variants": [
+   {
+    "id": "kefir-de-agua",
+    "name": "Kéfir de agua",
+    "note": "Cultivo alternativo de granos; más estable que el jengibre."
+   },
+   {
+    "id": "kombucha-y-fermentados-de-bebida",
+    "name": "Kombucha",
+    "note": "Otra bebida fermentada, con té y cultivo propio."
+   },
+   {
+    "id": null,
+    "name": "Limonada con hierbas",
+    "note": "Menta, albahaca o romero en infusión fría antes de embotellar."
+   }
+  ],
+  "keys": [
+   "Botellas aptas para gas (cierre mecánico, cava o cerveza), nunca llenas hasta arriba; una botella corriente puede reventar.",
+   "Pasa a frío al primer signo de gas fuerte: el frío frena la fermentación, no la para. A la cámara y a abrir con cuidado, con un paño sobre el tapón.",
+   "Azúcar blanco o moreno; la miel frena parte del cultivo.",
+   "Prueba a las 24 h con una botella de plástico: se aprieta y avisa de la presión.",
+   "Moho de colores en el cultivo o olor a podrido: se tira y se empieza otro."
+  ],
+  "errors": [
+   {
+    "p": "No hace gas",
+    "fix": "Cultivo débil o frío. Alimenta el cultivo 2 días más y deja a 22-24 °C."
+   },
+   {
+    "p": "Explota o sale a chorro",
+    "fix": "Demasiado tiempo o azúcar. Menos horas, más frío y botella de presión."
+   },
+   {
+    "p": "Sabe a vinagre o a levadura",
+    "fix": "Pasó de tiempo. Acorta a 24 h y enfría antes."
+   }
+  ],
+  "history": "Los refrescos de fruta y raíces con cultivos espontáneos se hacen en muchas tradiciones. Esta versión con jengibre y limón da gas a un refresco sin carbonatarlo con máquina.",
+  "uses": [
+   "Refresco de servicio",
+   "Base de cócteles (lleva algo de alcohol: no es sin alcohol)",
+   "Maridaje de pescado y verduras a la brasa",
+   "Aliño ácido y suave para ensaladas"
+  ],
+  "keep": "Embotellada en frío, 7-10 días. Cuanto más tiempo, más ácida y con más presión; cada botella se abre con cuidado.",
+  "pro": "Mantén un cultivo vivo con alimento diario y haz tandas de 5 l en botellas de presión etiquetadas con fecha y hora. No dejes botellas sueltas en una cocina caliente: la presión crece rápido.",
+  "related": [
+   "kefir-de-agua",
+   "kombucha-y-fermentados-de-bebida",
+   "microbios-de-la-fermentacion",
+   "citricos",
+   "miel-y-azucares",
+   "levaduras-y-gasificantes"
+  ]
+ },
+ {
+  "id": "chicha-de-jora",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Chicha de jora",
+  "name_en": "Chicha de jora (Andean corn beer)",
+  "aka": [
+   "chicha",
+   "chicha andina",
+   "chicha de maíz",
+   "cerveza de maíz",
+   "aqha"
+  ],
+  "summary": "Bebida alcohólica de maíz germinado y seco (jora), muy antigua en los Andes, de unos 3-5 grados aproximados y sabor ácido, dulce y a cereal.",
+  "what": "La jora es maíz germinado, secado y molido. Se cuece mucho tiempo con agua para sacar el almidón y los azúcares, se cuela, se endulza y fermenta de forma espontánea en vasijas. Sale una bebida turbia, ligeramente ácida y con poco gas. Es tradicional en la región andina y en Perú se sirve en fiestas y en las picanterías. En cocina aporta acidez y notas de maíz a marinadas y a guisos. No confundir con la chicha morada, que se hace con maíz morado y no se fermenta.",
+  "base": {
+   "for": "Aprox. 6 l",
+   "items": [
+    [
+     "Jora molida (maíz germinado)",
+     "1 kg"
+    ],
+    [
+     "Agua",
+     "8 l"
+    ],
+    [
+     "Panela o chancaca rallada",
+     "400 g"
+    ],
+    [
+     "Levadura seca de cerveza o de vino (opcional, para fermentar con más control)",
+     "según el envase"
+    ],
+    [
+     "Clavo, canela y piel de naranja (opcional)",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Hierve la jora con el agua 3-4 h a fuego suave, removiendo a menudo y reponiendo agua caliente: debe reducir a unos 6 l.",
+    "Deja reposar 30 min y cuela por lienzo, apretando poco. Descarta el sólido o resérvalo para un segundo lavado más ligero.",
+    "Añade la panela al líquido aún caliente (60-70 °C) y remueve hasta que se disuelva. Es la fuente de azúcar para la fermentación.",
+    "Enfría a 25-28 °C. Pasa a un cubo alimentario limpio, llena al 75 % y tapa con paño.",
+    "Fermenta 3-5 días a 20-25 °C. Remueve una vez al día con cuchara limpia. Termina cuando huela a fruta ácida y haga espuma.",
+    "Cuela otra vez y pasa a jarra o a botella. Si embotellas con la fermentación aún viva, usa botella apta para gas, no la llenes hasta arriba y pasa pronto a la cámara. Sirve fría."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chicha media",
+    "ratio": "1 kg de jora por 8 l de agua y 400 g de panela",
+    "note": "Unos 3-5 % vol. tras 3-5 días."
+   },
+   {
+    "use": "Más ligera",
+    "ratio": "1 kg de jora por 10 l de agua",
+    "note": "Más rápida y suave, para servir joven."
+   },
+   {
+    "use": "Fermentación",
+    "ratio": "Alimento: 60-70 g de panela por litro",
+    "note": "Más panela, más grado y más gas."
+   },
+   {
+    "use": "Marinada",
+    "ratio": "200 ml por kilo de carne, 4-12 h",
+    "note": "Ácida y suave; seca antes de la brasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "maiz",
+    "name": "Maíz",
+    "note": "Producto de base; la jora es una elaboración concreta."
+   },
+   {
+    "id": "sidra-y-cerveza-en-cocina",
+    "name": "Sidra y cerveza en cocina",
+    "note": "Otros fermentados de cereal y fruta."
+   },
+   {
+    "id": null,
+    "name": "Chicha morada",
+    "note": "Bebida de maíz morado sin fermentar, con piña y especias."
+   }
+  ],
+  "keys": [
+   "La jora no es maíz fresco: busca grano germinado y seco de una fuente fiable.",
+   "Cocción larga y suave; el fondo del caldero se quema fácil.",
+   "Higiene en vasijas y paños: una fermentación abierta acepta de todo.",
+   "Prueba cada día; pasados 5 días se pone agria.",
+   "Lleva alcohol (unos 3-5 % y subiendo con los días): no es bebida sin alcohol. Con gas: botellas aptas, a la cámara con presión y abrir con cuidado.",
+   "Moho peludo de color en superficie o olor a podrido: se tira todo."
+  ],
+  "errors": [
+   {
+    "p": "Sabe a vinagre",
+    "fix": "Fermentó mucho. Acorta a 3 días y enfría antes."
+   },
+   {
+    "p": "Insípida y poco dulce",
+    "fix": "Poca panela o jora vieja. Añade más panela al calentar."
+   },
+   {
+    "p": "Muy espesa",
+    "fix": "Poca agua o filtrado escaso. Diluye al servir y cuela con lienzo."
+   }
+  ],
+  "history": "La chicha es una bebida antigua de los Andes que se hacía con maíz, y la jora es la base de la versión más conocida. La elaboración casera sigue viva y cada región tiene sus variantes.",
+  "uses": [
+   "Bebida para el aperitivo",
+   "Marinada de cerdo y aves",
+   "Salsa de carne reducida",
+   "Cócteles y bebidas de autor (siempre avisando de que lleva alcohol)",
+   "Acompañar platos picantes y ceviches"
+  ],
+  "keep": "En frío y en botella cerrada, 5-7 días. Pierde dulzor y gana acidez con el tiempo.",
+  "pro": "Lotes de 10-20 l; la cocción larga se puede hacer en marmita con agitador. Etiqueta con fecha. En cocina, redúcela a la mitad y corrige con sal y acidez.",
+  "related": [
+   "maiz",
+   "sidra-y-cerveza-en-cocina",
+   "microbios-de-la-fermentacion",
+   "miel-y-azucares",
+   "cereales-y-pseudocereales",
+   "tortillas-de-maiz-y-nixtamal"
+  ]
+ },
+ {
+  "id": "crema-agria-casera",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Crema agria y crème fraîche casera",
+  "name_en": "Homemade sour cream and crème fraîche",
+  "aka": [
+   "crema agria",
+   "sour cream",
+   "smetana",
+   "crème fraîche",
+   "creme fraiche",
+   "nata cultivada",
+   "nata agria"
+  ],
+  "summary": "Nata cultivada con un poco de crema o suero vivo a 22-24 °C durante 12-24 h: espesa, ácida y estable al calor, para salsas, frituras y platos de brasa.",
+  "what": "Es nata a la que se añade un cultivo láctico y se deja reposar en caliente suave hasta que espesa y se acidifica. Con nata de 35 % de grasa sale la crème fraîche, más grasa y estable al hervir; con nata de 18-20 % sale la crema agria, más ligera y fresca. No necesita cuajo ni calor fuerte. Es un derivado de la [[leche-nata-y-mantequilla]] y encaja con lo que explica [[lacteos-fermentados]]. Parte siempre de nata pasteurizada, nunca cruda, y de un cultivo vivo.",
+  "base": {
+   "for": "500 g",
+   "items": [
+    [
+     "Nata pasteurizada de 35 % de grasa (o de 20 % para crema agria)",
+     "500 g"
+    ],
+    [
+     "Cultivo vivo: suero de mantequilla cultivado, kéfir o crema agria viva (con fermentos activos, no tratada con calor tras fermentar)",
+     "15 g (3 %)"
+    ]
+   ],
+   "steps": [
+    "Calienta la nata a 25-30 °C como máximo; nunca más. Si está fría, no coge cultivo; si está caliente, lo mata.",
+    "Mezcla el cultivo con una cucharada de nata y luego incorpora al resto removiendo suave.",
+    "Pasa a un tarro limpio y tapa con un paño o tapa floja. Evita golpes y cambios.",
+    "Deja a 22-24 °C entre 12 y 24 h. Está listo cuando espesa, el borde se despega al inclinar y huele a lácteo fresco, ácido y limpio.",
+    "Enfría a 4 °C al menos 12 h sin removerla. Con el frío termina de espesar.",
+    "Para la siguiente tanda, guarda 15-30 g como cultivo si la acidez es limpia."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Crème fraîche",
+    "ratio": "Nata de 35 % y 3 % de cultivo, 18-24 h a 22 °C",
+    "note": "Espesa, suave y estable al hervir."
+   },
+   {
+    "use": "Crema agria",
+    "ratio": "Nata de 18-20 % y 3-5 % de cultivo, 12-18 h",
+    "note": "Más fluida y ácida; no hierve bien."
+   },
+   {
+    "use": "Pasta para salsas",
+    "ratio": "1 parte de crema por 3 de caldo reducido",
+    "note": "Se añade fuera del fuego."
+   },
+   {
+    "use": "Aliño frío",
+    "ratio": "200 g de crema, 20 g de limón y hierbas",
+    "note": "Sal al final."
+   }
+  ],
+  "variants": [
+   {
+    "id": "kefir-de-leche",
+    "name": "Kéfir de leche",
+    "note": "Puede servir de cultivo, o fermentar leche en vez de nata."
+   },
+   {
+    "id": "nata-montada-y-chantilly",
+    "name": "Nata montada",
+    "note": "Sin cultivo; no tiene acidez."
+   },
+   {
+    "id": null,
+    "name": "Crema agria con hierbas",
+    "note": "Ciboulette, eneldo y ralladura de limón."
+   }
+  ],
+  "keys": [
+   "Nata pasteurizada. La UHT a veces cuaja peor: prueba con la que uses.",
+   "Cultivo a 22-24 °C; más calor da sabor áspero y suero separado.",
+   "El cultivo tiene que estar vivo: crema agria o yogur pasteurizados tras fermentar no sirven. Una cucharada limpia por tarro.",
+   "Si a las 24 h no ha espesado ni huele ácido y limpio, se tira: a 22-24 °C la nata sin acidificar no es segura. pH final en torno a 4,5 o menos.",
+   "Reposo en frío sin mover; remover rompe la textura.",
+   "Olor a podrido, moho de color o burbujas gruesas: tirar."
+  ],
+  "errors": [
+   {
+    "p": "No espesa",
+    "fix": "Cultivo débil, poco tiempo o frío. Sube a 24 °C y espera 6-8 h más."
+   },
+   {
+    "p": "Separa suero",
+    "fix": "Demasiado tiempo o calor. Cuela y úsala en panes y salsas."
+   },
+   {
+    "p": "Sabor demasiado ácido",
+    "fix": "Pasó de 24 h. Acorta y enfría antes."
+   },
+   {
+    "p": "Corta al calentar",
+    "fix": "Usa nata de 35 % y añádela al final, fuera del fuego."
+   }
+  ],
+  "history": "La nata cultivada es antigua en el centro y el este de Europa y en Francia, donde dio la crème fraîche. Se hacía dejando la nata cruda que maduraba sola y hoy se parte de nata pasteurizada y cultivo.",
+  "uses": [
+   "Salsas de pescado y carne",
+   "Acompañar patata y huevos",
+   "Blinis y ahumados",
+   "Sopas frías",
+   "Postres con fruta y acidez"
+  ],
+  "keep": "En frío, 7-10 días en tarro cerrado. No se congela bien: se corta.",
+  "pro": "Se hace en lotes de 2-5 l con nata de 35 %. Etiqueta con fecha y hora de inicio y fin. Para salsas de servicio, añade al final y sin hervir fuerte.",
+  "related": [
+   "leche-nata-y-mantequilla",
+   "lacteos-fermentados",
+   "kefir-de-leche",
+   "nata-montada-y-chantilly",
+   "microbios-de-la-fermentacion",
+   "untables-de-queso-fresco"
+  ]
+ },
+ {
+  "id": "vino-de-arroz-casero",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Vino de arroz casero",
+  "name_en": "Homemade rice wine",
+  "aka": [
+   "vino de arroz",
+   "jiuniang",
+   "arroz fermentado dulce",
+   "mijiu",
+   "vino dulce de arroz glutinoso"
+  ],
+  "summary": "Arroz glutinoso al vapor fermentado con levadura china: primero una pasta dulce con algo de alcohol, luego un vino de unos 8-12 grados aproximados para marinar y cocinar.",
+  "what": "Se cuece al vapor arroz glutinoso, se mezcla con levadura china seca y se deja a 28-30 °C. El arroz se licúa en un jugo dulce y aromático que se come como postre o se diluye y fermenta más para hacer vino. No es lo mismo que el vino de cocina chino envejecido y salado, ni que el [[amazake]], que se hace con koji sin fermentación alcohólica. Entra en la familia de [[pastas-fermentadas-de-asia]] y [[microbios-de-la-fermentacion]]. Lleva alcohol desde las primeras 48 horas: ni la pasta ni el vino se presentan como productos sin alcohol.",
+  "base": {
+   "for": "Aprox. 1 kg de pasta o unos 600-700 ml de vino colado",
+   "items": [
+    [
+     "Arroz glutinoso",
+     "500 g"
+    ],
+    [
+     "Levadura china seca en polvo o bolas (según el envase del fabricante)",
+     "orientativo: 1-3 g por 500 g de arroz"
+    ],
+    [
+     "Agua hervida y fría",
+     "50 ml"
+    ],
+    [
+     "Agua para la segunda fermentación (opcional)",
+     "300 ml"
+    ]
+   ],
+   "steps": [
+    "Lava el arroz hasta que el agua salga clara y remójalo 8-12 h. Escurre bien.",
+    "Cuécelo al vapor 35-45 min hasta que esté tierno y brillante. Pásalo a una fuente y deja templar a menos de 35 °C.",
+    "Disuelve la levadura en los 50 ml de agua y mézclala con el arroz con manos limpias, repartiendo bien.",
+    "Pasa a un tarro desinfectado, aplasta suave y haz un hueco en el centro. Tapa sin cerrar a fondo (suelta gas) y mantén a 28-30 °C.",
+    "A las 36-48 h el hueco se llena de líquido dulce. Prueba a las 48 h: si tiene un olor limpio a fruta y alcohol suave, pasa a frío.",
+    "Para vino: añade 300 ml de agua hervida y fría y fermenta 1-2 semanas a 20-25 °C con tapa floja o cierre de fermentación, cuela y reposa en frío 2 semanas. Si embotellas, usa botellas aptas para gas y abre con cuidado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pasta dulce",
+    "ratio": "500 g de arroz y levadura según el envase",
+    "note": "36-48 h a 28-30 °C; aproximadamente 2-4 % vol."
+   },
+   {
+    "use": "Vino",
+    "ratio": "500 g de arroz y 300 ml de agua",
+    "note": "Hasta unos 8-12 % vol., aproximado, según tiempo y temperatura."
+   },
+   {
+    "use": "Marinada",
+    "ratio": "100 ml por kilo de carne o pescado",
+    "note": "4-8 h, para ablandar y quitar olor fuerte."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "50 ml por litro de salsa",
+    "note": "Reducir antes de ligar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "amazake",
+    "name": "Amazake",
+    "note": "Dulce de arroz y koji, sin fermentación alcohólica."
+   },
+   {
+    "id": "hidromiel",
+    "name": "Hidromiel",
+    "note": "Otra fermentación alcohólica casera, con miel."
+   },
+   {
+    "id": null,
+    "name": "Sake",
+    "note": "Se elabora con arroz y koji de forma distinta, en varias fases."
+   }
+  ],
+  "keys": [
+   "Higiene total: tarro desinfectado y manos limpias; el arroz tibio acepta cualquier microbio.",
+   "La levadura china es un cultivo con moho y levadura: úsala de fuente fiable y no cambies cantidades.",
+   "Mezcla a menos de 35 °C o matas el cultivo.",
+   "Mantén 28-30 °C estables; el horno con luz o el roner en baño sirven.",
+   "Moho de color (verde, negro, rosa, naranja): se tira todo.",
+   "Lleva alcohol: no es un producto sin alcohol y se avisa al servirlo."
+  ],
+  "errors": [
+   {
+    "p": "No suelta líquido",
+    "fix": "Poco calor o cultivo débil. Mantén a 30 °C y espera 24 h más."
+   },
+   {
+    "p": "Huele a acetona",
+    "fix": "Fermentó muy caliente. Baja a 25 °C y vigila."
+   },
+   {
+    "p": "Sabe a vinagre",
+    "fix": "Se pasó o hubo aire. Acorta y tapa mejor."
+   },
+   {
+    "p": "Moho de color",
+    "fix": "Se descarta toda la tanda; no se rasca."
+   }
+  ],
+  "history": "El arroz fermentado con levadura es una práctica antigua del sur de China y otras zonas de Asia. En cocina china se usa para marinar, quitar olor a carne y pescado, y dar aroma a salsas y guisos.",
+  "uses": [
+   "Marinada de pescado y carne",
+   "Salsas y reducciones",
+   "Caldos de arroz y postres",
+   "Glaseado de pollo y cerdo a la brasa",
+   "Aliños con jengibre"
+  ],
+  "keep": "En frío y bien tapado, la pasta dura 2 semanas; el vino colado, varios meses. Congelada, la pasta aguanta 3 meses.",
+  "pro": "Tandas de 2-5 kg en cuenco con tapa. Anota fecha y temperatura. El vino se cuela y se guarda en botellas para reducciones.",
+  "related": [
+   "amazake",
+   "pastas-fermentadas-de-asia",
+   "microbios-de-la-fermentacion",
+   "arroz-japones-y-al-vapor",
+   "hidromiel",
+   "marinada"
+  ]
+ },
+ {
+  "id": "tomates-fermentados",
+  "cat": "bases",
+  "group": "Fermentos",
+  "name": "Tomates fermentados",
+  "name_en": "Fermented tomatoes",
+  "aka": [
+   "tomates en salmuera láctica",
+   "tomates lactofermentados",
+   "tomate en salmuera",
+   "tomates cherry fermentados",
+   "tomate fermentado"
+  ],
+  "summary": "Tomates pequeños y firmes en salmuera al 3,5 % con ajo y hierbas: ácidos, jugosos y base para salsas con umami y acidez viva.",
+  "what": "Es una fermentación láctica con salmuera, sin calor, como la de [[pepinillos-en-salmuera-lactica]]. Los tomates están ya algo ácidos, así que la bajada de pH es rápida, pero la piel y la pulpa se ablandan. Se usan enteros, triturados para salsa o escurridos para ensaladas. Funcionan mejor con tomates pequeños o de pulpa firme. Base general en [[fermentacion-lactica]].",
+  "base": {
+   "for": "1 tarro de 1 l (aprox. 700 g de tomate)",
+   "items": [
+    [
+     "Tomates cherry o pera pequeños, firmes",
+     "700 g"
+    ],
+    [
+     "Agua sin cloro",
+     "450 ml"
+    ],
+    [
+     "Sal sin yodo (3,5 % sobre el agua)",
+     "16 g"
+    ],
+    [
+     "Ajo",
+     "3 dientes"
+    ],
+    [
+     "Albahaca, eneldo o tomillo",
+     "1 ramita"
+    ]
+   ],
+   "steps": [
+    "Lava los tomates y pincha cada uno con una aguja o cuchillo fino por el rabillo para que entre la salmuera.",
+    "Disuelve la sal en el agua: 16 g en 450 ml da salmuera de 3,5 %.",
+    "Mete los tomates en el tarro con el ajo y las hierbas, apretados pero sin aplastar.",
+    "Cubre con la salmuera hasta 2 cm por encima y pon un peso para que nada flote.",
+    "Fermenta a 18-20 °C en la sombra 3-5 días. Si ya burbujea y huele ácido y fresco, pasa a frío.",
+    "Para salsa, tritura con parte de la salmuera y aceite, cuela y ajusta de sal."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Salmuera",
+    "ratio": "3,5 % de sal sobre el agua (35 g/l)",
+    "note": "Rango 3-4 %. Menos blandea; más frena."
+   },
+   {
+    "use": "Tiempo",
+    "ratio": "3-5 días a 18-20 °C",
+    "note": "Más tiempo los ablanda del todo."
+   },
+   {
+    "use": "Salsa",
+    "ratio": "500 g de tomate, 100 ml de aceite y 50 ml de salmuera",
+    "note": "Tritura y cuela."
+   },
+   {
+    "use": "Aliño",
+    "ratio": "1 parte de salmuera por 3 de aceite",
+    "note": "Con vinagre suave; en frío y de uso inmediato."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tomates-cherry-encurtidos",
+    "name": "Tomates cherry encurtidos",
+    "note": "Con vinagre, no fermentados."
+   },
+   {
+    "id": "tomate-alinado",
+    "name": "Tomate aliñado",
+    "note": "Otra forma de usar tomate maduro, sin fermentar."
+   },
+   {
+    "id": null,
+    "name": "Tomate verde fermentado",
+    "note": "Más firme y ácido; aguanta 7-10 días."
+   }
+  ],
+  "keys": [
+   "Tomates firmes, rojos o verdes, sin golpes; pincha cada pieza o revientan y enturbian.",
+   "Sal pesada, no a ojo: 3,5 %.",
+   "Todo bajo la salmuera y con peso.",
+   "Pasa a frío pronto: pasados 5-6 días se deshacen.",
+   "Mide el pH de la salmuera al pasar a frío: 4,2 o menos y nunca por encima de 4,6; el tomate maduro es poco ácido.",
+   "Moho de colores: tirar todo; película blanca plana: levadura, se retira."
+  ],
+  "errors": [
+   {
+    "p": "Se deshacen",
+    "fix": "Mucho calor o tiempo. Baja a 18 °C y pasa a frío a los 3 días."
+   },
+   {
+    "p": "Salmuera muy turbia con baba",
+    "fix": "Se tira. Para la siguiente usa tomate más fresco."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Poco tiempo o frío. Sube a 20 °C y espera un día más."
+   },
+   {
+    "p": "Demasiado salados",
+    "fix": "Enjuaga o mezcla con aceite y tomate fresco."
+   }
+  ],
+  "history": "Los tomates en salmuera se hacen en la cocina casera de muchas regiones, sobre todo con tomate verde al final de la temporada. La versión láctica es una forma de conservar el tomate sin vinagre.",
+  "uses": [
+   "Salsas con umami y acidez",
+   "Ensaladas y tostas",
+   "Acompañar pescado a la brasa",
+   "Aliños con aceite",
+   "Pizzas y panes planos"
+  ],
+  "keep": "En su salmuera y en frío, 3-4 semanas. Triturados con aceite, 5 días en frío; no los guardes en aceite a temperatura ambiente (riesgo de botulismo).",
+  "pro": "Haz tarros pequeños y varios. Usa la salmuera de tomate en vinagretas y bloody mary sin alcohol. Fermenta con tomate de final de temporada, más firme.",
+  "related": [
+   "fermentacion-lactica",
+   "pepinillos-en-salmuera-lactica",
+   "tomate",
+   "salmuera",
+   "tomate-alinado",
+   "ph-y-acidez"
+  ]
  }
 ]

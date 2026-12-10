@@ -33615,5 +33615,2139 @@
    "aceites-aromatizados",
    "pebrella"
   ]
+ },
+ {
+  "id": "hierba-de-limon",
+  "cat": "producto",
+  "group": "Despensa",
+  "name": "Hierba de limón",
+  "name_en": "Lemongrass",
+  "aka": [
+   "citronela",
+   "lemongrass",
+   "zacate limón",
+   "té de limón",
+   "serai",
+   "sereh"
+  ],
+  "summary": "Tallo fibroso de aroma cítrico limpio sin acidez: se golpea para infusionar caldos y leches o se pica muy fino de la parte tierna.",
+  "what": "La hierba de limón es el tallo de una gramínea tropical muy usada en el sudeste asiático. Huele a limón, pero sin acidez: el aroma lo da el citral. Solo se come la parte baja y blanca del tallo; las hojas verdes y las capas externas son fibra dura que sirve para infusionar y se retira. Va bien con coco, pescado, marisco, cerdo y pollo, y también en postres lácteos. Para el conjunto de aromas asiáticos, mira [[aromaticos-de-asia]].",
+  "method": [
+   "Elige tallos firmes, de base gruesa, sin zonas secas ni oscuras. Corta las hojas verdes y las raíces; guárdalas para el caldo.",
+   "Quita 2 capas externas, duras y secas, hasta llegar a una parte más clara y flexible.",
+   "Para infusionar: golpea el tallo entero con el dorso del cuchillo o un mazo hasta que se abra y suelte aroma; ata o parte en 3 trozos para sacarlo fácil.",
+   "Para comer: usa solo los 8-10 cm de la base, corta en rodajas finísimas de 1 mm o tritura con el robot hasta pasta; el trozo grueso se queda como paja en la boca.",
+   "Caldos y leches: infusiona 10-20 minutos a 80-85 °C, tapado; en un caldo que hierve, 20-30 minutos. Cuela y no sigas más, porque se vuelve herbáceo."
+  ],
+  "ratios": [
+   {
+    "use": "Caldo o leche aromatizada",
+    "ratio": "20-30 g de tallo por litro",
+    "note": "golpeado, 15-20 minutos de infusión a 85 °C"
+   },
+   {
+    "use": "Helado o crema de leche",
+    "ratio": "15 g de tallo por 500 ml de leche",
+    "note": "infusión en frío 12 horas da más limpio que en caliente"
+   },
+   {
+    "use": "Marinada de pollo o cerdo",
+    "ratio": "10-15 g de tallo picado muy fino por kilo",
+    "note": "junto con ajo, sal y un poco de azúcar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "aromaticos-de-asia",
+    "name": "Aromáticos de Asia",
+    "note": "El conjunto con galanga, lima kaffir y albahaca asiática."
+   },
+   {
+    "id": "pasta-de-curry-casera",
+    "name": "Pasta de curry casera",
+    "note": "Donde la hierba de limón es parte de la base."
+   },
+   {
+    "id": "melisa-y-hierba-luisa",
+    "name": "Melisa y hierba luisa",
+    "note": "Hierbas de aroma cítrico para infusionar con otros usos."
+   }
+  ],
+  "keys": [
+   "Golpea para infusionar; pica muy fino solo la base tierna.",
+   "Una infusión demasiado larga pierde el aroma limpio y se vuelve herbácea: para a los 20 minutos.",
+   "Combina con coco, lima, jengibre y chile.",
+   "Congelada entera aguanta 6 meses con poca pérdida de aroma.",
+   "No aporta acidez: el zumo de lima se añade al final."
+  ],
+  "errors": [
+   {
+    "p": "Trozos duros y fibrosos en el plato",
+    "fix": "Se ha usado la parte alta o se ha picado grueso. Usa solo la base, corta fino o tritura."
+   },
+   {
+    "p": "Caldo con regusto a hierba cortada",
+    "fix": "Infusión demasiado larga o demasiado fuerte. Mide el tiempo y baja la cantidad."
+   },
+   {
+    "p": "Aroma casi ausente",
+    "fix": "Tallo seco o sin golpear. Compra firme y machaca antes de infusionar."
+   }
+  ],
+  "history": "Es una planta de origen tropical asiático, cultivada desde hace mucho en la India y el sudeste de Asia, donde forma parte de la cocina diaria. En Europa llegó como producto de especiería y hoy se encuentra en mercados con facilidad. En la cocina mediterránea actual se usa para aromatizar caldos, mariscos y postres.",
+  "uses": [
+   "Caldos de marisco",
+   "Curries y sopas con coco",
+   "Marinadas de pollo y cerdo",
+   "Pescado a la brasa",
+   "Helados y panna cotta"
+  ],
+  "keep": "Tallos frescos, en frío envueltos en papel, 2 semanas. Congelados enteros, 6 meses. Pasta cocinada, 5 días en frío o congelada en porciones. Los restos secos sirven para infusión de caldo.",
+  "pro": "Mise en place: limpia por lotes y separa la parte tierna (para picar o triturar) de la dura (para infusionar). Congela las capas externas y úsalas en el caldo de marisco. En la brasa, el tallo golpeado sirve de pincel para untar adobo en el pescado y deja un perfume suave.",
+  "related": [
+   "aromaticos-de-asia",
+   "pasta-de-curry-casera",
+   "hoja-de-lima-kaffir-y-curry",
+   "infusiones",
+   "caldo-de-marisco-expres",
+   "culantro-largo-y-hierbas-tailandesas"
+  ]
+ },
+ {
+  "id": "hoja-de-lima-kaffir-y-curry",
+  "cat": "producto",
+  "group": "Despensa",
+  "name": "Hoja de lima kaffir y de curry",
+  "name_en": "Makrut lime leaf and curry leaf",
+  "aka": [
+   "hoja de lima makrut",
+   "hoja de kaffir",
+   "kaffir lime leaf",
+   "hoja de curry",
+   "curry leaf",
+   "kari patta",
+   "hoja de curri",
+   "murraya"
+  ],
+  "summary": "Dos hojas aromáticas que no se comen y se confunden: la de lima kaffir da un cítrico floral, la de curry un aroma tostado que se libera friéndola en aceite.",
+  "what": "Son dos hojas distintas. La de lima kaffir (de un cítrico del sudeste asiático) es doble, de un verde oscuro brillante, y tiene un aroma intenso a cítrico y flor; su nombre más aceptado hoy es lima makrut. La de curry es la hoja de un arbusto del sur de la India y Sri Lanka, y no se parece al polvo de curry: huele a fruto seco tostado, ligeramente cítrico y de pasto cocido. Se usan para aromatizar, no para masticar. Si cocinas con curries, mira [[curry-y-guisos-especiados]].",
+  "method": [
+   "Hoja de lima kaffir: arranca el nervio central duro con las manos o un cuchillo si la vas a laminar; si es para infusionar, déjala entera y rómpela un poco.",
+   "Para comer: lamina muy fino (1 mm) o tritura con otros ingredientes de una pasta; la hoja entera es dura.",
+   "Infusión: 2-3 hojas por litro en un caldo o leche de coco, 10-15 minutos a 85 °C; sácalas antes de servir.",
+   "Hoja de curry, salteado inicial: calienta 30 ml de aceite o ghee a 170-180 °C, añade 10-15 hojas frescas (o congeladas, sin descongelar) y deja que chisporroteen 15-20 segundos; salpican, así que sécalas bien y tapa con una tapa a mano; después agrega cebolla, semillas de mostaza o el resto de la base.",
+   "Las hojas secas pierden buena parte del aroma: dobla la dosis en infusiones y guisos, pero no las uses para la fritura inicial, que pide hoja fresca o congelada."
+  ],
+  "ratios": [
+   {
+    "use": "Caldo o leche de coco",
+    "ratio": "2-3 hojas de kaffir por litro",
+    "note": "infusión de 10-15 minutos, luego se retiran"
+   },
+   {
+    "use": "Curry o dal para 4",
+    "ratio": "10-15 hojas de curry frescas",
+    "note": "fritas en 30 ml de aceite al inicio"
+   },
+   {
+    "use": "Pescado frito tailandés",
+    "ratio": "3-4 hojas de kaffir laminadas por 500 g",
+    "note": "mezcladas en la masa o por encima al servir"
+   }
+  ],
+  "variants": [
+   {
+    "id": "hierba-de-limon",
+    "name": "Hierba de limón",
+    "note": "Compañera habitual de la lima kaffir en pastas y caldos."
+   },
+   {
+    "id": "pasta-de-curry-casera",
+    "name": "Pasta de curry casera",
+    "note": "La hoja de lima kaffir se tritura en la base."
+   },
+   {
+    "id": "dal-y-curries-de-legumbre",
+    "name": "Dal y curries de legumbre",
+    "note": "Donde la hoja de curry se fríe al inicio o al final."
+   }
+  ],
+  "keys": [
+   "Sácalas antes de servir: nadie debe encontrar una hoja entera en la boca.",
+   "La hoja de curry se fríe en grasa caliente para liberar el aroma.",
+   "La hoja de kaffir se lamina finísima cuando va cruda o en pasta.",
+   "Las hojas congeladas conservan bien el aroma; las secas pierden mucho."
+  ],
+  "errors": [
+   {
+    "p": "Hojas de curry quemadas y amargas",
+    "fix": "Aceite demasiado caliente o tiempo largo. Baja a 170 °C y sácalas a los 15-20 segundos."
+   },
+   {
+    "p": "Hoja de kaffir dura al morder",
+    "fix": "No se ha laminado fino o se ha dejado entera. Quita nervio y corta a 1 mm."
+   },
+   {
+    "p": "Aroma plano",
+    "fix": "Hojas secas o muy viejas. Usa frescas o congeladas; si son secas, dobla la dosis en infusión o guiso."
+   }
+  ],
+  "history": "La lima kaffir es originaria del sudeste asiático y su hoja es básica en la cocina tailandesa, camboyana e indonesia. La hoja de curry es tradicional en el sur de la India y en Sri Lanka, donde se fríe al inicio del guiso. El uso de ambas ha llegado a Europa con la cocina asiática y la restauración de autor.",
+  "uses": [
+   "Sopas de coco y caldos",
+   "Pastas de curry",
+   "Dal y guisos del sur de la India",
+   "Pescado frito",
+   "Arroces aromáticos"
+  ],
+  "keep": "Frescas, 10 días en frío; congeladas en bolsa cerrada, 6 meses. Secas pierden aroma en meses y no se recuperan. Aceite aromatizado con hoja fresca: cuélalo, guárdalo en frío y gástalo en 3-4 días.",
+  "pro": "Congela las hojas ya limpias y por unidades: sacas las que necesitas sin descongelar el resto. En servicio de brasa, fríe las hojas de curry en el aceite que vas a usar para el pescado y viértelo en el plato. En pastas, tritura la lima kaffir fría para no perder aroma.",
+  "related": [
+   "hierba-de-limon",
+   "curry-y-guisos-especiados",
+   "pasta-de-curry-casera",
+   "dal-y-curries-de-legumbre",
+   "aromaticos-de-asia",
+   "aceites-aromatizados"
+  ]
+ },
+ {
+  "id": "shiso-y-hierbas-japonesas",
+  "cat": "producto",
+  "group": "Despensa",
+  "name": "Shiso y hierbas japonesas",
+  "name_en": "Shiso and Japanese herbs",
+  "aka": [
+   "shiso",
+   "perilla",
+   "hoja de perilla",
+   "aka-jiso",
+   "ao-jiso",
+   "oba",
+   "mitsuba",
+   "myoga",
+   "kinome",
+   "hierbas japonesas"
+  ],
+  "summary": "Hojas aromáticas japonesas: shiso rojo y verde, mitsuba y otras, que se usan casi siempre crudas y al final para dar frescor.",
+  "what": "Hierbas de uso habitual en la cocina japonesa que aportan aromas muy marcados en dosis pequeñas. El shiso (o perilla) es de hoja dentada: el verde (ao-jiso u oba) huele a menta, albahaca y un punto de anís; el rojo o morado (aka-jiso) es más amargo y se usa para teñir encurtidos. El mitsuba es un tallo con hojas trifoliadas de aroma entre apio y perejil. El myoga es un brote floral del jengibre, picante y fresco. Casi todas se tratan crudas o apenas calientes; el shiso admite también la fritura rápida en tempura.",
+  "method": [
+   "Shiso verde: lava y seca bien en papel; usa entera para envolver pescado crudo, o corta en chiffonade (tiras de 1 mm) justo antes de servir.",
+   "Shiso rojo: usa pocas hojas, picadas fino; en agua con sal y vinagre tiñe de rosa vivo rábano, jengibre o cebolla en encurtido de 4-6 horas.",
+   "Tempura de shiso: pasa la hoja por masa muy fría y fríe a 170 °C, 20-30 segundos, solo por un lado de masa; escurre y sala al instante.",
+   "Mitsuba: añádelo al final en sopas y caldos, fuera del fuego; los tallos aguantan 10 segundos de calor, las hojas ni eso. Cruda, en ensalada o como guarnición de arroz.",
+   "Myoga: corta en láminas finas y sumérgelo 2 minutos en agua fría para suavizar el picante; seca antes de servir con pescado crudo o tofu.",
+   "Aceite o sal de shiso: tritura 20 g de hoja verde con 100 ml de aceite y filtra, o seca y mezcla con sal gruesa 1:5.",
+   "Conservar las hojas: envuelve en papel húmedo en un recipiente cerrado en frío, 5-7 días."
+  ],
+  "ratios": [
+   {
+    "use": "Sushi o sashimi",
+    "ratio": "1 hoja por ración",
+    "note": "entera, bajo el pescado, o en chiffonade por encima"
+   },
+   {
+    "use": "Encurtido rosa",
+    "ratio": "10 g de shiso rojo por 200 g de rábano o jengibre",
+    "note": "con 15 g de sal y 40 ml de vinagre"
+   },
+   {
+    "use": "Aceite verde",
+    "ratio": "20 g de hoja por 100 ml de aceite",
+    "note": "triturar, reposar 1 hora y colar fino"
+   },
+   {
+    "use": "Sorbete o helado",
+    "ratio": "15-20 g de hoja verde por litro de base",
+    "note": "triturado en frío con el almíbar"
+   }
+  ],
+  "variants": [
+   {
+    "id": "sushi-y-sashimi",
+    "name": "Sushi y sashimi",
+    "note": "El shiso verde es acompañante clásico."
+   },
+   {
+    "id": "tempura",
+    "name": "Tempura",
+    "note": "Hoja de shiso en masa ligera."
+   },
+   {
+    "id": "verduras-asiaticas",
+    "name": "Verduras asiáticas",
+    "note": "Otras hojas y brotes de uso similar."
+   }
+  ],
+  "keys": [
+   "Se añaden al final y casi siempre crudas.",
+   "El shiso verde y el rojo no son intercambiables: el rojo da color, el verde da frescor.",
+   "Dosis pequeña: una sola hoja ya se nota.",
+   "Se oxidan y ennegrecen al cortar: pica al momento y sirve ya.",
+   "El shiso combina bien con atún, caballa, tomate, pepino y fruta."
+  ],
+  "errors": [
+   {
+    "p": "Hojas oscuras y mustias",
+    "fix": "Cortadas con antelación o mal guardadas. Corta al servir y guarda en papel húmedo."
+   },
+   {
+    "p": "Sabor demasiado amargo",
+    "fix": "Exceso de shiso rojo. Usa menos o cambia a shiso verde."
+   },
+   {
+    "p": "Mitsuba sin aroma tras cocinar",
+    "fix": "Se añadió al caldo hirviendo. Ponlo fuera del fuego."
+   },
+   {
+    "p": "Tempura aceitosa",
+    "fix": "Aceite frío o masa tibia. Aceite a 170 °C y masa helada."
+   }
+  ],
+  "history": "El shiso es de origen asiático oriental y se cultiva en Japón desde hace muchos siglos, usado en cocina y en encurtidos. Hoy se cultiva en Europa, y en la cocina mediterránea ha pasado a ser una hierba de autor para pescado crudo, tomate y postres.",
+  "uses": [
+   "Sushi y sashimi",
+   "Tempura",
+   "Ensaladas de pescado crudo",
+   "Encurtidos",
+   "Sorbetes y granizados",
+   "Aceites verdes",
+   "Tomate y pepino"
+  ],
+  "keep": "Hojas frescas, 5-7 días a 4-6 °C en papel húmedo y caja cerrada. Aceite de shiso, colado y en frío, 3-5 días; el color baja rápido.",
+  "pro": "En una carta de brasa mediterránea, una hoja de shiso verde sobre atún o caballa marcada da un frescor que sustituye a la hierbabuena. Compra poca cantidad y a menudo: se pierde rápido. Es planta de maceta fácil y da hoja todo el verano.",
+  "related": [
+   "sushi-y-sashimi",
+   "tempura",
+   "verduras-asiaticas",
+   "aromaticos-de-asia",
+   "ensalada-de-hierbas",
+   "hierbas-frescas"
+  ]
+ },
+ {
+  "id": "epazote-y-hierbas-mexicanas",
+  "cat": "producto",
+  "group": "Despensa",
+  "name": "Epazote y hierbas mexicanas",
+  "name_en": "Epazote and Mexican herbs",
+  "aka": [
+   "epazote",
+   "hierba hedionda",
+   "hoja santa",
+   "acuyo",
+   "hierba santa",
+   "papalo",
+   "pápalo",
+   "hoja de aguacate",
+   "hierbas de México"
+  ],
+  "summary": "Epazote, hoja santa, papalo y hoja de aguacate: hierbas mexicanas de aroma fuerte para frijoles, tamales, quesadillas y pescado envuelto.",
+  "what": "Las hierbas de la cocina mexicana tienen un perfil que no se parece a las mediterráneas. El epazote huele a resina, a petróleo ligero y a anís; se usa en frijoles, sopas y quesadillas. La hoja santa (acuyo) es una hoja grande, aterciopelada, de aroma a anís y sasafrás, para envolver. El papalo es una hoja crujiente de sabor muy fuerte a cilantro y lima, que se come cruda. La hoja de aguacate, tostada, huele a anís y se usa en frijoles y barbacoa. Todas se dosifican con prudencia. El epazote lleva ascaridol: a dosis de condimento no da problemas, pero no se come a puñados ni en infusión, y las embarazadas deben evitarlo. La hoja santa lleva safrol, así que es aromática, no verdura.",
+  "method": [
+   "Epazote en frijoles: añade 1 ramillete (5-8 g de hoja y tallo) por 500 g de legumbre seca a media cocción y deja los últimos 20-30 minutos. Retira el tallo si es grueso.",
+   "Epazote fresco picado: 1-2 g por ración en quesadillas, huevos y sopas.",
+   "Hoja santa envolviendo: blanquea la hoja 5 segundos y seca; envuelve filete de pescado o queso fresco con sal y chile, y cocina a la plancha o a la brasa 2-3 minutos por lado.",
+   "Hoja santa en salsa: tritura 1 hoja grande con tomatillo, cilantro y chile, cruda.",
+   "Papalo: 4-6 hojas sobre tacos o cemitas, crudo y al final.",
+   "Hoja de aguacate: solo la de aguacate criollo mexicano, en poca cantidad. Tuesta 10 segundos en seco hasta que huela y úsala en el caldo de frijoles o la barbacoa; retírala antes de servir: aromatiza, no se come.",
+   "Prueba siempre con poca cantidad antes de ampliar la receta: es un sabor que mucha gente no conoce y que cuesta ajustar."
+  ],
+  "ratios": [
+   {
+    "use": "Frijoles",
+    "ratio": "5-8 g de epazote por 500 g de legumbre seca",
+    "note": "a media cocción y retirar el tallo"
+   },
+   {
+    "use": "Caldo o sopa",
+    "ratio": "2-3 g de hojas por litro",
+    "note": "los últimos 10 minutos"
+   },
+   {
+    "use": "Pescado envuelto",
+    "ratio": "1 hoja de hoja santa por ración de 150 g",
+    "note": "blanqueada y bien seca"
+   },
+   {
+    "use": "Salsa verde",
+    "ratio": "1 hoja de hoja santa por 300 g de tomatillo",
+    "note": "cruda, triturada fría"
+   }
+  ],
+  "variants": [
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Chiles y salsas mexicanas",
+    "note": "Las hierbas se combinan con chiles y tomatillo."
+   },
+   {
+    "id": "tortillas-de-maiz-y-nixtamal",
+    "name": "Tortillas de maíz y nixtamal",
+    "note": "Base de muchos antojitos con estas hierbas."
+   },
+   {
+    "id": "coccion-de-legumbres",
+    "name": "Cocción de legumbres",
+    "note": "El epazote entra como aromático en los frijoles."
+   }
+  ],
+  "keys": [
+   "El epazote es potente: solo dosis de condimento, prueba antes de ampliar y avisa si hay embarazadas en la mesa.",
+   "La hoja santa se usa para envolver y aromatizar, no se come entera.",
+   "El papalo siempre crudo y al final.",
+   "La hoja de aguacate se tuesta ligeramente antes de usar.",
+   "No hay sustituto exacto del epazote: el perfil es propio."
+  ],
+  "errors": [
+   {
+    "p": "Frijoles con olor a medicina",
+    "fix": "Demasiado epazote o muy cocido. Baja la dosis y añádelo a media cocción."
+   },
+   {
+    "p": "Hoja santa dura y fibrosa",
+    "fix": "Nervios gruesos sin quitar. Retira el nervio central o blanquea."
+   },
+   {
+    "p": "Papalo con sabor amargo",
+    "fix": "Se ha cocinado. Úsalo crudo y fresco."
+   },
+   {
+    "p": "Pérdida de aroma",
+    "fix": "Hierba seca vieja. El epazote seco es mucho más débil que el fresco."
+   }
+  ],
+  "history": "El epazote y otras hierbas de este grupo son plantas de uso tradicional en México desde antes de la llegada de los europeos, y siguen en la cocina cotidiana actual. En Europa se encuentran en tiendas especializadas, y el epazote se cultiva con facilidad en maceta.",
+  "uses": [
+   "Frijoles de olla",
+   "Quesadillas y tamales",
+   "Sopas mexicanas",
+   "Pescado envuelto en hoja",
+   "Salsas verdes",
+   "Cemitas y tacos",
+   "Barbacoa"
+  ],
+  "keep": "Epazote fresco, 5 días en frío envuelto; seco, 1 año, con menos aroma. Hoja santa, 5-7 días en frío o congelada 6 meses. Papalo, 4 días.",
+  "pro": "Para platos con brasa, la hoja santa funciona como envoltorio natural de pescado de roca o queso fresco y se marca bien en la parrilla.",
+  "related": [
+   "chiles-y-salsas-mexicanas",
+   "tortillas-de-maiz-y-nixtamal",
+   "coccion-de-legumbres",
+   "mole",
+   "hierbas-frescas",
+   "hojas-comestibles"
+  ]
+ },
+ {
+  "id": "culantro-largo-y-hierbas-tailandesas",
+  "cat": "producto",
+  "group": "Despensa",
+  "name": "Culantro y hierbas tailandesas",
+  "name_en": "Culantro and Thai herbs",
+  "aka": [
+   "culantro",
+   "cilantro largo",
+   "cilantro de hoja ancha",
+   "eryngium",
+   "rau ram",
+   "cilantro vietnamita",
+   "albahaca tailandesa",
+   "albahaca sagrada",
+   "holy basil",
+   "Thai basil",
+   "hierbas tailandesas"
+  ],
+  "summary": "Culantro de hoja larga, rau ram y albahacas tailandesas: hierbas de fuerza alta que se echan crudas al final en ensaladas, sopas y salteados.",
+  "what": "El culantro (o cilantro largo, no es el mismo que el cilantro común) tiene una hoja larga y serrada con un aroma a cilantro más fuerte y persistente que aguanta la cocción. El rau ram, o cilantro vietnamita, es una hoja alargada, picante, con toque de cilantro y cítrico. La albahaca tailandesa tiene tallo morado, hoja pequeña y notas de anís y clavo; la albahaca sagrada (holy basil) es más picante y se usa en saltos. Se trabajan crudas o con calor mínimo.",
+  "method": [
+   "Culantro: lava, quita el tallo grueso y pica fino; añádelo al final de un guiso, sofrito o salsa. Aguanta 10-15 minutos de calor.",
+   "Rau ram: usa las hojas enteras o troceadas en ensaladas de fideos, pollo o marisco; su picor aumenta si se pica fino y se deja reposar.",
+   "Albahaca tailandesa: arranca las hojas y añádelas fuera del fuego en curries, sopas y arroz; se mantienen en el plato unos 30 segundos de calor.",
+   "Albahaca sagrada: en un salteado fuerte, añádela los últimos 10 segundos en el wok y retira.",
+   "Ensalada: mezcla unos 20 g de cada una de 2-3 hierbas (40-60 g en total) por 400 g de fideos de arroz, pollo desmenuzado o gamba; aliña con lima, salsa de pescado y un poco de azúcar.",
+   "Majado: machaca culantro, ajo y chile en mortero con pizca de sal para un adobo rápido de pescado.",
+   "Servicio: sirve las hierbas en un plato aparte, para que cada comensal añada."
+  ],
+  "ratios": [
+   {
+    "use": "Ensalada de fideos y marisco",
+    "ratio": "40-60 g de hierbas mezcladas por 400 g de fideo",
+    "note": "con lima, salsa de pescado y azúcar"
+   },
+   {
+    "use": "Salteado con albahaca",
+    "ratio": "10-15 g de hoja por ración",
+    "note": "últimos 10 segundos de cocción"
+   },
+   {
+    "use": "Salsa de culantro",
+    "ratio": "30 g de culantro, 1 diente de ajo, 1 chile, 30 ml de zumo de lima, 4 g de sal",
+    "note": "majado; rinde unos 80 g"
+   },
+   {
+    "use": "Sopa de pescado",
+    "ratio": "5-8 g de culantro por litro",
+    "note": "añadido en los últimos 10 minutos"
+   }
+  ],
+  "variants": [
+   {
+    "id": "aromaticos-de-asia",
+    "name": "Aromáticos de Asia",
+    "note": "Las otras aromáticas de uso conjunto."
+   },
+   {
+    "id": "verduras-asiaticas",
+    "name": "Verduras asiáticas",
+    "note": "Las hierbas se usan con ellas en ensaladas."
+   },
+   {
+    "id": "hierba-de-limon",
+    "name": "Hierba de limón",
+    "note": "Compañera habitual en ensaladas y sopas."
+   }
+  ],
+  "keys": [
+   "Culantro y cilantro no son lo mismo: el culantro es más fuerte y aguanta calor.",
+   "Las albahacas tailandesas se añaden al final, nunca al inicio.",
+   "Las hierbas se sirven crudas y frescas: la gracia está en el contraste.",
+   "Combina con lima, chile, salsa de pescado y azúcar.",
+   "Compra poco y pronto: se oscurecen en 3-4 días."
+  ],
+  "errors": [
+   {
+    "p": "Hierbas negras y mustias",
+    "fix": "Golpe de frío o humedad. Guárdalas en papel húmedo a 6-8 °C, no en el fondo del frigorífico."
+   },
+   {
+    "p": "Confundir culantro con cilantro",
+    "fix": "Pregunta el nombre botánico o prueba. El culantro es mucho más fuerte; usa la mitad."
+   },
+   {
+    "p": "Albahaca sin aroma en el curry",
+    "fix": "Se añadió al inicio. Añádela fuera del fuego."
+   },
+   {
+    "p": "Ensalada aguada",
+    "fix": "Aliño anticipado. Aliña justo antes de servir."
+   }
+  ],
+  "history": "Estas hierbas son de uso tradicional en el sudeste asiático y el Caribe: el culantro es habitual en la cocina de Latinoamérica y Asia. En Europa se encuentran en mercados asiáticos y se cultivan en maceta en verano. En la cocina mediterránea actual se usan en platos de pescado y ensaladas frescas.",
+  "uses": [
+   "Ensaladas de fideos",
+   "Sopas de pescado",
+   "Salteados",
+   "Curries verdes",
+   "Salsas verdes",
+   "Arroces aromáticos",
+   "Pescado crudo"
+  ],
+  "keep": "En frío, 3-5 días en papel húmedo y caja. El culantro aguanta 7 días. Se pueden congelar picadas en aceite, 3 meses, perdiendo frescura.",
+  "pro": "En verano con producto de la isla, una ensalada de pulpo o de gamba con rau ram y culantro funciona como plato fresco de aperitivo. Cultiva alguna en maceta junto a la cocina. En brasa, añade la albahaca fuera del fuego sobre el pescado para que no se queme.",
+  "related": [
+   "aromaticos-de-asia",
+   "verduras-asiaticas",
+   "hierba-de-limon",
+   "ensalada-de-hierbas",
+   "hierbas-frescas",
+   "salsa-de-curry-para-pescado"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "acedera",
+  "name": "Acedera",
+  "name_en": "Sorrel",
+  "aka": [
+   "vinagrera",
+   "romaza",
+   "sorrel",
+   "oseille",
+   "Rumex acetosa",
+   "hoja de acedera",
+   "acedera común"
+  ],
+  "summary": "Hoja verde de acidez limpia por el ácido oxálico, que se deshace al cocer y da salsas, sopas y guarniciones frescas para pescado y huevo.",
+  "what": "La acedera es una hoja de sabor ácido, entre limón y manzana verde, cuya acidez viene del oxálico. Cruda, la hoja joven se usa en ensalada; cocida, se deshace en puré de color verde oliva con acidez notable. Hay variedades de hoja ancha y otras pequeñas, de sabor más fino. Es clásica con pescado graso, huevo, ternera hervida y crema. El ácido oxálico es el responsable del sabor, y en cantidades de cocina no da problemas; quien tenga cálculos renales o una dieta baja en oxalatos debería comerla con moderación o consultarlo con su médico. Para otras hojas, mira [[hojas-y-brotes]] y [[hojas-amargas]].",
+  "method": [
+   "Limpieza: lava en abundante agua, retira tallos gruesos y nervio central de las hojas grandes; las hojas jóvenes se usan enteras.",
+   "Crudo: hojas pequeñas enteras en ensaladas, o en chiffonade de 2 mm justo al servir; se oxidan en pocos minutos.",
+   "Puré: sofríe 1 chalota en 30 g de mantequilla, añade 300 g de acedera y cocina 2-3 minutos a fuego vivo hasta que se deshaga y cambie a verde oliva.",
+   "Salsa para pescado: al puré añade 150 ml de nata y 100 ml de fumet; reduce 5 minutos y rectifica de sal; sirve con salmón, caballa o lubina.",
+   "Sopa: sofríe cebolla y patata, cubre con caldo, hierve 15 minutos, añade 150 g de acedera por litro, tritura y pasa por colador; enfría rápido para conservar el color.",
+   "Crema fría o aceite: tritura 100 g de hoja con 150 ml de aceite y pasa por tela; el verde dura un día."
+  ],
+  "ratios": [
+   {
+    "use": "Salsa de acedera",
+    "ratio": "300 g de hoja por 150 ml de nata y 100 ml de fumet",
+    "note": "con 1 chalota y 30 g de mantequilla"
+   },
+   {
+    "use": "Sopa",
+    "ratio": "150 g de hoja por litro de base",
+    "note": "añadir al final, 2-3 minutos de cocción"
+   },
+   {
+    "use": "Ensalada o guarnición",
+    "ratio": "15-20 g por ración",
+    "note": "hojas jóvenes, crudas, al servir"
+   },
+   {
+    "use": "Aceite verde",
+    "ratio": "100 g de hoja por 150 ml de aceite",
+    "note": "colar y consumir ese día"
+   }
+  ],
+  "variants": [
+   {
+    "id": "hojas-y-brotes",
+    "name": "Hojas y brotes",
+    "note": "Otras hojas verdes de uso en crudo y cocido."
+   },
+   {
+    "id": "hojas-amargas",
+    "name": "Hojas amargas",
+    "note": "El contrapunto de amargo frente al ácido."
+   },
+   {
+    "id": "salsas-de-vino",
+    "name": "Salsas de vino",
+    "note": "La acidez se resuelve de forma similar en salsas para pescado."
+   }
+  ],
+  "keys": [
+   "Al cocer se deshace y el color vira a verde apagado: protégelo con cocción corta.",
+   "Cruda se oxida: corta al momento.",
+   "Combina con pescado graso, huevo, patata y cremas.",
+   "Evita ollas de aluminio o hierro: el ácido las ataca y ennegrece la salsa.",
+   "Unas hojas de espinaca dan más color verde al puré."
+  ],
+  "errors": [
+   {
+    "p": "Salsa gris o marrón",
+    "fix": "Cocción larga o olla de aluminio. Cocina 3 minutos en acero inoxidable."
+   },
+   {
+    "p": "Salsa cortada",
+    "fix": "Acidez sobre nata caliente muy reducida. Añade la acedera a la nata sin hervir fuerte, o liga con un poco de yema."
+   },
+   {
+    "p": "Demasiado ácida",
+    "fix": "Mezcla con espinaca o con más nata, o añade una pizca de azúcar."
+   },
+   {
+    "p": "Hilos duros",
+    "fix": "No se ha retirado el nervio central en hojas grandes."
+   }
+  ],
+  "history": "Es una planta silvestre europea cultivada desde hace siglos en huertos, muy presente en la cocina francesa y de Europa central y oriental, donde se usa en sopas y salsas. Hoy es poco habitual en los mercados, pero vuelve a aparecer en cocina de autor.",
+  "uses": [
+   "Salsa para pescado graso",
+   "Sopa verde",
+   "Puré para huevos y ternera",
+   "Ensaladas de hoja",
+   "Rellenos de tortilla",
+   "Cremas frías"
+  ],
+  "keep": "Fresca, 3-4 días en frío en papel húmedo. El puré cocido, 3 días en frío o 3 meses congelado (el color baja). El aceite verde, solo para el mismo día.",
+  "pro": "Compra por kilos pequeños y trabaja al día. Para el pase, prepara el puré base sin nata y monta la salsa a la orden con nata y fumet. Con el pescado a la brasa funciona como contraste ácido sin usar limón. Si no encuentras acedera, lleva a cocina un par de plantas en maceta o pide a un hortelano de la zona.",
+  "related": [
+   "hojas-y-brotes",
+   "hojas-amargas",
+   "salsas-de-vino",
+   "pescado-azul",
+   "salsa-verde-de-berros",
+   "hierbas-frescas"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "cubeba-y-pimientas-largas",
+  "name": "Cubeba y pimientas largas",
+  "name_en": "Cubeb and long pepper",
+  "aka": [
+   "cubeba",
+   "pimienta de cola",
+   "pimienta cubeba",
+   "cubeb",
+   "pimienta larga",
+   "long pepper",
+   "pippali",
+   "pimienta de Java",
+   "Piper cubeba",
+   "Piper longum"
+  ],
+  "summary": "Pimientas de picor tibio y aroma floral y a pino: la cubeba, con cola, y las largas, en espiga, para infusiones, curados y mezclas.",
+  "what": "Son bayas de plantas del género Piper, primas de la pimienta negra. La cubeba tiene bola con un rabito (pimienta de cola), aroma a pino, eucalipto y flor, y picor que se queda en la lengua. La pimienta larga tiene forma de espiga rugosa, de picor más dulce, casi a canela. No son sustitutos de la negra: se usan donde se quiere un perfume sin el picor agudo. Aparecen en mezclas como el ras el hanout y en cocina de autor para carnes y postres. Más sobre el grupo en [[especias]].",
+  "method": [
+   "Tostado: 20-30 segundos en sartén seca a fuego bajo, hasta que huela; no te pases, se quema fácil.",
+   "Molido: muele en mortero o molinillo justo antes de usar; se rompe la espiga o la cubeba antes. La molienda previa pierde aroma en pocos días.",
+   "Infusión en nata o leche: 1-1,5 g por 500 ml, a 80 °C, 10 minutos tapado; cuela. Base para helados, cremas y salsas de caza.",
+   "Salmuera y adobo: 1 g por kilo de carne junto con sal y enebro, para curados y carnes de caza.",
+   "Sal aromática: mezcla 2 g de cubeba molida con 100 g de sal; reposa un día.",
+   "Final: 1 pizca rallada sobre el plato (pimienta larga con microplane) en lugar de pimienta negra."
+  ],
+  "ratios": [
+   {
+    "use": "Infusión de nata o leche",
+    "ratio": "2-3 g por litro",
+    "note": "80 °C, 10 minutos"
+   },
+   {
+    "use": "Adobo de carne o caza",
+    "ratio": "0,5-1 g por kilo",
+    "note": "molido fino, con sal"
+   },
+   {
+    "use": "Mezcla de especias",
+    "ratio": "5-8 % del peso total",
+    "note": "junto con otras especias secas"
+   },
+   {
+    "use": "Sal aromática",
+    "ratio": "2 g por 100 g de sal",
+    "note": "reposo 24 horas"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Familia de uso y almacenaje."
+   },
+   {
+    "id": "tostado-de-especias-y-semillas",
+    "name": "Tostado de especias y semillas",
+    "note": "Técnica base para liberar aroma."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Sales aromáticas",
+    "note": "Cómo perfumar sal con especias."
+   }
+  ],
+  "keys": [
+   "Dosis diminuta: 0,5-1 g por kilo da perfume; el exceso amarga.",
+   "Tuesta muy poco y muele al momento.",
+   "La cubeba hace pareja con cítricos, enebro, cerdo, cordero y chocolate.",
+   "La pimienta larga se puede rallar entera, como la nuez moscada.",
+   "No sustituyen a la negra: suman un aroma distinto."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a medicina o a jabón",
+    "fix": "Dosis excesiva. Baja a 0,5 g por kilo o por litro."
+   },
+   {
+    "p": "Amargor tras el tostado",
+    "fix": "Sobretostado. Retira en cuanto huela."
+   },
+   {
+    "p": "Aroma plano",
+    "fix": "Molida con semanas de antelación o almacenada con luz. Compra entera, muele al momento."
+   }
+  ],
+  "history": "Ambas se comerciaban desde hace siglos por las rutas de las especias y eran habituales en la cocina europea medieval; la pimienta negra, más barata y fácil de conseguir, y después los chiles americanos las fueron desplazando. Hoy tienen un uso minoritario pero creciente en cocina de autor y en mezclas del Magreb.",
+  "uses": [
+   "Mezclas tipo ras el hanout",
+   "Caza y cordero",
+   "Helados de nata",
+   "Salmueras y curados",
+   "Chocolate y frutas rojas",
+   "Sales aromáticas"
+  ],
+  "keep": "Enteras, en bote opaco y hermético, 18-24 meses. Molidas, 2-3 semanas. No las congeles.",
+  "pro": "En cocina de brasa, la cubeba va bien en el adobo de cordero o de caza con enebro y romero. Ten un bote con la entera y un molinillo pequeño dedicado, porque su aroma se pega. Prueba siempre con una dosis de la mitad de lo que usarías de pimienta negra.",
+  "related": [
+   "especias",
+   "tostado-de-especias-y-semillas",
+   "sales-aromaticas",
+   "rubs-y-mezclas-secas",
+   "cordero",
+   "pastas-de-especias"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "hojas-comestibles",
+  "name": "Hojas de parra, de higuera y de otros árboles",
+  "name_en": "Vine, fig and other tree leaves",
+  "aka": [
+   "hoja de parra",
+   "hojas de vid",
+   "hoja de higuera",
+   "hoja de nogal",
+   "hoja de limonero",
+   "hoja de plátano",
+   "vine leaves",
+   "fig leaf",
+   "dolma",
+   "hojas para envolver"
+  ],
+  "summary": "Hojas de árbol para envolver y perfumar: la parra se come, la higuera y el nogal solo se infusionan, y limonero y plátano solo envuelven y aromatizan, no se comen.",
+  "what": "Las hojas de parra se blanquean y se usan para envolver arroz, queso o pescado. La hoja de higuera no se come: su savia irrita la piel y la sensibiliza al sol, así que se manipula con guantes y solo se usa infusionada en líquidos que luego se cuelan, para dar un aroma a coco y a higo verde. La del nogal, por práctica tradicional, se usa en poca cantidad para macerar licores caseros; con prudencia, y tampoco se come. La de limonero sirve para envolver y aromatizar quesos o pescado a la brasa, no para comer. Las de plátano son flexibles, se pasan por llama para envolver y tampoco se comen. Usa solo árboles no tratados.",
+  "method": [
+   "Hoja de parra fresca: elige hojas jóvenes de 10-15 cm, sin tratar (la vid suele recibir fungicidas: lávalas bien); blanquea 1 minuto en agua con sal y enfría en agua con hielo. Seca con paño.",
+   "Hoja de parra de bote: viene en salmuera; enjuaga 10 minutos en agua tibia para quitar la sal y seca bien antes de rellenar.",
+   "Envolver pescado: seca el filete, unta con aceite, envuelve en 1-2 hojas con la cara del nervio hacia dentro y asa a la brasa 3-4 minutos por lado con brasa media; la hoja se quema por fuera y protege.",
+   "Dolmas: 1 cucharada de arroz, hierbas y limón por hoja; enrolla firme y cuece en caldo 30-40 minutos a fuego bajo, con un plato encima.",
+   "Hoja de higuera: con guantes, lava las hojas e infusiona 4-6 grandes por litro de leche, nata o almíbar a 70-80 °C, 15-20 minutos, tapado; cuela fino y tira las hojas. No se come ni se tritura.",
+   "Hoja de limonero: coloca una hoja bajo un queso fresco o firme y ponlo a la brasa; sirve de base aromática, no se come."
+  ],
+  "ratios": [
+   {
+    "use": "Infusión de hoja de higuera",
+    "ratio": "4-6 hojas grandes por litro de líquido",
+    "note": "70-80 °C, 15-20 minutos"
+   },
+   {
+    "use": "Dolmas",
+    "ratio": "1 cucharada de relleno por hoja",
+    "note": "unas 30 hojas por 400 g de relleno"
+   },
+   {
+    "use": "Pescado envuelto",
+    "ratio": "1-2 hojas por filete de 150 g",
+    "note": "3-4 minutos por lado a la brasa"
+   }
+  ],
+  "variants": [
+   {
+    "id": "hojas-y-brotes",
+    "name": "Hojas y brotes",
+    "note": "Otras hojas de uso en ensalada y cocina."
+   },
+   {
+    "id": "ahumado-con-hierbas",
+    "name": "Ahumado con hierbas",
+    "note": "Otra manera de perfumar con hojas, con fuego."
+   },
+   {
+    "id": "pescado-a-la-espalda",
+    "name": "Pescado a la espalda",
+    "note": "Pescado asado, al que puede acompañar la hoja."
+   }
+  ],
+  "keys": [
+   "Parra: se come tras blanquear; higuera, nogal, limonero y plátano solo perfuman o envuelven.",
+   "La hoja se seca bien antes de envolver para que no vaporice en la brasa.",
+   "La savia de la higuera irrita la piel y la sensibiliza al sol: guantes siempre.",
+   "Usa hojas de árboles sin tratamientos fitosanitarios.",
+   "El envoltorio protege del calor directo: sirve para piezas delicadas."
+  ],
+  "errors": [
+   {
+    "p": "Hojas duras y fibrosas",
+    "fix": "Demasiado grandes o viejas. Usa las jóvenes, blanquea 1 minuto."
+   },
+   {
+    "p": "Dolmas que se abren",
+    "fix": "Poco relleno o poca presión. Cierra con la punta hacia abajo y pon un plato encima al cocer."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Hojas de bote sin enjuagar. Remoja 10 minutos."
+   }
+  ],
+  "history": "Envolver comida en hojas es práctica antigua en el Mediterráneo oriental, los Balcanes y Oriente Próximo, donde las hojas de parra rellenas son plato tradicional.",
+  "uses": [
+   "Dolmas",
+   "Pescado envuelto a la brasa",
+   "Quesos asados",
+   "Helados y cremas de higuera"
+  ],
+  "keep": "Parra fresca, 3 días en frío; en bote, hasta la fecha, y abierto 2 semanas en frío; congelada blanqueada, 6-12 meses. Hojas de higuera, 2 días en frío.",
+  "pro": "En Ibiza, la higuera y la parra son fáciles de encontrar: coge las hojas por la mañana, de ramas altas y sin tratar; las de higuera, con guantes. En la brasa, el paquete de hoja se asa sobre la parrilla fuera de la llama directa y se sirve entero en la mesa.",
+  "related": [
+   "hojas-y-brotes",
+   "ahumado-con-hierbas",
+   "pescado-a-la-espalda",
+   "hierbas-frescas",
+   "helados-y-sorbetes",
+   "melisa-y-hierba-luisa"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "melisa-y-hierba-luisa",
+  "name": "Melisa y hierba luisa",
+  "name_en": "Lemon balm and lemon verbena",
+  "aka": [
+   "toronjil",
+   "cidronela",
+   "melissa",
+   "lemon balm",
+   "hierba luisa",
+   "verbena de olor",
+   "lemon verbena",
+   "Aloysia"
+  ],
+  "summary": "Dos hierbas de aroma a limón suave y floral: la melisa para usar en fresco y al final, la hierba luisa para infusionar leches, almíbares y cremas.",
+  "what": "Son plantas distintas con perfume parecido. La melisa tiene hoja blanda, arrugada, de olor a limón y menta; se oxida rápido y pierde el aroma con el calor. La hierba luisa tiene hoja larga, áspera y más aromática y estable; aguanta infusión caliente sin volverse herbácea. Ninguna da acidez: dan olor, y la acidez la pones tú con limón o lima. Para hierbas de la misma familia de uso, mira [[menta-y-hierbabuena]] y [[hierbas-frescas]].",
+  "method": [
+   "Melisa en crudo: corta con cuchillo muy afilado en chiffonade justo antes de servir, o rómpela a mano; el cuchillo sin filo la ennegrece.",
+   "Infusión en frío de melisa: 10-15 g de hoja por 500 ml de leche, nata o almíbar; 12 horas en frío, colar y exprimir poco.",
+   "Hierba luisa en caliente: 10 g de hoja por 500 ml de líquido a 80-85 °C, tapado, 10-15 minutos; cuela y enfría en abatidor.",
+   "Almíbar: 500 ml de agua y 250 g de azúcar a punto de hervor; añade 20 g de hierba luisa, tapa 15 minutos y cuela. Sirve para sorbetes, macedonias y cócteles.",
+   "Salsa de pescado o marisco: pica 1 cucharada de hierba luisa fresca y añádela a una vierge o a una mantequilla montada fuera del fuego.",
+   "Helado: infusiona la leche de la base, enfría y madura 4-6 horas antes de turbinar; el aroma sube con el reposo."
+  ],
+  "ratios": [
+   {
+    "use": "Helado o crema (leche o nata)",
+    "ratio": "20-30 g de hoja por litro",
+    "note": "hierba luisa en caliente; melisa en frío"
+   },
+   {
+    "use": "Almíbar para sorbete",
+    "ratio": "30 g de hoja por litro de almíbar",
+    "note": "infusión 15 minutos, tapado"
+   },
+   {
+    "use": "Aceite aromático",
+    "ratio": "30 g de hoja por 200 ml",
+    "note": "triturar en frío, colar y guardar en frío; consumir en 3 días"
+   },
+   {
+    "use": "Salsa vierge o aliño",
+    "ratio": "5-8 g de hoja picada por 100 ml",
+    "note": "al servir, nunca antes"
+   }
+  ],
+  "variants": [
+   {
+    "id": "menta-y-hierbabuena",
+    "name": "Menta y hierbabuena",
+    "note": "Más fresca y mentolada; no es intercambiable."
+   },
+   {
+    "id": "hierba-de-limon",
+    "name": "Hierba de limón",
+    "note": "Aroma cítrico más intenso, de cocina asiática."
+   },
+   {
+    "id": "infusiones",
+    "name": "Infusiones",
+    "note": "Técnica general para extraer el aroma."
+   }
+  ],
+  "keys": [
+   "Melisa en fresco y al final; hierba luisa aguanta el calor.",
+   "Corta con cuchillo afilado o rompe a mano: la melisa se oxida en el corte.",
+   "Infusiona tapado: el aroma cítrico es volátil y se escapa con el vapor.",
+   "Aporta olor a limón, no acidez: ajusta el ácido aparte.",
+   "Combina con pescado blanco, fresas, melón, yogur y quesos frescos."
+  ],
+  "errors": [
+   {
+    "p": "Aroma a hierba cortada y amargor",
+    "fix": "Infusión demasiado larga o hervida. Para a los 15 minutos y no pases de 85 °C."
+   },
+   {
+    "p": "Hojas negras en el plato",
+    "fix": "Cortadas con antelación o con cuchillo romo. Corta al servir."
+   },
+   {
+    "p": "Helado sin aroma",
+    "fix": "Hoja añadida a la base fría sin reposo. Infusiona y deja madurar la base."
+   },
+   {
+    "p": "Sabor a jabón",
+    "fix": "Exceso de hierba luisa en crudo. Baja la dosis a 5 g por 100 ml."
+   }
+  ],
+  "history": "La melisa es una planta mediterránea usada desde hace siglos en infusiones y como planta de colmenar. La hierba luisa es de origen sudamericano y llegó a Europa en época moderna, donde se cultivó en jardines y se usó para infusiones. Hoy ambas aparecen en repostería y platos de pescado.",
+  "uses": [
+   "Helados y sorbetes",
+   "Panna cotta y cremas",
+   "Almíbares y cócteles",
+   "Ensaladas de fruta",
+   "Salsas para pescado blanco",
+   "Infusiones digestivas"
+  ],
+  "keep": "Fresca, envuelta en papel húmedo, 4-5 días en frío (melisa) o 7 (hierba luisa). Seca pierde casi todo el aroma. Almíbar infusionado, 7 días en frío; helado, 3 semanas en congelación.",
+  "pro": "La hierba luisa se cultiva bien en maceta con sol y da hoja todo el verano: una planta en la cocina te cubre el postre de la carta. En brasa, una rama de hierba luisa sobre el pescado blanco recién sacado perfuma sin ahumar. Para servicio, infusiona el almíbar por lotes de 2 litros y dura toda la semana.",
+  "related": [
+   "menta-y-hierbabuena",
+   "hierbas-frescas",
+   "infusiones",
+   "hierba-de-limon",
+   "helados-y-sorbetes",
+   "sorbetes-de-citricos"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "mejorana",
+  "name": "Mejorana",
+  "name_en": "Marjoram",
+  "aka": [
+   "Origanum majorana",
+   "mayorana",
+   "marjoram",
+   "mejorana dulce",
+   "orégano dulce"
+  ],
+  "summary": "Hierba de la familia del orégano, más dulce y floral, que va en embutidos, asados y rellenos y se añade al final del guiso.",
+  "what": "La mejorana es una hierba mediterránea emparentada con el orégano, pero más suave, dulce y con toque de bálsamo y pino. Se usa fresca o seca. Frente al orégano, que es potente, seco y picante, la mejorana no tapa nada: acompaña. Es habitual en embutidos y rellenos y en carnes asadas. En algunos sitios el orégano se vende con nombres parecidos: huele siempre antes de comprar. Para el grupo de hierbas secas, mira [[laurel-oregano-y-hierbas-secas]].",
+  "method": [
+   "Fresca: arranca las hojas del tallo, que es leñoso; pica justo al servir y añade fuera del fuego o en los últimos 5 minutos.",
+   "Seca: es de las pocas hierbas que se secan bien; frota entre las manos para soltar aroma y añade al inicio en guisos y salmueras.",
+   "Para asados: mezcla 4-5 g de mejorana seca con 15 g de sal y 3 g de pimienta por kilo de carne; frota 2 horas antes de la brasa.",
+   "Para rellenos y embutidos: 2-3 g de mejorana seca por kilo de masa de carne, junto con ajo, pimienta y un poco de pimentón.",
+   "En aceite: calienta 100 ml de aceite a 70 °C, añade 5 g de mejorana seca y reposa 20 minutos; cuela. Sirve para pizzas, verduras a la brasa y vinagretas.",
+   "Tostado ligero: 30 segundos en sartén seca a fuego bajo sube el aroma de la hierba seca."
+  ],
+  "ratios": [
+   {
+    "use": "Adobo de carne asada",
+    "ratio": "4-5 g de seca por kilo",
+    "note": "con sal, ajo y pimienta"
+   },
+   {
+    "use": "Embutido fresco y relleno",
+    "ratio": "2-3 g de seca por kilo de masa",
+    "note": "molida o frotada"
+   },
+   {
+    "use": "Vinagreta o aceite",
+    "ratio": "5 g de seca por 100 ml",
+    "note": "infusión suave 20 minutos"
+   },
+   {
+    "use": "Guiso de legumbres",
+    "ratio": "1 g por litro de caldo",
+    "note": "al inicio de la cocción"
+   }
+  ],
+  "variants": [
+   {
+    "id": "laurel-oregano-y-hierbas-secas",
+    "name": "Orégano y hierbas secas",
+    "note": "El orégano es más fuerte y seco; la mejorana, más dulce."
+   },
+   {
+    "id": "hierbas-frescas",
+    "name": "Hierbas frescas",
+    "note": "Cómo tratarlas en crudo y al final."
+   },
+   {
+    "id": "embutidos-caseros-frescos",
+    "name": "Embutidos caseros frescos",
+    "note": "Uso clásico en masas de carne."
+   }
+  ],
+  "keys": [
+   "Más dulce y suave que el orégano: úsala donde éste sería demasiado.",
+   "Seca aguanta bien y aromatiza en cocción; fresca, al final.",
+   "Combina con cerdo, cordero, aves, patata, tomate y legumbres.",
+   "Frota la seca entre los dedos antes de usar.",
+   "Dosis moderada: en exceso amarga y sabe a medicina."
+  ],
+  "errors": [
+   {
+    "p": "Sabor amargo y perfumado",
+    "fix": "Exceso o quemado en la sartén. Reduce y añade en la última fase."
+   },
+   {
+    "p": "Aroma ausente",
+    "fix": "Hierba seca de más de un año. Renueva y guarda sin luz."
+   },
+   {
+    "p": "Confundirla con el orégano",
+    "fix": "Huele antes: la mejorana es dulce, el orégano es seco y potente."
+   }
+  ],
+  "history": "Es una planta del Mediterráneo oriental y de Oriente Próximo, cultivada desde antiguo para uso culinario y medicinal. En la cocina europea se asentó como hierba de embutidos, rellenos y asados, con especial peso en Italia, Francia y Centroeuropa.",
+  "uses": [
+   "Embutidos frescos",
+   "Asados de cerdo y cordero",
+   "Rellenos y farsas",
+   "Legumbres y estofados",
+   "Salsa de tomate",
+   "Vinagretas y aceites"
+  ],
+  "keep": "Seca, en bote opaco y cerrado, 12 meses con aroma decente. Fresca, 5-7 días en frío con papel húmedo; se puede congelar picada en aceite.",
+  "pro": "En producción es mejor comprarla seca y de buena calidad que usar polvo viejo. En brasa, añade la mejorana seca al adobo de costilla o cordero y una rama fresca sobre la pieza al reposar. Etiqueta el bote con fecha: pierde el aroma con la luz y la humedad de la cocina.",
+  "related": [
+   "laurel-oregano-y-hierbas-secas",
+   "hierbas-frescas",
+   "embutidos-caseros-frescos",
+   "rubs-y-mezclas-secas",
+   "cordero",
+   "cerdo-iberico"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "mace-y-macis",
+  "name": "Macis",
+  "name_en": "Mace",
+  "aka": [
+   "macis",
+   "mace",
+   "flor de nuez moscada",
+   "arilo de la nuez moscada",
+   "Myristica fragrans"
+  ],
+  "summary": "Envoltura roja y encajada de la nuez moscada: aroma más fino y cálido que ella, para bechameles, patés, embutidos y repostería.",
+  "what": "El macis es el arilo, una cubierta carnosa en forma de red que rodea la semilla de la nuez moscada. Se seca y pasa de rojo a naranja o amarillo. Sabe parecido a la nuez moscada pero más fino, con notas de canela, pimienta y cítrico, y menos dulce y menos resinoso. Se vende en láminas enteras (blades) o molido. Es más caro que la nuez, pero se usa menos cantidad. Como la nuez moscada, se emplea siempre en dosis de condimento: en cantidades grandes resulta tóxica. Para ver la especia hermana, mira [[especias]].",
+  "method": [
+   "Compra en láminas enteras; la molida pierde aroma en semanas y a veces lleva relleno.",
+   "Infusión: 1 lámina grande (unos 0,5-1 g) por litro de leche, caldo o nata, 10-15 minutos a 85 °C; retira antes de servir.",
+   "Molido: tuesta 20 segundos en sartén seca, enfría y muele en mortero; usa en el momento.",
+   "Bechamel: infusiona la leche con 1 lámina, cuela y monta la bechamel con ella; da un aroma más fino que la nuez moscada rallada.",
+   "Embutidos y patés: 1-2 g molido por kilo de masa, con sal, pimienta blanca y un toque de brandi.",
+   "Repostería: 0,5 g por 500 g de masa en bizcochos, galletas de mantequilla y compotas de manzana o pera."
+  ],
+  "ratios": [
+   {
+    "use": "Infusión en leche o caldo",
+    "ratio": "0,5-1 g por litro",
+    "note": "1 lámina, 85 °C, 10-15 minutos"
+   },
+   {
+    "use": "Paté o embutido",
+    "ratio": "1-2 g por kilo",
+    "note": "molido, con sal y pimienta"
+   },
+   {
+    "use": "Repostería",
+    "ratio": "0,5 g por 500 g de masa",
+    "note": "junto con otras especias suaves"
+   },
+   {
+    "use": "Equivalencia con nuez moscada",
+    "ratio": "1 g de macis ≈ 1-2 g de nuez moscada",
+    "note": "muy orientativa: empieza por poco y ajusta a gusto; el macis es más fino y rinde más"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Mapa general y conservación."
+   },
+   {
+    "id": "tostado-de-especias-y-semillas",
+    "name": "Tostado de especias y semillas",
+    "note": "Cómo tostar sin quemar."
+   },
+   {
+    "id": "rubs-y-mezclas-secas",
+    "name": "Rubs y mezclas secas",
+    "note": "Se puede incluir en mezclas para carnes."
+   }
+  ],
+  "keys": [
+   "Es más fino que la nuez moscada: úsalo donde ésta sería tosca.",
+   "Infusión en láminas enteras: se retira antes de servir.",
+   "Dosis mínima: una lámina por litro basta.",
+   "Va bien con pescados cremosos, aves, patés, bechamel, caldos blancos y frutas cocidas.",
+   "La molida se oxida rápido: compra entera."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a medicina y amargo",
+    "fix": "Exceso o sobrecocción. Baja a 0,5 g por litro y retira a los 15 minutos."
+   },
+   {
+    "p": "Aroma casi ausente",
+    "fix": "Macis molido viejo. Compra en láminas y muele al momento."
+   },
+   {
+    "p": "Confundir con nuez moscada en la receta",
+    "fix": "No son iguales en dosis ni sabor; el macis es más sutil."
+   }
+  ],
+  "history": "La nuez moscada y su macis proceden de las islas Molucas, en Indonesia, y fueron una especia muy cotizada en el comercio europeo durante siglos. En la cocina clásica europea el macis ha sido habitual en patés, salsas blancas y repostería.",
+  "uses": [
+   "Bechamel y salsas blancas",
+   "Patés y terrinas",
+   "Embutidos suaves",
+   "Caldos de ave",
+   "Repostería",
+   "Compotas de fruta"
+  ],
+  "keep": "Láminas enteras, en bote opaco y cerrado, 2-3 años. Molido, 2-3 meses. No lo guardes cerca del fuego.",
+  "pro": "Para brasa y pase, deja las láminas infusionando en las bases blancas (bechamel de croqueta, crema de coliflor, salsas de ave) y retíralas antes del emulsionado. Ten un frasco con 20 g de láminas y guarda la nuez moscada aparte, con su propio microplane, para no mezclar aromas.",
+  "related": [
+   "especias",
+   "tostado-de-especias-y-semillas",
+   "rubs-y-mezclas-secas",
+   "cubeba-y-pimientas-largas",
+   "salsa-de-queso-de-cabra-y-miel",
+   "croquetas"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "ajowan-y-semillas-de-apio",
+  "name": "Ajowan y semillas de apio",
+  "name_en": "Ajwain and celery seed",
+  "aka": [
+   "ajowan",
+   "ajwain",
+   "ajowan de la India",
+   "carom",
+   "trachyspermum",
+   "semillas de apio",
+   "celery seed",
+   "ajowan seeds"
+  ],
+  "summary": "Dos semillas pequeñas de sabor a tomillo y a apio: el ajowan es más picante y se tuesta en aceite; la de apio es amarga y se usa en salmueras y panes.",
+  "what": "El ajowan es una semilla pequeña y ovalada de la India, con aroma a tomillo por el timol, picante y algo amargo. La semilla de apio es el fruto de una variedad de apio (el apio silvestre o de hoja), de sabor concentrado, amargo y vegetal. Las dos se usan en pequeñas cantidades. Se emplean en panes, legumbres, encurtidos y mezclas, y tradicionalmente se tienen por digestivas en masas y fritos. Para más aromas de este tipo, mira [[especias]].",
+  "method": [
+   "Ajowan en aceite: calienta 20 ml de aceite o ghee a 170 °C, añade 2-3 g de semillas y cuenta 10-15 segundos hasta que chisporroteen; vierte sobre la legumbre o el pan.",
+   "Tostado seco: 20-30 segundos en sartén a fuego bajo; sirve para moler en mezclas.",
+   "Panes: 3-5 g de ajowan por kilo de harina en masas planas, crackers y panes fritos; se ven mejor machacadas ligeramente.",
+   "Legumbres: 1 g de ajowan por 500 g de legumbre seca en el tadka final; ayuda a la digestión.",
+   "Semilla de apio en salmuera: 5 g por litro de salmuera para pepinillos, tomates verdes y zanahorias.",
+   "Semilla de apio en caldos y sal de apio: 1 g por litro de caldo de pollo o de verdura, o molida con sal para hacer una sal de apio."
+  ],
+  "ratios": [
+   {
+    "use": "Pan o masa plana",
+    "ratio": "3-5 g de ajowan por kilo de harina",
+    "note": "tostado ligeramente"
+   },
+   {
+    "use": "Legumbre (tadka)",
+    "ratio": "1 g por 500 g de seca",
+    "note": "frito 10-15 segundos en aceite"
+   },
+   {
+    "use": "Salmuera de encurtido",
+    "ratio": "5 g de semilla de apio por litro",
+    "note": "con sal, vinagre y azúcar"
+   },
+   {
+    "use": "Sal de apio",
+    "ratio": "10 g de semilla por 100 g de sal",
+    "note": "moler y mezclar, reposo 1 día"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Familia general de uso y almacén."
+   },
+   {
+    "id": "dal-y-curries-de-legumbre",
+    "name": "Dal y curries de legumbre",
+    "note": "Donde el tadka con ajowan es clásico."
+   },
+   {
+    "id": "encurtidos-rapidos",
+    "name": "Encurtidos rápidos",
+    "note": "Salmueras donde entra la semilla de apio."
+   }
+  ],
+  "keys": [
+   "El ajowan se fríe en grasa caliente: el aroma se libera en segundos.",
+   "Semilla de apio muy concentrada: dosis diminuta.",
+   "Parecen tomillo, pero son más resinosos: no las sustituyas a ojo.",
+   "Se usan tradicionalmente con fritos y legumbres por su fama de digestivas.",
+   "Machaca ligeramente antes de usar: suelta más aroma."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a medicina y amargo",
+    "fix": "Dosis excesiva o quemada. Baja y retira de la grasa a los 10-15 segundos."
+   },
+   {
+    "p": "Semillas duras en el pan",
+    "fix": "Se han puesto enteras en demasiada cantidad. Machaca y baja la dosis."
+   },
+   {
+    "p": "Sal de apio con aroma plano",
+    "fix": "Semilla vieja o sin moler. Usa semilla del año y muele."
+   }
+  ],
+  "history": "El ajowan es tradicional en la cocina del norte de la India, Pakistán y Oriente Próximo, sobre todo en panes y fritos. La semilla de apio es de uso europeo y americano, común en salmueras y en la sal de apio. Ambas se cultivan sin problema en climas cálidos.",
+  "uses": [
+   "Panes planos y crackers",
+   "Dal y garbanzos",
+   "Encurtidos de verdura",
+   "Caldos de ave",
+   "Fritos de verdura",
+   "Sal de apio"
+  ],
+  "keep": "Enteras, en bote opaco y hermético, 18-24 meses. Molidas, 2 meses. Sal de apio, 3 meses.",
+  "pro": "En un pase de brasa, el ajowan frito en aceite sobre el garbanzo caliente o el pan de pita recién salido de la plancha es una manera sencilla de dar un sabor fuera de lo habitual. Prepara el aceite en pequeñas dosis y descarta la semilla quemada.",
+  "related": [
+   "especias",
+   "dal-y-curries-de-legumbre",
+   "encurtidos-rapidos",
+   "coccion-de-legumbres",
+   "panes-planos",
+   "tostado-de-especias-y-semillas"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "alcaravea-y-comino-de-prado",
+  "name": "Alcaravea y comino de prado",
+  "name_en": "Caraway",
+  "aka": [
+   "alcaravea",
+   "comino de prado",
+   "comino de los prados",
+   "caraway",
+   "Carum carvi",
+   "kümmel",
+   "carvi",
+   "cominos de prado"
+  ],
+  "summary": "Semilla de aroma a anís y a limón con fondo de eneldo, tradicional en panes de centeno, quesos, chucrut y carnes grasas; no es el comino.",
+  "what": "La alcaravea es una semilla pequeña, curva y marrón con líneas claras, del mismo grupo que el hinojo y el eneldo. Huele a anís, a eneldo y a cítrico, con un fondo amargo. No es el comino, que es mucho más cálido y terroso, aunque en español se mezclan nombres. Es fundamental en cocina centroeuropea y escandinava. Combina con coles, cerdo, patata y quesos curados. Para el conjunto, mira [[especias]].",
+  "method": [
+   "Panes: 8-10 g por kilo de harina en panes de centeno o de trigo; mezcla enteras en la masa o espolvorea la superficie antes de hornear.",
+   "Chucrut y col: 2-3 g por kilo de col en fermentación o en cocción; tradicionalmente se asocia a una mejor digestión.",
+   "Tostado: 30 segundos en sartén seca a fuego bajo hasta que huela; sirve para quesos y encurtidos.",
+   "Quesos frescos: 2 g por 500 g de queso fresco o requesón con sal y pimienta, reposo 12 horas.",
+   "Carnes de cerdo y cordero: 1-2 g por kilo en adobos, con ajo y pimentón; también en asados con col.",
+   "Molido: muele en el momento; la semilla molida pierde aroma en una semana."
+  ],
+  "ratios": [
+   {
+    "use": "Pan de centeno",
+    "ratio": "8-10 g por kilo de harina",
+    "note": "enteras o machacadas"
+   },
+   {
+    "use": "Chucrut o col fermentada",
+    "ratio": "2-3 g por kilo de col",
+    "note": "al mezclar con la sal"
+   },
+   {
+    "use": "Adobo de cerdo",
+    "ratio": "1-2 g por kilo",
+    "note": "con ajo, sal y pimentón"
+   },
+   {
+    "use": "Queso fresco aromatizado",
+    "ratio": "2 g por 500 g",
+    "note": "tostada y machacada"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-centeno",
+    "name": "Pan de centeno",
+    "note": "Su maridaje clásico."
+   },
+   {
+    "id": "fermentacion-lactica",
+    "name": "Fermentación láctica",
+    "note": "Col y chucrut con alcaravea."
+   },
+   {
+    "id": "quesos-frescos-y-de-pasta-hilada",
+    "name": "Quesos frescos y de pasta hilada",
+    "note": "Se aromatizan con la semilla."
+   }
+  ],
+  "keys": [
+   "No es comino: el aroma es de anís y eneldo.",
+   "Dosis baja: se nota mucho en panes y quesos.",
+   "Tuesta antes si va a frío o a crudo.",
+   "Combina con col, cerdo, patata, manzana y quesos curados.",
+   "Tradicional en platos pesados y de col por su fama de digestiva."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a medicina",
+    "fix": "Exceso. Baja a 1-2 g por kilo."
+   },
+   {
+    "p": "Pan con semillas duras y amargas",
+    "fix": "Sin tostar o demasiado quemadas. Tuesta ligeramente y reparte."
+   },
+   {
+    "p": "Confundirla con el comino",
+    "fix": "El nombre en español se mezcla: pregunta por Carum carvi o prueba el aroma."
+   }
+  ],
+  "history": "Se cultiva en Europa desde la antigüedad y es una de las especias más extendidas en la cocina centroeuropea, nórdica y de Europa oriental. Se utiliza en panes, quesos y platos de col.",
+  "uses": [
+   "Pan de centeno",
+   "Chucrut y coles",
+   "Quesos frescos y curados",
+   "Carne de cerdo",
+   "Sopas de patata",
+   "Licores y aguardientes"
+  ],
+  "keep": "Entera, en bote opaco y hermético, 2-3 años. Molida, 2-3 meses.",
+  "pro": "En un pan de centeno o de payés de la casa, una pizca de alcaravea entera sobre la superficie da un aroma reconocible. En el caldo de col o en un chucrut propio, añade la semilla al final de la mezcla con sal. Compra entera y muele en pequeñas cantidades.",
+  "related": [
+   "especias",
+   "pan-de-centeno",
+   "fermentacion-lactica",
+   "caldo-de-chucrut",
+   "tostado-de-especias-y-semillas",
+   "hinojo-y-apio"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "kala-namak-y-sales-especiales",
+  "name": "Kala namak y sales especiales",
+  "name_en": "Kala namak and specialty salts",
+  "aka": [
+   "kala namak",
+   "sal negra",
+   "sal negra de la India",
+   "black salt",
+   "himalayan black salt",
+   "sal sulfurosa",
+   "sal ahumada",
+   "sal volcánica",
+   "sal de roca"
+  ],
+  "summary": "Sal con olor a azufre y huevo cocido, del sur de Asia, de uso en cocina india y vegana, junto a otras sales especiales como la ahumada, la negra de lava y la de roca.",
+  "what": "El kala namak es una sal del sur de Asia, de origen mineral y tradicional en la cocina india, de color rosa grisáceo, con un aroma a azufre que recuerda al huevo cocido. Se usa sobre todo como sazonador final, no para cocinar. Otras sales especiales son la ahumada, la negra de lava (con carbón) o la de roca de color; cada una aporta sabor o textura específicos. Todas van encima del plato o en mezclas, y no se miden igual que la sal normal. Para la sal en general, mira [[sal-y-flor-de-sal]].",
+  "method": [
+   "Kala namak: añade siempre al final, en pequeña cantidad; el calor prolongado hace perder el aroma sulfuroso.",
+   "Para huevo vegetal: mezcla 1-2 g de kala namak por 200 g de tofu revuelto o de crema de garbanzo para dar el aroma a huevo.",
+   "Chaat y raita: 1 g por 200 g de yogur con comino tostado; es el punto clásico de la cocina india.",
+   "Sal ahumada: úsala para finalizar carnes, verduras a la brasa o mantequilla; no ahumes dos veces.",
+   "Sal negra de lava: espolvorea al servir sobre pescado, huevos o aguacate; el color es el valor.",
+   "Mezclas: 10 g de sal especial por 100 g de sal fina para sal aromática; no mezcles con sal húmeda."
+  ],
+  "ratios": [
+   {
+    "use": "Kala namak en sustituto de huevo",
+    "ratio": "1-2 g por 200 g de base",
+    "note": "al final"
+   },
+   {
+    "use": "Raita o yogur con especias",
+    "ratio": "1 g por 200 g",
+    "note": "con comino tostado"
+   },
+   {
+    "use": "Sal ahumada final",
+    "ratio": "0,5-1 g por ración",
+    "note": "sobre brasa o plancha"
+   },
+   {
+    "use": "Mezcla de sal aromática",
+    "ratio": "10 g por 100 g de sal fina",
+    "note": "reposo 24 horas"
+   }
+  ],
+  "variants": [
+   {
+    "id": "sal-y-flor-de-sal",
+    "name": "Sal y flor de sal",
+    "note": "Sales de uso general y finalización."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Sales aromáticas",
+    "note": "Cómo hacer tu propia sal con especias."
+   },
+   {
+    "id": "sal-y-osmosis",
+    "name": "Sal y ósmosis",
+    "note": "Cómo actúa la sal en el alimento."
+   }
+  ],
+  "keys": [
+   "Kala namak al final: pierde aroma con el calor.",
+   "Su olor sulfuroso disminuye con el tiempo; guarda cerrado.",
+   "La sal especial se usa para finalizar, no para sazonar un guiso.",
+   "Si ya usas sal ahumada, no ahúmes además el plato: el sabor se acumula.",
+   "Prueba la dosis: el azufre es potente."
+  ],
+  "errors": [
+   {
+    "p": "Olor a huevo excesivo",
+    "fix": "Dosis alta. Baja a 1 g y añade tras la cocción."
+   },
+   {
+    "p": "Aroma inexistente",
+    "fix": "Sal vieja o guardada abierta. Renueva y cierra."
+   },
+   {
+    "p": "Sal ahumada que tapa el plato",
+    "fix": "Se ha usado como sal base. Resérvala para el final."
+   }
+  ],
+  "history": "El kala namak es tradicional en el sur de Asia y se usa desde hace mucho en la cocina india. Las sales ahumadas y de color son modas recientes de cocina de autor. El valor culinario está en el sabor y el color final.",
+  "uses": [
+   "Chaat y raitas",
+   "Tofu revuelto vegano",
+   "Huevos y pescado",
+   "Verduras a la brasa",
+   "Mantequillas de sal",
+   "Mezclas de sales aromáticas"
+  ],
+  "keep": "Cerrada y seca, indefinida, aunque el aroma sulfuroso baja con los meses. Mezclas aromáticas, 3 meses.",
+  "pro": "Un bote de kala namak en la cocina te soluciona el plato vegano de huevo en brunch. En la brasa, la sal ahumada para la mantequilla de servicio da un toque rápido; no la uses en caldos ni guisos.",
+  "related": [
+   "sal-y-flor-de-sal",
+   "sales-aromaticas",
+   "sal-y-osmosis",
+   "menu-vegano-de-autor",
+   "chutneys-frescos-y-raita",
+   "tortilla-y-huevos-de-brunch"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "agua-de-azahar-y-rosa",
+  "name": "Agua de azahar y de rosas",
+  "name_en": "Orange blossom and rose water",
+  "aka": [
+   "agua de azahar",
+   "agua de rosas",
+   "orange blossom water",
+   "rose water",
+   "agua floral",
+   "agua de flor de naranjo",
+   "agua de flores"
+  ],
+  "summary": "Destilados florales muy potentes de cocina árabe y mediterránea: se miden en gotas o en cucharaditas, para postres, repostería y algún salado.",
+  "what": "Son aguas obtenidas destilando flores de naranjo amargo o rosas. Aportan un perfume muy intenso y floral: se dosifican en gotas. El azahar es más fresco y cítrico; la rosa, más dulce y perfumada. Se usan en repostería de tradición árabe y mediterránea, y en algunos platos salados de Oriente Próximo y el Magreb. Usa siempre agua de uso alimentario, nunca la cosmética o de perfumería, y dosifícala a gotas. Hay aguas de calidad y otras con aromatizantes: lee la etiqueta y huele.",
+  "method": [
+   "Dosis base: 5 ml (1 cucharadita) por litro de crema o por 500 g de masa; empieza con la mitad, a gotas, y prueba antes de ampliar.",
+   "Almíbar: añade 5 ml por 250 ml de almíbar frío; el calor evapora el aroma.",
+   "Crema y arroz con leche: añade fuera del fuego, al enfriar, 3-5 ml por litro.",
+   "Masas y bizcochos: 5-10 ml por 500 g de harina, mezclados con los líquidos.",
+   "Salados: 1-2 ml en aliños para ensaladas de zanahoria o remolacha, o en carnes guisadas con frutos secos.",
+   "Cócteles y limonadas: 1-2 gotas por vaso; mezcla en frío."
+  ],
+  "ratios": [
+   {
+    "use": "Crema, arroz con leche o natillas",
+    "ratio": "3-5 ml por litro",
+    "note": "al enfriar"
+   },
+   {
+    "use": "Bizcocho o masa",
+    "ratio": "5-10 ml por 500 g de harina",
+    "note": "con los líquidos"
+   },
+   {
+    "use": "Almíbar",
+    "ratio": "5 ml por 250 ml",
+    "note": "en frío"
+   },
+   {
+    "use": "Aliño de ensalada",
+    "ratio": "1-2 ml por 100 ml",
+    "note": "con aceite y limón"
+   }
+  ],
+  "variants": [
+   {
+    "id": "arroz-con-leche-y-natillas",
+    "name": "Arroz con leche y natillas",
+    "note": "Se aromatizan con azahar."
+   },
+   {
+    "id": "baklava-y-pasteles-de-filo",
+    "name": "Baklava y pasteles de filo",
+    "note": "El almíbar clásico lleva agua floral."
+   },
+   {
+    "id": "mazapanes-y-pastas-de-almendra",
+    "name": "Mazapanes y pastas de almendra",
+    "note": "Una gota suaviza el sabor."
+   }
+  ],
+  "keys": [
+   "Dosis diminuta, a gotas y siempre de uso alimentario: pasarse da sabor a jabón.",
+   "Añade en frío o fuera del fuego: el perfume es volátil.",
+   "El azahar es más fresco; la rosa es más dulce.",
+   "Combina con almendra, miel, naranja, pistacho y frutas rojas.",
+   "Guarda cerrada y fuera de la luz."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a jabón o perfume",
+    "fix": "Exceso. Empieza con 2 ml y sube de gota en gota."
+   },
+   {
+    "p": "Aroma perdido en el horno",
+    "fix": "Se ha añadido antes de cocción larga. Añade más tras el horneado, en almíbar o en glaseado."
+   },
+   {
+    "p": "Aroma artificial",
+    "fix": "Agua con aromatizantes. Busca la destilada de flor."
+   }
+  ],
+  "history": "La destilación de aguas florales es antigua en el mundo árabe y persa, y llegó al Mediterráneo con él. El agua de azahar es muy presente en la repostería de España, el Magreb y Oriente Próximo; el agua de rosas es clásica en dulces de Oriente Próximo y de Turquía.",
+  "uses": [
+   "Arroz con leche y natillas",
+   "Bizcochos y roscones",
+   "Baklava y pasteles de filo",
+   "Mazapanes",
+   "Ensaladas de naranja",
+   "Limonadas"
+  ],
+  "keep": "Cerrada, en lugar fresco y oscuro, 1-2 años; abierta, 6-12 meses en frío.",
+  "pro": "Un frasco pequeño de azahar y otro de rosas basta para una temporada. En un postre a la brasa (fruta asada, higos o peras), un hilo de almíbar con 3-5 gotas de agua floral al servir cambia el plato. Mide siempre con cuentagotas o con jeringa de cocina.",
+  "related": [
+   "arroz-con-leche-y-natillas",
+   "baklava-y-pasteles-de-filo",
+   "mazapanes-y-pastas-de-almendra",
+   "roscon-y-panes-dulces",
+   "salsas-dulces",
+   "aromas-y-volatiles"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "mastic-y-resina-de-lentisco",
+  "name": "Mástique",
+  "name_en": "Mastic",
+  "aka": [
+   "mástique",
+   "mástic",
+   "mastic",
+   "almáciga",
+   "resina de lentisco",
+   "lágrimas de Quíos",
+   "mastiha",
+   "mastika"
+  ],
+  "summary": "Resina seca del lentisco de Quíos, de aroma a pino, resina y un fondo fresco: se muele con azúcar y se usa en helados, panes dulces, cremas y licores.",
+  "what": "El mástique es la resina que sueltan los cortes en el tronco del lentisco (Pistacia lentiscus) cultivado en la isla griega de Quíos. Se recoge en lágrimas translúcidas y quebradizas que se endurecen. Sabe a pino, a bálsamo y a un toque de menta y cítrico. Se mastica al principio como un chicle y no se disuelve; por eso se muele con azúcar. Es especia de repostería del Mediterráneo oriental. Un poco da mucho. Para el contexto general, mira [[especias]].",
+  "method": [
+   "Congela las lágrimas 1 hora; frías son muy quebradizas.",
+   "Muele 5 g de mástique con 15 g de azúcar (o de sal) en mortero hasta polvo fino; el azúcar evita que se pegue. Las dosis de esta ficha son de mástique puro: el polvo con azúcar 1:3 pesa cuatro veces más.",
+   "Helado: añade 0,5-1 g de mástique (2-4 g de polvo con azúcar) por litro de base de leche, calienta a 80-85 °C y reposa 4-6 horas en frío antes de turbinar; cuela fino.",
+   "Panes dulces: 1-2 g de mástique por kilo de harina en masas de brioche o pan de fiesta.",
+   "Cremas y arroz con leche: 0,5 g por litro, infusionado con la leche tibia.",
+   "Salados: pizca de polvo en masas de queso, rellenos de cordero o salsas de yogur.",
+   "Licor casero: 10 g de lágrimas por litro de aguardiente neutro, 2 semanas, y cuela."
+  ],
+  "ratios": [
+   {
+    "use": "Helado y cremas",
+    "ratio": "0,5-1 g por litro",
+    "note": "molido con azúcar, reposar 4-6 horas"
+   },
+   {
+    "use": "Pan dulce o brioche",
+    "ratio": "1-2 g por kilo de harina",
+    "note": "molido con parte del azúcar"
+   },
+   {
+    "use": "Arroz con leche",
+    "ratio": "0,5 g por litro",
+    "note": "con la leche tibia"
+   },
+   {
+    "use": "Licor",
+    "ratio": "10 g por litro",
+    "note": "2 semanas de maceración"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Dónde sitúa el mástique entre las demás especias."
+   },
+   {
+    "id": "helados-y-sorbetes",
+    "name": "Helados y sorbetes",
+    "note": "Uso más habitual."
+   },
+   {
+    "id": "arroz-con-leche-y-natillas",
+    "name": "Arroz con leche y natillas",
+    "note": "Aromatización clásica."
+   }
+  ],
+  "keys": [
+   "Siempre muele con azúcar o sal y congelado.",
+   "Dosis mínima: más de 1 g por litro da sabor a resina.",
+   "Mejor en frío o infusión suave.",
+   "Combina con leche, nata, almendra, cítricos, miel y chocolate blanco.",
+   "Compra lágrimas claras y enteras; el polvo viejo amarillea."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a trementina",
+    "fix": "Exceso. Baja la dosis a 0,5 g por litro."
+   },
+   {
+    "p": "Trozos que se pegan al mortero",
+    "fix": "Sin azúcar o a temperatura ambiente. Congela y muele con azúcar."
+   },
+   {
+    "p": "Aroma ausente",
+    "fix": "Resina vieja o amarilla. Renueva y guarda cerrada y fría."
+   }
+  ],
+  "history": "El mástique de Quíos se produce desde hace siglos en el sur de la isla, y está asociado a la cocina y repostería griega y turca. Se ha usado como especia, chicle y base de licores. Su cultivo es tradicional en esa zona.",
+  "uses": [
+   "Helados",
+   "Panes dulces y brioche",
+   "Arroz con leche",
+   "Cremas y panna cotta",
+   "Licores",
+   "Masas con queso"
+  ],
+  "keep": "Lágrimas, en bote cerrado, en lugar fresco y oscuro, 2-3 años. Polvo con azúcar, 1-2 meses.",
+  "pro": "Es caro: muele solo 5 g cada vez y guarda las lágrimas en lugar fresco para que no se aglomeren. En un postre de la carta, un helado de mástique con fruta asada a la brasa es un contraste diferenciado, sin ser exótico. Haz el polvo con azúcar por lotes pequeños.",
+  "related": [
+   "especias",
+   "helados-y-sorbetes",
+   "arroz-con-leche-y-natillas",
+   "panna-cotta-y-cuajadas",
+   "helado-de-lavanda",
+   "agua-de-azahar-y-rosa"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "fenogreco",
+  "name": "Fenogreco",
+  "name_en": "Fenugreek",
+  "aka": [
+   "alholva",
+   "fenogreco",
+   "fenugreek",
+   "methi",
+   "kasuri methi",
+   "Trigonella foenum-graecum",
+   "hojas de fenogreco",
+   "semillas de fenogreco"
+  ],
+  "summary": "Semilla amarga que huele a caramelo y jarabe de arce cuando se tuesta, y hoja seca de sabor herbáceo; clave en curries y mezclas de especias.",
+  "what": "El fenogreco o alholva es una leguminosa de la que se usan las semillas y las hojas. La semilla es dura, amarilla, de sabor amargo y aroma que recuerda al caramelo y al apio quemado. Al tostar suaviza el amargor, pero si se pasa amarga mucho. Las hojas secas (methi) tienen sabor herbáceo, entre apio y amargo, y se añaden al final. Es una legumbre y puede dar reacción cruzada en personas alérgicas al cacahuete: avísalo en carta. Se usa en dosis pequeñas, y en el embarazo conviene no pasarse. Es habitual en curries, panes planos y mezclas de especias. Para ver más del grupo, mira [[especias]].",
+  "method": [
+   "Semillas: tuesta 20-30 segundos en sartén seca a fuego bajo, hasta que cambien a color dorado y huelan a caramelo; retira enseguida porque pasan a amargas.",
+   "Remojo: pon las semillas 8-12 horas en agua fría, tira el agua y úsalas: el amargor baja y se ablandan para guisos.",
+   "Molido: muele después de tostar, en pequeñas cantidades; la semilla es dura y se pega.",
+   "Tadka: añade 1-2 g de semillas enteras al aceite caliente a 170 °C solo 5-10 segundos, antes de cebolla o legumbre.",
+   "Hojas secas: desmenúzalas entre los dedos y añade 1-2 g por ración de salsa o de pollo en los últimos 2-3 minutos.",
+   "Mezclas: usa un 5-10 % de fenogreco molido en un curry en polvo o en un adobo; más tapa el resto."
+  ],
+  "ratios": [
+   {
+    "use": "Curry en polvo o adobo",
+    "ratio": "5-10 % del peso total",
+    "note": "tostado y molido"
+   },
+   {
+    "use": "Tadka de legumbre",
+    "ratio": "1-2 g por 500 g de seca",
+    "note": "5-10 segundos en grasa caliente"
+   },
+   {
+    "use": "Salsa o pollo con hojas secas",
+    "ratio": "1-2 g por ración",
+    "note": "al final de la cocción"
+   },
+   {
+    "use": "Remojo de semillas",
+    "ratio": "10 g por 200 ml de agua",
+    "note": "8-12 horas en frío"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Familia general y almacén."
+   },
+   {
+    "id": "curry-y-guisos-especiados",
+    "name": "Curry y guisos especiados",
+    "note": "Uso principal del fenogreco."
+   },
+   {
+    "id": "tostado-de-especias-y-semillas",
+    "name": "Tostado de especias y semillas",
+    "note": "Cómo tostar sin amargar."
+   }
+  ],
+  "keys": [
+   "Tostado justo: dorado y con olor a caramelo; más, amargo.",
+   "Dosis baja: 1-2 g tapan un plato. Legumbre: ojo con alérgicos al cacahuete.",
+   "Hojas secas al final, nunca al inicio.",
+   "Combina con tomate, patata, legumbre, pollo y pescado azul.",
+   "Se usa en mezclas de especias: sube el aroma dulce y de fondo."
+  ],
+  "errors": [
+   {
+    "p": "Amargor excesivo",
+    "fix": "Tostado de más o dosis alta. Tuesta menos y reduce."
+   },
+   {
+    "p": "Olor persistente en cocina",
+    "fix": "Exceso al tostar. Ventila y trabaja en pequeñas cantidades."
+   },
+   {
+    "p": "Hojas secas sin aroma",
+    "fix": "Viejas o expuestas al aire. Renueva y guarda cerrado."
+   }
+  ],
+  "history": "El fenogreco es una planta de uso antiguo en el Mediterráneo oriental y el sur de Asia, tanto en cocina como en medicina. Hoy sigue muy presente en la cocina india, etíope y de Oriente Próximo.",
+  "uses": [
+   "Curries y dal",
+   "Mezclas de especias",
+   "Panes planos",
+   "Guisos de pollo y cordero",
+   "Encurtidos",
+   "Adobos"
+  ],
+  "keep": "Semillas enteras, en bote cerrado y oscuro, 2-3 años. Molido, 2-3 meses. Hojas secas, 1 año con aroma decreciente.",
+  "pro": "Úsalo con parsimonia: un gramo basta para una olla grande de legumbre. En un cordero a la brasa, una pizca de fenogreco tostado y molido en el adobo da fondo de caramelo. Etiqueta los botes con fecha; el fenogreco molido huele a rancio pronto.",
+  "related": [
+   "especias",
+   "curry-y-guisos-especiados",
+   "tostado-de-especias-y-semillas",
+   "dal-y-curries-de-legumbre",
+   "rubs-y-mezclas-secas",
+   "pastas-de-especias"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "nigella-y-comino-negro",
+  "name": "Nigella y comino negro",
+  "name_en": "Nigella and black cumin",
+  "aka": [
+   "nigella",
+   "comino negro",
+   "Nigella sativa",
+   "black seed",
+   "kalonji",
+   "semilla de cebolla",
+   "charnushka",
+   "habbat al-baraka",
+   "ajenuz"
+  ],
+  "summary": "Semilla negra y angulosa de sabor a cebolla, orégano y pimienta, usada en panes, encurtidos y mezclas; ni es comino ni es sésamo negro.",
+  "what": "La nigella son semillas pequeñas, negras y de forma angulosa. Tienen sabor a cebolla, a orégano y a pimienta con un toque amargo y resinoso, y aroma ligeramente a fruta seca al tostar. Se llama comino negro pero no es comino, ni cebolla, aunque en la India se llame semilla de cebolla. Es habitual en panes de Oriente Próximo, la India y Turquía, en encurtidos y en mezclas bengalíes. Para el contexto, mira [[especias]].",
+  "method": [
+   "Crudo sobre pan: pincela la masa con huevo o agua y espolvorea 5-8 g por kilo de masa antes de hornear.",
+   "Tostado: 15-20 segundos en sartén seca a fuego bajo hasta que huela a pimienta; no pases, se amarga.",
+   "Tadka: añade 1-2 g al aceite caliente a 170 °C, solo 10 segundos, y vierte sobre legumbres, yogur o verduras.",
+   "Encurtidos: 2 g por litro de salmuera o de vinagre para pepinillos, nabos y cebollas.",
+   "Mezcla panch phoron: cantidades iguales de nigella, comino, hinojo, mostaza y fenogreco, tostadas enteras en aceite.",
+   "Quesos y rellenos: 1 g por 200 g de queso fresco o de requesón con aceite y limón."
+  ],
+  "ratios": [
+   {
+    "use": "Pan o masa plana",
+    "ratio": "5-8 g por kilo de masa",
+    "note": "sobre la superficie"
+   },
+   {
+    "use": "Tadka",
+    "ratio": "1-2 g por ración de legumbre",
+    "note": "10 segundos en aceite caliente"
+   },
+   {
+    "use": "Salmuera de encurtido",
+    "ratio": "2 g por litro",
+    "note": "con sal, vinagre y azúcar"
+   },
+   {
+    "use": "Queso fresco",
+    "ratio": "1 g por 200 g",
+    "note": "con aceite y limón"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Familia general y almacén."
+   },
+   {
+    "id": "panes-planos",
+    "name": "Panes planos",
+    "note": "Uso clásico en la superficie."
+   },
+   {
+    "id": "encurtidos-rapidos",
+    "name": "Encurtidos rápidos",
+    "note": "Se echa a la salmuera."
+   }
+  ],
+  "keys": [
+   "No es comino ni sésamo negro: compra por nombre botánico.",
+   "Tuesta muy poco o fríe en grasa solo 10 segundos.",
+   "Se nota más en superficie que dentro de la masa.",
+   "Combina con pan, queso fresco, yogur, berenjena, calabaza y pescado azul.",
+   "Dosis moderada: da amargor si se abusa."
+  ],
+  "errors": [
+   {
+    "p": "Semillas amargas",
+    "fix": "Tostado de más o dosis alta. Tuesta 15 segundos y reduce."
+   },
+   {
+    "p": "Se caen del pan",
+    "fix": "No se ha pegado. Pincela con huevo o agua antes de espolvorear."
+   },
+   {
+    "p": "Sabor plano",
+    "fix": "Semilla vieja. Renueva y guarda en bote opaco."
+   }
+  ],
+  "history": "Se usa desde antiguo en el Mediterráneo oriental, Oriente Próximo y el sur de Asia, tanto en cocina como en usos tradicionales. En panes de Oriente Próximo, Turquía y la India es muy visible; en la cocina occidental actual se ha puesto de moda en panes y platos de autor.",
+  "uses": [
+   "Panes planos y naan",
+   "Encurtidos",
+   "Legumbres con tadka",
+   "Quesos frescos y yogur",
+   "Verduras asadas",
+   "Mezclas bengalíes"
+  ],
+  "keep": "Entera, en bote opaco y hermético, 2 años. Molida, 2 meses.",
+  "pro": "Para un pan de la casa, espolvorea la semilla sobre la masa cruda justo antes del horno. Con pan plano a la brasa, un pincel de aceite y una pizca de nigella al sacarlo del fuego mejora mucho. Úsala también en una vinagreta de yogur.",
+  "related": [
+   "especias",
+   "panes-planos",
+   "encurtidos-rapidos",
+   "fenogreco",
+   "dal-y-curries-de-legumbre",
+   "pan-y-masas-a-la-brasa"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "semillas-de-amapola",
+  "name": "Semillas de amapola",
+  "name_en": "Poppy seeds",
+  "aka": [
+   "amapola",
+   "adormidera",
+   "semillas de adormidera",
+   "poppy seeds",
+   "mohn",
+   "semillas azules",
+   "semillas de amapola azul",
+   "semilla de amapola"
+  ],
+  "summary": "Semilla diminuta de sabor a nuez dulce y crujiente, usada en panes, rellenos de pastelería y aliños; se tuesta y se muele para sacar más aroma.",
+  "what": "Las semillas de amapola son pequeñas, azules o grises, con sabor suave a frutos secos y textura crujiente. Se usan enteras en panes y bollería, molidas para rellenos dulces y cocidas en leche y miel para pastas y bizcochos. En cocina son un ingrediente discreto, pero dan crujido y vista. Se echan a perder (enrancian) con facilidad por su contenido de grasa. Usa solo semilla de amapola de uso alimentario, bien lavada o comprada ya limpia; nunca infusiones de cápsulas ni de semilla sin lavar. Consumidas en cantidad, pueden dar positivo en algunos controles de drogas, un dato que conviene conocer sin darle más importancia. Para el contexto, mira [[especias]].",
+  "method": [
+   "Para panes y bollos: 10-15 g por kilo de masa, sobre la superficie con huevo o agua.",
+   "Tostado: 30-40 segundos en sartén seca a fuego bajo, removiendo; saca cuando huelan a nuez.",
+   "Molido: muele en mortero o molinillo tras remojar 30 minutos; la semilla seca se escapa del molino.",
+   "Relleno clásico: cuece 100 g de semilla molida con 150 ml de leche, 40 g de miel y 20 g de azúcar a fuego bajo 10 minutos; enfría antes de rellenar.",
+   "Aliño: 15 g de semilla tostada por 200 ml de vinagreta de limón y yogur para ensaladas de col y zanahoria.",
+   "Salado: crujiente para pescados rebozados o quesos: mezcla con pan rallado en proporción 1 a 8."
+  ],
+  "ratios": [
+   {
+    "use": "Pan o bollería",
+    "ratio": "10-15 g por kilo de masa",
+    "note": "sobre la superficie"
+   },
+   {
+    "use": "Relleno dulce",
+    "ratio": "100 g de semilla por 150 ml de leche",
+    "note": "con miel y azúcar, cocido 10 minutos"
+   },
+   {
+    "use": "Aliño de ensalada",
+    "ratio": "15 g por 200 ml",
+    "note": "tostada"
+   },
+   {
+    "use": "Rebozado",
+    "ratio": "1 parte de semilla por 8 de pan rallado",
+    "note": "para pescado o queso"
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Dónde encaja entre las semillas."
+   },
+   {
+    "id": "sesamo",
+    "name": "Sésamo",
+    "note": "Otra semilla de uso en panes y rebozados."
+   },
+   {
+    "id": "crujientes-de-cereal-y-semillas",
+    "name": "Crujientes de cereal y semillas",
+    "note": "Semillas como acabado."
+   }
+  ],
+  "keys": [
+   "Se tuesta ligeramente para sacar el sabor a nuez.",
+   "Es rica en grasa y enrancia: compra poco. Solo semilla de uso alimentario, nunca en infusión.",
+   "Remoja antes de moler para que no se escape.",
+   "Combina con limón, miel, yogur, queso fresco y pasta.",
+   "En panes, pega con huevo o agua para que no caigan."
+  ],
+  "errors": [
+   {
+    "p": "Sabor rancio",
+    "fix": "Semilla vieja o mal guardada. Renueva y conserva en frío."
+   },
+   {
+    "p": "Semillas que se caen",
+    "fix": "Superficie seca. Pincela con huevo o agua antes."
+   },
+   {
+    "p": "Relleno seco y arenoso",
+    "fix": "Poco líquido o poca cocción. Aumenta la leche y cuece 10 minutos."
+   }
+  ],
+  "history": "Las semillas de amapola se usan desde hace siglos en Europa central y oriental, Oriente Próximo y la India en panes, bollería y rellenos. Hoy son habituales en panadería y en repostería tradicional de esas zonas.",
+  "uses": [
+   "Panes y bollería",
+   "Rellenos dulces",
+   "Aliños y vinagretas",
+   "Pastas y salsas de mantequilla",
+   "Rebozados",
+   "Bizcochos"
+  ],
+  "keep": "Entera, en bote opaco y hermético, en frío, 6 meses. Molida, 1-2 semanas. Relleno cocido, 4 días.",
+  "pro": "Compra pequeñas cantidades y guárdalas en nevera; en cocina caliente enrancian en semanas. En un pan de la carta, un pincel de huevo y una pizca de semillas dan acabado visual. Para un postre, un helado con relleno de amapola es opción diferente.",
+  "related": [
+   "especias",
+   "sesamo",
+   "crujientes-de-cereal-y-semillas",
+   "pan-de-semillas",
+   "pan-y-focaccia",
+   "helados-y-sorbetes"
+  ]
+ },
+ {
+  "cat": "producto",
+  "group": "Despensa",
+  "id": "semillas-de-lino-y-chia",
+  "name": "Semillas de lino y chía",
+  "name_en": "Flax and chia seeds",
+  "aka": [
+   "lino",
+   "linaza",
+   "semillas de lino",
+   "chía",
+   "semillas de chía",
+   "flax",
+   "flaxseed",
+   "chia",
+   "gel de lino",
+   "gel de chía",
+   "huevo de lino"
+  ],
+  "summary": "Dos semillas que sueltan mucílago al hidratarse: sirven de ligante vegano, espesante y base de panes y cremas; el lino se muele, la chía se usa entera.",
+  "what": "El lino y la chía son semillas pequeñas ricas en fibra y en grasas, que al mojarse sueltan un mucílago gelatinoso. Con eso ligan, espesan y retienen agua. El lino se muele para aprovecharlo; entero pasa sin digerir. La chía se hidrata entera y forma un gel con la semilla visible. Son útiles en panes, cremas, postres y como sustitutos de huevo. El lino crudo se toma con moderación (una o dos cucharadas al día como mucho), y la chía seca no debe comerse a cucharadas sin hidratar. Para el contexto vegano, mira [[menu-vegano-de-autor]].",
+  "method": [
+   "Gel de lino: 1 parte de semilla molida por 3 de agua (por ejemplo 20 g y 60 ml); bate y deja 10 minutos en nevera hasta que espese como clara de huevo.",
+   "Gel de lino entero: hierve 30 g de semilla en 300 ml de agua 5-8 minutos, cuela caliente; da gel liso sin semillas.",
+   "Gel de chía: 1 parte de semilla por 6-8 de agua (por ejemplo 15 g por 100 ml); remueve a los 2 minutos y deja 15 minutos.",
+   "Sustituto de huevo: 1 cucharada de lino molido (7 g) con 3 cucharadas de agua (45 ml) equivale a 1 huevo en bizcochos y galletas, no en merengues ni soufflés.",
+   "Panes: 30-50 g de lino molido por kilo de harina o 5 % de chía hidratada; mejora la miga en panes sin gluten.",
+   "Pudin de chía: 30 g de chía por 250 ml de leche vegetal, con vainilla y azúcar, 4 horas en frío."
+  ],
+  "ratios": [
+   {
+    "use": "Gel de lino molido",
+    "ratio": "1:3 (semilla:agua)",
+    "note": "10 minutos en frío"
+   },
+   {
+    "use": "Gel de chía entera",
+    "ratio": "1:6-8",
+    "note": "15 minutos, remover a los 2"
+   },
+   {
+    "use": "Sustituto de 1 huevo",
+    "ratio": "7 g de lino molido + 45 ml de agua",
+    "note": "para bizcochos y galletas"
+   },
+   {
+    "use": "Pan sin gluten",
+    "ratio": "30-50 g de lino por kilo de harina",
+    "note": "con agua extra"
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-sin-gluten",
+    "name": "Pan sin gluten",
+    "note": "Donde el gel hace de ligante."
+   },
+   {
+    "id": "caldo-de-legumbre-y-aquafaba",
+    "name": "Caldo de legumbre y aquafaba",
+    "note": "Otra opción vegana para ligar y montar."
+   },
+   {
+    "id": "gelificantes-y-espesantes",
+    "name": "Gelificantes y espesantes",
+    "note": "Otras formas de espesar."
+   }
+  ],
+  "keys": [
+   "El lino se muele para que funcione: entero no libera el gel.",
+   "Chía entera, sin moler, para pudin.",
+   "Remueve la chía a los 2 minutos o forma grumos. El lino crudo, con moderación.",
+   "Lino molido se oxida: muele al momento o guarda en frío.",
+   "No sustituye al huevo en merengues ni soufflés."
+  ],
+  "errors": [
+   {
+    "p": "Gel con grumos",
+    "fix": "No se removió. Mezcla rápido y vuelve a remover a los 2 minutos."
+   },
+   {
+    "p": "Sabor rancio",
+    "fix": "Lino molido viejo. Compra entero y muele o guarda en nevera."
+   },
+   {
+    "p": "Pan gomoso",
+    "fix": "Exceso de gel. Reduce a 30 g de lino por kilo."
+   },
+   {
+    "p": "Sin gel",
+    "fix": "Semilla entera de lino sin moler. Muele o hierve."
+   }
+  ],
+  "history": "El lino se cultiva desde la antigüedad en Europa y Oriente Próximo, tanto por la fibra como por la semilla. La chía es de origen mesoamericano y se usaba en la dieta de la región; ambas están presentes de nuevo hoy en panadería y cocina vegana.",
+  "uses": [
+   "Huevo vegetal en bizcochos",
+   "Panes sin gluten y de semillas",
+   "Pudín de chía",
+   "Cremas y salsas espesadas",
+   "Crackers",
+   "Mermeladas rápidas"
+  ],
+  "keep": "Semilla entera, 12 meses en bote opaco. Lino molido, 1-2 semanas en frío. Gel, 3-4 días en frío.",
+  "pro": "Para un menú vegano, el gel de lino sustituye al huevo en bizcochos y galletas. Para brasa, no es útil, pero en el pan de la casa o en un crujiente de semillas es una buena base. Pesa siempre: el volumen cambia mucho entre molido y entero.",
+  "related": [
+   "menu-vegano-de-autor",
+   "pan-sin-gluten",
+   "caldo-de-legumbre-y-aquafaba",
+   "gelificantes-y-espesantes",
+   "pan-de-semillas",
+   "crujientes-de-cereal-y-semillas"
+  ]
  }
 ]
