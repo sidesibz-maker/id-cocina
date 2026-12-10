@@ -6,7 +6,8 @@ import {t, en, longDate, greeting, dayKey, relDay, monthName} from '../i18n.js';
 import {esc, icon, $, metaRow, sheet} from '../ui.js';
 import {state, liveTrends, liveDishes, userName, liveDocs, docById} from '../store.js';
 import {timers} from '../timers.js';
-import {dueToday, cards as trainCards} from './train.js';
+import {cards as trainCards} from './train.js';
+import {homeCard as schoolCard, tickSorpresa} from '../escuela/estado.js';
 import {challenge, completeChallenge, challengeText} from '../challenge.js';
 import {entries} from '../saber/index.js';
 import {currentPath} from './paths.js';
@@ -109,8 +110,8 @@ function craft() {
  if (cp) { const nx = entries().find(e => e.id === cp.next); if (nx) cards.push('<a class="craft-card" href="#/biblioteca/' + esc(nx.id) + '">' + icon('library') + '<strong>' + esc(t('Tu ruta: ', 'Your path: ') + (en() ? cp.p[2] : cp.p[1])) + '</strong><span>' + esc(t('Siguiente ficha: ', 'Next entry: ') + nx.name) + '</span><b class="craft-n">' + cp.done + '/' + cp.ids.length + '</b></a>'); }
  const od = onThisDay();
  if (od) cards.push('<a class="craft-card" href="#/diario/' + encodeURIComponent(od.e.id) + '">' + icon('clock') + '<strong>' + esc(t('Tal día como hoy: ', 'On this day: ') + od.label.toLowerCase()) + '</strong><span>' + esc(String(od.e.learned || od.e.good || od.e.bad || od.e.ideas || '').slice(0, 140)) + '</span></a>');
- const due = dueToday();
- cards.push('<a class="craft-card" href="#/entrenar">' + icon('brain') + '<strong>' + esc(due ? (due === 1 ? t('1 tarjeta para repasar', '1 card to review') : due + t(' tarjetas para repasar', ' cards to review')) : t('Entrenar cinco minutos', 'Train for five minutes')) + '</strong><span>' + esc(t('Proporciones, fallos y recetas base hasta que te los sepas de memoria', 'Ratios, faults and base recipes until you know them by heart')) + '</span>' + (due ? '<b class="craft-n">' + due + '</b>' : '') + '</a>');
+ tickSorpresa(); const sc = schoolCard();
+ cards.push('<a class="craft-card" href="' + sc.href + '">' + icon('brain') + '<strong>' + esc(sc.title) + '</strong><span>' + esc(sc.sub) + '</span>' + (sc.n ? '<b class="craft-n">' + esc(sc.n) + '</b>' : '') + '</a>');
  if (running.length) cards.push('<a class="craft-card" href="#/herramientas' + (running.length ? '/temporizadores' : '') + '">' + icon(running.length ? 'clock' : 'bolt') + '<strong>' + esc(running.length ? (running.length === 1 ? t('1 temporizador en marcha', '1 timer running') : running.length + t(' temporizadores en marcha', ' timers running')) : t('Herramientas', 'Tools')) + '</strong><span>' + esc(t('Escalar recetas, salmueras, espesantes, panadero y temporizadores', 'Scale recipes, brines, thickeners, baking and timers')) + '</span><b class="craft-n">' + running.length + '</b></a>');
  return '<section class="sec today-list">' + sectionHead(t('Para hoy', 'For today')) + '<div class="craft">' + cards.join('') + '</div></section>';
 }

@@ -1,7 +1,10 @@
-// I+D · Entrenar: tarjetas de repaso sacadas de la Biblioteca (proporciones según el uso, fallos y cómo se arreglan,
-// recetas base) y de las temperaturas de oficio. Repetición espaciada: lo que sabes vuelve cada vez más tarde, lo que
-// fallas vuelve mañana. Cinco minutos al día y en unos meses lo tienes en la cabeza, no en el móvil.
-// El estado va en un documento «repaso:estado» (copia y sincronización).
+// I+D · Entrenar = «La escuela» (views/escuela.js): una clase al día para leer, su práctica de 10 preguntas, pruebas de
+// módulo, exámenes de nivel que suben de rango y exámenes sorpresa que repasan lo ya visto. Primero se enseña, después se
+// examina. El temario y las clases están en escuela/ y el estado en el documento «escuela:estado».
+// Este archivo es la ruta #/entrenar: reparte entre la escuela y lo de siempre, que queda al final del mapa, en «Más
+// práctica»: tarjetas de repaso sacadas de la Biblioteca (proporciones según el uso, fallos y cómo se arreglan, recetas
+// base) y temperaturas de oficio, con repetición espaciada, el examen de respuesta abierta y «Tus tarjetas».
+// El estado de las tarjetas va en un documento «repaso:estado» (copia y sincronización).
 import {t, en, dayKey, shortDate} from '../i18n.js';
 import {esc, icon, $, toast} from '../ui.js';
 import {docById, saveDoc, liveSubs, liveDishes, liveDocs, trashDoc, state} from '../store.js';
@@ -9,8 +12,9 @@ import {entries, entryById} from '../saber/index.js';
 import {PATHS} from './paths.js';
 import {makeQuestions, localGrade, iaGrade, canAskIa, questionHtml, feedbackHtml, resultHtml} from './exam.js';
 import {relDay} from '../i18n.js';
+import * as school from './escuela.js';
 
-export const title = () => t('Entrenar', 'Train');
+export const title = params => (school.isSchool(params || []) ? school.title(params || []) : t('Entrenar', 'Train'));
 const ID = 'repaso:estado', GAP = [0, 1, 3, 7, 16, 35, 80]; // días hasta volver a verla, según la caja
 const plain = v => String(v || '').replace(/\[\[([^\]|]+)\|([^\]]+)\]\]/g, '$2').replace(/\[\[([^\]]+)\]\]/g, '$1');
 const CATS = [['todo', 'Todo', 'Everything'], ['proporciones', 'Proporciones', 'Ratios'], ['fallos', 'Fallos y arreglos', 'Faults and fixes'], ['recetas', 'Recetas base', 'Base recipes'], ['temperaturas', 'Temperaturas', 'Temperatures'], ['mias', 'Tus recetas', 'Your recipes']];
@@ -77,14 +81,20 @@ function stats() {
 }
 export const dueToday = () => { const p = progress(); return Object.values(p).filter(x => x.due <= dayKey()).length; };
 
+let moreOpen = false;
+// «Más práctica»: todo lo de antes. Se pinta solo al abrirlo (con el mapa cerrado no cuesta nada).
+const moreBlock = (params, force) => '<details class="esc-more" id="escMore"' + (force || moreOpen ? ' open' : '') + '><summary>' + esc(t('Más práctica: repaso con la Biblioteca y tus tarjetas', 'More practice: review with the Library and your cards')) + '</summary><div id="escMoreBody">' + (force || moreOpen ? legacyRender(params) : '') + '</div></details>';
 export function render(params = []) {
+ if (school.isSchool(params)) return school.render(params, () => moreBlock(params));
+ return '<header class="page-head"><h1>' + esc(t('Entrenar', 'Train')) + '</h1><p>' + esc(t('Exámenes de 10 preguntas sobre la ficha o la ruta que vienes de leer. Respondes con tus palabras y la corrección te dice qué has acertado, qué te falta y por qué. Lo que fallas vuelve mañana.', 'Ten-question exams on the entry or path you just read. You answer in your own words and the correction tells you what you got right, what is missing and why. What you miss comes back tomorrow.')) + '</p></header>' + moreBlock(params, true);
+}
+function legacyRender(params = []) {
  const s = stats(), d = docById(ID), path = params[0] === 'ruta' ? PATHS.find(p => p[0] === params[1]) : null;
  const want = params[0] === 'ficha' && entryById(params[1]) ? 'ficha:' + params[1] : path ? 'ruta:' + path[0] : '';
  if (want !== only) { only = want; onlyIds = new Set(path ? path[5] : want ? [params[1]] : []); session = null; ex = null; }
  if (!session) newSession();
  const focus = only.startsWith('ficha:') ? entryById(params[1]) : null;
- return '<header class="page-head"><h1>' + esc(t('Entrenar', 'Train')) + '</h1><p>' + esc(t('Exámenes de 10 preguntas. Respondes con tus palabras y la corrección te dice qué has acertado, qué te falta y por qué. Lo que fallas vuelve mañana.', 'Ten-question exams. You answer in your own words and the correction tells you what you got right, what is missing and why. What you miss comes back tomorrow.')) + '</p></header>' +
-  '<div class="stats"><div class="stat"><strong>' + s.known + '</strong><span>' + esc(t('tarjetas que ya dominas', 'cards you master')) + '</span></div><div class="stat"><strong>' + s.seen + ' / ' + s.total + '</strong><span>' + esc(t('vistas alguna vez', 'seen at least once')) + '</span></div><div class="stat"><strong>' + s.due + '</strong><span>' + esc(t('para repasar hoy', 'to review today')) + '</span></div><div class="stat"><strong>' + (d?.streak || 0) + '</strong><span>' + esc(t('días seguidos entrenando', 'days in a row')) + '</span></div></div>' +
+ return '<div class="stats"><div class="stat"><strong>' + s.known + '</strong><span>' + esc(t('tarjetas que ya dominas', 'cards you master')) + '</span></div><div class="stat"><strong>' + s.seen + ' / ' + s.total + '</strong><span>' + esc(t('vistas alguna vez', 'seen at least once')) + '</span></div><div class="stat"><strong>' + s.due + '</strong><span>' + esc(t('para repasar hoy', 'to review today')) + '</span></div><div class="stat"><strong>' + (d?.streak || 0) + '</strong><span>' + esc(t('días seguidos entrenando', 'days in a row')) + '</span></div></div>' +
   (path ? '<p class="tronly">' + esc(t('Examen de la ruta «', 'Test on the path “') + (en() ? path[2] : path[1]) + t('»: tarjetas de todas sus fichas. ', '”: cards from all its entries. ')) + '<a href="#/entrenar">' + esc(t('Volver a todos los temas', 'Back to all topics')) + '</a></p>' : focus ? '<p class="tronly">' + esc(t('Repasando solo la ficha ', 'Reviewing only the entry ')) + '<a href="#/biblioteca/' + esc(focus.id) + '">' + esc(focus.name) + '</a>. <a href="#/entrenar">' + esc(t('Volver a todos los temas', 'Back to all topics')) + '</a></p>' :
   masteryHtml() +
   '<div class="seg tcats" role="group" aria-label="' + esc(t('Tema', 'Topic')) + '">' + CATS.map(c => '<button type="button" class="seg-btn' + (c[0] === cat ? ' active' : '') + '" data-cat="' + c[0] + '" aria-pressed="' + (c[0] === cat) + '">' + esc(en() ? c[2] : c[1]) + '</button>').join('') + '</div>') +
@@ -143,7 +153,22 @@ async function record(c, grade, before) {
  const streak = d.last === today ? d.streak || 1 : d.last === dayKey(y) ? (d.streak || 0) + 1 : 1;
  await saveDoc('repaso', ID, {cards: p, last: today, streak});
 }
+// Con la escuela: su mount y, en el mapa y en las rutas de ficha o ruta, el de «Más práctica».
 export function mount(root, params = []) {
+ const offs = [];
+ if (school.isSchool(params)) offs.push(school.mount(root, params, () => moreBlock(params)));
+ if (!params[0] || !school.SCHOOL_ROUTES.includes(params[0])) offs.push(legacyMount(root, params));
+ const forced = params[0] === 'ficha' || params[0] === 'ruta'; // ahí «Más práctica» sale abierto por obligación, no porque se haya abierto
+ const onToggle = e => {
+  if (e.target.id !== 'escMore' || forced) return;
+  moreOpen = e.target.open;
+  const body = $('#escMoreBody', root);
+  if (moreOpen && body && !body.firstChild) body.innerHTML = legacyRender(params);
+ };
+ root.addEventListener('toggle', onToggle, true);
+ return () => { root.removeEventListener('toggle', onToggle, true); offs.forEach(f => f && f()); };
+}
+function legacyMount(root, params = []) {
  const paint = () => { $('#trCard', root).innerHTML = cardHtml(); $('#trCard [data-tr]', root)?.focus({preventScroll: true}); };
  root.addEventListener('click', async e => {
   const b = e.target.closest('[data-tr]'), c = e.target.closest('[data-cat]');
@@ -209,12 +234,13 @@ export function mount(root, params = []) {
  });
  root.addEventListener('click', async e => { const b = e.target.closest('[data-trash-card]'); if (!b) return; await trashDoc(b.dataset.trashCard); toast(t('En la papelera.', 'Moved to the bin.')); root.innerHTML = render(params); });
  // Teclado: espacio para dar la vuelta; 1, 2, 3 para responder.
- const keys = e => { if (mode === 'examen') { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && document.activeElement?.id === 'exA') { e.preventDefault(); $('#exForm', root)?.requestSubmit(); } return; } if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) || document.documentElement.classList.contains('has-sheet')) return; if (e.key === ' ' && session && !session.shown && session.at < session.list.length) { e.preventDefault(); session.shown = true; paint(); } else if (session?.shown && ['1', '2', '3'].includes(e.key)) { answer(Number(e.key) - 1).then(paint); } };
+ const keys = e => { if (!$('#trCard', root)) return; if (mode === 'examen') { if ((e.ctrlKey || e.metaKey) && e.key === 'Enter' && document.activeElement?.id === 'exA') { e.preventDefault(); $('#exForm', root)?.requestSubmit(); } return; } if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName) || document.documentElement.classList.contains('has-sheet')) return; if (e.key === ' ' && session && !session.shown && session.at < session.list.length) { e.preventDefault(); session.shown = true; paint(); } else if (session?.shown && ['1', '2', '3'].includes(e.key)) { answer(Number(e.key) - 1).then(paint); } };
  document.addEventListener('keydown', keys);
  return () => document.removeEventListener('keydown', keys);
 }
 // Lo que llega de otro aparato no interrumpe una tanda a medias.
-export function onData() {}
+// Con la app recién abierta en la escuela (los datos llegan después de pintar), se repinta el mapa o la clase; un ejercicio a medias no.
+export function onData(what, root, params = []) { if (what === 'load' && school.isSchool(params) && !$('#escEx', root)) root.innerHTML = render(params); }
 export {toast};
 
 // 10. Examen de una ruta de la Biblioteca: con un 7 o más queda como logro en «Mi trayectoria» y se puede imprimir el certificado.

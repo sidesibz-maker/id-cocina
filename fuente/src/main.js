@@ -142,7 +142,7 @@ function menu({nav = false} = {}) {
    rowItem('a', 'href="#/radar" data-go', 'radar', t('Radar', 'Radar'), esc(t('Lo que se mueve en las cocinas, llevado a la tuya', 'What is moving in kitchens, brought to yours'))) +
    rowItem('a', 'href="#/diario" data-go', 'edit', t('Diario de cocina', 'Kitchen journal'), esc(t('Qué salió bien, qué falló y qué has aprendido', 'What went well, what went wrong and what you learned'))) +
    rowItem('a', 'href="#/trayectoria" data-go', 'star', t('Mi trayectoria', 'My career'), esc(t('Experiencia, técnicas, objetivos y tu dossier', 'Experience, techniques, goals and your dossier'))) +
-   rowItem('a', 'href="#/entrenar" data-go', 'brain', t('Entrenar', 'Train'), esc(t('Tarjetas de repaso: proporciones, fallos, recetas base', 'Review cards: ratios, faults, base recipes'))) +
+   rowItem('a', 'href="#/entrenar" data-go', 'brain', t('Entrenar', 'Train'), esc(t('La escuela: una clase al día, de lo básico a chef, práctica y exámenes sorpresa', 'The school: one class a day, from the basics to chef, practice and surprise exams'))) +
    rowItem('a', 'href="#/herramientas" data-go', 'bolt', t('Herramientas', 'Tools'), esc(t('Escalar recetas, temporizadores, mermas, salmueras', 'Scale recipes, timers, yields, brines'))) +
    rowItem('a', 'href="#/sabores" data-go', 'wheel', t('Sabores', 'Flavours'), esc(t('Qué combina con qué y por qué', 'What goes with what and why'))) +
    rowItem('a', 'href="#/temporada" data-go', 'leaf', t('Temporada', 'Season'), esc(t('Qué entra, qué está en su punto y qué se va', 'What comes in, what is at its best and what is leaving'))) +
