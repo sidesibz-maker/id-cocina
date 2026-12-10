@@ -1519,3 +1519,49 @@ button.exopt:hover{border-color:var(--ink);background:var(--soft)}
 }
 /* Crear en el móvil: el plato vacío no tapa las ideas. */
 @media (max-width:959px){.bdish.is-empty{min-height:64px;padding:10px}}
+
+/* Pulido 10 dic 2026 */
+/* Radar: la barra salta de línea en vez de desbordar. */
+.radar-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.radar-bar .radar-q{flex:1 1 240px;min-width:0;max-width:420px}
+.radar-bar .radar-follow{min-width:0;max-width:100%;text-align:left}
+/* Ingredientes: las etiquetas no se parten; si no caben, bajan enteras bajo el nombre. */
+.ing{flex-wrap:wrap;max-width:100%;gap:2px 8px}
+.ing small{white-space:nowrap}
+.sub-n{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px}
+.sub-n small{margin-left:0;white-space:nowrap}
+/* Pasos de Consejo y Maridaje: alineados a la izquierda, separación regular, la principal con caja de 1 px. */
+.row-left{gap:12px 24px}
+.row-left .btn.ghost,.row-left .btn.danger{padding-left:0}
+.view-plato .btn.primary:not([href^="#/cocinar"]){border:1px solid var(--ink);padding:0 16px;font-weight:700}
+.row-actions+label.mini{display:block;margin-top:16px}
+.view-plato .fold .row-actions,.menu-bench .row-actions{margin-top:16px}
+/* Detalle de un menú. */
+.menu-bench section.card>.row-actions:first-child{margin:0 0 16px}
+.menu-bench .mrow-act{justify-content:flex-start}
+@media (max-width:560px){
+ .menu-bench .mrow-act{margin-left:-12px}
+ .menu-bench .sala-btn{margin-left:0}
+ .menu-bench .bench-top>[data-act=more]{margin-left:auto;margin-right:-12px}
+}
+/* Alérgenos deducidos: un párrafo uniforme. */
+.dalg-auto small{font-size:inherit;line-height:inherit;font-family:inherit;font-weight:inherit;color:var(--mut)}
+.dalg-auto .linkbtn{display:inline;min-height:0;padding:0}
+/* El plato en corte: el nombre puede ir en dos líneas. */
+.xsec-row>span{white-space:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.25}
+/* Modo cocina: la caja de raciones, a la altura del campo. */
+.cook-scale .tinput span{font-family:var(--sans);font-size:15.5px;padding:0 14px}
+/* Diario. */
+.jmoods .seg{flex-wrap:nowrap}
+.jmoods .seg-btn{flex:1 1 auto;min-width:0;justify-content:center;padding:0 6px;font-size:14px}
+.tfield>label.btn{display:inline-flex;margin-bottom:0;font-size:15.5px;font-weight:600;color:var(--ink)}
+/* Biblioteca: la casilla con los colores del tema y la etiqueta normal. */
+.ksearch-filters .kfix-filter{font-size:14px;font-weight:600;color:var(--ink2)}
+.kfix-filter input{accent-color:var(--ember)}
+/* Trayectoria: contadores en filas regulares y rótulos legibles. */
+@media (max-width:640px){
+ .cstats{grid-template-columns:1fr;gap:0}
+ .cstats .stat{display:grid;grid-template-columns:56px minmax(0,1fr);align-items:baseline;gap:12px;padding:10px 12px}
+ .cstats .stat span{font-size:14px}
+}
+@media (max-width:640px){.stat span{font-size:12.5px}}

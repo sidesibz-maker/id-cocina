@@ -214,7 +214,7 @@ const temperaturas = {
 // ---------- 7. Temporizadores ----------
 const temporizadores = {
  html() {
-  return '<section class="card"><h2>' + esc(t('Nuevo temporizador', 'New timer')) + '</h2><form id="tmForm" class="tmform"><div class="tfield"><label for="tmName">' + esc(t('Para qué', 'What for')) + '</label><input id="tmName" maxlength="60" autocomplete="off" placeholder="' + esc(t('p. ej. Fondo oscuro, pan, reposo de la carne', 'e.g. Brown stock, bread, resting the meat')) + '"></div>' +
+  return '<section class="card"><h2>' + esc(t('Nuevo temporizador', 'New timer')) + '</h2><form id="tmForm" class="tmform"><div class="tfield"><label for="tmName">' + esc(t('Para qué', 'What for')) + '</label><input id="tmName" maxlength="60" autocomplete="off" placeholder="' + esc(t('p. ej. Fondo oscuro, pan', 'e.g. Brown stock, bread')) + '"></div>' +
    field('tmMin', t('Minutos', 'Minutes'), {value: '10', unit: 'min'}) + '<button type="submit" class="btn primary">' + icon('clock') + esc(t('Empezar', 'Start')) + '</button></form>' +
    '<div class="chips">' + [1, 3, 5, 8, 12, 20, 30, 45, 60, 90].map(m => '<button type="button" class="chip" data-quick="' + m + '">' + m + ' min</button>').join('') + '</div></section>' +
    '<section class="sec"><header class="sec-head"><div><h2>' + esc(t('En marcha', 'Running')) + '</h2><p>' + esc(t('Siguen contando aunque cambies de pantalla. Para que suenen, deja la app abierta.', 'They keep counting when you change screen. For the sound, keep the app open.')) + '</p></div></header><div id="tmList">' + temporizadores.list() + '</div></section>';

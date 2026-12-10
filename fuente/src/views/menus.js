@@ -80,7 +80,7 @@ function analyse(menu) {
  if (!rows.some(r => (r.p?.axes?.acido || 0) >= 5 || (r.p?.axes?.fresco || 0) >= 5)) say('tip', t('Le falta un plato ácido o fresco que limpie.', 'It lacks a sharp or fresh dish to cleanse.'));
  // Platos sin perfil
  const blank = rows.filter(r => !r.p || r.p.empty).length;
- if (blank) say('info', t(blank + ' plato(s) sin ingredientes reconocidos no cuentan en el análisis.', blank + ' dish(es) with no recognised ingredients are not counted.'));
+ if (blank) say('info', t((blank === 1 ? '1 plato sin ingredientes reconocidos no cuenta en el análisis.' : blank + ' platos sin ingredientes reconocidos no cuentan en el análisis.'), (blank === 1 ? '1 dish with no recognised ingredients is not counted.' : blank + ' dishes with no recognised ingredients are not counted.')));
  if (!notes.some(n => n.level === 'warn')) say('ok', t('No hay choques claros entre los platos.', 'No clear clashes between the dishes.'));
  // Alérgenos (los que dijo el consejo de cada plato)
  const allergens = ALLERGENS.map(a => [a, rows.map((r, k) => ((r.d.advice?.allergens || []).includes(a[0]) ? k + 1 : 0)).filter(Boolean)]).filter(([, w]) => w.length);
