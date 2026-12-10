@@ -27575,5 +27575,3094 @@
    "cadena-de-frio",
    "punto-de-la-carne"
   ]
+ },
+ {
+  "id": "oliaigua",
+  "name": "Oliaigua",
+  "name_en": "Menorcan olive oil and water soup",
+  "cat": "tecnicas",
+  "group": "Cocina de Baleares",
+  "technique": "hervido",
+  "aka": [
+   "oliaigua",
+   "oli i aigua",
+   "sopa menorquina",
+   "oliaigua amb tomàtigues",
+   "oliaigua con higos"
+  ],
+  "summary": "Sopa menorquina de cebolla, pimiento verde, ajo y tomate cocidos en aceite y agua, servida sobre rebanadas finas de pan seco.",
+  "what": "El oliaigua (aceite y agua) es la sopa más humilde y querida de Menorca: cebolla, pimiento verde y ajo pochados en aceite de oliva, agua y, en verano, tomate maduro; se sirve sobre rebanadas muy finas de pan del día anterior, que se empapan. En temporada se acompaña con higos frescos o uvas.\n\nNo debe hervir fuerte una vez lleva el tomate. Cada casa decide si lo hace con tomate o sin él, con col o con espárragos trigueros.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Cebolla en juliana",
+     "2"
+    ],
+    [
+     "Pimiento verde en tiras",
+     "2"
+    ],
+    [
+     "Ajo laminado",
+     "4 dientes"
+    ],
+    [
+     "Tomates maduros pelados y troceados",
+     "4"
+    ],
+    [
+     "Aceite de oliva",
+     "100 ml"
+    ],
+    [
+     "Agua",
+     "1,2 l"
+    ],
+    [
+     "Pan seco en rebanadas muy finas",
+     "150 g"
+    ],
+    [
+     "Perejil",
+     "unas ramas"
+    ]
+   ],
+   "steps": [
+    "Pocha la cebolla, el pimiento y el ajo en el aceite a fuego suave 15 minutos, sin dorar.",
+    "Añade el tomate y cocina 10 minutos.",
+    "Moja con el agua, sala y lleva a un hervor suave; cuece 10 minutos con el perejil.",
+    "Pon las rebanadas de pan en cada plato.",
+    "Vierte la sopa por encima y sirve, con higos o uvas si es temporada."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pochado",
+    "ratio": "15 minutos sin dorar",
+    "note": ""
+   },
+   {
+    "use": "Pan por ración",
+    "ratio": "35–40 g",
+    "note": "Muy fino."
+   },
+   {
+    "use": "Sopa por ración",
+    "ratio": "300 ml",
+    "note": ""
+   },
+   {
+    "use": "Hervor",
+    "ratio": "Suave, 10 minutos",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "sopas-mallorquinas",
+    "name": "Sopas mallorquinas",
+    "note": "Pariente con verdura y pan."
+   },
+   {
+    "id": "sopas-de-ajo",
+    "name": "Sopas de ajo",
+    "note": "Otra sopa de pan."
+   },
+   {
+    "id": "pan-del-dia-y-pan-viejo",
+    "name": "Pan viejo",
+    "note": "La base."
+   },
+   {
+    "id": "higos-y-algarroba",
+    "name": "Higos",
+    "note": "Acompañamiento de verano."
+   }
+  ],
+  "keys": [
+   "Pochar sin dorar.",
+   "Pan seco y muy fino.",
+   "Hervor suave.",
+   "Buen aceite de oliva.",
+   "Cada casa, su oliaigua."
+  ],
+  "errors": [
+   {
+    "p": "Sopa insípida",
+    "fix": "Pochado corto o poco aceite. Más tiempo y aceite."
+   },
+   {
+    "p": "Pan deshecho",
+    "fix": "Pan tierno o grueso. Seco y fino."
+   },
+   {
+    "p": "Cebolla quemada",
+    "fix": "Fuego alto. Suave."
+   }
+  ],
+  "history": "El oliaigua es una sopa campesina tradicional de Menorca, comida durante siglos en el campo.",
+  "uses": [
+   "Sopas",
+   "Cenas sencillas",
+   "Platos de aprovechamiento"
+  ],
+  "keep": "Base sin pan, 3 días en frío.",
+  "pro": "Base hecha; pan y sopa al pedido.",
+  "related": [
+   "sopas-mallorquinas",
+   "sopas-de-ajo",
+   "pan-del-dia-y-pan-viejo",
+   "higos-y-algarroba",
+   "aceite-de-oliva",
+   "cocina-de-aprovechamiento"
+  ]
+ },
+ {
+  "id": "llom-amb-col",
+  "name": "Llom amb col",
+  "name_en": "Pork loin in cabbage leaves",
+  "cat": "tecnicas",
+  "group": "Cocina de Baleares",
+  "technique": "guiso",
+  "aka": [
+   "llom amb col",
+   "lomo con col",
+   "lomo con col mallorquín",
+   "paquetitos de col",
+   "farcellets de col"
+  ],
+  "summary": "Lomo de cerdo envuelto con sobrasada y panceta en hojas de col, guisado en salsa de tomate, vino, piñones y pasas.",
+  "what": "El llom amb col es un plato mallorquín de invierno: filetes de lomo de cerdo con un poco de sobrasada y panceta, envueltos en hojas de col escaldadas y guisados en una salsa de sofrito de cebolla y tomate con vino blanco, piñones y pasas. Los paquetitos se sujetan con un palillo o se colocan juntos para que no se abran.\n\nCada casa ajusta la salsa: con o sin pasas, con más o menos sobrasada.",
+  "base": {
+   "for": "4 raciones (8 paquetes)",
+   "items": [
+    [
+     "Lomo de cerdo en filetes",
+     "600 g"
+    ],
+    [
+     "Sobrasada y panceta",
+     "100 g y 100 g"
+    ],
+    [
+     "Hojas grandes de col",
+     "8–10"
+    ],
+    [
+     "Cebolla y tomate",
+     "2 y 3"
+    ],
+    [
+     "Vino blanco",
+     "150 ml"
+    ],
+    [
+     "Piñones y pasas",
+     "30 g y 30 g"
+    ],
+    [
+     "Harina para enharinar",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Escalda las hojas de col 2 minutos, enfría y quita el nervio grueso.",
+    "Pon en cada hoja un filete con sobrasada y panceta y enrolla en paquete; sujeta con palillo.",
+    "Enharina y dora los paquetes en aceite; reserva.",
+    "Haz un sofrito de cebolla y tomate, moja con el vino y añade piñones y pasas.",
+    "Coloca los paquetes en la salsa, tapa y guisa a fuego suave 30–40 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Guiso",
+    "ratio": "30–40 minutos",
+    "note": "Fuego suave."
+   },
+   {
+    "use": "Lomo por paquete",
+    "ratio": "75 g",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "2 paquetes",
+    "note": ""
+   },
+   {
+    "use": "Cerdo",
+    "ratio": "70 °C o más en el centro",
+    "note": "Guisado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "sobrasada-y-embutidos",
+    "name": "Sobrasada",
+    "note": "En el relleno."
+   },
+   {
+    "id": "coles-y-brasicas",
+    "name": "Col",
+    "note": "La hoja."
+   },
+   {
+    "id": "verduras-rellenas",
+    "name": "Verduras rellenas",
+    "note": "Familia."
+   },
+   {
+    "id": "cerdo-de-capa-blanca",
+    "name": "Lomo de cerdo",
+    "note": "La carne."
+   }
+  ],
+  "keys": [
+   "Hojas escaldadas y sin nervio.",
+   "Paquetes bien cerrados.",
+   "Dorar antes de guisar.",
+   "Fuego suave.",
+   "Cada casa, su salsa."
+  ],
+  "errors": [
+   {
+    "p": "Paquetes abiertos",
+    "fix": "Sin palillo o sueltos. Sujeta y coloca juntos."
+   },
+   {
+    "p": "Hoja dura",
+    "fix": "Poco escaldada. 2 minutos y sin nervio."
+   },
+   {
+    "p": "Lomo seco",
+    "fix": "Guiso largo. 30–40 minutos."
+   }
+  ],
+  "history": "El llom amb col es un plato tradicional de la cocina mallorquina de invierno.",
+  "uses": [
+   "Platos principales",
+   "Guisos de invierno"
+  ],
+  "keep": "3 días en frío; mejora al día siguiente.",
+  "pro": "Paquetes formados en frío; guisa en tanda.",
+  "related": [
+   "sobrasada-y-embutidos",
+   "coles-y-brasicas",
+   "verduras-rellenas",
+   "cerdo-de-capa-blanca",
+   "uva-y-pasas",
+   "frutos-secos"
+  ]
+ },
+ {
+  "id": "atun-a-la-ibicenca",
+  "name": "Atún a la ibicenca",
+  "name_en": "Ibiza-style tuna",
+  "cat": "tecnicas",
+  "group": "Cocina de la isla",
+  "technique": "horno",
+  "aka": [
+   "tonyina a l'eivissenca",
+   "atún a la ibicenca",
+   "bonito a la ibicenca",
+   "atún con piñones y pasas"
+  ],
+  "summary": "Rodajas de atún o bonito al horno con huevo, pan rallado, piñones, pasas, limón y vino blanco.",
+  "what": "La tonyina a l'eivissenca es un plato tradicional de Ibiza: rodajas de atún o bonito, enharinadas y doradas, se cubren con una mezcla de huevo, pan rallado, ajo, perejil, piñones y pasas, y se hornean con vino blanco, limón y un poco de canela o nuez moscada en algunas casas. Es un plato de primavera y verano, cuando el atún pasa por las islas.\n\nLa cobertura protege el pescado y lo deja jugoso. Cada casa tiene su receta.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Rodajas de atún o bonito",
+     "4 × 180 g"
+    ],
+    [
+     "Harina",
+     "40 g"
+    ],
+    [
+     "Huevos batidos",
+     "2"
+    ],
+    [
+     "Pan rallado, ajo y perejil",
+     "60 g, 2 dientes y 1 manojo"
+    ],
+    [
+     "Piñones y pasas",
+     "30 g y 30 g"
+    ],
+    [
+     "Vino blanco y zumo de limón",
+     "150 ml y 1 limón"
+    ],
+    [
+     "Aceite de oliva",
+     "60 ml"
+    ]
+   ],
+   "steps": [
+    "Enharina las rodajas y dóralas por ambos lados en aceite; colócalas en una fuente.",
+    "Mezcla el huevo con el pan rallado, el ajo, el perejil, los piñones y las pasas.",
+    "Cubre las rodajas con la mezcla.",
+    "Riega con el vino, el limón y un hilo de aceite.",
+    "Hornea a 180 °C 15–20 minutos, hasta que la cobertura dore."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Horno",
+    "ratio": "180 °C, 15–20 minutos",
+    "note": ""
+   },
+   {
+    "use": "Rodaja",
+    "ratio": "2,5 cm",
+    "note": "Para que no se seque."
+   },
+   {
+    "use": "Ración",
+    "ratio": "180 g",
+    "note": ""
+   },
+   {
+    "use": "Atún hecho",
+    "ratio": "60 °C o más en el centro",
+    "note": "Plato al horno."
+   }
+  ],
+  "variants": [
+   {
+    "id": "atun-rojo-y-bonito",
+    "name": "Atún y bonito",
+    "note": "Producto."
+   },
+   {
+    "id": "cocina-ibicenca",
+    "name": "Cocina ibicenca",
+    "note": "Contexto."
+   },
+   {
+    "id": "frutos-secos",
+    "name": "Piñones",
+    "note": "Cobertura."
+   },
+   {
+    "id": "uva-y-pasas",
+    "name": "Pasas",
+    "note": "Cobertura."
+   }
+  ],
+  "keys": [
+   "Rodajas gruesas.",
+   "Dorar antes de hornear.",
+   "Cobertura que protege.",
+   "Vino y limón para la salsa.",
+   "Cada casa, su receta."
+  ],
+  "errors": [
+   {
+    "p": "Atún seco",
+    "fix": "Rodaja fina u horno largo. Gruesa y 15–20 minutos."
+   },
+   {
+    "p": "Cobertura cruda",
+    "fix": "Horno flojo. Sube al final."
+   },
+   {
+    "p": "Salsa ácida",
+    "fix": "Mucho limón. Ajusta."
+   }
+  ],
+  "history": "El atún a la ibicenca recoge el paso del atún por las Pitiusas y el gusto isleño por piñones y pasas en platos salados.",
+  "uses": [
+   "Platos principales",
+   "Cocina de temporada de la isla"
+  ],
+  "keep": "Al momento; 2 días en frío.",
+  "pro": "Rodajas doradas y cobertura lista; horno al pedido.",
+  "related": [
+   "atun-rojo-y-bonito",
+   "cocina-ibicenca",
+   "frutos-secos",
+   "uva-y-pasas",
+   "producto-de-la-isla",
+   "asado-al-horno"
+  ]
+ },
+ {
+  "id": "conejo-con-cebolla",
+  "name": "Conejo con cebolla",
+  "name_en": "Rabbit with onions",
+  "cat": "tecnicas",
+  "group": "Cocina de la isla",
+  "technique": "guiso",
+  "aka": [
+   "conill amb ceba",
+   "conejo con cebolla",
+   "conejo encebollado",
+   "conill amb ceba eivissenc"
+  ],
+  "summary": "Conejo troceado dorado y guisado en mucha cebolla con laurel, tomillo, vino blanco y un toque de canela o clavo.",
+  "what": "El conill amb ceba es un guiso clásico de Ibiza y Mallorca: el conejo troceado se dora y se guisa sobre una gran cantidad de cebolla en juliana, que se deshace y forma la salsa, con laurel, tomillo, ajo, vino blanco y, en muchas casas, un poco de canela, clavo o pimienta. Algunas versiones llevan un majado de hígado y almendra.\n\nLa cebolla debe pocharse despacio hasta quedar dulce. Cada casa le da su toque.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Conejo troceado",
+     "1,2 kg"
+    ],
+    [
+     "Cebolla en juliana",
+     "1 kg"
+    ],
+    [
+     "Ajo",
+     "4 dientes"
+    ],
+    [
+     "Laurel y tomillo",
+     "2 hojas y unas ramas"
+    ],
+    [
+     "Vino blanco",
+     "200 ml"
+    ],
+    [
+     "Canela o clavo (opcional)",
+     "una pizca"
+    ],
+    [
+     "Aceite de oliva",
+     "80 ml"
+    ]
+   ],
+   "steps": [
+    "Salpimienta el conejo y dóralo en el aceite; reserva.",
+    "Pocha la cebolla con los ajos a fuego suave 30–40 minutos, hasta que esté dulce y dorada.",
+    "Vuelve el conejo con el laurel, el tomillo y la especia, y moja con el vino.",
+    "Tapa y guisa a fuego suave 40–50 minutos, hasta que esté tierno.",
+    "Ajusta de sal y deja reposar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cebolla",
+    "ratio": "Casi tanto peso como el conejo",
+    "note": "Es la salsa."
+   },
+   {
+    "use": "Pochado",
+    "ratio": "30–40 minutos",
+    "note": "Sin prisa."
+   },
+   {
+    "use": "Guiso",
+    "ratio": "40–50 minutos",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "300 g con hueso",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "conejo",
+    "name": "Conejo",
+    "note": "Producto."
+   },
+   {
+    "id": "cebolla-confitada",
+    "name": "Cebolla confitada",
+    "note": "La salsa."
+   },
+   {
+    "id": "pepitoria-y-guisos-de-ave",
+    "name": "Guisos de ave",
+    "note": "Técnica parecida."
+   },
+   {
+    "id": "cocina-ibicenca",
+    "name": "Cocina ibicenca",
+    "note": "Contexto."
+   }
+  ],
+  "keys": [
+   "Mucha cebolla y pochada despacio.",
+   "Dorar el conejo antes.",
+   "Hierbas de monte.",
+   "Fuego suave.",
+   "Cada casa, su toque."
+  ],
+  "errors": [
+   {
+    "p": "Conejo seco",
+    "fix": "Guiso largo o fuerte. Suave y controla."
+   },
+   {
+    "p": "Salsa ácida",
+    "fix": "Cebolla poco pochada o vino sin reducir. Alarga."
+   },
+   {
+    "p": "Cebolla quemada",
+    "fix": "Fuego alto. Suave."
+   }
+  ],
+  "history": "El conejo con cebolla es uno de los guisos caseros más habituales en Ibiza y Mallorca.",
+  "uses": [
+   "Platos principales",
+   "Guisos de casa"
+  ],
+  "keep": "4 días en frío; mejora al día siguiente.",
+  "pro": "Cebolla pochada en tanda; guisa por lotes.",
+  "related": [
+   "conejo",
+   "cebolla-confitada",
+   "pepitoria-y-guisos-de-ave",
+   "cocina-ibicenca",
+   "laurel-oregano-y-hierbas-secas",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "sepia-con-guisantes",
+  "name": "Sepia con guisantes",
+  "name_en": "Cuttlefish with peas",
+  "cat": "tecnicas",
+  "group": "Cocina catalana",
+  "technique": "guiso",
+  "aka": [
+   "sípia amb pèsols",
+   "sepia con guisantes",
+   "sepia guisada",
+   "sepia amb pèsols"
+  ],
+  "summary": "Sepia guisada lentamente en sofrito de cebolla y tomate, con guisantes al final y picada de ajo, perejil y almendra.",
+  "what": "La sepia con guisantes es un guiso mar y montaña de primavera de Cataluña y Baleares: la sepia se dora y se guisa a fuego lento en un sofrito oscuro de cebolla y tomate, con vino o brandy, hasta quedar tierna; los guisantes se añaden al final y se termina con una picada de ajo, perejil, almendra y pan frito.\n\nLa sepia necesita tiempo: o muy poco (plancha) o mucho (guiso). Cada casa ajusta la picada.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Sepia limpia en trozos",
+     "1 kg"
+    ],
+    [
+     "Cebolla y tomate",
+     "2 y 3"
+    ],
+    [
+     "Vino blanco o brandy",
+     "100 ml"
+    ],
+    [
+     "Guisantes frescos o congelados",
+     "400 g"
+    ],
+    [
+     "Picada: ajo, perejil, almendras y pan frito",
+     "2 dientes, 1 manojo, 20 g y 1 rebanada"
+    ],
+    [
+     "Caldo de pescado",
+     "300 ml"
+    ]
+   ],
+   "steps": [
+    "Dora la sepia en aceite y reserva.",
+    "Haz un sofrito oscuro de cebolla y tomate en la misma grasa.",
+    "Vuelve la sepia, moja con el vino y el caldo y guisa a fuego suave 40–50 minutos.",
+    "Añade los guisantes y cuece 8–10 minutos.",
+    "Incorpora la picada desleída, cuece 5 minutos y deja reposar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Guiso de sepia",
+    "ratio": "40–50 minutos",
+    "note": "Hasta tierna."
+   },
+   {
+    "use": "Guisantes",
+    "ratio": "8–10 minutos al final",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "250 g de sepia limpia",
+    "note": ""
+   },
+   {
+    "use": "Picada",
+    "ratio": "Al final",
+    "note": "Liga."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cefalopodos",
+    "name": "Sepia",
+    "note": "Producto."
+   },
+   {
+    "id": "esparrago-y-guisante",
+    "name": "Guisantes",
+    "note": "Primavera."
+   },
+   {
+    "id": "picada",
+    "name": "Picada",
+    "note": "Ligazón."
+   },
+   {
+    "id": "mar-i-muntanya",
+    "name": "Mar y montaña",
+    "note": "La familia."
+   }
+  ],
+  "keys": [
+   "Sepia: o poco o mucho tiempo.",
+   "Sofrito oscuro y dulce.",
+   "Guisantes al final.",
+   "Picada para ligar.",
+   "Cada casa, su picada."
+  ],
+  "errors": [
+   {
+    "p": "Sepia dura",
+    "fix": "Tiempo intermedio. Guisa hasta tierna."
+   },
+   {
+    "p": "Guisantes grises",
+    "fix": "Añadidos pronto. Al final."
+   },
+   {
+    "p": "Salsa sin cuerpo",
+    "fix": "Sin picada. Liga."
+   }
+  ],
+  "history": "La sepia con guisantes es un guiso de primavera muy popular en Cataluña y Baleares.",
+  "uses": [
+   "Platos de cuchara",
+   "Platos principales",
+   "Cocina de primavera"
+  ],
+  "keep": "3 días en frío.",
+  "pro": "Sepia guisada en tanda; guisantes y picada al regenerar.",
+  "related": [
+   "cefalopodos",
+   "esparrago-y-guisante",
+   "picada",
+   "mar-i-muntanya",
+   "sofrito",
+   "guisos-largos"
+  ]
+ },
+ {
+  "id": "arroz-del-senyoret",
+  "name": "Arroz del senyoret",
+  "name_en": "Senyoret rice",
+  "cat": "tecnicas",
+  "group": "Cocina levantina",
+  "aka": [
+   "arroz del senyoret",
+   "arròs del senyoret",
+   "arroz del señorito",
+   "paella de marisco pelado"
+  ],
+  "summary": "Arroz seco de marisco en paella con todo pelado: gambas, sepia, calamar y mejillones, sobre un buen fumet; se come sin mancharse las manos.",
+  "what": "El arroz del senyoret es un arroz seco valenciano y alicantino en el que todo el marisco y el pescado va limpio y pelado, para comerlo sin tocar cáscaras. La base es un sofrito de sepia o calamar con tomate y ñora, y un fumet concentrado de cabezas y cáscaras, donde va todo el sabor que no está en el plato. Termina con una capa fina y socarrat.\n\nVer [[arroces]] y [[bases-para-arroces]].",
+  "base": {
+   "for": "4 raciones (paella de 40 cm)",
+   "items": [
+    [
+     "Arroz bomba o senia",
+     "320 g"
+    ],
+    [
+     "Fumet de cabezas y cáscaras",
+     "1 l (aprox.)"
+    ],
+    [
+     "Gambas peladas",
+     "300 g"
+    ],
+    [
+     "Sepia o calamar en dados",
+     "300 g"
+    ],
+    [
+     "Mejillones sin cáscara",
+     "200 g"
+    ],
+    [
+     "Tomate rallado, ajo y carne de ñora",
+     "150 g, 2 dientes y 1"
+    ],
+    [
+     "Azafrán y aceite",
+     "unas hebras y 60 ml"
+    ]
+   ],
+   "steps": [
+    "Haz el fumet con las cabezas y cáscaras tostadas y reserva caliente.",
+    "Sofríe la sepia en la paella, añade el ajo, la ñora y el tomate y reduce.",
+    "Nacara el arroz en el sofrito, moja con el fumet hirviendo y añade el azafrán.",
+    "Cuece 10 minutos a fuego fuerte y 8 a fuego medio-bajo; reparte gambas y mejillones los últimos 5.",
+    "Sube al final para el socarrat y reposa 3–5 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz y caldo",
+    "ratio": "1:3 aprox.",
+    "note": "Según paella y fuego."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "17–19 minutos",
+    "note": ""
+   },
+   {
+    "use": "Arroz por ración",
+    "ratio": "80 g",
+    "note": ""
+   },
+   {
+    "use": "Reposo",
+    "ratio": "3–5 minutos",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "arroces",
+    "name": "Arroces",
+    "note": "Principios."
+   },
+   {
+    "id": "bases-para-arroces",
+    "name": "Fumet y sofrito",
+    "note": "La base."
+   },
+   {
+    "id": "fideua-negra-y-arroz-negro",
+    "name": "Arroz negro",
+    "note": "Pariente con tinta."
+   },
+   {
+    "id": "arroz-con-costra",
+    "name": "Socarrat",
+    "note": "El fondo."
+   }
+  ],
+  "keys": [
+   "Todo limpio y pelado.",
+   "El sabor, en el fumet.",
+   "Capa fina en la paella.",
+   "Marisco al final.",
+   "No remover tras mojar."
+  ],
+  "errors": [
+   {
+    "p": "Arroz soso",
+    "fix": "Fumet flojo. Concentra con cáscaras tostadas."
+   },
+   {
+    "p": "Gambas duras",
+    "fix": "Añadidas pronto. Al final."
+   },
+   {
+    "p": "Arroz pasado",
+    "fix": "Mucho caldo. Ajusta a la paella."
+   }
+  ],
+  "history": "El nombre alude al señorito que no quería pelar el marisco; es un arroz popular en Valencia y Alicante.",
+  "uses": [
+   "Arroces de marisco",
+   "Comidas para compartir"
+  ],
+  "keep": "Al momento; fumet y sofrito, 2 días en frío.",
+  "pro": "Fumet y sofrito listos; paella por pedido.",
+  "related": [
+   "arroces",
+   "bases-para-arroces",
+   "fideua-negra-y-arroz-negro",
+   "arroz-con-costra",
+   "fumet",
+   "cefalopodos"
+  ]
+ },
+ {
+  "id": "arroz-caldoso-de-bogavante",
+  "name": "Arroz caldoso de bogavante",
+  "name_en": "Brothy lobster rice",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "hervido",
+  "aka": [
+   "arroz con bogavante",
+   "arroz caldoso de bogavante",
+   "arroz caldoso de langosta",
+   "arroz caldoso de marisco"
+  ],
+  "summary": "Arroz con caldo abundante y sabroso hecho con el bogavante troceado, su coral y un fumet de marisco; se sirve al momento.",
+  "what": "El arroz caldoso de bogavante se cocina en cazuela u olla, con más caldo que un meloso: el arroz queda suelto y en su punto, nadando en un caldo intenso. El bogavante se trocea en vivo o recién cocido, se marca y se reserva; con la cabeza y el coral se hace el sofrito, y se moja con un fumet de marisco. El bogavante vuelve al final para no endurecerse.\n\nSe sirve en el momento, porque el arroz sigue absorbiendo caldo. Ver [[arroces]] y [[cigala-y-langosta]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Bogavante",
+     "1 de 800 g–1 kg"
+    ],
+    [
+     "Arroz bomba",
+     "300 g"
+    ],
+    [
+     "Fumet de marisco",
+     "1,8 l"
+    ],
+    [
+     "Cebolla, pimiento y tomate",
+     "1, 1 y 2"
+    ],
+    [
+     "Ajo y ñora",
+     "2 dientes y 1"
+    ],
+    [
+     "Brandy",
+     "50 ml"
+    ],
+    [
+     "Azafrán",
+     "unas hebras"
+    ]
+   ],
+   "steps": [
+    "Trocea el bogavante, separa la cabeza y el coral, y marca los trozos en aceite; reserva.",
+    "En la misma grasa sofríe cebolla, pimiento, ajo, ñora y tomate; aplasta la cabeza y añade el coral.",
+    "Flambea o moja con el brandy, añade el arroz y nacara 1 minuto.",
+    "Moja con el fumet hirviendo y el azafrán y cuece 16 minutos a fuego medio.",
+    "Añade el bogavante los últimos 4 minutos, rectifica y sirve enseguida."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz y caldo",
+    "ratio": "1:6 aprox.",
+    "note": "Caldoso."
+   },
+   {
+    "use": "Cocción",
+    "ratio": "16–18 minutos",
+    "note": ""
+   },
+   {
+    "use": "Arroz por ración",
+    "ratio": "75 g",
+    "note": ""
+   },
+   {
+    "use": "Bogavante",
+    "ratio": "Últimos 4 minutos",
+    "note": "Jugoso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cigala-y-langosta",
+    "name": "Bogavante y langosta",
+    "note": "Producto."
+   },
+   {
+    "id": "fondo-de-marisco",
+    "name": "Fumet de marisco",
+    "note": "La base."
+   },
+   {
+    "id": "arroces",
+    "name": "Arroces",
+    "note": "Seco, meloso, caldoso."
+   },
+   {
+    "id": "risotto-y-arroces-cremosos",
+    "name": "Arroces melosos",
+    "note": "Menos caldo."
+   }
+  ],
+  "keys": [
+   "Bogavante fuera y dentro al final.",
+   "Cabeza y coral en el sofrito.",
+   "Caldo abundante y sabroso.",
+   "Servir al momento.",
+   "Alérgeno: crustáceos."
+  ],
+  "errors": [
+   {
+    "p": "Arroz pasado",
+    "fix": "Servido tarde. Al momento."
+   },
+   {
+    "p": "Bogavante duro",
+    "fix": "Cocido todo el tiempo. Al final."
+   },
+   {
+    "p": "Caldo plano",
+    "fix": "Fumet flojo. Concentra."
+   }
+  ],
+  "history": "Los arroces caldosos de marisco son tradicionales en todo el litoral español, del Cantábrico al Mediterráneo.",
+  "uses": [
+   "Arroces de celebración",
+   "Platos para compartir"
+  ],
+  "keep": "Al momento; fumet y sofrito, 2 días en frío.",
+  "pro": "Sofrito y fumet listos; cazuela al pedido.",
+  "related": [
+   "cigala-y-langosta",
+   "fondo-de-marisco",
+   "arroces",
+   "risotto-y-arroces-cremosos",
+   "coccion-de-marisco",
+   "bases-para-arroces"
+  ]
+ },
+ {
+  "id": "arroz-de-verduras",
+  "name": "Arroz de verduras",
+  "name_en": "Vegetable rice",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "aka": [
+   "arroz de verduras",
+   "paella de verduras",
+   "arroz de huerta",
+   "arroz con alcachofas",
+   "arroz vegetal"
+  ],
+  "summary": "Arroz seco en paella con verduras de temporada y un caldo de verduras tostadas; el sabor viene del sofrito y del caldo.",
+  "what": "El arroz de verduras es un arroz seco en paella con lo que da la huerta: alcachofa, judía verde, garrofón, pimiento, coliflor, calabacín, setas o habas según temporada. Sin carne ni pescado, el sabor sale de tres sitios: un sofrito paciente, un caldo de verduras tostadas y el dorado de las verduras en la paella.\n\nCada verdura se añade según lo que tarde. Ver [[caldo-de-verduras-tostadas]] y [[arroces]].",
+  "base": {
+   "for": "4 raciones (paella de 40 cm)",
+   "items": [
+    [
+     "Arroz bomba o senia",
+     "320 g"
+    ],
+    [
+     "Caldo de verduras tostadas",
+     "1 l (aprox.)"
+    ],
+    [
+     "Alcachofas limpias en cuartos",
+     "4"
+    ],
+    [
+     "Judía verde plana y garrofón",
+     "150 g y 100 g"
+    ],
+    [
+     "Pimiento rojo y coliflor",
+     "1 y 200 g"
+    ],
+    [
+     "Tomate rallado y ajo",
+     "150 g y 2 dientes"
+    ],
+    [
+     "Pimentón, azafrán y aceite",
+     "5 g, unas hebras y 70 ml"
+    ]
+   ],
+   "steps": [
+    "Dora en la paella las verduras más duras (judía, alcachofa, coliflor, pimiento).",
+    "Añade el ajo y el tomate y reduce; aparta y añade el pimentón.",
+    "Incorpora el arroz y nacara.",
+    "Moja con el caldo hirviendo y el azafrán; cuece 10 minutos fuerte y 8 suave, sin remover.",
+    "Socarrat al final si gusta y reposo de 3–5 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz y caldo",
+    "ratio": "1:3 aprox.",
+    "note": ""
+   },
+   {
+    "use": "Cocción",
+    "ratio": "17–19 minutos",
+    "note": ""
+   },
+   {
+    "use": "Verduras",
+    "ratio": "150–200 g por ración",
+    "note": ""
+   },
+   {
+    "use": "Arroz por ración",
+    "ratio": "80 g",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "caldo-de-verduras-tostadas",
+    "name": "Caldo de verduras tostadas",
+    "note": "La base."
+   },
+   {
+    "id": "alcachofas",
+    "name": "Alcachofas",
+    "note": "Invierno y primavera."
+   },
+   {
+    "id": "arroces",
+    "name": "Arroces",
+    "note": "Principios."
+   },
+   {
+    "id": "la-verdura-como-protagonista",
+    "name": "Verdura protagonista",
+    "note": "Idea."
+   }
+  ],
+  "keys": [
+   "Caldo de verduras tostadas.",
+   "Dorar las verduras en la paella.",
+   "Cada verdura, a su tiempo.",
+   "Pimentón sin quemar.",
+   "Según temporada."
+  ],
+  "errors": [
+   {
+    "p": "Arroz soso",
+    "fix": "Caldo flojo o sin dorar las verduras. Tuesta."
+   },
+   {
+    "p": "Verduras deshechas",
+    "fix": "Las blandas pronto. Añádelas después."
+   },
+   {
+    "p": "Arroz amargo",
+    "fix": "Pimentón quemado. Aparta del fuego."
+   }
+  ],
+  "history": "Los arroces de verduras son tradicionales en las huertas valencianas y murcianas, con la verdura de cada estación.",
+  "uses": [
+   "Arroces vegetales",
+   "Menús sin carne",
+   "Comidas para compartir"
+  ],
+  "keep": "Al momento; caldo, 4 días en frío.",
+  "pro": "Verduras cortadas por tiempos; paella al pedido.",
+  "related": [
+   "caldo-de-verduras-tostadas",
+   "alcachofas",
+   "arroces",
+   "la-verdura-como-protagonista",
+   "judia-verde-y-habas",
+   "bases-para-arroces"
+  ]
+ },
+ {
+  "id": "lentejas-estofadas",
+  "name": "Lentejas estofadas",
+  "name_en": "Spanish lentil stew",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "lentejas estofadas",
+   "lentejas con chorizo",
+   "lentejas viudas",
+   "lentejas de la abuela"
+  ],
+  "summary": "Lentejas guisadas con verduras, patata, laurel y pimentón, con chorizo o solas (viudas); el plato de cuchara de cada semana.",
+  "what": "Las lentejas estofadas son el plato de cuchara más común en España: lentejas pardinas o castellanas cocidas con cebolla, pimiento, zanahoria, ajo, tomate, laurel y patata, con un sofrito y pimentón, y a menudo chorizo, morcilla o panceta. Las «viudas» van sin carne. Las pardinas no necesitan remojo.\n\nSe empiezan en frío y a fuego suave; quedan mejor de un día para otro. Cada casa tiene sus lentejas. Ver [[lenteja-y-garbanzo-por-variedades]].",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Lentejas pardinas",
+     "500 g"
+    ],
+    [
+     "Cebolla, pimiento verde y zanahoria",
+     "1, 1 y 2"
+    ],
+    [
+     "Ajo, tomate y laurel",
+     "3 dientes, 1 y 2 hojas"
+    ],
+    [
+     "Patata",
+     "2"
+    ],
+    [
+     "Chorizo de cocinar (opcional)",
+     "2"
+    ],
+    [
+     "Pimentón dulce",
+     "8 g"
+    ],
+    [
+     "Aceite de oliva",
+     "50 ml"
+    ]
+   ],
+   "steps": [
+    "Lava las lentejas y ponlas en agua fría con la verdura entera o picada, el laurel y el aceite.",
+    "Lleva a hervor suave, espuma y añade el chorizo.",
+    "A los 20 minutos, añade la patata cascada.",
+    "Haz un sofrito de ajo y tomate, aparta, añade el pimentón y únelo a las lentejas.",
+    "Cuece 15–20 minutos más, hasta que estén tiernas, y deja reposar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Pardina",
+    "ratio": "35–45 minutos sin remojo",
+    "note": ""
+   },
+   {
+    "use": "Lenteja por ración",
+    "ratio": "80 g en seco",
+    "note": ""
+   },
+   {
+    "use": "Agua",
+    "ratio": "3 veces su volumen",
+    "note": "Añadir si hace falta."
+   },
+   {
+    "use": "Reposo",
+    "ratio": "15 minutos o de un día para otro",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "lenteja-y-garbanzo-por-variedades",
+    "name": "Variedades",
+    "note": "Pardina, castellana, beluga."
+   },
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Principios."
+   },
+   {
+    "id": "chorizo-y-embutidos-curados",
+    "name": "Chorizo",
+    "note": "El compango."
+   },
+   {
+    "id": "dal-y-curries-de-legumbre",
+    "name": "Dal",
+    "note": "Lentejas en la India."
+   }
+  ],
+  "keys": [
+   "Empezar en frío y fuego suave.",
+   "Patata cascada para espesar.",
+   "Pimentón fuera del fuego.",
+   "Mejor al día siguiente.",
+   "Cada casa, sus lentejas."
+  ],
+  "errors": [
+   {
+    "p": "Lentejas deshechas",
+    "fix": "Hervor fuerte. Fuego suave."
+   },
+   {
+    "p": "Caldo aguado",
+    "fix": "Sin patata cascada. Cáscala o machaca unas lentejas."
+   },
+   {
+    "p": "Amargas",
+    "fix": "Pimentón quemado. Aparta del fuego."
+   }
+  ],
+  "history": "Las lentejas son una de las legumbres más antiguas y el guiso semanal de muchas casas españolas.",
+  "uses": [
+   "Platos de cuchara",
+   "Menús del día",
+   "Platos únicos"
+  ],
+  "keep": "4 días en frío; se congelan bien.",
+  "pro": "Guisa en tanda; el chorizo, al regenerar si se quiere.",
+  "related": [
+   "lenteja-y-garbanzo-por-variedades",
+   "legumbres",
+   "chorizo-y-embutidos-curados",
+   "dal-y-curries-de-legumbre",
+   "sofrito",
+   "fabada-y-potajes"
+  ]
+ },
+ {
+  "id": "fabes-con-almejas",
+  "name": "Fabes con almejas",
+  "name_en": "Asturian beans with clams",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "fabes con almejas",
+   "fabes con almejas asturianas",
+   "verdinas con almejas",
+   "alubias con almejas"
+  ],
+  "summary": "Fabes asturianas guisadas muy despacio con cebolla, ajo y azafrán, y almejas abiertas al final en su jugo.",
+  "what": "Las fabes con almejas son la versión marinera del plato de fabes de Asturias: las fabes, grandes y mantecosas, se cuecen muy suave con cebolla, ajo, laurel y azafrán; las almejas se abren aparte en un poco de vino y su jugo filtrado se une al guiso al final. Las verdinas, más pequeñas y verdes, se preparan igual.\n\nEl caldo debe quedar ligado por la propia faba, sin harina. Cada casa decide si lleva pimentón o perejil.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Fabes remojadas 12 horas",
+     "400 g en seco"
+    ],
+    [
+     "Almejas purgadas",
+     "500 g"
+    ],
+    [
+     "Cebolla",
+     "1"
+    ],
+    [
+     "Ajo y laurel",
+     "3 dientes y 1 hoja"
+    ],
+    [
+     "Azafrán",
+     "unas hebras"
+    ],
+    [
+     "Vino blanco",
+     "100 ml"
+    ],
+    [
+     "Aceite de oliva y perejil",
+     "50 ml y al gusto"
+    ]
+   ],
+   "steps": [
+    "Cubre las fabes con agua fría, añade la cebolla, el ajo, el laurel y el aceite y lleva a hervor suave.",
+    "Asústalas con agua fría dos o tres veces y cuece a fuego mínimo 2–2,5 horas, moviendo la olla.",
+    "Añade el azafrán a mitad de cocción.",
+    "Abre las almejas con el vino, cuela el jugo y únelo a las fabes; tritura la cebolla para ligar.",
+    "Añade las almejas, cuece 2 minutos y reposa 10 minutos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fabes",
+    "ratio": "2–2,5 horas a fuego mínimo",
+    "note": ""
+   },
+   {
+    "use": "Fabes por ración",
+    "ratio": "100 g en seco",
+    "note": ""
+   },
+   {
+    "use": "Almejas por ración",
+    "ratio": "125 g",
+    "note": ""
+   },
+   {
+    "use": "Almejas",
+    "ratio": "Al final, 2 minutos",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "fabada-y-potajes",
+    "name": "Fabada",
+    "note": "Con compango."
+   },
+   {
+    "id": "mejillon-y-almeja",
+    "name": "Almejas",
+    "note": "Producto."
+   },
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Principios."
+   },
+   {
+    "id": "salsa-marinera",
+    "name": "A la marinera",
+    "note": "Otra forma de almejas."
+   }
+  ],
+  "keys": [
+   "Fuego mínimo y paciencia.",
+   "Asustar con agua fría.",
+   "Almejas abiertas aparte.",
+   "Jugo colado: sin arena.",
+   "Alérgeno: moluscos."
+  ],
+  "errors": [
+   {
+    "p": "Fabes peladas",
+    "fix": "Hervor fuerte. Fuego mínimo."
+   },
+   {
+    "p": "Arena",
+    "fix": "Almejas sin purgar o jugo sin colar. Purga y cuela."
+   },
+   {
+    "p": "Almejas duras",
+    "fix": "Mucho tiempo. 2 minutos."
+   }
+  ],
+  "history": "Las fabes con almejas son una variante marinera muy popular de la cocina asturiana de legumbres.",
+  "uses": [
+   "Platos de cuchara",
+   "Platos de celebración"
+  ],
+  "keep": "Fabes, 3–4 días en frío; almejas, al momento.",
+  "pro": "Fabes en tanda; almejas al pedido.",
+  "related": [
+   "fabada-y-potajes",
+   "mejillon-y-almeja",
+   "legumbres",
+   "salsa-marinera",
+   "azafran",
+   "caldo-de-moluscos"
+  ]
+ },
+ {
+  "id": "potaje-de-vigilia",
+  "name": "Potaje de vigilia",
+  "name_en": "Lenten chickpea, cod and spinach stew",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "guiso",
+  "aka": [
+   "potaje de vigilia",
+   "potaje de garbanzos con bacalao",
+   "potaje de cuaresma",
+   "potaje con espinacas y bacalao"
+  ],
+  "summary": "Garbanzos con bacalao desalado y espinacas, ligados con un majado de ajo y pan o huevo duro; plato de Cuaresma.",
+  "what": "El potaje de vigilia es el guiso de Cuaresma de buena parte de España: garbanzos cocidos con un sofrito de cebolla, ajo, tomate y pimentón, espinacas y bacalao desalado en trozos que se añade al final. Se liga con un majado de ajo, pan frito y a veces almendras, y muchas casas añaden huevo duro picado o bolitas de pan y huevo.\n\nLa versión ibicenca de Semana Santa es el [[cuinat]]. Cada casa tiene su potaje.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Garbanzos remojados",
+     "400 g en seco"
+    ],
+    [
+     "Bacalao desalado",
+     "300 g"
+    ],
+    [
+     "Espinacas",
+     "400 g"
+    ],
+    [
+     "Cebolla, ajo y tomate",
+     "1, 3 dientes y 1"
+    ],
+    [
+     "Pimentón dulce y laurel",
+     "6 g y 1 hoja"
+    ],
+    [
+     "Majado: ajo, pan frito y almendras",
+     "2 dientes, 1 rebanada y 20 g"
+    ],
+    [
+     "Huevos duros",
+     "2"
+    ]
+   ],
+   "steps": [
+    "Cuece los garbanzos en agua caliente con laurel a fuego suave 1,5–2 horas.",
+    "Haz un sofrito de cebolla, ajo y tomate; aparta y añade el pimentón; únelo a los garbanzos.",
+    "Añade las espinacas y cuece 5 minutos.",
+    "Incorpora el bacalao en trozos y el majado desleído; cuece 5–8 minutos sin hervir fuerte.",
+    "Sirve con huevo duro picado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Garbanzos",
+    "ratio": "1,5–2 horas",
+    "note": ""
+   },
+   {
+    "use": "Bacalao",
+    "ratio": "50 g por ración",
+    "note": "Al final."
+   },
+   {
+    "use": "Espinacas",
+    "ratio": "5 minutos",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "400 g",
+    "note": "Plato único."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cuinat",
+    "name": "Cuinat",
+    "note": "Versión ibicenca."
+   },
+   {
+    "id": "espinacas-con-garbanzos",
+    "name": "Espinacas con garbanzos",
+    "note": "Pariente sevillana."
+   },
+   {
+    "id": "bacalao",
+    "name": "Bacalao",
+    "note": "Desalado."
+   },
+   {
+    "id": "picada",
+    "name": "Majado",
+    "note": "Ligazón."
+   }
+  ],
+  "keys": [
+   "Garbanzo en agua caliente.",
+   "Bacalao al final.",
+   "Majado para ligar.",
+   "Pimentón fuera del fuego.",
+   "Cada casa, su potaje."
+  ],
+  "errors": [
+   {
+    "p": "Bacalao deshecho",
+    "fix": "Añadido pronto o hervor fuerte. Al final y suave."
+   },
+   {
+    "p": "Muy salado",
+    "fix": "Bacalao mal desalado. Prueba antes."
+   },
+   {
+    "p": "Caldo aguado",
+    "fix": "Sin majado. Liga."
+   }
+  ],
+  "history": "El potaje de vigilia nació de la abstinencia de carne en Cuaresma y se mantiene como plato de Semana Santa.",
+  "uses": [
+   "Platos de cuchara",
+   "Menús de Semana Santa"
+  ],
+  "keep": "3–4 días en frío.",
+  "pro": "Garbanzos en tanda; bacalao y espinaca al regenerar.",
+  "related": [
+   "cuinat",
+   "espinacas-con-garbanzos",
+   "bacalao",
+   "picada",
+   "legumbres",
+   "desalado-y-remojo"
+  ]
+ },
+ {
+  "id": "espetos-de-sardinas",
+  "name": "Espetos de sardinas",
+  "name_en": "Skewered sardines over embers",
+  "cat": "tecnicas",
+  "group": "Cocina andaluza",
+  "technique": "brasa",
+  "aka": [
+   "espetos",
+   "espeto de sardinas",
+   "sardinas a la brasa",
+   "sardinas asadas",
+   "espetero"
+  ],
+  "summary": "Sardinas ensartadas en una caña y clavadas inclinadas junto a una brasa de leña, asadas por el calor lateral con sal gorda.",
+  "what": "El espeto es la forma malagueña de asar sardinas: se ensartan por el lomo en una caña o varilla, se salan con sal gorda y se clavan en la arena junto a una brasa de leña de olivo, inclinadas, para que se asen con el calor que irradia el fuego y no con la llama. El espetero da la vuelta a la caña cuando la piel se tuesta.\n\nEn casa, la misma idea sirve en parrilla con brasa lateral. Las sardinas de verano, más grasas, son las mejores. Ver [[pescado-azul]].",
+  "method": [
+   "Usa sardinas muy frescas, sin escamar ni eviscerar si son pequeñas (o evisceradas si son grandes).",
+   "Ensártalas por el lomo bajo la espina, 6–8 por caña, con la barriga hacia el mismo lado.",
+   "Sala con sal gorda.",
+   "Clava la caña inclinada junto a la brasa, sin que toque la llama, con la barriga hacia el fuego primero; 3–4 minutos.",
+   "Da la vuelta y asa 2–3 minutos más; sirve al momento."
+  ],
+  "ratios": [
+   {
+    "use": "Asado",
+    "ratio": "5–7 minutos en total",
+    "note": "Según tamaño."
+   },
+   {
+    "use": "Sardinas por espeto",
+    "ratio": "6–8",
+    "note": "Una ración."
+   },
+   {
+    "use": "Distancia a la brasa",
+    "ratio": "Calor lateral, sin llama",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Mayo a septiembre",
+    "note": "Más grasa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pescado-azul",
+    "name": "Sardina",
+    "note": "Producto."
+   },
+   {
+    "id": "fuego-y-brasa",
+    "name": "Brasa",
+    "note": "Zonas de calor."
+   },
+   {
+    "id": "horno-de-lena",
+    "name": "Leña",
+    "note": "Combustible."
+   },
+   {
+    "id": "sal-y-flor-de-sal",
+    "name": "Sal gorda",
+    "note": "Al asar."
+   }
+  ],
+  "keys": [
+   "Sardina muy fresca y de temporada.",
+   "Calor lateral, no llama.",
+   "Sal gorda.",
+   "Servir al momento.",
+   "Pescado asado del todo, hasta la espina."
+  ],
+  "errors": [
+   {
+    "p": "Piel quemada y centro crudo",
+    "fix": "Muy cerca o en la llama. Aleja e inclina."
+   },
+   {
+    "p": "Sardinas que se caen",
+    "fix": "Mal ensartadas. Bajo la espina."
+   },
+   {
+    "p": "Sardinas secas",
+    "fix": "Pasadas o fuera de temporada. Vigila y usa sardina grasa."
+   }
+  ],
+  "history": "El espeto es un símbolo de los chiringuitos de la costa de Málaga.",
+  "uses": [
+   "Tapas y raciones",
+   "Comida de playa",
+   "Brasa de verano"
+  ],
+  "keep": "Sardinas frescas, 1 día a 0–2 °C; asadas, al momento.",
+  "pro": "Ensarta antes del servicio y guarda en frío; asa al pedido.",
+  "related": [
+   "pescado-azul",
+   "fuego-y-brasa",
+   "horno-de-lena",
+   "sal-y-flor-de-sal",
+   "pescado-entero",
+   "cocina-de-verano-e-invierno"
+  ]
+ },
+ {
+  "id": "chuletillas-al-sarmiento",
+  "name": "Chuletillas al sarmiento",
+  "name_en": "Lamb chops over vine cuttings",
+  "cat": "tecnicas",
+  "group": "Clásicos españoles",
+  "technique": "brasa",
+  "aka": [
+   "chuletillas al sarmiento",
+   "chuletillas de cordero",
+   "chuletillas a la brasa",
+   "sarmientos",
+   "chuletillas riojanas"
+  ],
+  "summary": "Chuletillas de cordero lechal asadas sobre brasa viva de sarmientos de vid, rápida y aromática, con sal y nada más.",
+  "what": "En La Rioja y en Castilla, las chuletillas de cordero lechal se asan sobre la brasa de sarmientos, las ramas de la vid podadas en invierno. El sarmiento arde rápido y da una brasa viva, fuerte y corta, con un aroma propio: justo lo que pide una chuleta pequeña y fina, que se hace en un par de minutos.\n\nSe sirven en la parrilla, en montón, con sal gorda; se comen con la mano. Sin sarmiento, sirve una brasa fuerte de leña fina. Ver [[cordero]] y [[fuego-y-brasa]].",
+  "method": [
+   "Quema los sarmientos hasta que solo quede brasa roja, sin llama alta.",
+   "Atempera las chuletillas 15 minutos y sálalas justo antes.",
+   "Colócalas en parrilla a 8–10 cm de la brasa.",
+   "Asa 1–2 minutos por lado, hasta que la grasa se tueste.",
+   "Sirve al momento, en la propia parrilla."
+  ],
+  "ratios": [
+   {
+    "use": "Asado",
+    "ratio": "1–2 minutos por lado",
+    "note": "Brasa viva."
+   },
+   {
+    "use": "Distancia",
+    "ratio": "8–10 cm",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "8–10 chuletillas (unos 300 g)",
+    "note": ""
+   },
+   {
+    "use": "Sarmientos",
+    "ratio": "Un buen haz por 1 kg de chuletas",
+    "note": "Arden rápido."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cordero",
+    "name": "Cordero lechal",
+    "note": "Producto."
+   },
+   {
+    "id": "fuego-y-brasa",
+    "name": "Brasa",
+    "note": "Zonas de calor."
+   },
+   {
+    "id": "ahumado-con-hierbas",
+    "name": "Aroma de sarmiento",
+    "note": "Humo."
+   },
+   {
+    "id": "despiece-de-cordero",
+    "name": "Despiece",
+    "note": "De dónde salen."
+   }
+  ],
+  "keys": [
+   "Brasa viva, no llama.",
+   "Tiempo muy corto.",
+   "Sal justo antes.",
+   "Servir en la parrilla.",
+   "Grasa tostada."
+  ],
+  "errors": [
+   {
+    "p": "Tiznadas",
+    "fix": "Asadas con llama. Espera a la brasa."
+   },
+   {
+    "p": "Secas",
+    "fix": "Pasadas. 1–2 minutos por lado."
+   },
+   {
+    "p": "Grasa blanca",
+    "fix": "Brasa floja. Más calor."
+   }
+  ],
+  "history": "Asar al sarmiento es una costumbre de las zonas de viña, ligada a la poda invernal.",
+  "uses": [
+   "Brasa",
+   "Comidas al aire libre",
+   "Platos para compartir"
+  ],
+  "keep": "Al momento; crudas, 3 días a 0–4 °C.",
+  "pro": "Chuletillas porcionadas; brasa al pedido.",
+  "related": [
+   "cordero",
+   "fuego-y-brasa",
+   "ahumado-con-hierbas",
+   "despiece-de-cordero",
+   "sal-y-flor-de-sal",
+   "robata-y-parrilla-japonesa"
+  ]
+ },
+ {
+  "id": "pulpo-a-la-brasa",
+  "name": "Pulpo a la brasa",
+  "name_en": "Grilled octopus",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "technique": "brasa",
+  "aka": [
+   "pulpo a la brasa",
+   "pulpo a la parrilla",
+   "pata de pulpo",
+   "pulpo asado",
+   "pulpo a la plancha"
+  ],
+  "summary": "Pulpo cocido tierno y terminado en brasa o plancha muy fuerte para tostar la piel y las ventosas.",
+  "what": "El pulpo a la brasa se hace en dos tiempos: primero se cuece hasta que esté tierno (en agua, al vapor o en bolsa a baja temperatura) y luego se marca a fuego muy fuerte para que la piel y las ventosas queden crujientes y tostadas, con el interior meloso. Se sirve con aceite, pimentón, patata o un puré.\n\nEl pulpo congelado antes se ablanda mejor. Ver [[cefalopodos]] y [[pulpo-a-feira]].",
+  "method": [
+   "Cuece el pulpo: asústalo tres veces en agua hirviendo y cuécelo 40–60 minutos según tamaño, hasta que se pinche fácil.",
+   "Deja reposar en el agua 10 minutos y escurre; separa las patas.",
+   "Seca bien y pincela con aceite.",
+   "Marca en brasa o plancha muy caliente 2–3 minutos por lado, hasta tostar.",
+   "Sirve con aceite de oliva, pimentón y sal en escamas."
+  ],
+  "ratios": [
+   {
+    "use": "Cocción de pulpo de 2 kg",
+    "ratio": "45–55 minutos",
+    "note": "Hasta tierno."
+   },
+   {
+    "use": "Baja temperatura",
+    "ratio": "85 °C, 4–5 horas",
+    "note": "En bolsa."
+   },
+   {
+    "use": "Marcado",
+    "ratio": "2–3 minutos por lado",
+    "note": "Fuego muy fuerte."
+   },
+   {
+    "use": "Ración",
+    "ratio": "1 pata (150–200 g cocida)",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "cefalopodos",
+    "name": "Pulpo",
+    "note": "Producto."
+   },
+   {
+    "id": "pulpo-a-feira",
+    "name": "Pulpo a feira",
+    "note": "Cocido y con pimentón."
+   },
+   {
+    "id": "baja-temperatura",
+    "name": "Baja temperatura",
+    "note": "Cocción previa."
+   },
+   {
+    "id": "fuego-y-brasa",
+    "name": "Brasa",
+    "note": "Acabado."
+   }
+  ],
+  "keys": [
+   "Dos tiempos: cocer y marcar.",
+   "Congelado antes: más tierno.",
+   "Secar antes de marcar.",
+   "Fuego muy fuerte y corto.",
+   "Alérgeno: moluscos."
+  ],
+  "errors": [
+   {
+    "p": "Duro",
+    "fix": "Poco cocido. Cuece hasta que se pinche fácil."
+   },
+   {
+    "p": "Piel blanda",
+    "fix": "Húmedo o fuego flojo. Seca y sube."
+   },
+   {
+    "p": "Seco por dentro",
+    "fix": "Marcado largo. Solo tostar."
+   }
+  ],
+  "history": "El pulpo a la brasa se ha extendido desde las costas gallega y mediterránea a cocinas de todo el país.",
+  "uses": [
+   "Entrantes",
+   "Platos principales",
+   "Tapas"
+  ],
+  "keep": "Cocido, 3 días en frío envasado; marcado, al momento.",
+  "pro": "Patas cocidas y envasadas; marca al pedido.",
+  "related": [
+   "cefalopodos",
+   "pulpo-a-feira",
+   "baja-temperatura",
+   "fuego-y-brasa",
+   "pimenton-y-noras",
+   "guarniciones-de-patata"
+  ]
+ },
+ {
+  "id": "chuleton-a-la-brasa",
+  "name": "Chuletón a la brasa",
+  "name_en": "Grilled bone-in rib steak",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "technique": "brasa",
+  "aka": [
+   "chuletón",
+   "chuletón a la brasa",
+   "txuleta",
+   "chuleta de vaca",
+   "costillar de vaca a la brasa"
+  ],
+  "summary": "Chuleta gruesa de vaca con hueso, atemperada, salada con sal gorda y asada a brasa muy fuerte: costra por fuera, rojo por dentro.",
+  "what": "La txuleta o chuletón es la chuleta de lomo alto de vaca con su hueso, de 4–6 cm de grosor y a menudo madurada. En los asadores vascos se asa sobre brasa de encina o carbón muy fuerte, salada con sal gorda, hasta formar costra; por dentro queda roja y templada. Se sirve trinchada en una fuente caliente y se termina en la mesa.\n\nLa clave es atemperar la pieza, una brasa muy viva y el reposo. Ver [[vaca-vieja-y-buey]] y [[maduracion-de-carne]].",
+  "method": [
+   "Saca la chuleta del frío 1–2 horas antes para atemperarla.",
+   "Prepara una brasa muy viva, sin llama, y la parrilla muy caliente.",
+   "Sala con sal gorda por las dos caras y asa la grasa del borde primero, de pie.",
+   "Asa 4–6 minutos por cara, sin moverla, hasta formar costra.",
+   "Reposa 5 minutos, separa el hueso, trincha en tiras y sirve en fuente caliente."
+  ],
+  "ratios": [
+   {
+    "use": "Grosor",
+    "ratio": "4–6 cm",
+    "note": "1–1,2 kg con hueso."
+   },
+   {
+    "use": "Punto poco hecho",
+    "ratio": "48–52 °C en el centro",
+    "note": "Tras reposo."
+   },
+   {
+    "use": "Asado",
+    "ratio": "4–6 minutos por cara",
+    "note": "Brasa viva."
+   },
+   {
+    "use": "Ración",
+    "ratio": "400–500 g con hueso",
+    "note": "Para compartir."
+   }
+  ],
+  "variants": [
+   {
+    "id": "vaca-vieja-y-buey",
+    "name": "Vaca vieja",
+    "note": "La pieza."
+   },
+   {
+    "id": "maduracion-de-carne",
+    "name": "Maduración",
+    "note": "Sabor."
+   },
+   {
+    "id": "fuego-y-brasa",
+    "name": "Brasa",
+    "note": "Zonas de calor."
+   },
+   {
+    "id": "sellado-y-reposo",
+    "name": "Reposo",
+    "note": "Antes de trinchar."
+   }
+  ],
+  "keys": [
+   "Pieza atemperada.",
+   "Brasa muy viva.",
+   "Sal gorda.",
+   "No moverla mientras forma costra.",
+   "Reposo y fuente caliente."
+  ],
+  "errors": [
+   {
+    "p": "Centro frío",
+    "fix": "Sin atemperar. 1–2 horas fuera."
+   },
+   {
+    "p": "Sin costra",
+    "fix": "Brasa floja o carne húmeda. Seca y aviva."
+   },
+   {
+    "p": "Carne gris",
+    "fix": "Brasa lenta o pasada. Más calor y menos tiempo."
+   }
+  ],
+  "history": "La txuleta es emblema de los asadores del País Vasco, donde se popularizó en las sidrerías.",
+  "uses": [
+   "Brasa",
+   "Platos para compartir"
+  ],
+  "keep": "Cruda, según maduración; asada, al momento.",
+  "pro": "Pesa cada pieza; brasa viva para el pase.",
+  "related": [
+   "vaca-vieja-y-buey",
+   "maduracion-de-carne",
+   "fuego-y-brasa",
+   "sellado-y-reposo",
+   "punto-de-la-carne",
+   "sal-y-flor-de-sal"
+  ]
+ },
+ {
+  "id": "pollo-a-la-brasa-y-al-ast",
+  "name": "Pollo a la brasa y al ast",
+  "name_en": "Charcoal and rotisserie chicken",
+  "cat": "tecnicas",
+  "group": "Calor y punto",
+  "technique": "brasa",
+  "aka": [
+   "pollo al ast",
+   "pollo a la brasa",
+   "pollo a l'ast",
+   "pollo a la parrilla",
+   "pollo abierto en mariposa"
+  ],
+  "summary": "Pollo entero en asador giratorio o abierto en mariposa sobre brasa, marinado o salado antes, con piel dorada y carne jugosa.",
+  "what": "El pollo al ast se asa entero ensartado en un asador que gira delante del calor: la grasa lo riega solo y la piel se dora pareja. A la brasa, lo mejor es abrirlo en mariposa (quitar el espinazo y aplanarlo) para que se haga por igual, empezando a calor indirecto y terminando por la piel. Una salmuera o un marinado previos lo dejan más jugoso.\n\nEl punto se mide en el muslo: 75 °C o más. Ver [[despiece-de-aves]] y [[salmuera]].",
+  "method": [
+   "Sala el pollo 12–24 horas antes en frío o mételo en salmuera 4–6 horas.",
+   "Al ast: brida el pollo, ensártalo y ásalo girando ante calor fuerte 60–75 minutos.",
+   "A la brasa: ábrelo en mariposa, empieza con la piel hacia arriba a calor indirecto 30–35 minutos.",
+   "Termina a calor directo con la piel hacia la brasa 5–8 minutos.",
+   "Comprueba 75 °C o más en el muslo y deja reposar 10 minutos."
+  ],
+  "ratios": [
+   {
+    "use": "Punto en el muslo",
+    "ratio": "75 °C o más",
+    "note": "Pechuga 65–70 °C."
+   },
+   {
+    "use": "Al ast, pollo de 1,5 kg",
+    "ratio": "60–75 minutos",
+    "note": ""
+   },
+   {
+    "use": "Salmuera",
+    "ratio": "60 g de sal por litro, 4–6 horas",
+    "note": "En frío."
+   },
+   {
+    "use": "Ración",
+    "ratio": "1/2 o 1/4 de pollo",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "despiece-de-aves",
+    "name": "Mariposa",
+    "note": "Abrir el pollo."
+   },
+   {
+    "id": "salmuera",
+    "name": "Salmuera",
+    "note": "Jugosidad."
+   },
+   {
+    "id": "pollo-y-aves",
+    "name": "Pollo",
+    "note": "Producto."
+   },
+   {
+    "id": "bridar-y-mechar",
+    "name": "Bridar",
+    "note": "Para el ast."
+   }
+  ],
+  "keys": [
+   "Salar o salmuera antes.",
+   "Mariposa para la brasa.",
+   "Indirecto primero, directo al final.",
+   "Muslo a 75 °C o más.",
+   "Reposo antes de trinchar."
+  ],
+  "errors": [
+   {
+    "p": "Pechuga seca y muslo crudo",
+    "fix": "Pollo entero en brasa directa. Abre en mariposa."
+   },
+   {
+    "p": "Piel quemada",
+    "fix": "Directo desde el principio. Indirecto primero."
+   },
+   {
+    "p": "Piel blanda",
+    "fix": "Piel húmeda. Seca en frío destapado."
+   }
+  ],
+  "history": "Los asadores de pollo giratorios se popularizaron en España en la segunda mitad del siglo XX.",
+  "uses": [
+   "Platos para compartir",
+   "Comida para llevar",
+   "Brasa"
+  ],
+  "keep": "Asado, enfriado rápido y 3 días en frío.",
+  "pro": "Salmuera el día antes; asa por tandas según servicio.",
+  "related": [
+   "despiece-de-aves",
+   "salmuera",
+   "pollo-y-aves",
+   "bridar-y-mechar",
+   "fuego-y-brasa",
+   "reposos-y-regeneracion"
+  ]
+ },
+ {
+  "id": "pozole",
+  "name": "Pozole",
+  "name_en": "Pozole",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "hervido",
+  "aka": [
+   "pozole",
+   "pozole rojo",
+   "pozole blanco",
+   "pozole verde",
+   "maíz cacahuacintle"
+  ],
+  "summary": "Caldo mexicano de maíz nixtamalizado de grano grande con cerdo o pollo, rojo de chiles secos o blanco, servido con rábano, lechuga y orégano.",
+  "what": "El pozole es un caldo espeso de México hecho con maíz cacahuacintle nixtamalizado, de grano grande que se abre como una flor al cocerse, y carne de cerdo (cabeza, espinazo, pierna) o pollo. Puede ser blanco (solo caldo), rojo (con chiles guajillo y ancho) o verde (con pepitas, tomatillo y chile). Se sirve con guarniciones que cada uno añade: lechuga o col picada, rábano, cebolla, orégano, lima, chile en polvo y tostadas.\n\nCada región defiende su color. Ver [[tortillas-de-maiz-y-nixtamal]].",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Maíz pozolero nixtamalizado (o en conserva)",
+     "1 kg cocido"
+    ],
+    [
+     "Carne de cerdo (espinazo y pierna)",
+     "1,5 kg"
+    ],
+    [
+     "Cebolla y ajo",
+     "1 y 1 cabeza"
+    ],
+    [
+     "Chiles guajillo y ancho (para el rojo)",
+     "6 y 2"
+    ],
+    [
+     "Orégano seco",
+     "5 g"
+    ],
+    [
+     "Guarniciones: lechuga, rábano, cebolla, lima, tostadas",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Cuece la carne con cebolla y ajo a fuego suave 1,5–2 horas, espumando; desmenuza.",
+    "Si el maíz es seco y nixtamalizado, cuécelo aparte hasta que reviente; si es de conserva, enjuágalo.",
+    "Para el rojo, hidrata los chiles sin semillas, tritúralos con ajo y caldo y cuela.",
+    "Junta caldo, maíz, carne y salsa de chile y cuece 30 minutos.",
+    "Sirve con las guarniciones aparte."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Carne",
+    "ratio": "1,5–2 horas",
+    "note": "Fuego suave."
+   },
+   {
+    "use": "Final",
+    "ratio": "30 minutos juntos",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "450 ml con carne y maíz",
+    "note": ""
+   },
+   {
+    "use": "Chiles",
+    "ratio": "8 por 8 raciones",
+    "note": "Para el rojo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tortillas-de-maiz-y-nixtamal",
+    "name": "Nixtamal",
+    "note": "El maíz."
+   },
+   {
+    "id": "chiles-y-salsas-mexicanas",
+    "name": "Chiles secos",
+    "note": "Para el rojo."
+   },
+   {
+    "id": "maiz",
+    "name": "Maíz",
+    "note": "Variedades."
+   },
+   {
+    "id": "pho",
+    "name": "Pho",
+    "note": "Otro caldo con guarniciones."
+   }
+  ],
+  "keys": [
+   "Maíz que revienta.",
+   "Chiles hidratados y colados.",
+   "Guarniciones frescas aparte.",
+   "Fuego suave.",
+   "Cada región, su pozole."
+  ],
+  "errors": [
+   {
+    "p": "Maíz duro",
+    "fix": "Poca cocción. Hasta que se abra."
+   },
+   {
+    "p": "Caldo amargo",
+    "fix": "Chiles quemados o con semillas. Tuesta poco y quítalas."
+   },
+   {
+    "p": "Caldo graso",
+    "fix": "Sin desgrasar. Desgrasa en frío."
+   }
+  ],
+  "history": "El pozole tiene raíces prehispánicas y hoy es plato de fiesta en México, sobre todo en septiembre.",
+  "uses": [
+   "Caldos de fiesta",
+   "Platos para compartir"
+  ],
+  "keep": "4 días en frío; se congela bien.",
+  "pro": "Caldo y carne en tanda; guarniciones cortadas al día.",
+  "related": [
+   "tortillas-de-maiz-y-nixtamal",
+   "chiles-y-salsas-mexicanas",
+   "maiz",
+   "pho",
+   "cerdo-de-capa-blanca",
+   "laurel-oregano-y-hierbas-secas"
+  ]
+ },
+ {
+  "id": "sopa-de-miso",
+  "name": "Sopa de miso",
+  "name_en": "Miso soup",
+  "cat": "tecnicas",
+  "group": "Cocina de Asia",
+  "technique": "hervido",
+  "aka": [
+   "sopa de miso",
+   "misoshiru",
+   "miso shiru",
+   "sopa japonesa"
+  ],
+  "summary": "Dashi con miso disuelto fuera del hervor, con tofu, algas wakame y cebolleta; la sopa diaria de Japón.",
+  "what": "La sopa de miso es un [[dashi]] al que se le disuelve miso fuera del fuego, con ingredientes sencillos: tofu en dados, alga wakame, cebolleta, setas, almejas o verduras de temporada. El miso no debe hervir, porque pierde aroma y se vuelve granuloso. El tipo de miso cambia la sopa: blanco, más dulce; rojo, más intenso; o mezcla.\n\nEs parte de la comida diaria en Japón. Ver [[miso-y-koji]].",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Dashi",
+     "800 ml"
+    ],
+    [
+     "Miso",
+     "50–60 g"
+    ],
+    [
+     "Tofu sedoso en dados",
+     "150 g"
+    ],
+    [
+     "Alga wakame seca",
+     "5 g"
+    ],
+    [
+     "Cebolleta en aros",
+     "2"
+    ]
+   ],
+   "steps": [
+    "Hidrata la wakame en agua 5 minutos y escúrrela.",
+    "Calienta el dashi y añade el tofu y la wakame; calienta sin hervir fuerte.",
+    "Aparta del fuego y disuelve el miso en un colador o en un cazo con algo de caldo.",
+    "Prueba y ajusta la cantidad de miso.",
+    "Sirve con cebolleta, sin volver a hervir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Miso por litro de dashi",
+    "ratio": "60–75 g",
+    "note": "Según tipo."
+   },
+   {
+    "use": "Temperatura del miso",
+    "ratio": "Fuera del hervor",
+    "note": "Sin hervir."
+   },
+   {
+    "use": "Ración",
+    "ratio": "200 ml",
+    "note": "Acompañamiento."
+   },
+   {
+    "use": "Wakame",
+    "ratio": "1–2 g seca por ración",
+    "note": "Crece mucho."
+   }
+  ],
+  "variants": [
+   {
+    "id": "dashi",
+    "name": "Dashi",
+    "note": "La base."
+   },
+   {
+    "id": "miso-y-koji",
+    "name": "Miso",
+    "note": "Tipos."
+   },
+   {
+    "id": "algas",
+    "name": "Wakame",
+    "note": "Alga."
+   },
+   {
+    "id": "soja-y-derivados",
+    "name": "Tofu",
+    "note": "Producto."
+   }
+  ],
+  "keys": [
+   "Miso fuera del hervor.",
+   "Dashi bien hecho.",
+   "Poca wakame: crece.",
+   "Ajustar el miso al gusto.",
+   "Alérgenos: soja y pescado."
+  ],
+  "errors": [
+   {
+    "p": "Sopa granulosa",
+    "fix": "Miso hervido. Disuélvelo fuera del fuego."
+   },
+   {
+    "p": "Demasiado salada",
+    "fix": "Mucho miso. Ajusta."
+   },
+   {
+    "p": "Wakame viscosa",
+    "fix": "Mucha o cocida. Poca y al final."
+   }
+  ],
+  "history": "La sopa de miso acompaña el arroz en la comida diaria japonesa desde hace siglos.",
+  "uses": [
+   "Acompañamiento de arroz",
+   "Entrantes",
+   "Desayunos japoneses"
+  ],
+  "keep": "Dashi, 3 días en frío; la sopa con miso, al momento.",
+  "pro": "Dashi listo; miso disuelto por servicio.",
+  "related": [
+   "dashi",
+   "miso-y-koji",
+   "algas",
+   "soja-y-derivados",
+   "arroz-japones-y-al-vapor",
+   "umami-glutamato-y-sinergia"
+  ]
+ },
+ {
+  "id": "spanakopita",
+  "name": "Spanakopita y pasteles de filo salados",
+  "name_en": "Spanakopita",
+  "cat": "tecnicas",
+  "group": "Mediterráneo oriental y Magreb",
+  "technique": "horno",
+  "aka": [
+   "spanakopita",
+   "tiropita",
+   "borek",
+   "börek",
+   "pastel de espinacas griego",
+   "filo salado"
+  ],
+  "summary": "Pastel de capas de masa filo con aceite o mantequilla rellenas de espinacas, feta, huevo y eneldo, horneado hasta crujir.",
+  "what": "La spanakopita es el pastel griego de espinacas: capas de masa filo pinceladas con aceite o mantequilla, rellenas de espinacas escurridas, cebolleta, eneldo, feta y huevo, horneadas hasta que la superficie cruje. La tiropita es solo de queso; el börek turco tiene muchas formas (enrollado, en espiral, en bandeja) y rellenos de queso, carne o verdura.\n\nLa clave es escurrir muy bien la verdura y no dejar secar la filo mientras se trabaja. Ver [[baklava-y-pasteles-de-filo]].",
+  "base": {
+   "for": "1 bandeja de 30 × 20 cm (8 porciones)",
+   "items": [
+    [
+     "Masa filo",
+     "12 hojas"
+    ],
+    [
+     "Espinacas frescas",
+     "1 kg"
+    ],
+    [
+     "Cebolletas y eneldo",
+     "4 y 1 manojo"
+    ],
+    [
+     "Queso feta",
+     "250 g"
+    ],
+    [
+     "Huevos",
+     "2"
+    ],
+    [
+     "Aceite de oliva o mantequilla derretida",
+     "100 ml"
+    ]
+   ],
+   "steps": [
+    "Saltea o escalda las espinacas, escurre apretando muy bien y pica.",
+    "Mezcla con la cebolleta pochada, el eneldo, el feta desmenuzado y los huevos.",
+    "Forra la bandeja con 6 hojas de filo pincelando cada una.",
+    "Extiende el relleno y cubre con las 6 hojas restantes, pincelando; marca las porciones con cuchillo.",
+    "Hornea a 180 °C 40–45 minutos, hasta dorar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Horneado",
+    "ratio": "180 °C, 40–45 minutos",
+    "note": ""
+   },
+   {
+    "use": "Hojas",
+    "ratio": "6 abajo y 6 arriba",
+    "note": "Pinceladas."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "1,2 kg por bandeja",
+    "note": "Escurrido."
+   },
+   {
+    "use": "Porción",
+    "ratio": "1/8",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "baklava-y-pasteles-de-filo",
+    "name": "Filo",
+    "note": "Técnica."
+   },
+   {
+    "id": "quesos-frescos-y-de-pasta-hilada",
+    "name": "Feta",
+    "note": "Queso."
+   },
+   {
+    "id": "hojas-y-brotes",
+    "name": "Espinacas",
+    "note": "Producto."
+   },
+   {
+    "id": "quiche-y-tartas-saladas",
+    "name": "Tartas saladas",
+    "note": "Familia."
+   }
+  ],
+  "keys": [
+   "Verdura muy escurrida.",
+   "Filo tapada con paño húmedo.",
+   "Pincelar cada hoja.",
+   "Marcar las porciones antes de hornear.",
+   "Alérgenos: gluten, leche y huevo."
+  ],
+  "errors": [
+   {
+    "p": "Base blanda",
+    "fix": "Relleno húmedo. Escurre más."
+   },
+   {
+    "p": "Filo rota y seca",
+    "fix": "Al aire. Tapa con paño húmedo."
+   },
+   {
+    "p": "Superficie que se levanta",
+    "fix": "Sin marcar. Marca antes del horno."
+   }
+  ],
+  "history": "Los pasteles de filo salados son comunes a Grecia, Turquía y los Balcanes, con muchos nombres y formas.",
+  "uses": [
+   "Mezze",
+   "Entrantes",
+   "Comida para llevar"
+  ],
+  "keep": "2–3 días en frío; se recalienta en horno para recuperar el crujiente.",
+  "pro": "Monta en tanda y congela en crudo; hornea al día.",
+  "related": [
+   "baklava-y-pasteles-de-filo",
+   "quesos-frescos-y-de-pasta-hilada",
+   "hojas-y-brotes",
+   "quiche-y-tartas-saladas",
+   "hierbas-frescas",
+   "strudel-y-masas-estiradas"
+  ]
+ },
+ {
+  "id": "harira",
+  "name": "Harira",
+  "name_en": "Harira",
+  "cat": "tecnicas",
+  "group": "Mediterráneo oriental y Magreb",
+  "technique": "hervido",
+  "aka": [
+   "harira",
+   "sopa marroquí",
+   "sopa de Ramadán",
+   "harira de garbanzos y lentejas"
+  ],
+  "summary": "Sopa espesa marroquí de tomate, garbanzos, lentejas y algo de carne, con cilantro, perejil y especias, ligada con harina o huevo.",
+  "what": "La harira es la sopa de Marruecos con la que se rompe el ayuno en Ramadán: un caldo de tomate con garbanzos, lentejas, a veces fideos o arroz, poca carne (cordero o ternera), cebolla, apio, mucho cilantro y perejil, jengibre, cúrcuma, canela y pimienta. Se espesa al final con una mezcla de harina y agua (tadouira) o con huevo batido, y se sirve con limón, dátiles y dulces.\n\nCada casa tiene su harira.",
+  "base": {
+   "for": "8 raciones",
+   "items": [
+    [
+     "Cordero o ternera en dados pequeños",
+     "300 g"
+    ],
+    [
+     "Garbanzos remojados y lentejas",
+     "150 g y 100 g en seco"
+    ],
+    [
+     "Cebolla, apio y tomate triturado",
+     "1, 2 ramas y 600 g"
+    ],
+    [
+     "Cilantro y perejil picados",
+     "1 manojo de cada"
+    ],
+    [
+     "Jengibre, cúrcuma, canela y pimienta",
+     "5 g, 3 g, 2 g y al gusto"
+    ],
+    [
+     "Fideos finos o arroz",
+     "60 g"
+    ],
+    [
+     "Harina y agua para ligar",
+     "40 g y 200 ml"
+    ]
+   ],
+   "steps": [
+    "Rehoga la carne con la cebolla, el apio, las especias y la mitad de las hierbas.",
+    "Añade los garbanzos y 2,5 l de agua y cuece 1 hora.",
+    "Incorpora el tomate y las lentejas y cuece 30 minutos.",
+    "Añade los fideos y el resto de las hierbas y cuece 5 minutos.",
+    "Liga con la harina desleída en agua, removiendo, y cuece 5 minutos más; sirve con limón."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cocción total",
+    "ratio": "1,5–2 horas",
+    "note": ""
+   },
+   {
+    "use": "Ligazón",
+    "ratio": "40 g de harina por 2,5 l",
+    "note": "Removiendo."
+   },
+   {
+    "use": "Ración",
+    "ratio": "350 ml",
+    "note": ""
+   },
+   {
+    "use": "Hierbas",
+    "ratio": "Mitad al principio y mitad al final",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "legumbres",
+    "name": "Garbanzos y lentejas",
+    "note": "Base."
+   },
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Jengibre, cúrcuma, canela."
+   },
+   {
+    "id": "datiles-y-frutas-secas",
+    "name": "Dátiles",
+    "note": "Para acompañar."
+   },
+   {
+    "id": "tajin",
+    "name": "Tajín",
+    "note": "Otro plato marroquí."
+   }
+  ],
+  "keys": [
+   "Mucha hierba fresca.",
+   "Ligar al final removiendo.",
+   "Poca carne, mucho sabor.",
+   "Limón al servir.",
+   "Cada casa, su harira."
+  ],
+  "errors": [
+   {
+    "p": "Grumos",
+    "fix": "Harina sin desleír. Disuélvela antes y remueve."
+   },
+   {
+    "p": "Sopa plana",
+    "fix": "Pocas hierbas o especias. Ajusta al final."
+   },
+   {
+    "p": "Se pega",
+    "fix": "Espesa sin remover. Remueve."
+   }
+  ],
+  "history": "La harira es la sopa tradicional del Ramadán en Marruecos y se toma todo el año.",
+  "uses": [
+   "Sopas",
+   "Platos de cuchara",
+   "Menús de cocina del Magreb"
+  ],
+  "keep": "4 días en frío; espesa al enfriar.",
+  "pro": "Base en tanda; hierbas y limón al servir.",
+  "related": [
+   "legumbres",
+   "especias",
+   "datiles-y-frutas-secas",
+   "tajin",
+   "hierbas-frescas",
+   "canela-y-especias-dulces"
+  ]
+ },
+ {
+  "id": "khachapuri",
+  "name": "Khachapuri",
+  "name_en": "Khachapuri",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "horno",
+  "aka": [
+   "khachapuri",
+   "jachapuri",
+   "pan de queso georgiano",
+   "khachapuri adjaruli"
+  ],
+  "summary": "Pan georgiano relleno de queso; el adjaruli, en forma de barca abierta, se termina con yema de huevo y mantequilla.",
+  "what": "El khachapuri es el pan de queso de Georgia: una masa de pan enriquecida rellena o cubierta de queso fresco salado (sulguni, imeruli). El imeruli es redondo y cerrado; el adjaruli tiene forma de barca abierta, se hornea con el queso y, al sacarlo, se añade una yema y un trozo de mantequilla que se mezclan en la mesa con trozos del borde.\n\nFuera de Georgia, una mezcla de mozzarella y feta imita bien el queso. La yema queda poco cocinada: mejor huevo pasteurizado si se sirve a personas vulnerables.",
+  "base": {
+   "for": "4 khachapuri adjaruli",
+   "items": [
+    [
+     "Masa de pan enriquecida con leche o yogur",
+     "600 g"
+    ],
+    [
+     "Mozzarella rallada",
+     "300 g"
+    ],
+    [
+     "Feta desmenuzado",
+     "200 g"
+    ],
+    [
+     "Huevo batido para el queso",
+     "1"
+    ],
+    [
+     "Yemas",
+     "4"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ]
+   ],
+   "steps": [
+    "Mezcla los quesos con el huevo batido.",
+    "Estira cada porción de masa en óvalo, enrolla los lados largos y une las puntas para formar una barca.",
+    "Rellena con el queso y hornea a 230 °C 12–15 minutos, hasta dorar.",
+    "Saca, haz un hueco en el centro y pon la yema; hornea 1–2 minutos más.",
+    "Añade la mantequilla y sirve al momento, para mezclar en la mesa."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Horno",
+    "ratio": "230 °C, 12–15 minutos",
+    "note": ""
+   },
+   {
+    "use": "Queso por pieza",
+    "ratio": "125 g",
+    "note": ""
+   },
+   {
+    "use": "Yema",
+    "ratio": "1–2 minutos al final",
+    "note": "Poco cocinada."
+   },
+   {
+    "use": "Ración",
+    "ratio": "1 pieza",
+    "note": "Contundente."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-y-focaccia",
+    "name": "Pan",
+    "note": "La masa."
+   },
+   {
+    "id": "quesos-frescos-y-de-pasta-hilada",
+    "name": "Quesos frescos",
+    "note": "El relleno."
+   },
+   {
+    "id": "pizza",
+    "name": "Pizza",
+    "note": "Horno fuerte."
+   },
+   {
+    "id": "panes-planos",
+    "name": "Panes planos",
+    "note": "Familia."
+   }
+  ],
+  "keys": [
+   "Bordes bien enrollados.",
+   "Queso fresco salado.",
+   "Horno fuerte.",
+   "Yema y mantequilla al final.",
+   "Alérgenos: gluten, leche y huevo."
+  ],
+  "errors": [
+   {
+    "p": "Barca abierta",
+    "fix": "Puntas mal unidas. Pellizca bien."
+   },
+   {
+    "p": "Queso que se sale",
+    "fix": "Mucho queso o bordes bajos. Ajusta."
+   },
+   {
+    "p": "Base cruda",
+    "fix": "Horno flojo. Sube y hornea abajo."
+   }
+  ],
+  "history": "El khachapuri es uno de los símbolos de la cocina de Georgia, con versiones regionales distintas.",
+  "uses": [
+   "Comidas para compartir",
+   "Brunch",
+   "Platos de queso"
+  ],
+  "keep": "Al momento.",
+  "pro": "Barcas formadas y en frío; horno y yema al pedido.",
+  "related": [
+   "pan-y-focaccia",
+   "quesos-frescos-y-de-pasta-hilada",
+   "pizza",
+   "panes-planos",
+   "huevos",
+   "leche-nata-y-mantequilla"
+  ]
+ },
+ {
+  "id": "pollo-jerk",
+  "name": "Pollo jerk",
+  "name_en": "Jerk chicken",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "brasa",
+  "aka": [
+   "jerk",
+   "pollo jerk",
+   "jerk chicken",
+   "adobo jamaicano",
+   "pimienta de Jamaica"
+  ],
+  "summary": "Pollo jamaicano marinado en una pasta de chile scotch bonnet, pimienta de Jamaica, tomillo, cebolleta y jengibre, asado lento sobre brasa.",
+  "what": "El jerk es la forma jamaicana de adobar y asar: una pasta de chiles scotch bonnet (muy picantes), pimienta de Jamaica, tomillo, cebolleta, ajo, jengibre, azúcar, soja o lima, en la que se marina el pollo o el cerdo durante horas, para asarlo despacio sobre brasa, tradicionalmente de madera de pimiento de Jamaica, con humo.\n\nEl picante es alto: se ajusta con la cantidad de chile y quitando semillas. Lávate las manos o usa guantes al trabajar el chile.",
+  "base": {
+   "for": "4 raciones",
+   "items": [
+    [
+     "Muslos y contramuslos de pollo",
+     "1,5 kg"
+    ],
+    [
+     "Chiles scotch bonnet o habanero",
+     "2–4"
+    ],
+    [
+     "Cebolletas y ajo",
+     "6 y 4 dientes"
+    ],
+    [
+     "Pimienta de Jamaica molida y tomillo",
+     "8 g y 1 manojo"
+    ],
+    [
+     "Jengibre, azúcar moreno y canela",
+     "20 g, 20 g y una pizca"
+    ],
+    [
+     "Zumo de lima, soja y aceite",
+     "40 ml, 30 ml y 40 ml"
+    ]
+   ],
+   "steps": [
+    "Tritura todos los ingredientes de la pasta, con guantes para el chile.",
+    "Haz cortes en el pollo y úntalo bien; marina 12–24 horas en frío.",
+    "Asa a calor indirecto sobre brasa con algo de madera para humo, tapado, 35–45 minutos.",
+    "Termina a calor directo 5 minutos para tostar la piel.",
+    "Comprueba 75 °C o más en el muslo y sirve con lima."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Marinado",
+    "ratio": "12–24 horas en frío",
+    "note": ""
+   },
+   {
+    "use": "Asado indirecto",
+    "ratio": "35–45 minutos",
+    "note": "Tapado."
+   },
+   {
+    "use": "Punto en el muslo",
+    "ratio": "75 °C o más",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "350 g con hueso",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "marinada",
+    "name": "Marinadas",
+    "note": "Técnica."
+   },
+   {
+    "id": "barbacoa-lenta",
+    "name": "Barbacoa lenta",
+    "note": "Calor indirecto y humo."
+   },
+   {
+    "id": "chiles-secos-y-frescos",
+    "name": "Chiles",
+    "note": "Scotch bonnet."
+   },
+   {
+    "id": "pimientas",
+    "name": "Pimienta de Jamaica",
+    "note": "La especia."
+   }
+  ],
+  "keys": [
+   "Marinado largo.",
+   "Guantes con el chile.",
+   "Indirecto y con humo.",
+   "Muslo a 75 °C o más.",
+   "Picante ajustable."
+  ],
+  "errors": [
+   {
+    "p": "Demasiado picante",
+    "fix": "Muchos chiles con semillas. Reduce y quita semillas."
+   },
+   {
+    "p": "Piel quemada",
+    "fix": "Directo desde el principio. Indirecto primero."
+   },
+   {
+    "p": "Sin sabor dentro",
+    "fix": "Marinado corto o sin cortes. Corta y alarga."
+   }
+  ],
+  "history": "El jerk es la técnica de asado más conocida de Jamaica, con raíces en la cocina de los cimarrones de la isla.",
+  "uses": [
+   "Brasa",
+   "Platos para compartir",
+   "Comida de calle"
+  ],
+  "keep": "Pasta, 1 semana en frío; pollo asado, 3 días.",
+  "pro": "Marina el día antes; asa por tandas.",
+  "related": [
+   "marinada",
+   "barbacoa-lenta",
+   "chiles-secos-y-frescos",
+   "pimientas",
+   "pollo-y-aves",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "moros-y-cristianos",
+  "name": "Moros y cristianos",
+  "name_en": "Cuban black beans and rice",
+  "cat": "tecnicas",
+  "group": "Cocina de América",
+  "technique": "guiso",
+  "aka": [
+   "moros y cristianos",
+   "congrí",
+   "arroz con frijoles negros",
+   "frijoles negros"
+  ],
+  "summary": "Arroz cocido junto con frijoles negros y su caldo, con sofrito de cebolla, pimiento, ajo, comino y orégano; plato cubano.",
+  "what": "Moros y cristianos es el arroz con frijoles negros de Cuba: los frijoles se cuecen hasta tiernos y en su caldo oscuro, con un sofrito de cebolla, pimiento, ajo, comino, orégano y laurel, a veces con tocino, se cuece el arroz, que toma el color negro. El congrí oriental se hace con frijoles colorados.\n\nEs pariente del gallo pinto centroamericano y del arroz con habichuelas. Cada casa ajusta el sofrito.",
+  "base": {
+   "for": "6 raciones",
+   "items": [
+    [
+     "Frijoles negros remojados",
+     "250 g en seco"
+    ],
+    [
+     "Arroz de grano largo",
+     "400 g"
+    ],
+    [
+     "Cebolla, pimiento verde y ajo",
+     "1, 1 y 4 dientes"
+    ],
+    [
+     "Comino, orégano y laurel",
+     "3 g, 2 g y 1 hoja"
+    ],
+    [
+     "Tocino en dados (opcional)",
+     "80 g"
+    ],
+    [
+     "Caldo de los frijoles",
+     "800 ml"
+    ]
+   ],
+   "steps": [
+    "Cuece los frijoles con el laurel 1–1,5 horas, hasta tiernos; reserva su caldo.",
+    "Dora el tocino y haz el sofrito con cebolla, pimiento, ajo, comino y orégano.",
+    "Añade el arroz lavado y nacara 1 minuto.",
+    "Incorpora los frijoles y 800 ml de su caldo; sala y cuece tapado a fuego bajo 18–20 minutos.",
+    "Reposa 10 minutos tapado y suelta con tenedor."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Arroz y caldo",
+    "ratio": "1:2",
+    "note": "Grano largo."
+   },
+   {
+    "use": "Frijoles",
+    "ratio": "1–1,5 horas",
+    "note": ""
+   },
+   {
+    "use": "Arroz por ración",
+    "ratio": "65 g",
+    "note": ""
+   },
+   {
+    "use": "Reposo",
+    "ratio": "10 minutos tapado",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "legumbres",
+    "name": "Legumbres",
+    "note": "Principios."
+   },
+   {
+    "id": "guarniciones-de-arroz-y-cereal",
+    "name": "Arroces de guarnición",
+    "note": "Familia."
+   },
+   {
+    "id": "sofrito",
+    "name": "Sofrito",
+    "note": "La base."
+   },
+   {
+    "id": "arroz-por-variedades",
+    "name": "Grano largo",
+    "note": "El arroz."
+   }
+  ],
+  "keys": [
+   "Frijoles tiernos antes del arroz.",
+   "Caldo oscuro para el color.",
+   "Tapado y fuego bajo.",
+   "Reposo antes de servir.",
+   "Cada casa, su sofrito."
+  ],
+  "errors": [
+   {
+    "p": "Arroz duro",
+    "fix": "Poco caldo. Ajusta 1:2."
+   },
+   {
+    "p": "Arroz pálido",
+    "fix": "Agua en lugar de caldo. Usa el de los frijoles."
+   },
+   {
+    "p": "Arroz pastoso",
+    "fix": "Removido. Tapa y no toques."
+   }
+  ],
+  "history": "Moros y cristianos es un plato nacional en Cuba; el nombre alude al contraste del negro y el blanco.",
+  "uses": [
+   "Guarniciones",
+   "Platos únicos",
+   "Comida para compartir"
+  ],
+  "keep": "Arroz cocido, enfriado rápido y 1–2 días en frío.",
+  "pro": "Frijoles cocidos en tanda; arroz por servicio.",
+  "related": [
+   "legumbres",
+   "guarniciones-de-arroz-y-cereal",
+   "sofrito",
+   "arroz-por-variedades",
+   "laurel-oregano-y-hierbas-secas",
+   "especias"
+  ]
+ },
+ {
+  "id": "pierogi-y-pelmeni",
+  "name": "Pierogi y pelmeni",
+  "name_en": "Pierogi and pelmeni",
+  "cat": "tecnicas",
+  "group": "Cocina del mundo",
+  "technique": "hervido",
+  "aka": [
+   "pierogi",
+   "pelmeni",
+   "vareniki",
+   "empanadillas polacas",
+   "ravioles rusos"
+  ],
+  "summary": "Empanadillas hervidas de Europa del Este: pierogi de patata y queso o col, pelmeni pequeños de carne; con mantequilla, cebolla o nata agria.",
+  "what": "Los pierogi polacos son medias lunas de masa de harina, agua o leche y huevo, rellenas de patata con requesón y cebolla, col fermentada con setas, carne o fruta; se hierven y a menudo se doran luego en mantequilla con cebolla. Los pelmeni rusos son más pequeños, redondos, de carne cruda especiada, y se sirven en caldo o con nata agria. Los vareniki ucranianos son parientes.\n\nSe congelan muy bien en crudo, en una sola capa. Ver [[pasta-fresca]] y [[dumplings-y-masas-al-vapor]].",
+  "base": {
+   "for": "unas 40 piezas",
+   "items": [
+    [
+     "Harina",
+     "400 g"
+    ],
+    [
+     "Agua templada y huevo",
+     "180 ml y 1"
+    ],
+    [
+     "Aceite o mantequilla derretida",
+     "20 g"
+    ],
+    [
+     "Relleno: patata cocida, requesón y cebolla pochada",
+     "400 g, 200 g y 1"
+    ],
+    [
+     "Para servir: mantequilla, cebolla dorada y nata agria",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Amasa la harina con el agua, el huevo, la grasa y sal hasta una masa lisa; reposa 30 minutos tapada.",
+    "Mezcla el relleno, sazona y enfría.",
+    "Estira fino, corta círculos de 7–8 cm y rellena con una cucharadita.",
+    "Cierra en media luna apretando bien el borde.",
+    "Hierve en agua con sal hasta que floten y 2 minutos más; sirve con mantequilla y cebolla o dora en sartén."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cocción",
+    "ratio": "Hasta flotar y 2 minutos más",
+    "note": "Frescos."
+   },
+   {
+    "use": "Pelmeni de carne",
+    "ratio": "Hasta flotar y 3–4 minutos más",
+    "note": "Carne hecha."
+   },
+   {
+    "use": "Ración",
+    "ratio": "8–10 piezas",
+    "note": ""
+   },
+   {
+    "use": "Disco",
+    "ratio": "7–8 cm",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "pasta-fresca",
+    "name": "Pasta rellena",
+    "note": "Técnica."
+   },
+   {
+    "id": "dumplings-y-masas-al-vapor",
+    "name": "Dumplings",
+    "note": "Primos asiáticos."
+   },
+   {
+    "id": "lacteos-fermentados",
+    "name": "Nata agria",
+    "note": "Para servir."
+   },
+   {
+    "id": "requeson-y-postres-de-queso-fresco",
+    "name": "Requesón",
+    "note": "En el relleno."
+   }
+  ],
+  "keys": [
+   "Masa reposada y fina.",
+   "Relleno frío.",
+   "Bordes bien sellados.",
+   "Congelar en crudo en una capa.",
+   "Carne cruda: hecha por dentro."
+  ],
+  "errors": [
+   {
+    "p": "Se abren al hervir",
+    "fix": "Bordes húmedos o mal cerrados. Aprieta y sella."
+   },
+   {
+    "p": "Masa dura",
+    "fix": "Poco reposo o gruesa. Reposa y estira fino."
+   },
+   {
+    "p": "Pegados al congelar",
+    "fix": "Amontonados. En una capa y luego en bolsa."
+   }
+  ],
+  "history": "Las empanadillas hervidas son comunes a Polonia, Ucrania y Rusia, con nombres y rellenos propios.",
+  "uses": [
+   "Platos principales",
+   "Entrantes",
+   "Sopas"
+  ],
+  "keep": "Crudos congelados, semanas; cocidos, 2 días en frío.",
+  "pro": "Forma y congela en tanda; cuece al pedido.",
+  "related": [
+   "pasta-fresca",
+   "dumplings-y-masas-al-vapor",
+   "lacteos-fermentados",
+   "requeson-y-postres-de-queso-fresco",
+   "patata-y-boniato",
+   "coles-y-brasicas"
+  ]
  }
 ]

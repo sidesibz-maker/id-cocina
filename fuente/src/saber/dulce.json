@@ -17822,5 +17822,2465 @@
    "petit-fours",
    "chocolate-y-templado"
   ]
+ },
+ {
+  "id": "salsa-de-nadal",
+  "name": "Salsa de Nadal",
+  "name_en": "Ibizan Christmas almond cream",
+  "cat": "dulce",
+  "group": "Dulces de la isla",
+  "aka": [
+   "salsa de navidad",
+   "salsa de nadal ibicenca",
+   "crema de almendra de navidad",
+   "dulce de navidad de ibiza"
+  ],
+  "summary": "El dulce de Navidad de Ibiza: una crema espesa de almendra molida, caldo, azúcar, huevo y especias que se come con cuchara o con pan.",
+  "what": "La salsa de Nadal es un postre de las fiestas de Navidad en Ibiza: almendra molida cocida en caldo con azúcar, huevo y especias hasta que espesa como una crema densa. Mezcla lo dulce y lo especiado con un fondo salado del caldo, que la hace muy particular. Cada casa tiene su receta y sus proporciones de especias (canela, clavo, pimienta, azafrán y nuez moscada son las más citadas). Se sirve templada o fría, en cuenco, y a veces se acompaña de pan o de galletas. En restaurante puede servirse en pequeña cantidad como guiño de temporada o reinterpretarse con cuidado.",
+  "base": {
+   "for": "6–8 raciones",
+   "items": [
+    [
+     "Almendra cruda pelada molida",
+     "250 g"
+    ],
+    [
+     "Caldo de ave o de carne desgrasado",
+     "1 l"
+    ],
+    [
+     "Azúcar",
+     "200–250 g"
+    ],
+    [
+     "Huevos",
+     "3"
+    ],
+    [
+     "Canela en rama",
+     "1"
+    ],
+    [
+     "Clavo, pimienta y nuez moscada",
+     "una pizca de cada"
+    ],
+    [
+     "Hebras de azafrán",
+     "unas pocas"
+    ]
+   ],
+   "steps": [
+    "Calienta el caldo con la canela y las especias, sin que hierva fuerte.",
+    "Añade la almendra y el azúcar y cuece a fuego suave 20–30 min, removiendo.",
+    "Bate los huevos, templa con un poco de la mezcla caliente y vuelve a la olla.",
+    "Cuece removiendo hasta 82–85 °C, cuando espese sin cortarse.",
+    "Retira la canela, deja templar y sirve en cuencos."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almendra : caldo",
+    "ratio": "1 : 4",
+    "note": "Para una crema espesa."
+   },
+   {
+    "use": "Espesado con huevo",
+    "ratio": "82–85 °C",
+    "note": "Sin hervir."
+   },
+   {
+    "use": "Azúcar",
+    "ratio": "80–100 % del peso de la almendra",
+    "note": "Según la casa."
+   }
+  ],
+  "variants": [
+   {
+    "id": "menjar-blanc",
+    "name": "Menjar blanc",
+    "note": "Otra crema de almendra tradicional."
+   },
+   {
+    "id": "greixonera",
+    "name": "Greixonera",
+    "note": "Otro dulce de fiesta de la isla."
+   },
+   {
+    "id": null,
+    "name": "Versión ligera",
+    "note": "Menos azúcar y servida fría en vasito."
+   }
+  ],
+  "keys": [
+   "Almendra de calidad, molida fina.",
+   "Caldo desgrasado y sin exceso de sal.",
+   "Especias con mano ligera.",
+   "Huevo templado y sin hervir.",
+   "Cocción lenta y removiendo."
+  ],
+  "errors": [
+   {
+    "p": "Grumos de huevo",
+    "fix": "Demasiado calor. Templa el huevo y no pases de 85 °C."
+   },
+   {
+    "p": "Demasiado salada",
+    "fix": "Caldo salado. Usa caldo sin sal o casi."
+   },
+   {
+    "p": "Sabe solo a canela",
+    "fix": "Especias en exceso. Equilibra."
+   }
+  ],
+  "history": "Es uno de los dulces de Navidad más característicos de Ibiza y se prepara en casa desde hace generaciones; sus detalles cambian de una familia a otra.",
+  "uses": [
+   "Menú de Navidad",
+   "Postre de raíz",
+   "Acompañada de galletas o pan tostado",
+   "Reinterpretación de cocina ibicenca"
+  ],
+  "keep": "En frío 3 días, tapada. Espesa al enfriar; se aligera con un poco de caldo o leche.",
+  "pro": "Pregunta en el equipo por la receta de cada casa y haz una cata comparada antes de fijar la tuya. Sírvela en pequeñas cantidades: es muy saciante.",
+  "related": [
+   "menjar-blanc",
+   "greixonera",
+   "cocina-ibicenca",
+   "producto-de-la-isla",
+   "crema-inglesa"
+  ]
+ },
+ {
+  "id": "pastissets",
+  "name": "Pastissets",
+  "name_en": "Balearic flower shortbread",
+  "cat": "dulce",
+  "group": "Dulces de la isla",
+  "aka": [
+   "pastisset",
+   "pastissets menorquines",
+   "galletas de flor",
+   "pastas de manteca de baleares"
+  ],
+  "summary": "Pastas de Baleares en forma de flor, hechas con harina, azúcar, manteca de cerdo, yema y ralladura de limón, que se deshacen en la boca y llevan azúcar glas.",
+  "what": "Los pastissets son pastas muy tiernas de las Islas Baleares, típicas de Menorca y Mallorca, recortadas en forma de flor o estrella y espolvoreadas con mucho azúcar glas. La manteca de cerdo les da una textura arenosa que se deshace; la yema y el limón, el aroma. Se toman en celebraciones y como pasta de café. Son primas de los mantecados y de las galletas de manteca: la clave es no amasar de más y hornearlas sin que se doren.",
+  "base": {
+   "for": "40 pastas",
+   "items": [
+    [
+     "Harina floja",
+     "500 g"
+    ],
+    [
+     "Manteca de cerdo a temperatura ambiente",
+     "250 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Yemas",
+     "3"
+    ],
+    [
+     "Ralladura de limón",
+     "1"
+    ],
+    [
+     "Azúcar glas",
+     "para cubrir"
+    ]
+   ],
+   "steps": [
+    "Bate la manteca con el azúcar hasta que esté cremosa.",
+    "Añade las yemas y la ralladura.",
+    "Incorpora la harina mezclando lo justo.",
+    "Reposa la masa en frío 30 min, estírala a 1 cm y corta en flor.",
+    "Hornea a 160–170 °C unos 15 min, sin que se doren.",
+    "Deja enfriar del todo en la bandeja y cubre con abundante azúcar glas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Harina : manteca : azúcar",
+    "ratio": "2 : 1 : 0,6",
+    "note": "Textura arenosa."
+   },
+   {
+    "use": "Horno",
+    "ratio": "160–170 °C",
+    "note": "Pálidas."
+   },
+   {
+    "use": "Grosor",
+    "ratio": "1 cm",
+    "note": "Para que sean tiernas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "polvorones-y-mantecados",
+    "name": "Polvorones y mantecados",
+    "note": "La misma familia."
+   },
+   {
+    "id": "sable-y-galletas",
+    "name": "Sablés",
+    "note": "Con mantequilla."
+   },
+   {
+    "id": null,
+    "name": "Con mantequilla",
+    "note": "Sabor distinto, menos tradicional."
+   }
+  ],
+  "keys": [
+   "Manteca blanda pero no líquida.",
+   "Amasar lo mínimo.",
+   "Reposar en frío antes de cortar.",
+   "Horno suave, sin dorar.",
+   "Azúcar glas al final, en frío."
+  ],
+  "errors": [
+   {
+    "p": "Duras",
+    "fix": "Masa trabajada de más. Mezcla lo justo."
+   },
+   {
+    "p": "Se rompen al moverlas",
+    "fix": "Calientes. Déjalas enfriar en la bandeja."
+   },
+   {
+    "p": "Doradas",
+    "fix": "Horno fuerte. Baja la temperatura."
+   }
+  ],
+  "history": "Son pastas tradicionales de las Baleares, presentes en fiestas y bodas; su forma de flor es la más reconocible.",
+  "uses": [
+   "Petit fours de raíz",
+   "Café",
+   "Cajas de regalo",
+   "Acompañar cremas"
+  ],
+  "keep": "En lata hermética 2 semanas, en lugar fresco y seco.",
+  "pro": "Corta piezas pequeñas para el café: un pastisset de 3 cm es un buen bocado de final de menú.",
+  "related": [
+   "polvorones-y-mantecados",
+   "sable-y-galletas",
+   "mantecadas",
+   "petit-fours",
+   "cocina-ibicenca"
+  ]
+ },
+ {
+  "id": "postres-de-higo",
+  "name": "Postres de higo",
+  "name_en": "Fig desserts",
+  "cat": "dulce",
+  "group": "Fruta",
+  "aka": [
+   "higos asados",
+   "higos en vino",
+   "tarta de higos",
+   "helado de higo",
+   "hoja de higuera",
+   "higos frescos de postre"
+  ],
+  "summary": "Cómo usar el higo fresco y seco de la isla en postre: asado, en vino, en tarta, en helado y la hoja de higuera como aroma.",
+  "what": "El higo es una de las frutas más ligadas a Ibiza: fresco a finales de verano y seco el resto del año. Fresco es delicado y muy dulce; pide poca cocción y un contrapunto ácido o salado. Seco aporta dulzor concentrado y textura. La hoja de higuera, en infusión, da un aroma que recuerda al coco y a la vainilla, muy útil en cremas y helados. El pan de higo y los dulces de fruta seca están en su ficha; esta recoge los postres al plato.",
+  "base": {
+   "for": "Higos asados, 4 raciones",
+   "items": [
+    [
+     "Higos frescos maduros",
+     "8"
+    ],
+    [
+     "Miel",
+     "30 g"
+    ],
+    [
+     "Zumo de limón",
+     "15 g"
+    ],
+    [
+     "Tomillo o romero",
+     "1 rama"
+    ],
+    [
+     "Yogur o requesón",
+     "200 g"
+    ]
+   ],
+   "steps": [
+    "Corta los higos en cruz sin llegar a la base.",
+    "Riega con miel, limón y hierba.",
+    "Asa a 200 °C 8–10 min, solo hasta que se abran y suelten jugo.",
+    "Sirve templados con yogur o requesón y el jugo por encima."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Asado",
+    "ratio": "200 °C, 8–10 min",
+    "note": "Sin deshacerlos."
+   },
+   {
+    "use": "Infusión de hoja de higuera",
+    "ratio": "2–3 hojas por 500 g de nata o leche",
+    "note": "En caliente, 20 min tapado."
+   },
+   {
+    "use": "Higos en vino",
+    "ratio": "500 g de higos : 300 g de vino tinto : 80 g de azúcar",
+    "note": "Cocción suave 15 min."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pan-de-higo-y-dulces-de-fruta-seca",
+    "name": "Pan de higo",
+    "note": "Con higo seco."
+   },
+   {
+    "id": "fruta-asada",
+    "name": "Fruta asada",
+    "note": "La técnica general."
+   },
+   {
+    "id": "helado-de-yogur",
+    "name": "Con helado de yogur",
+    "note": "El contrapunto ácido."
+   }
+  ],
+  "keys": [
+   "Higo maduro y del día.",
+   "Cocción corta.",
+   "Un contrapunto ácido o lácteo.",
+   "La hoja solo en infusión.",
+   "Higo seco rehidratado para tartas y rellenos."
+  ],
+  "errors": [
+   {
+    "p": "Higos deshechos",
+    "fix": "Cocción larga. Asa solo hasta que se abran."
+   },
+   {
+    "p": "Postre empalagoso",
+    "fix": "Sin acidez. Añade limón, yogur o queso fresco."
+   },
+   {
+    "p": "Amargor en la crema",
+    "fix": "Infusión de hoja demasiado larga. No pases de 20–30 min."
+   }
+  ],
+  "history": "El higo se cultiva en el Mediterráneo desde la Antigüedad; en Ibiza, la higuera con sus tutores de madera es parte del paisaje y el higo seco era un alimento de invierno.",
+  "uses": [
+   "Postre de final de verano",
+   "Helado de hoja de higuera",
+   "Tartas de higo y almendra",
+   "Tabla de quesos"
+  ],
+  "keep": "Higo fresco: 2–3 días en frío. Higos en vino: 1 semana en frío. Higo seco: en lugar seco y fresco.",
+  "pro": "Usa la hoja de higuera solo en infusión y cuélala bien: su látex irrita la piel y la boca. Un helado de hoja de higuera con higos asados es un postre muy de la isla.",
+  "related": [
+   "pan-de-higo-y-dulces-de-fruta-seca",
+   "fruta-asada",
+   "higos-y-algarroba",
+   "postres-de-fruta-por-temporada",
+   "producto-de-la-isla"
+  ]
+ },
+ {
+  "id": "citricos-confitados",
+  "name": "Cítricos confitados",
+  "name_en": "Candied citrus peel",
+  "cat": "dulce",
+  "group": "Fruta",
+  "aka": [
+   "piel de naranja confitada",
+   "naranja confitada",
+   "cascara confitada",
+   "limon confitado dulce",
+   "piel confitada"
+  ],
+  "summary": "Cómo confitar piel de naranja, limón o pomelo: blanqueados para quitar amargor y cocción en almíbar hasta que la piel queda traslúcida y tierna.",
+  "what": "Confitar es sustituir poco a poco el agua de la piel por azúcar, para que quede tierna, brillante y se conserve. La piel de los cítricos tiene un amargor que se suaviza con varios blanqueados en agua. Después se cuece despacio en almíbar, o se deja varios días subiendo la concentración, que es el método más fino. La piel confitada se usa entera, en tiras, en dados en masas, o bañada en chocolate. Para la isla, la naranja y el limón de la zona dan muy buen resultado.",
+  "base": {
+   "for": "Piel de 6 naranjas",
+   "items": [
+    [
+     "Piel de naranja en cuartos o tiras",
+     "la de 6 naranjas"
+    ],
+    [
+     "Agua",
+     "500 g"
+    ],
+    [
+     "Azúcar",
+     "500 g"
+    ],
+    [
+     "Glucosa",
+     "50 g"
+    ]
+   ],
+   "steps": [
+    "Quita parte del blanco si es muy grueso.",
+    "Blanquea las pieles: cubre con agua fría, lleva a ebullición, escurre; repite 3 veces.",
+    "Haz un almíbar con agua, azúcar y glucosa.",
+    "Cuece las pieles a fuego muy suave 1–1,5 h, hasta que estén traslúcidas.",
+    "Deja reposar en el almíbar una noche.",
+    "Escurre y usa, o seca en rejilla para rebozar en azúcar."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almíbar",
+    "ratio": "Agua : azúcar 1 : 1",
+    "note": "Con 10 % de glucosa para que no cristalice."
+   },
+   {
+    "use": "Blanqueados",
+    "ratio": "3",
+    "note": "Más si la piel es muy amarga."
+   },
+   {
+    "use": "Secado para rebozar",
+    "ratio": "50–60 °C, 1–2 h",
+    "note": "O al aire una noche."
+   }
+  ],
+  "variants": [
+   {
+    "id": "orangettes-y-fruta-banada",
+    "name": "Orangettes",
+    "note": "Bañadas en chocolate."
+   },
+   {
+    "id": "frutas-en-almibar",
+    "name": "Frutas en almíbar",
+    "note": "La técnica hermana."
+   },
+   {
+    "id": null,
+    "name": "Método lento",
+    "note": "Varios días subiendo el almíbar poco a poco; queda más tierna."
+   }
+  ],
+  "keys": [
+   "Blanquear varias veces.",
+   "Almíbar con algo de glucosa.",
+   "Fuego muy suave.",
+   "Reposo en el almíbar.",
+   "Traslúcida es el punto."
+  ],
+  "errors": [
+   {
+    "p": "Amarga",
+    "fix": "Pocos blanqueados. Repite."
+   },
+   {
+    "p": "Dura o correosa",
+    "fix": "Fuego fuerte. Cuece muy suave y más tiempo."
+   },
+   {
+    "p": "Almíbar cristalizado",
+    "fix": "Sin glucosa o removido en exceso. Añade glucosa."
+   }
+  ],
+  "history": "Confitar frutas en azúcar o miel es una técnica antigua del Mediterráneo; la piel confitada es habitual en panes de fiesta y turrones.",
+  "uses": [
+   "Panes dulces y roscón",
+   "Florentinas",
+   "Orangettes",
+   "Postres de cítricos",
+   "Decoración"
+  ],
+  "keep": "En su almíbar, en frío, 2–3 meses en tarro limpio. Rebozada en azúcar, 1 mes en lata.",
+  "pro": "Guarda el almíbar de confitar: está perfumado y sirve para mojar bizcochos o endulzar sorbetes de cítricos.",
+  "related": [
+   "orangettes-y-fruta-banada",
+   "frutas-en-almibar",
+   "citricos",
+   "roscon-y-panes-dulces",
+   "florentinas",
+   "tarta-de-naranja-entera"
+  ]
+ },
+ {
+  "id": "orangettes-y-fruta-banada",
+  "name": "Orangettes y fruta bañada en chocolate",
+  "name_en": "Orangettes and chocolate-dipped fruit",
+  "cat": "dulce",
+  "group": "Chocolate",
+  "aka": [
+   "orangettes",
+   "naranjitas de chocolate",
+   "fresas con chocolate",
+   "fruta banada",
+   "piel de naranja con chocolate"
+  ],
+  "summary": "Tiras de cítrico confitado y fruta fresca o seca bañadas en chocolate templado: un petit four sencillo y muy agradecido.",
+  "what": "Las orangettes son tiras de piel de naranja confitada bañadas en chocolate negro. La misma idea sirve para limón, pomelo, jengibre confitado, higos secos, orejones o fresas frescas. El chocolate debe estar templado para que quede brillante y crujiente. La fruta confitada o seca aguanta días; la fresca, solo unas horas. Es uno de los petit fours más sencillos y que más gustan.",
+  "base": {
+   "for": "40 piezas",
+   "items": [
+    [
+     "Piel de naranja confitada en tiras",
+     "200 g"
+    ],
+    [
+     "Chocolate negro",
+     "300 g"
+    ],
+    [
+     "Cacao en polvo (opcional)",
+     "para rebozar"
+    ]
+   ],
+   "steps": [
+    "Escurre bien las tiras y sécalas en rejilla unas horas.",
+    "Templa el chocolate (negro a 31–32 °C de trabajo).",
+    "Baña cada tira hasta la mitad o entera con un tenedor de bañar.",
+    "Escurre el exceso y deja sobre papel.",
+    "Deja cristalizar a 16–18 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chocolate negro de trabajo",
+    "ratio": "31–32 °C",
+    "note": "Templado."
+   },
+   {
+    "use": "Cristalización",
+    "ratio": "16–18 °C",
+    "note": "Sin nevera si se puede."
+   },
+   {
+    "use": "Chocolate por pieza",
+    "ratio": "4–6 g",
+    "note": "Capa fina."
+   }
+  ],
+  "variants": [
+   {
+    "id": "citricos-confitados",
+    "name": "Cítricos confitados",
+    "note": "La base."
+   },
+   {
+    "id": "mendiants-y-rochers",
+    "name": "Mendiants",
+    "note": "Otro petit four de chocolate y fruta."
+   },
+   {
+    "id": null,
+    "name": "Fresas bañadas",
+    "note": "Secas y frías; servir en el día."
+   }
+  ],
+  "keys": [
+   "Fruta bien seca antes de bañar.",
+   "Chocolate templado.",
+   "Capa fina.",
+   "Cristalizar en fresco.",
+   "Fruta fresca, en el día."
+  ],
+  "errors": [
+   {
+    "p": "Chocolate sin brillo o con vetas",
+    "fix": "Sin templar. Templa bien."
+   },
+   {
+    "p": "El chocolate no se adhiere",
+    "fix": "Fruta húmeda. Sécala."
+   },
+   {
+    "p": "Fresas que sueltan agua",
+    "fix": "Bañadas con antelación. Hazlas cerca del servicio."
+   }
+  ],
+  "history": "Las orangettes son un clásico de la confitería francesa; bañar fruta en chocolate es costumbre en muchas confiterías europeas.",
+  "uses": [
+   "Petit fours",
+   "Cajas de regalo",
+   "Acompañar el café",
+   "Decoración de postres de chocolate"
+  ],
+  "keep": "Orangettes: 3–4 semanas en lata a 16–18 °C. Fruta fresca: el mismo día.",
+  "pro": "Haz las orangettes con tu propia piel confitada: la diferencia con la comprada es enorme. Un ligero rebozado en cacao les da un acabado mate muy elegante. Para regalo, colócalas en cajas con papel separador y evita la nevera: la humedad saca el azúcar a la superficie y las deja grises.",
+  "related": [
+   "citricos-confitados",
+   "chocolate-y-templado",
+   "petit-fours",
+   "mendiants-y-rochers",
+   "mignardises-de-fruta"
+  ]
+ },
+ {
+  "id": "florentinas",
+  "name": "Florentinas",
+  "name_en": "Florentines",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "florentina",
+   "florentines",
+   "crujiente de almendra y fruta confitada",
+   "galleta de almendra laminada"
+  ],
+  "summary": "Crujientes finos de almendra laminada, fruta confitada, mantequilla, azúcar y miel, con la base bañada en chocolate.",
+  "what": "Las florentinas son discos finos y crujientes de almendra laminada y fruta confitada unidas por un caramelo de mantequilla, azúcar, miel y nata. Al hornear se extienden y caramelizan; después se baña la base en chocolate, a menudo con un dibujo ondulado. Son un petit four clásico y se parecen a las tejas, pero más ricas. Pueden hacerse en molde pequeño para que salgan regulares.",
+  "base": {
+   "for": "30 piezas",
+   "items": [
+    [
+     "Mantequilla",
+     "60 g"
+    ],
+    [
+     "Azúcar",
+     "80 g"
+    ],
+    [
+     "Miel",
+     "30 g"
+    ],
+    [
+     "Nata",
+     "50 g"
+    ],
+    [
+     "Almendra laminada",
+     "150 g"
+    ],
+    [
+     "Piel de naranja confitada picada",
+     "50 g"
+    ],
+    [
+     "Harina",
+     "15 g"
+    ],
+    [
+     "Chocolate negro templado",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Calienta mantequilla, azúcar, miel y nata hasta 115–118 °C.",
+    "Retira y mezcla con la almendra, la piel confitada y la harina.",
+    "Pon montoncitos pequeños en tapete o moldes, separados.",
+    "Hornea a 170–180 °C 8–10 min, hasta dorado uniforme.",
+    "Deja enfriar, despega y baña la base en chocolate templado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Cocción del caramelo",
+    "ratio": "115–118 °C",
+    "note": "Antes de mezclar."
+   },
+   {
+    "use": "Horno",
+    "ratio": "170–180 °C",
+    "note": "Dorado uniforme."
+   },
+   {
+    "use": "Frutos secos : caramelo",
+    "ratio": "1 : 1",
+    "note": "Aprox."
+   }
+  ],
+  "variants": [
+   {
+    "id": "tejas-y-crujientes-dulces",
+    "name": "Tejas",
+    "note": "La familia de crujientes."
+   },
+   {
+    "id": "citricos-confitados",
+    "name": "Con tu piel confitada",
+    "note": "Mucho mejor aroma."
+   },
+   {
+    "id": null,
+    "name": "Con pistacho y cereza",
+    "note": "Más colorida."
+   }
+  ],
+  "keys": [
+   "Caramelo al punto.",
+   "Montones pequeños y separados.",
+   "Dorado uniforme.",
+   "Despegar frías.",
+   "Chocolate templado en la base."
+  ],
+  "errors": [
+   {
+    "p": "Se pegan",
+    "fix": "Sin tapete o calientes. Usa tapete y despega en frío."
+   },
+   {
+    "p": "Blandas",
+    "fix": "Poco horno. Dóralas bien."
+   },
+   {
+    "p": "Se unen unas con otras",
+    "fix": "Demasiado juntas. Sepáralas."
+   }
+  ],
+  "history": "Su nombre alude a Florencia, pero su origen es incierto; son un clásico de la confitería europea.",
+  "uses": [
+   "Petit fours",
+   "Decoración crujiente de helados",
+   "Cajas de Navidad",
+   "Café"
+  ],
+  "keep": "En lata hermética con papel, 1–2 semanas, lejos de la humedad.",
+  "pro": "Usa moldes de silicona de 4–5 cm para que salgan todas iguales. Si las quieres más finas y regulares, extiende la mezcla en una lámina, hornea a medias, corta con un cortador redondo y termina el horneado. Recortes y piezas rotas se pueden picar y usar como crujiente sobre helados o cremas, o mezclar en un praliné.",
+  "related": [
+   "tejas-y-crujientes-dulces",
+   "citricos-confitados",
+   "petit-fours",
+   "chocolate-y-templado",
+   "almendra"
+  ]
+ },
+ {
+  "id": "malvaviscos",
+  "name": "Malvaviscos",
+  "name_en": "Marshmallows",
+  "cat": "dulce",
+  "group": "Espumas y azúcar",
+  "aka": [
+   "nubes",
+   "marshmallow",
+   "guimauve",
+   "nubes caseras",
+   "malvavisco casero"
+  ],
+  "summary": "Nubes caseras: almíbar cocido a 115–120 °C batido con gelatina hasta una espuma que cuaja; se aromatizan con fruta, vainilla o hierbas.",
+  "what": "Un malvavisco casero es una espuma de azúcar estabilizada con gelatina. Se cuece un almíbar con glucosa, se vierte sobre la gelatina hidratada y se bate hasta que triplica volumen y templa; después cuaja en un marco. Se cortan y se rebozan en una mezcla de azúcar glas y almidón para que no se peguen. Admiten purés de fruta, infusiones y especias. Tostados con soplete son un buen elemento de un postre al plato.",
+  "base": {
+   "for": "Un marco de 20 × 20 cm",
+   "items": [
+    [
+     "Azúcar",
+     "400 g"
+    ],
+    [
+     "Glucosa",
+     "150 g"
+    ],
+    [
+     "Agua",
+     "150 g"
+    ],
+    [
+     "Gelatina en hoja",
+     "25 g"
+    ],
+    [
+     "Agua o puré de fruta para la gelatina",
+     "100 g"
+    ],
+    [
+     "Azúcar glas y almidón de maíz",
+     "a partes iguales, para rebozar"
+    ]
+   ],
+   "steps": [
+    "Hidrata la gelatina en agua fría y escúrrela (o en el puré, si es en polvo).",
+    "Cuece agua, azúcar y glucosa a 115–120 °C.",
+    "Vierte el almíbar sobre la gelatina en la batidora y bate a velocidad alta 8–10 min, hasta que esté templado y muy espeso.",
+    "Extiende en el marco espolvoreado con la mezcla de rebozar.",
+    "Deja cuajar 4 h o una noche, corta y reboza."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almíbar",
+    "ratio": "115–120 °C",
+    "note": "Más alto, más firme."
+   },
+   {
+    "use": "Gelatina",
+    "ratio": "3–4 % del peso total",
+    "note": "Firmeza de corte."
+   },
+   {
+    "use": "Batido",
+    "ratio": "Hasta 35–40 °C",
+    "note": "Espeso y brillante."
+   }
+  ],
+  "variants": [
+   {
+    "id": "merengues",
+    "name": "Merengue italiano",
+    "note": "La espuma de azúcar sin gelatina."
+   },
+   {
+    "id": "gelatinas-de-fruta",
+    "name": "Gelatinas de fruta",
+    "note": "Otro dulce de confitería."
+   },
+   {
+    "id": null,
+    "name": "Con puré de fruta",
+    "note": "Frambuesa o maracuyá en lugar del agua."
+   }
+  ],
+  "keys": [
+   "Temperatura del almíbar exacta.",
+   "Batir hasta que temple.",
+   "Extender rápido.",
+   "Cuajar sin prisas.",
+   "Rebozar bien."
+  ],
+  "errors": [
+   {
+    "p": "No cuaja",
+    "fix": "Poca gelatina o almíbar bajo. Revisa dosis y temperatura."
+   },
+   {
+    "p": "Pegajosos",
+    "fix": "Poco rebozado o humedad. Reboza y guarda en seco."
+   },
+   {
+    "p": "Densos",
+    "fix": "Poco batido. Bate hasta que triplique."
+   }
+  ],
+  "history": "El nombre viene de la planta malvavisco, cuya raíz se usaba antiguamente para espesar; hoy se hacen con gelatina.",
+  "uses": [
+   "Petit fours",
+   "Tostados en postre al plato",
+   "Chocolate a la taza",
+   "Cajas de regalo"
+  ],
+  "keep": "Rebozados, en caja hermética 1–2 semanas, en lugar seco.",
+  "pro": "Corta con cuchillo pasado por la mezcla de rebozar o con cortador engrasado. Para tostar con soplete, deja una cara sin rebozar.",
+  "related": [
+   "merengues",
+   "gelatinas-de-fruta",
+   "petit-fours",
+   "caramelo",
+   "chocolate-a-la-taza"
+  ]
+ },
+ {
+  "id": "mendiants-y-rochers",
+  "name": "Mendiants y rochers",
+  "name_en": "Mendiants and rochers",
+  "cat": "dulce",
+  "group": "Chocolate",
+  "aka": [
+   "mendiants",
+   "rochers",
+   "rocas de chocolate",
+   "discos de chocolate con frutos secos",
+   "rocas de almendra"
+  ],
+  "summary": "Dos clásicos de bombonería sencilla: discos de chocolate templado con frutos secos y fruta (mendiants) y rocas de almendra caramelizada unidas con chocolate (rochers).",
+  "what": "Los mendiants son discos finos de chocolate templado con frutos secos y fruta seca encima; los rochers, montoncitos de almendra o avellana tostada o caramelizada envueltos en chocolate, con aspecto de roca. Son la forma más sencilla de bombonería: no necesitan molde ni relleno, solo buen chocolate bien templado y frutos secos de calidad. Admiten muchas combinaciones: almendra y higo de la isla, pistacho y cereza, avellana y naranja confitada.",
+  "base": {
+   "for": "40 piezas",
+   "items": [
+    [
+     "Chocolate negro o con leche",
+     "400 g"
+    ],
+    [
+     "Almendra marcona tostada",
+     "100 g"
+    ],
+    [
+     "Pistacho, avellana o higo seco en trozos",
+     "100 g"
+    ],
+    [
+     "Piel confitada",
+     "50 g"
+    ],
+    [
+     "Sal en escamas (opcional)",
+     "una pizca"
+    ]
+   ],
+   "steps": [
+    "Templa el chocolate (negro 31–32 °C; con leche 29–30 °C).",
+    "Mendiants: pon discos de 3–4 cm sobre papel y coloca enseguida los frutos secos.",
+    "Rochers: mezcla almendra tostada o caramelizada con chocolate y forma montoncitos con dos cucharas.",
+    "Deja cristalizar a 16–18 °C."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chocolate negro de trabajo",
+    "ratio": "31–32 °C",
+    "note": "Templado."
+   },
+   {
+    "use": "Chocolate con leche",
+    "ratio": "29–30 °C",
+    "note": "Templado."
+   },
+   {
+    "use": "Rochers: fruto seco : chocolate",
+    "ratio": "1 : 1",
+    "note": "Aprox."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bombones-y-trufas",
+    "name": "Bombones y trufas",
+    "note": "La bombonería con relleno."
+   },
+   {
+    "id": "orangettes-y-fruta-banada",
+    "name": "Orangettes",
+    "note": "Fruta bañada."
+   },
+   {
+    "id": "turrones-y-pralines",
+    "name": "Almendra caramelizada",
+    "note": "Para rochers más crujientes."
+   }
+  ],
+  "keys": [
+   "Chocolate bien templado.",
+   "Frutos secos tostados y fríos.",
+   "Colocar antes de que cristalice.",
+   "Piezas pequeñas.",
+   "Una combinación clara."
+  ],
+  "errors": [
+   {
+    "p": "Frutos secos que no se pegan",
+    "fix": "Chocolate ya cristalizado. Trabaja en tandas pequeñas."
+   },
+   {
+    "p": "Chocolate con vetas",
+    "fix": "Templado incorrecto o frutos secos calientes. Enfríalos."
+   },
+   {
+    "p": "Rochers que se desmoronan",
+    "fix": "Poco chocolate. Aumenta la proporción."
+   }
+  ],
+  "history": "Los mendiants son un dulce tradicional francés de Navidad cuyos frutos secos recordaban los hábitos de las órdenes mendicantes; los rochers son un clásico de la confitería.",
+  "uses": [
+   "Petit fours",
+   "Cajas de regalo",
+   "Café",
+   "Mesa de dulces"
+  ],
+  "keep": "En caja hermética a 16–18 °C, 3–4 semanas.",
+  "pro": "Haz una versión de la isla con almendra, higo seco y un punto de sal: es un final de menú con identidad.",
+  "related": [
+   "chocolate-y-templado",
+   "bombones-y-trufas",
+   "turrones-y-pralines",
+   "petit-fours",
+   "orangettes-y-fruta-banada"
+  ]
+ },
+ {
+  "id": "amaretti-y-almendrados",
+  "name": "Amaretti y almendrados",
+  "name_en": "Amaretti and almond cookies",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "amaretti",
+   "almendrados",
+   "galletas de almendra y clara",
+   "amarettis",
+   "almendrado"
+  ],
+  "summary": "Pastas de almendra molida, azúcar y clara, crujientes por fuera y tiernas por dentro: el amaretti italiano y el almendrado español.",
+  "what": "Los amaretti y los almendrados son pastas sencillas de almendra molida, azúcar y clara de huevo, sin harina. Por fuera hacen una costra fina y agrietada; por dentro quedan tiernos o crujientes según el horno. El amaretti tiene un aroma de almendra amarga característico; el almendrado español suele llevar limón o canela. Son naturalmente sin gluten y aprovechan claras. Sirven de petit four, para desmigar sobre postres o para acompañar helados.",
+  "base": {
+   "for": "40 piezas",
+   "items": [
+    [
+     "Almendra cruda molida fina",
+     "250 g"
+    ],
+    [
+     "Azúcar",
+     "200 g"
+    ],
+    [
+     "Claras",
+     "2 (unos 70 g)"
+    ],
+    [
+     "Ralladura de limón o extracto de almendra amarga",
+     "al gusto"
+    ],
+    [
+     "Azúcar glas",
+     "para rebozar"
+    ]
+   ],
+   "steps": [
+    "Mezcla la almendra y el azúcar.",
+    "Añade las claras batidas ligeramente y el aroma hasta tener una pasta firme.",
+    "Forma bolitas de 12–15 g y rebózalas en azúcar glas.",
+    "Hornea a 160–170 °C 15–18 min, hasta que se agrieten y doren apenas.",
+    "Deja enfriar en la bandeja."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Almendra : azúcar : clara",
+    "ratio": "1 : 0,8 : 0,3",
+    "note": "Pasta firme."
+   },
+   {
+    "use": "Horno",
+    "ratio": "160–170 °C",
+    "note": "Tiernos; más tiempo, crujientes."
+   },
+   {
+    "use": "Pieza",
+    "ratio": "12–15 g",
+    "note": "Tamaño petit four."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mazapanes-y-pastas-de-almendra",
+    "name": "Mazapanes",
+    "note": "La familia de la almendra."
+   },
+   {
+    "id": "macarons",
+    "name": "Macarons",
+    "note": "Con merengue, más técnicos."
+   },
+   {
+    "id": "carquinolis-y-biscotti",
+    "name": "Carquiñolis",
+    "note": "Almendra entera y harina."
+   }
+  ],
+  "keys": [
+   "Almendra muy fina.",
+   "Pasta firme, no líquida.",
+   "Rebozado en azúcar glas para las grietas.",
+   "Horno moderado.",
+   "Enfriar antes de mover."
+  ],
+  "errors": [
+   {
+    "p": "Se extienden",
+    "fix": "Demasiada clara. Añade almendra."
+   },
+   {
+    "p": "Duros como piedra",
+    "fix": "Horno largo. Acorta si los quieres tiernos."
+   },
+   {
+    "p": "Sin grietas",
+    "fix": "Poco rebozado. Reboza generoso."
+   }
+  ],
+  "history": "Los amaretti son pastas tradicionales del norte de Italia; los almendrados se hacen en muchas zonas de España con recetas parecidas.",
+  "uses": [
+   "Petit fours",
+   "Desmigados sobre helados o cremas",
+   "Base de postres",
+   "Pastelería sin gluten"
+  ],
+  "keep": "En lata hermética 2–3 semanas.",
+  "pro": "Usa extracto de almendra amarga comercial en vez de almendras amargas o huesos de albaricoque crudos, que pueden ser tóxicos en cantidad. Si los quieres crujientes de principio a fin, haz bolitas más pequeñas y baja el horno a 150 °C, alargando el tiempo hasta que estén secos.",
+  "related": [
+   "mazapanes-y-pastas-de-almendra",
+   "macarons",
+   "carquinolis-y-biscotti",
+   "petit-fours",
+   "postres-sin-gluten-y-lacteos",
+   "almendra"
+  ]
+ },
+ {
+  "id": "bombones-de-caramelo",
+  "name": "Bombones de caramelo",
+  "name_en": "Caramel-filled bonbons",
+  "cat": "dulce",
+  "group": "Chocolate",
+  "aka": [
+   "bombon de caramelo",
+   "caramelo liquido en bombon",
+   "bombones rellenos de caramelo",
+   "caramelo salado en bombon"
+  ],
+  "summary": "Bombones moldeados con un relleno de caramelo fluido de nata y mantequilla, a menudo con sal: técnica de cobertura, relleno y cierre.",
+  "what": "Un bombón de caramelo combina una cáscara fina de chocolate templado con un relleno de caramelo fluido. El relleno se hace con un caramelo oscuro cortado con nata caliente y mantequilla, cocido hasta el punto que lo deja fluido a temperatura ambiente. Se moldean las cáscaras, se rellenan con manga, se dejan costrar y se cierran con más chocolate. Requiere buen templado y moldes limpios y pulidos. Las trufas y bombones generales están en [[bombones-y-trufas]].",
+  "base": {
+   "for": "50 bombones",
+   "items": [
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Glucosa",
+     "50 g"
+    ],
+    [
+     "Nata",
+     "150 g"
+    ],
+    [
+     "Mantequilla",
+     "40 g"
+    ],
+    [
+     "Sal en escamas",
+     "2 g"
+    ],
+    [
+     "Chocolate negro o con leche para cáscara",
+     "500 g"
+    ]
+   ],
+   "steps": [
+    "Carameliza azúcar y glucosa en seco hasta ámbar oscuro (170–175 °C).",
+    "Corta con la nata caliente y cuece hasta 105–108 °C.",
+    "Añade la mantequilla y la sal; enfría a 28–30 °C.",
+    "Moldea las cáscaras con chocolate templado y deja cristalizar.",
+    "Rellena con manga dejando 2 mm libres, deja costrar unas horas y cierra con chocolate templado.",
+    "Desmolda cuando haya cristalizado."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Caramelo",
+    "ratio": "170–175 °C",
+    "note": "Ámbar oscuro."
+   },
+   {
+    "use": "Relleno fluido",
+    "ratio": "105–108 °C",
+    "note": "Más alto, más firme."
+   },
+   {
+    "use": "Relleno al moldear",
+    "ratio": "28–30 °C",
+    "note": "Para no derretir la cáscara."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bombones-y-trufas",
+    "name": "Bombones y trufas",
+    "note": "La técnica general."
+   },
+   {
+    "id": "caramelos-y-toffees",
+    "name": "Toffees",
+    "note": "Caramelo de mantequilla firme."
+   },
+   {
+    "id": null,
+    "name": "Caramelo de fruta",
+    "note": "Cortado con puré de maracuyá o naranja."
+   }
+  ],
+  "keys": [
+   "Cáscara fina y bien templada.",
+   "Caramelo al punto exacto.",
+   "Rellenar templado, no caliente.",
+   "Dejar costrar antes de cerrar.",
+   "Moldes limpios y pulidos."
+  ],
+  "errors": [
+   {
+    "p": "El relleno se sale",
+    "fix": "Cierre fino o relleno caliente. Deja costrar y cierra bien."
+   },
+   {
+    "p": "Bombón sin brillo",
+    "fix": "Molde sucio o chocolate mal templado."
+   },
+   {
+    "p": "Caramelo duro",
+    "fix": "Cocido de más. Baja el punto final."
+   }
+  ],
+  "history": "El caramelo con mantequilla salada es tradicional del oeste de Francia y se ha extendido como relleno de bombones en todo el mundo.",
+  "uses": [
+   "Petit fours",
+   "Cajas de regalo",
+   "Final de menú",
+   "Bombonería de la casa"
+  ],
+  "keep": "En caja a 16–18 °C, 2–3 semanas.",
+  "pro": "Pule los moldes con algodón antes de usar: el brillo del bombón depende de eso. Prueba el caramelo con un toque de algarroba para un bombón de la isla.",
+  "related": [
+   "bombones-y-trufas",
+   "caramelo",
+   "chocolate-y-templado",
+   "caramelos-y-toffees",
+   "petit-fours"
+  ]
+ },
+ {
+  "id": "chocolate-a-la-taza",
+  "name": "Chocolate a la taza",
+  "name_en": "Spanish thick hot chocolate",
+  "cat": "dulce",
+  "group": "Chocolate",
+  "aka": [
+   "chocolate espeso",
+   "chocolate con churros",
+   "chocolate caliente",
+   "chocolate a la espanola",
+   "chocolate de taza"
+  ],
+  "summary": "El chocolate caliente espeso a la española: leche, chocolate negro y un poco de almidón, cocido hasta que napa la cuchara.",
+  "what": "El chocolate a la taza es una bebida espesa de chocolate y leche, ligada con un poco de almidón, que se toma caliente y casi se come con cuchara. Es el compañero clásico de churros, ensaimadas y bizcochos. La calidad depende del chocolate: uno negro de 55–70 % da un sabor profundo. El almidón le da cuerpo sin necesidad de reducir. En un restaurante puede servirse como postre de invierno en pequeño, con un churro, o como salsa caliente para un postre helado.",
+  "base": {
+   "for": "6 tazas pequeñas",
+   "items": [
+    [
+     "Leche entera",
+     "1 l"
+    ],
+    [
+     "Chocolate negro 55–70 %",
+     "200 g"
+    ],
+    [
+     "Azúcar",
+     "40–60 g"
+    ],
+    [
+     "Almidón de maíz",
+     "25 g"
+    ],
+    [
+     "Sal",
+     "una pizca"
+    ],
+    [
+     "Canela o piel de naranja (opcional)",
+     "al gusto"
+    ]
+   ],
+   "steps": [
+    "Disuelve el almidón en 150 g de la leche fría.",
+    "Calienta el resto de la leche con el azúcar, la sal y la canela si la usas.",
+    "Añade el chocolate troceado y remueve hasta fundir.",
+    "Incorpora el almidón disuelto y cuece removiendo 2–3 min, hasta que hierva y espese.",
+    "Retira la canela y sirve muy caliente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Chocolate por litro de leche",
+    "ratio": "180–220 g",
+    "note": "Más, más intenso."
+   },
+   {
+    "use": "Almidón",
+    "ratio": "20–30 g por litro",
+    "note": "Espeso de taza."
+   },
+   {
+    "use": "Servicio",
+    "ratio": "65–75 °C",
+    "note": "Caliente sin quemar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "churros-y-masas-fritas",
+    "name": "Con churros",
+    "note": "La pareja clásica."
+   },
+   {
+    "id": "salsas-dulces",
+    "name": "Como salsa",
+    "note": "Sobre helado o bizcocho."
+   },
+   {
+    "id": null,
+    "name": "Sin lactosa",
+    "note": "Con bebida de almendra o avena y algo más de almidón."
+   }
+  ],
+  "keys": [
+   "Buen chocolate negro.",
+   "Almidón disuelto en frío.",
+   "Hervir unos minutos para que espese.",
+   "Remover siempre.",
+   "Servir muy caliente."
+  ],
+  "errors": [
+   {
+    "p": "Grumos",
+    "fix": "Almidón añadido en seco. Disuélvelo en leche fría."
+   },
+   {
+    "p": "Sabor a harina",
+    "fix": "Poca cocción. Deja hervir 2–3 min."
+   },
+   {
+    "p": "Agarrado al fondo",
+    "fix": "Sin remover o fuego fuerte. Remueve y baja el fuego."
+   }
+  ],
+  "history": "El chocolate llegó a España desde América en el siglo XVI y durante mucho tiempo se tomó sobre todo como bebida espesa; el chocolate a la taza mantiene esa costumbre.",
+  "uses": [
+   "Con churros, buñuelos o ensaimada",
+   "Postre de invierno",
+   "Salsa caliente para helados",
+   "Merienda"
+  ],
+  "keep": "En frío 3 días. Se espesa al enfriar; recalienta con un poco de leche.",
+  "pro": "Sírvelo en tazas pequeñas de 80–100 ml: es muy intenso. Un toque de piel de naranja de la isla en la infusión lo hace más mediterráneo.",
+  "related": [
+   "churros-y-masas-fritas",
+   "chocolate-y-templado",
+   "ensaimada",
+   "salsas-dulces",
+   "malvaviscos"
+  ]
+ },
+ {
+  "id": "tabletas-de-chocolate",
+  "name": "Tabletas de chocolate de la casa",
+  "name_en": "House chocolate bars",
+  "cat": "dulce",
+  "group": "Chocolate",
+  "aka": [
+   "tableta de chocolate",
+   "tabletas caseras",
+   "chocolate en tableta",
+   "barritas de chocolate",
+   "tableta con inclusiones"
+  ],
+  "summary": "Cómo hacer tabletas propias con chocolate de cobertura templado e inclusiones (frutos secos, fruta, sal, especias, crujientes).",
+  "what": "Hacer tabletas propias no exige fabricar el chocolate desde el grano: basta una buena cobertura, bien templada y moldeada, con inclusiones elegidas con criterio. Una tableta de la casa puede llevar almendra tostada de la isla, higo seco, sal, hinojo, piel de cítrico confitada o crujiente de algarroba. Sirve como regalo final, como petit four en trozos o para vender en la tienda si la hay. El templado es la clave del brillo y el chasquido.",
+  "base": {
+   "for": "5 tabletas de 100 g",
+   "items": [
+    [
+     "Chocolate de cobertura negro o con leche",
+     "500 g"
+    ],
+    [
+     "Inclusiones (frutos secos tostados, fruta seca, crujientes)",
+     "80–120 g"
+    ],
+    [
+     "Sal en escamas (opcional)",
+     "1–2 g"
+    ]
+   ],
+   "steps": [
+    "Limpia y pule los moldes de tableta.",
+    "Templa el chocolate (negro: trabajo 31–32 °C).",
+    "Llena los moldes, golpea para quitar burbujas.",
+    "Esparce las inclusiones por encima antes de que cristalice y presiona suavemente.",
+    "Deja cristalizar a 16–18 °C y desmolda.",
+    "Envuelve en papel de aluminio o celofán."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Inclusiones",
+    "ratio": "15–25 % del peso",
+    "note": "Más se rompe la tableta."
+   },
+   {
+    "use": "Chocolate negro de trabajo",
+    "ratio": "31–32 °C",
+    "note": "Templado."
+   },
+   {
+    "use": "Cristalización",
+    "ratio": "16–18 °C",
+    "note": "Unas horas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "mendiants-y-rochers",
+    "name": "Mendiants",
+    "note": "En piezas pequeñas."
+   },
+   {
+    "id": "chocolate-y-templado",
+    "name": "Templado",
+    "note": "La base."
+   },
+   {
+    "id": null,
+    "name": "Tableta rellena",
+    "note": "Cáscara con praliné o caramelo."
+   }
+  ],
+  "keys": [
+   "Cobertura de calidad.",
+   "Templado correcto.",
+   "Inclusiones secas y frías.",
+   "Moldes limpios.",
+   "Una idea clara de sabor."
+  ],
+  "errors": [
+   {
+    "p": "Tableta mate o con manchas",
+    "fix": "Templado incorrecto. Repite."
+   },
+   {
+    "p": "Inclusiones que se caen",
+    "fix": "Puestas tarde. Antes de que cristalice."
+   },
+   {
+    "p": "Fruta que se humedece",
+    "fix": "Fruta con agua. Usa fruta seca o liofilizada."
+   }
+  ],
+  "history": "La tableta moderna nació en el siglo XIX con la industrialización del chocolate; hoy muchos pasteleros hacen sus propias tabletas con coberturas de origen.",
+  "uses": [
+   "Regalo de final de menú",
+   "Petit fours en trozos",
+   "Tienda",
+   "Colaboraciones con productores"
+  ],
+  "keep": "Envuelta, a 16–18 °C, 3–6 meses según las inclusiones.",
+  "pro": "Diseña la tableta con el mismo cuidado que un plato: una combinación de la isla (almendra, higo, sal) cuenta tu cocina.",
+  "related": [
+   "chocolate-y-templado",
+   "mendiants-y-rochers",
+   "bombones-de-caramelo",
+   "petit-fours",
+   "almendra"
+  ]
+ },
+ {
+  "id": "babka",
+  "name": "Babka",
+  "name_en": "Babka",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "babka de chocolate",
+   "krantz",
+   "trenza de chocolate",
+   "bollo trenzado de chocolate"
+  ],
+  "summary": "Pan dulce de masa enriquecida enrollada con un relleno de chocolate, cortada a lo largo y trenzada en molde, con almíbar al salir del horno.",
+  "what": "La babka es un pan dulce de masa tipo brioche que se estira, se cubre con un relleno (chocolate, canela, crema de frutos secos), se enrolla, se corta a lo largo y se trenzan las dos mitades con las capas a la vista. Se hornea en molde alargado y se pinta con almíbar al salir para que quede brillante y jugosa. Tiene raíces en la repostería judía de Europa del Este. Es una buena forma de practicar masas enriquecidas y laminado sencillo.",
+  "base": {
+   "for": "2 moldes de 25 cm",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Leche",
+     "150 g"
+    ],
+    [
+     "Huevos",
+     "2"
+    ],
+    [
+     "Azúcar",
+     "80 g"
+    ],
+    [
+     "Levadura fresca",
+     "20 g"
+    ],
+    [
+     "Mantequilla blanda",
+     "120 g"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Relleno: chocolate, mantequilla, azúcar y cacao",
+     "150 g, 100 g, 80 g y 30 g"
+    ],
+    [
+     "Almíbar 1:1",
+     "150 g"
+    ]
+   ],
+   "steps": [
+    "Amasa harina, leche, huevos, azúcar, levadura y sal hasta desarrollar gluten.",
+    "Incorpora la mantequilla poco a poco y amasa hasta masa lisa y elástica.",
+    "Fermenta 1 h y reposa en frío una noche.",
+    "Funde chocolate y mantequilla, mezcla con azúcar y cacao, y deja que espese.",
+    "Estira la masa en rectángulo, cubre con el relleno y enrolla.",
+    "Corta el rollo a lo largo, trenza las mitades con el corte hacia arriba y pon en el molde.",
+    "Fermenta 1–1,5 h y hornea a 175 °C 35–40 min.",
+    "Pinta con almíbar al salir."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Mantequilla en masa",
+    "ratio": "24 % de la harina",
+    "note": "Masa enriquecida."
+   },
+   {
+    "use": "Horno",
+    "ratio": "175 °C, 35–40 min",
+    "note": "Interior a 92–95 °C."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "70–80 % del peso de la harina",
+    "note": "Generoso."
+   }
+  ],
+  "variants": [
+   {
+    "id": "brioche",
+    "name": "Brioche",
+    "note": "La masa base."
+   },
+   {
+    "id": "rollos-de-canela",
+    "name": "Rollos de canela",
+    "note": "El mismo enrollado."
+   },
+   {
+    "id": "panes-trenzados",
+    "name": "Panes trenzados",
+    "note": "Otras trenzas."
+   }
+  ],
+  "keys": [
+   "Masa fría para estirar.",
+   "Relleno espeso, no líquido.",
+   "Corte limpio y trenzado con capas a la vista.",
+   "Fermentación completa.",
+   "Almíbar al salir."
+  ],
+  "errors": [
+   {
+    "p": "Relleno que se sale",
+    "fix": "Relleno líquido. Déjalo espesar."
+   },
+   {
+    "p": "Interior crudo",
+    "fix": "Horno corto. Comprueba 92–95 °C en el centro."
+   },
+   {
+    "p": "Capas pegadas",
+    "fix": "Masa caliente al trenzar. Enfríala."
+   }
+  ],
+  "history": "La babka viene de las comunidades judías de Polonia y Ucrania y se popularizó en otros países con la emigración.",
+  "uses": [
+   "Desayuno",
+   "Merienda",
+   "Base de torrija o pudin de pan",
+   "Pan dulce del día"
+  ],
+  "keep": "2–3 días envuelta a temperatura ambiente; congelada, 1 mes.",
+  "pro": "Haz una babka de algarroba y almendra para una versión de la isla. La del día anterior es perfecta para torrijas.",
+  "related": [
+   "brioche",
+   "rollos-de-canela",
+   "panes-trenzados",
+   "torrijas-y-postres-de-pan",
+   "postres-de-chocolate"
+  ]
+ },
+ {
+  "id": "xuixos",
+  "name": "Xuixos",
+  "name_en": "Xuixos (cream-filled fried pastry)",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "xuixo",
+   "chuchos",
+   "xuixo de girona",
+   "bollo frito relleno de crema"
+  ],
+  "summary": "Bollo de Girona: masa enriquecida enrollada en torno a crema pastelera, frita y rebozada en azúcar.",
+  "what": "El xuixo es una pieza de bollería tradicional de Girona: una masa dulce enriquecida, a veces ligeramente laminada, que envuelve un cilindro de crema pastelera o crema catalana. Se fríe hasta dorar y se reboza en azúcar. El reto está en que la crema sea firme para enrollar, que la masa quede bien cerrada y que el aceite esté a la temperatura justa para que se haga por dentro sin quemarse por fuera.",
+  "base": {
+   "for": "12 piezas",
+   "items": [
+    [
+     "Harina de fuerza",
+     "500 g"
+    ],
+    [
+     "Leche",
+     "200 g"
+    ],
+    [
+     "Huevo",
+     "1"
+    ],
+    [
+     "Azúcar",
+     "60 g"
+    ],
+    [
+     "Levadura fresca",
+     "20 g"
+    ],
+    [
+     "Mantequilla",
+     "60 g"
+    ],
+    [
+     "Sal",
+     "8 g"
+    ],
+    [
+     "Crema pastelera espesa y fría",
+     "500 g"
+    ],
+    [
+     "Azúcar para rebozar",
+     "el necesario"
+    ]
+   ],
+   "steps": [
+    "Haz una masa enriquecida y fermenta 1 h; enfría.",
+    "Estira la masa a 4 mm y corta rectángulos de 10 × 12 cm.",
+    "Pon un cilindro de crema fría y enrolla, sellando bien los bordes.",
+    "Fermenta 45–60 min tapados.",
+    "Fríe a 170–175 °C, girando, hasta dorar (5–6 min).",
+    "Escurre y reboza en azúcar todavía calientes."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fritura",
+    "ratio": "170–175 °C",
+    "note": "Dorado y hecho por dentro."
+   },
+   {
+    "use": "Crema por pieza",
+    "ratio": "35–40 g",
+    "note": "Espesa y fría."
+   },
+   {
+    "use": "Grosor de masa",
+    "ratio": "4 mm",
+    "note": "Para cerrar bien."
+   }
+  ],
+  "variants": [
+   {
+    "id": "berlinas-y-donuts",
+    "name": "Berlinas",
+    "note": "Bollería frita rellena."
+   },
+   {
+    "id": "crema-pastelera",
+    "name": "Crema pastelera",
+    "note": "El relleno."
+   },
+   {
+    "id": null,
+    "name": "Crema catalana quemada",
+    "note": "Un acabado con azúcar quemado."
+   }
+  ],
+  "keys": [
+   "Crema muy espesa y fría.",
+   "Bordes bien sellados.",
+   "Fermentación justa.",
+   "Aceite a temperatura constante.",
+   "Azúcar en caliente."
+  ],
+  "errors": [
+   {
+    "p": "La crema se sale al freír",
+    "fix": "Sellado débil. Sella y deja la junta abajo."
+   },
+   {
+    "p": "Crudos por dentro",
+    "fix": "Aceite muy caliente. Baja a 170 °C."
+   },
+   {
+    "p": "Aceitosos",
+    "fix": "Aceite frío. Sube a 170–175 °C."
+   }
+  ],
+  "history": "El xuixo es un dulce característico de Girona desde principios del siglo XX y forma parte de su identidad pastelera.",
+  "uses": [
+   "Desayuno y merienda",
+   "Bollería de fin de semana",
+   "Petit four en miniatura"
+  ],
+  "keep": "Mejor el mismo día. La crema obliga a guardarlos en frío si no se comen en unas horas.",
+  "pro": "Haz miniaturas de 4–5 cm para un final de menú: fríelas al momento y sírvelas templadas.",
+  "related": [
+   "berlinas-y-donuts",
+   "crema-pastelera",
+   "brioche",
+   "churros-y-masas-fritas",
+   "crema-catalana-y-flan"
+  ]
+ },
+ {
+  "id": "bunuelos-de-viento",
+  "name": "Buñuelos de viento",
+  "name_en": "Choux fritters",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "bunuelo de viento",
+   "bunuelos rellenos",
+   "bunyols de vent",
+   "bunuelos de todos los santos"
+  ],
+  "summary": "Buñuelos de masa choux fritos, huecos por dentro, rellenos de crema, nata o trufa: el dulce de Todos los Santos.",
+  "what": "Los buñuelos de viento son bolitas de masa choux fritas en aceite: al freír se hinchan y quedan huecas, ligeras y doradas. Se rellenan de crema pastelera, nata, trufa o crema de limón, y se espolvorean con azúcar. Son típicos de Todos los Santos en buena parte de España. En Baleares y Cataluña conviven con los bunyols de masa fermentada, que son otra receta. La masa choux está en [[pasta-choux]].",
+  "base": {
+   "for": "40 buñuelos",
+   "items": [
+    [
+     "Agua o leche",
+     "250 g"
+    ],
+    [
+     "Mantequilla",
+     "100 g"
+    ],
+    [
+     "Sal",
+     "2 g"
+    ],
+    [
+     "Azúcar",
+     "10 g"
+    ],
+    [
+     "Harina",
+     "150 g"
+    ],
+    [
+     "Huevos",
+     "4 (unos 220 g)"
+    ],
+    [
+     "Relleno (crema pastelera o nata)",
+     "500 g"
+    ],
+    [
+     "Ralladura de limón",
+     "1"
+    ]
+   ],
+   "steps": [
+    "Hierve agua, mantequilla, sal, azúcar y ralladura.",
+    "Añade la harina de golpe y seca la masa 1–2 min.",
+    "Enfría un poco e incorpora los huevos uno a uno.",
+    "Fríe porciones de cucharilla en aceite a 160–170 °C; se giran solas al hincharse.",
+    "Escurre, enfría y rellena con manga.",
+    "Espolvorea azúcar glas."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fritura",
+    "ratio": "160–170 °C",
+    "note": "Más baja que la habitual para que se hinchen."
+   },
+   {
+    "use": "Porción",
+    "ratio": "8–10 g de masa",
+    "note": "Crecen el doble o más."
+   },
+   {
+    "use": "Relleno",
+    "ratio": "10–12 g por buñuelo",
+    "note": "Con boquilla fina."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pasta-choux",
+    "name": "Masa choux",
+    "note": "La base."
+   },
+   {
+    "id": "orelletes-y-bunyols",
+    "name": "Bunyols",
+    "note": "Buñuelos fermentados de la isla."
+   },
+   {
+    "id": "bunuelos-de-calabaza",
+    "name": "Buñuelos de calabaza",
+    "note": "Con verdura."
+   }
+  ],
+  "keys": [
+   "Masa choux bien secada.",
+   "Aceite no muy caliente.",
+   "Porciones pequeñas.",
+   "Rellenar en frío.",
+   "Servir en el día."
+  ],
+  "errors": [
+   {
+    "p": "No se hinchan",
+    "fix": "Aceite muy caliente o masa blanda. Baja el aceite y revisa el huevo."
+   },
+   {
+    "p": "Crudos por dentro",
+    "fix": "Fritura corta. Deja que se doren del todo."
+   },
+   {
+    "p": "Aceitosos",
+    "fix": "Aceite frío. Mantén 160–170 °C."
+   }
+  ],
+  "history": "Los buñuelos de viento son un dulce de Todos los Santos en muchas zonas de España; la masa choux frita aparece en recetarios desde hace siglos.",
+  "uses": [
+   "Todos los Santos",
+   "Petit fours rellenos",
+   "Postre con chocolate a la taza",
+   "Mesa de dulces"
+  ],
+  "keep": "Sin rellenar, 1 día en lata. Rellenos de crema, en frío y el mismo día.",
+  "pro": "Rellénalos justo antes de servir para que no se ablanden; una crema de limón o de algarroba les da un toque propio.",
+  "related": [
+   "pasta-choux",
+   "orelletes-y-bunyols",
+   "crema-pastelera",
+   "chocolate-a-la-taza",
+   "churros-y-masas-fritas"
+  ]
+ },
+ {
+  "id": "plum-cake-y-cakes-de-fruta",
+  "name": "Plum cake y cakes de fruta",
+  "name_en": "Fruit loaf cakes",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "plum cake",
+   "cake de frutas",
+   "bizcocho de frutas confitadas",
+   "cake ingles",
+   "cake de fruta seca"
+  ],
+  "summary": "Cakes en molde alargado con fruta seca o confitada macerada en licor o té: masa de mantequilla, cocción lenta y buena conservación.",
+  "what": "El plum cake o cake de frutas es un bizcocho denso de mantequilla, azúcar, huevo y harina cargado de fruta seca y confitada, a menudo macerada en ron, brandy o té. Se hornea en molde alargado a temperatura moderada y mejora uno o dos días después. Es una masa de batido por cremado: la mantequilla y el azúcar se baten para meter aire. La fruta se enharina un poco para que no se hunda.",
+  "base": {
+   "for": "1 molde de 25 cm",
+   "items": [
+    [
+     "Mantequilla blanda",
+     "180 g"
+    ],
+    [
+     "Azúcar",
+     "150 g"
+    ],
+    [
+     "Huevos",
+     "3"
+    ],
+    [
+     "Harina",
+     "220 g"
+    ],
+    [
+     "Levadura química",
+     "6 g"
+    ],
+    [
+     "Fruta seca y confitada (pasas, higo, piel confitada)",
+     "250 g"
+    ],
+    [
+     "Ron o té fuerte para macerar",
+     "60 g"
+    ],
+    [
+     "Sal",
+     "una pizca"
+    ]
+   ],
+   "steps": [
+    "Macera la fruta en el licor o té al menos 2 h.",
+    "Bate la mantequilla con el azúcar hasta blanquear.",
+    "Añade los huevos uno a uno.",
+    "Incorpora la harina tamizada con la levadura y la sal.",
+    "Escurre la fruta, enharínala un poco y mézclala.",
+    "Hornea en molde forrado a 160–170 °C 55–65 min, hasta que un palillo salga limpio."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Fruta",
+    "ratio": "100–120 % del peso de la harina",
+    "note": "Cake cargado."
+   },
+   {
+    "use": "Horno",
+    "ratio": "160–170 °C",
+    "note": "Cocción lenta y pareja."
+   },
+   {
+    "use": "Mantequilla : azúcar : huevo : harina",
+    "ratio": "1 : 0,8 : 0,9 : 1,2",
+    "note": "Aprox."
+   }
+  ],
+  "variants": [
+   {
+    "id": "bizcochos-humedos",
+    "name": "Bizcochos húmedos",
+    "note": "Otros cakes de molde."
+   },
+   {
+    "id": "stollen",
+    "name": "Stollen",
+    "note": "Pan de fruta fermentado."
+   },
+   {
+    "id": "pan-de-higo-y-dulces-de-fruta-seca",
+    "name": "Con higo de la isla",
+    "note": "Fruta local."
+   }
+  ],
+  "keys": [
+   "Fruta macerada y escurrida.",
+   "Cremado bien hecho.",
+   "Fruta enharinada para que no se hunda.",
+   "Horno moderado.",
+   "Reposar un día."
+  ],
+  "errors": [
+   {
+    "p": "Fruta en el fondo",
+    "fix": "Masa blanda o fruta mojada. Escurre y enharina."
+   },
+   {
+    "p": "Raja quemada y centro crudo",
+    "fix": "Horno fuerte. Baja la temperatura y alarga."
+   },
+   {
+    "p": "Seco",
+    "fix": "Horno largo. Comprueba con palillo y pinta con almíbar."
+   }
+  ],
+  "history": "Los cakes de fruta son tradicionales en Gran Bretaña y se extendieron por Europa en el siglo XIX.",
+  "uses": [
+   "Desayuno",
+   "Café",
+   "Regalo",
+   "Base de postres de invierno"
+  ],
+  "keep": "Envuelto, 1 semana a temperatura ambiente; mejora con los días.",
+  "pro": "Haz una versión con higo seco, almendra y piel de naranja de la isla macerados en hierbas ibicencas.",
+  "related": [
+   "bizcochos-humedos",
+   "stollen",
+   "citricos-confitados",
+   "pan-de-higo-y-dulces-de-fruta-seca",
+   "bizcochos"
+  ]
+ },
+ {
+  "id": "postres-de-melon-y-sandia",
+  "name": "Postres de melón y sandía",
+  "name_en": "Melon and watermelon desserts",
+  "cat": "dulce",
+  "group": "Fruta",
+  "aka": [
+   "postre de melon",
+   "postre de sandia",
+   "sopa de melon dulce",
+   "granizado de sandia",
+   "sandia prensada"
+  ],
+  "summary": "Postres frescos de verano con melón y sandía: sopas frías, granizados, sorbetes, fruta prensada y combinaciones con hierbas, cítricos y lácteos.",
+  "what": "El melón y la sandía son las frutas del verano en la isla y dan postres frescos con poco trabajo. Tienen mucha agua y un dulzor suave, así que piden acidez (lima, limón), hierbas (menta, albahaca, hierbaluisa) y a veces un punto salado. La sandía prensada al vacío cambia de textura y color; el melón triturado se convierte en sopa o en granizado. Lo importante es la fruta: madura, fría y del día.",
+  "base": {
+   "for": "Sopa fría de melón, 6 raciones",
+   "items": [
+    [
+     "Melón maduro pelado",
+     "800 g"
+    ],
+    [
+     "Zumo de lima",
+     "30 g"
+    ],
+    [
+     "Azúcar o miel (según la fruta)",
+     "0–40 g"
+    ],
+    [
+     "Hojas de menta",
+     "6–8"
+    ],
+    [
+     "Yogur o helado de yogur",
+     "para servir"
+    ]
+   ],
+   "steps": [
+    "Tritura el melón con la lima, el endulzante y la menta.",
+    "Cuela y enfría bien.",
+    "Prueba y ajusta acidez.",
+    "Sirve muy fría con una quenelle de yogur o helado y dados de sandía."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Granizado de sandía",
+    "ratio": "1 kg de zumo : 60–100 g de azúcar : 20 g de lima",
+    "note": "Rascar cada 30 min."
+   },
+   {
+    "use": "Servicio",
+    "ratio": "4–6 °C",
+    "note": "Muy frío."
+   },
+   {
+    "use": "Ácido",
+    "ratio": "2–4 % del peso de la fruta",
+    "note": "Lima o limón."
+   }
+  ],
+  "variants": [
+   {
+    "id": "helados-sin-maquina",
+    "name": "Granizados",
+    "note": "Sin máquina."
+   },
+   {
+    "id": "frutas-maceradas",
+    "name": "Frutas maceradas",
+    "note": "En almíbar de hierbas."
+   },
+   {
+    "id": "vacio-de-verduras-y-frutas",
+    "name": "Sandía prensada",
+    "note": "Al vacío."
+   }
+  ],
+  "keys": [
+   "Fruta madura y fría.",
+   "Acidez para despertar.",
+   "Hierbas frescas.",
+   "Poco azúcar.",
+   "Servir enseguida."
+  ],
+  "errors": [
+   {
+    "p": "Sopa sosa",
+    "fix": "Fruta poco madura o sin ácido. Ajusta con lima."
+   },
+   {
+    "p": "Granizado duro",
+    "fix": "Poco azúcar o sin rascar. Rasca cada 30 min."
+   },
+   {
+    "p": "Sandía harinosa",
+    "fix": "Pasada. Elige piezas firmes y pesadas."
+   }
+  ],
+  "history": "Melón y sandía se cultivan en el Mediterráneo desde hace siglos y son el postre de verano por excelencia en las casas.",
+  "uses": [
+   "Postre de verano",
+   "Prepostre",
+   "Granizados",
+   "Menú infantil"
+  ],
+  "keep": "Sopa: 1 día en frío. Granizado: 1 semana congelado. Fruta cortada: el mismo día.",
+  "pro": "Un granizado de sandía con un punto de sal y lima es un prepostre muy refrescante para el verano de la isla.",
+  "related": [
+   "helados-sin-maquina",
+   "frutas-maceradas",
+   "melon-y-sandia",
+   "postres-de-fruta-por-temporada",
+   "helado-de-yogur"
+  ]
+ },
+ {
+  "id": "profiteroles",
+  "name": "Profiteroles",
+  "name_en": "Profiteroles",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "profiterol",
+   "profiteroles con chocolate",
+   "choux rellenos de helado",
+   "chouquettes"
+  ],
+  "summary": "Bolitas de masa choux horneadas y rellenas de nata, crema o helado, servidas con salsa de chocolate caliente: un postre al plato clásico.",
+  "what": "Los profiteroles son pequeñas piezas de masa choux horneada, rellenas de crema, nata o helado de vainilla y cubiertas con salsa de chocolate caliente. El contraste frío-caliente es lo que los hace especiales. Las chouquettes son su versión sin relleno, con azúcar perlado. Un craquelin (masa de mantequilla, azúcar y harina) encima da una superficie redonda y crujiente.",
+  "base": {
+   "for": "30 profiteroles",
+   "items": [
+    [
+     "Masa choux",
+     "500 g"
+    ],
+    [
+     "Craquelin (mantequilla, azúcar moreno y harina a partes iguales)",
+     "150 g"
+    ],
+    [
+     "Helado de vainilla",
+     "600 g"
+    ],
+    [
+     "Salsa de chocolate",
+     "300 g"
+    ]
+   ],
+   "steps": [
+    "Escudilla bolitas de 3 cm de masa choux.",
+    "Cubre cada una con un disco fino de craquelin congelado.",
+    "Hornea a 170–180 °C 25–30 min, sin abrir el horno al principio.",
+    "Deja enfriar y abre por la mitad o pincha por abajo.",
+    "Rellena de helado al momento.",
+    "Sirve con la salsa de chocolate caliente."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Horno",
+    "ratio": "170–180 °C, 25–30 min",
+    "note": "Secos por dentro."
+   },
+   {
+    "use": "Salsa de chocolate",
+    "ratio": "50–60 °C",
+    "note": "Caliente al servir."
+   },
+   {
+    "use": "Por ración",
+    "ratio": "3 piezas",
+    "note": "Con 20 g de helado cada una."
+   }
+  ],
+  "variants": [
+   {
+    "id": "pasta-choux",
+    "name": "Masa choux",
+    "note": "La base."
+   },
+   {
+    "id": "bunuelos-de-viento",
+    "name": "Buñuelos de viento",
+    "note": "La versión frita."
+   },
+   {
+    "id": "salsas-dulces",
+    "name": "Salsas dulces",
+    "note": "Chocolate, caramelo, toffee."
+   }
+  ],
+  "keys": [
+   "Choux bien secos.",
+   "Craquelin para forma y textura.",
+   "Rellenar al momento.",
+   "Salsa caliente.",
+   "Contraste frío-caliente."
+  ],
+  "errors": [
+   {
+    "p": "Choux blandos",
+    "fix": "Poco horno. Sécalos bien."
+   },
+   {
+    "p": "Se hunden",
+    "fix": "Horno abierto pronto. No abras hasta que se fijen."
+   },
+   {
+    "p": "Helado derretido",
+    "fix": "Rellenos con antelación. Al momento."
+   }
+  ],
+  "history": "Los profiteroles son un clásico de la pastelería francesa; con helado y chocolate caliente se popularizaron en los restaurantes del siglo XX.",
+  "uses": [
+   "Postre al plato",
+   "Petit fours",
+   "Mesa de dulces",
+   "Postres para compartir"
+  ],
+  "keep": "Choux horneados: 2 días en lata o congelados 1 mes; se recuperan 5 min en el horno.",
+  "pro": "Rellena con helado de almendra y salsa de chocolate con algarroba para una versión de la isla. En postre al plato, monta tres piezas en el pase y vierte la salsa de chocolate en la mesa, delante del comensal, para que se vea el contraste caliente-frío. Las chouquettes con azúcar perlado son, además, un petit four muy fácil de hacer.",
+  "related": [
+   "pasta-choux",
+   "bunuelos-de-viento",
+   "salsas-dulces",
+   "helado-de-vainilla",
+   "postres-helados-montados"
+  ]
+ },
+ {
+  "id": "postres-de-granada",
+  "name": "Postres de granada",
+  "name_en": "Pomegranate desserts",
+  "cat": "dulce",
+  "group": "Fruta",
+  "aka": [
+   "granada de postre",
+   "granizado de granada",
+   "gelatina de granada",
+   "granos de granada",
+   "zumo de granada"
+  ],
+  "summary": "La granada de otoño en postre: granos frescos como acabado, zumo en granizados, gelatinas y sorbetes, y su acidez para equilibrar cremas y chocolate.",
+  "what": "La granada madura en otoño y se da bien en los huertos de la isla. Sus granos aportan color, frescor y un crujido jugoso; su zumo, una acidez y un color intensos. En postre funciona como acabado sobre cremas, yogur o chocolate, y como base de granizados, sorbetes y gelatinas. Combina con naranja, almendra, cardamomo, rosa y miel. Lo laborioso es desgranarla sin amargor de la membrana blanca.",
+  "base": {
+   "for": "Granizado de granada, 6 raciones",
+   "items": [
+    [
+     "Zumo de granada colado",
+     "600 g"
+    ],
+    [
+     "Azúcar",
+     "60–90 g"
+    ],
+    [
+     "Zumo de naranja o limón",
+     "40 g"
+    ],
+    [
+     "Agua de azahar (opcional)",
+     "unas gotas"
+    ]
+   ],
+   "steps": [
+    "Desgrana la granada golpeando la mitad boca abajo sobre un cuenco.",
+    "Exprime los granos en prensa suave o tritura apenas y cuela, sin romper las pepitas.",
+    "Disuelve el azúcar en el zumo con el cítrico.",
+    "Congela en bandeja y rasca cada 30 min durante 3 h.",
+    "Sirve con granos frescos y yogur o crema de almendra."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Granizado",
+    "ratio": "10–15 % de azúcar sobre el zumo",
+    "note": "Según la granada."
+   },
+   {
+    "use": "Gelatina de granada",
+    "ratio": "1,5–2 % de gelatina",
+    "note": "Tierna."
+   },
+   {
+    "use": "Granos por ración",
+    "ratio": "15–25 g",
+    "note": "Como acabado."
+   }
+  ],
+  "variants": [
+   {
+    "id": "granada-y-membrillo",
+    "name": "Granada y membrillo",
+    "note": "El producto."
+   },
+   {
+    "id": "gelatinas-de-fruta",
+    "name": "Gelatinas",
+    "note": "Con zumo de granada."
+   },
+   {
+    "id": "helados-sin-maquina",
+    "name": "Granizado",
+    "note": "La técnica."
+   }
+  ],
+  "keys": [
+   "Fruta madura y pesada.",
+   "Sin membrana blanca.",
+   "No triturar las pepitas.",
+   "Acidez como aliada.",
+   "Granos frescos como acabado."
+  ],
+  "errors": [
+   {
+    "p": "Zumo amargo",
+    "fix": "Pepitas trituradas o membrana. Exprime suave y cuela."
+   },
+   {
+    "p": "Manchas en todo",
+    "fix": "Desgranar sin cuidado. Hazlo bajo agua o en cuenco."
+   },
+   {
+    "p": "Granizado duro",
+    "fix": "Poco azúcar o sin rascar."
+   }
+  ],
+  "history": "La granada se cultiva en el Mediterráneo desde la Antigüedad y es muy presente en las cocinas de Oriente Medio y del sur de España.",
+  "uses": [
+   "Postres de otoño",
+   "Acabado de cremas y yogur",
+   "Granizados y sorbetes",
+   "Con chocolate"
+  ],
+  "keep": "Granos: 3 días en frío. Zumo: 2 días en frío o congelado.",
+  "pro": "Unos granos de granada sobre un cremoso de chocolate o un menjar blanc dan color, acidez y crujido con nada de trabajo.",
+  "related": [
+   "granada-y-membrillo",
+   "gelatinas-de-fruta",
+   "helados-sin-maquina",
+   "postres-de-fruta-por-temporada",
+   "menjar-blanc"
+  ]
+ },
+ {
+  "id": "pan-de-leche-japones",
+  "name": "Pan de leche japonés",
+  "name_en": "Japanese milk bread",
+  "cat": "dulce",
+  "group": "Masas",
+  "aka": [
+   "shokupan",
+   "pan de hokkaido",
+   "tangzhong",
+   "yudane",
+   "pan de leche esponjoso"
+  ],
+  "summary": "Pan de molde dulce muy tierno gracias al tangzhong, una papilla de harina y leche cocida que retiene agua y alarga la vida del pan.",
+  "what": "El pan de leche japonés es un pan de molde suave, esponjoso y algo dulce. Su secreto es el tangzhong: una parte de la harina se cuece con leche o agua hasta formar una papilla que gelatiniza el almidón. Así la masa retiene más agua, el pan sale muy tierno y aguanta varios días sin endurecerse. Sirve para tostadas, sándwiches finos, torrijas y como base de bollería suave.",
+  "base": {
+   "for": "1 molde de 1 kg",
+   "items": [
+    [
+     "Tangzhong: harina de fuerza y leche",
+     "25 g y 125 g"
+    ],
+    [
+     "Harina de fuerza",
+     "475 g"
+    ],
+    [
+     "Leche",
+     "200 g"
+    ],
+    [
+     "Huevo",
+     "1"
+    ],
+    [
+     "Azúcar",
+     "50 g"
+    ],
+    [
+     "Levadura fresca",
+     "15 g"
+    ],
+    [
+     "Sal",
+     "9 g"
+    ],
+    [
+     "Mantequilla blanda",
+     "50 g"
+    ]
+   ],
+   "steps": [
+    "Cuece la harina del tangzhong con la leche, removiendo, hasta 65 °C y textura de papilla; enfría.",
+    "Amasa el resto de ingredientes (menos la mantequilla) con el tangzhong.",
+    "Añade la mantequilla y amasa hasta prueba de membrana.",
+    "Fermenta 1 h, divide en 3–4 bolas, estíralas y enróllalas.",
+    "Ponlas en el molde y fermenta hasta que llegue al borde.",
+    "Hornea a 170–180 °C 30–35 min."
+   ]
+  },
+  "ratios": [
+   {
+    "use": "Tangzhong",
+    "ratio": "1 parte de harina : 5 de líquido",
+    "note": "Cocido a 65 °C."
+   },
+   {
+    "use": "Harina en tangzhong",
+    "ratio": "5–10 % del total",
+    "note": "Más, masa más pegajosa."
+   },
+   {
+    "use": "Horno",
+    "ratio": "170–180 °C",
+    "note": "Corteza fina y dorada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "brioche",
+    "name": "Brioche",
+    "note": "Masa más rica en mantequilla."
+   },
+   {
+    "id": "bollos-suizos",
+    "name": "Bollos suizos",
+    "note": "Bollería de leche."
+   },
+   {
+    "id": "torrijas-y-postres-de-pan",
+    "name": "Torrijas",
+    "note": "El mejor pan para ellas."
+   }
+  ],
+  "keys": [
+   "Tangzhong a 65 °C y frío antes de usar.",
+   "Amasado largo.",
+   "Masa pegajosa pero elástica.",
+   "Fermentación completa en molde.",
+   "Horno moderado."
+  ],
+  "errors": [
+   {
+    "p": "Pan denso",
+    "fix": "Amasado corto o poca fermentación."
+   },
+   {
+    "p": "Masa imposible de manejar",
+    "fix": "Demasiado tangzhong. Ajusta a 5–10 %."
+   },
+   {
+    "p": "Corteza oscura",
+    "fix": "Horno fuerte. Baja o cubre al final."
+   }
+  ],
+  "history": "El método del tangzhong se popularizó en Asia oriental y el pan de leche japonés se extendió por todo el mundo en las últimas décadas.",
+  "uses": [
+   "Torrijas",
+   "Tostadas de desayuno",
+   "Sándwiches dulces de fruta y nata",
+   "Pan de servicio dulce"
+  ],
+  "keep": "3–4 días envuelto a temperatura ambiente; congelado en rebanadas, 1 mes.",
+  "pro": "Usa el pan de leche del día anterior para torrijas: absorbe la leche sin deshacerse y queda muy cremoso.",
+  "related": [
+   "brioche",
+   "bollos-suizos",
+   "torrijas-y-postres-de-pan",
+   "masa-madre",
+   "pan-y-focaccia"
+  ]
  }
 ]

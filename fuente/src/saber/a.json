@@ -7286,5 +7286,945 @@
       "atun-rojo-y-bonito",
       "cadena-de-frio"
     ]
+  },
+  {
+    "id": "salsa-lionesa",
+    "name": "Salsa lionesa",
+    "name_en": "Lyonnaise sauce",
+    "aka": [
+      "lyonnaise",
+      "salsa de cebolla",
+      "sauce lyonnaise",
+      "salsa de cebolla y vino blanco"
+    ],
+    "cat": "salsas",
+    "group": "Derivadas de la española",
+    "summary": "Cebolla en juliana dorada en mantequilla, reducida con vino blanco y vinagre y mojada con demi-glace: salsa oscura, dulce y ácida para carnes, hígado y patatas.",
+    "what": "Es una derivada de la [[demi-glace]] construida sobre cebolla. Se cocina la cebolla en juliana fina con mantequilla, despacio, hasta que esté dorada y dulce; se desglasa con vino blanco y un poco de vinagre, se reduce y se moja con demi-glace. Se cuece unos minutos y se sirve con la cebolla, sin colar, o colada si se quiere fina.\n\nEl dulzor de la [[caramelizacion-de-verduras|cebolla dorada]] y la acidez del vinagre la hacen ideal para carnes de sabor fuerte, hígado, salchichas, carnes asadas del día anterior y patatas salteadas. Es la salsa de los platos «a la lionesa», con cebolla como protagonista. Para la cebolla, ver [[cebolla-y-ajo]].",
+    "base": {
+      "for": "unos 400 ml",
+      "items": [
+        [
+          "Cebolla en juliana fina",
+          "300 g"
+        ],
+        [
+          "Mantequilla",
+          "30 g"
+        ],
+        [
+          "Vino blanco seco",
+          "100 ml"
+        ],
+        [
+          "Vinagre de vino blanco",
+          "30 ml"
+        ],
+        [
+          "Demi-glace",
+          "300 ml"
+        ],
+        [
+          "Perejil picado",
+          "5 g"
+        ],
+        [
+          "Sal y pimienta",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Cocina la cebolla en la mantequilla a fuego medio-bajo, removiendo, hasta que esté dorada y blanda, 25–35 minutos.",
+        "Desglasa con el vino y el vinagre y reduce hasta casi secar.",
+        "Moja con la demi-glace y cuece a fuego suave 8–10 minutos.",
+        "Sirve con la cebolla o cuélala si la quieres lisa.",
+        "Termina con perejil y ajusta de sal y pimienta."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Cebolla",
+        "ratio": "300 g por cada 300 ml de demi-glace",
+        "note": "Salsa con mucha cebolla."
+      },
+      {
+        "use": "Ración",
+        "ratio": "50–60 ml",
+        "note": "Con la cebolla."
+      },
+      {
+        "use": "Versión rápida",
+        "ratio": "Con jugo de carne en lugar de demi-glace",
+        "note": "Más ligera."
+      },
+      {
+        "use": "Acidez",
+        "ratio": "30 ml de vinagre por cada 300 g de cebolla",
+        "note": "Ajustar al gusto."
+      }
+    ],
+    "variants": [
+      {
+        "id": "demi-glace",
+        "name": "Demi-glace",
+        "note": "La base."
+      },
+      {
+        "id": "salsa-diabla",
+        "name": "Diabla",
+        "note": "Otra derivada ácida."
+      },
+      {
+        "id": "cebolla-confitada",
+        "name": "Cebolla confitada",
+        "note": "La cebolla sin salsa."
+      },
+      {
+        "id": null,
+        "name": "Patatas a la lionesa",
+        "note": "Patatas salteadas con cebolla dorada."
+      }
+    ],
+    "keys": [
+      "Cebolla dorada despacio, no quemada.",
+      "Vinagre para equilibrar el dulzor.",
+      "Reducir bien antes de mojar.",
+      "Con cebolla o colada, según el plato.",
+      "Perejil al final."
+    ],
+    "errors": [
+      {
+        "p": "Salsa amarga",
+        "fix": "Cebolla quemada. Fuego más bajo y más tiempo."
+      },
+      {
+        "p": "Salsa empalagosa",
+        "fix": "Falta ácido. Añade unas gotas de vinagre."
+      },
+      {
+        "p": "Cebolla cruda en la salsa",
+        "fix": "Poco tiempo de cocción. Respeta los 25–35 minutos."
+      }
+    ],
+    "history": "Forma parte de las derivadas clásicas de la salsa española en la cocina francesa. Lyon, ciudad de tradición gastronómica, da nombre a muchos platos con cebolla.",
+    "uses": [
+      "Hígado y casquería",
+      "Salchichas y carnes asadas",
+      "Restos de carne",
+      "Patatas salteadas"
+    ],
+    "keep": "4 días en frío; 2 meses congelada. Se regenera con un hervor.",
+    "pro": "Ten la cebolla dorada en tanda; reduce con vino y demi-glace por servicio.",
+    "related": [
+      "demi-glace",
+      "espanola",
+      "cebolla-y-ajo",
+      "caramelizacion-de-verduras",
+      "cebolla-confitada",
+      "casqueria"
+    ]
+  },
+  {
+    "id": "punto-del-pescado",
+    "name": "Punto del pescado",
+    "name_en": "Fish doneness",
+    "aka": [
+      "temperatura del pescado",
+      "pescado jugoso",
+      "pescado en su punto",
+      "lascas",
+      "albúmina del salmón"
+    ],
+    "cat": "conceptos",
+    "group": "Fundamentos",
+    "summary": "Por qué el pescado se cocina a temperaturas mucho más bajas que la carne, qué pasa en cada grado y cómo saber el punto sin pasarse.",
+    "what": "La carne del pescado es distinta a la de los animales de tierra: sus fibras son cortas, están separadas en láminas por un colágeno muy débil, y sus proteínas se cuajan a menos temperatura. Por eso un pescado se pasa en minutos y se seca mucho antes que la carne. Con 45–50 °C en el centro está translúcido y nacarado; hacia 55 °C se vuelve opaco y jugoso, se separa en lascas; por encima de 60–65 °C empieza a soltar jugo, a encoger y a secarse.\n\nEl pescado graso aguanta algo más que el blanco y magro. La albúmina blanca que asoma en un lomo de salmón es proteína que salió por calor alto: indica que se cocinó deprisa. El punto poco hecho exige pescado congelado antes por el anisakis, o llegar al menos a 60 °C en el centro. Ver [[punto-de-la-carne]] y [[cadena-de-frio]].",
+    "base": {
+      "for": "Temperaturas en el centro",
+      "items": [
+        [
+          "Translúcido, nacarado",
+          "45–50 °C"
+        ],
+        [
+          "Opaco, jugoso, en lascas",
+          "52–56 °C"
+        ],
+        [
+          "Hecho y aún jugoso",
+          "58–60 °C"
+        ],
+        [
+          "Seco, fibroso",
+          "más de 65 °C"
+        ],
+        [
+          "Mata el anisakis por calor",
+          "60 °C en el centro al menos 1 minuto"
+        ],
+        [
+          "Pescado para poco hecho",
+          "congelado antes a −20 °C 24 horas en toda la pieza"
+        ]
+      ],
+      "steps": [
+        "Saca el pescado de la cámara un poco antes para que el centro no esté helado.",
+        "Cocina a fuego moderado o retira antes: el calor residual sube 2–4 °C.",
+        "Comprueba con sonda o con una aguja: debe entrar sin resistencia y salir tibia.",
+        "Mira la espina central en piezas enteras: se separa limpia cuando está.",
+        "Para servir poco hecho, usa solo pescado congelado antes."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Lomo de merluza o lubina",
+        "ratio": "52–55 °C en el centro",
+        "note": "Jugoso y en lascas."
+      },
+      {
+        "use": "Atún o bonito marcado",
+        "ratio": "Centro a 40–45 °C",
+        "note": "Solo si se congeló antes."
+      },
+      {
+        "use": "Salmón",
+        "ratio": "48–52 °C",
+        "note": "Sin albúmina blanca."
+      },
+      {
+        "use": "Pescado entero a la brasa",
+        "ratio": "56–60 °C junto a la espina",
+        "note": "Se separa limpia."
+      }
+    ],
+    "variants": [
+      {
+        "id": "punto-de-la-carne",
+        "name": "Punto de la carne",
+        "note": "La comparación."
+      },
+      {
+        "id": "pescado-entero",
+        "name": "Pescado entero",
+        "note": "Punto junto a la espina."
+      },
+      {
+        "id": "baja-temperatura",
+        "name": "Baja temperatura",
+        "note": "Precisión en el punto."
+      },
+      {
+        "id": "coagulacion-de-proteinas",
+        "name": "Proteínas",
+        "note": "Por qué cuaja antes."
+      }
+    ],
+    "keys": [
+      "El pescado se cocina a menos temperatura que la carne.",
+      "Unos grados separan jugoso de seco.",
+      "El calor residual cuenta.",
+      "Albúmina blanca: calor demasiado fuerte.",
+      "Poco hecho, solo con pescado congelado antes."
+    ],
+    "errors": [
+      {
+        "p": "Pescado seco y fibroso",
+        "fix": "Pasado de temperatura. Retira antes y deja que el calor residual termine."
+      },
+      {
+        "p": "Salmón con espuma blanca",
+        "fix": "Fuego demasiado fuerte. Cocina más suave."
+      },
+      {
+        "p": "Centro crudo y frío",
+        "fix": "Pieza helada. Atempera antes y controla con sonda."
+      }
+    ],
+    "history": "Las cocinas de costa siempre han sabido que el pescado se pasa enseguida. Los termómetros de sonda y la baja temperatura han permitido fijar el punto en grados.",
+    "uses": [
+      "Pescado a la brasa, plancha y horno",
+      "Lomos y piezas enteras",
+      "Baja temperatura",
+      "Escalfados"
+    ],
+    "keep": "No aplica: es un principio.",
+    "pro": "Escribe el punto en grados de cada pescado de la carta y ten la sonda en la partida. El pescado que se sirve poco hecho sale siempre del congelador.",
+    "related": [
+      "punto-de-la-carne",
+      "pescado-entero",
+      "coagulacion-de-proteinas",
+      "baja-temperatura",
+      "cadena-de-frio",
+      "transferencia-de-calor"
+    ]
+  },
+  {
+    "id": "tecnologia-de-barreras",
+    "name": "Conservar sumando barreras",
+    "name_en": "Hurdle technology",
+    "aka": [
+      "tecnología de barreras",
+      "obstáculos a los microbios",
+      "conservar combinando",
+      "reducir sal o azúcar con seguridad"
+    ],
+    "cat": "conceptos",
+    "group": "Fundamentos",
+    "summary": "La conservación funciona sumando varios obstáculos para los microbios: frío, sal, azúcar, ácido, calor, secado, grasa o fermentación. Si se quita uno, hay que poner otro.",
+    "what": "Pocas elaboraciones se conservan por una sola razón. Un jamón aguanta por la sal, el secado, el frío de sus primeras semanas y el tiempo. Un escabeche, por el vinagre, la cocción y la capa de aceite. Una confitura, por el azúcar, el ácido de la fruta, el calor y el cierre del bote. Cada factor por sí solo no bastaría; juntos, los microbios no pueden crecer. Es lo que se llama conservar con barreras.\n\nEsto importa en la cocina creativa: cuando se baja la sal de un curado, el azúcar de una confitura o el vinagre de un encurtido para que sepan mejor, se quita una barrera y hay que compensar con otra, casi siempre el frío y un consumo rápido. Las barreras principales son temperatura ([[cadena-de-frio]]), acidez ([[ph-y-acidez]]), agua disponible ([[actividad-de-agua]]), calor ([[pasteurizacion-y-esterilizacion]]), aire, humo y microbios buenos.",
+    "base": {
+      "for": "Barreras y ejemplos",
+      "items": [
+        [
+          "Frío",
+          "cámara a 0–4 °C, congelación"
+        ],
+        [
+          "Acidez",
+          "pH por debajo de 4,6: vinagre, fermentación, cítrico"
+        ],
+        [
+          "Agua disponible baja",
+          "sal, azúcar, secado"
+        ],
+        [
+          "Calor",
+          "pasteurizar o esterilizar"
+        ],
+        [
+          "Sin aire",
+          "vacío, capa de aceite, bote cerrado"
+        ],
+        [
+          "Otros",
+          "humo, alcohol, especias, microbios buenos que compiten"
+        ]
+      ],
+      "steps": [
+        "Al diseñar una conserva, enumera qué barreras tiene y cuánto aporta cada una.",
+        "Si reduces una (menos sal, menos azúcar, menos vinagre), decide cuál refuerzas.",
+        "Ante la duda, el refuerzo más seguro es el frío y una vida corta.",
+        "Recuerda que la capa de aceite o el vacío quitan aire, pero favorecen a algunos microbios peligrosos sin acidez.",
+        "Escribe en la ficha de la elaboración sus barreras y su vida útil."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Confitura baja en azúcar",
+        "ratio": "40–50 % de azúcar + frío",
+        "note": "Semanas, no meses."
+      },
+      {
+        "use": "Encurtido suave",
+        "ratio": "Vinagre rebajado + frío",
+        "note": "Días o pocas semanas."
+      },
+      {
+        "use": "Curado ligero de pescado",
+        "ratio": "Sal y azúcar cortos + frío + congelación previa",
+        "note": "Pocos días."
+      },
+      {
+        "use": "Verdura en aceite",
+        "ratio": "Acidificar o frío y pocos días",
+        "note": "El aceite solo no protege."
+      }
+    ],
+    "variants": [
+      {
+        "id": "cadena-de-frio",
+        "name": "Frío",
+        "note": "La barrera de fondo."
+      },
+      {
+        "id": "ph-y-acidez",
+        "name": "Acidez",
+        "note": "pH 4,6."
+      },
+      {
+        "id": "actividad-de-agua",
+        "name": "Agua disponible",
+        "note": "Sal, azúcar y secado."
+      },
+      {
+        "id": "pasteurizacion-y-esterilizacion",
+        "name": "Calor",
+        "note": "Pasteurizar y esterilizar."
+      }
+    ],
+    "keys": [
+      "Ninguna barrera sola basta.",
+      "Quitar una obliga a poner otra.",
+      "El frío es el refuerzo más seguro.",
+      "Aceite y vacío no son una barrera contra todo.",
+      "Escribir barreras y vida útil en la ficha."
+    ],
+    "errors": [
+      {
+        "p": "Conserva con menos sal que se estropea",
+        "fix": "Se quitó una barrera sin compensar. Guárdala en frío y acorta su vida."
+      },
+      {
+        "p": "Verdura en aceite a temperatura ambiente",
+        "fix": "Sin acidez ni frío. Acidifica o guarda en frío pocos días."
+      },
+      {
+        "p": "Encurtido suave con moho",
+        "fix": "Vinagre rebajado sin frío. Refrigera y gasta pronto."
+      }
+    ],
+    "history": "Las conservas tradicionales siempre han combinado varios métodos. La ciencia de los alimentos le dio nombre y forma a esta idea en el siglo XX.",
+    "uses": [
+      "Curados y salazones",
+      "Encurtidos y escabeches",
+      "Confituras",
+      "Conservas en aceite y vacío"
+    ],
+    "keep": "No aplica: es un principio.",
+    "pro": "En cada elaboración de conserva, una línea en la ficha con sus barreras y su vida en días. Las versiones creativas, siempre en frío.",
+    "related": [
+      "cadena-de-frio",
+      "ph-y-acidez",
+      "actividad-de-agua",
+      "pasteurizacion-y-esterilizacion",
+      "conservas-en-aceite",
+      "encurtidos-rapidos"
+    ]
+  },
+  {
+    "id": "pectina-y-textura-vegetal",
+    "name": "Pectina y textura de la verdura",
+    "name_en": "Pectin and vegetable texture",
+    "aka": [
+      "pectina",
+      "verdura que no se ablanda",
+      "precocción a baja temperatura",
+      "calcio y verdura",
+      "patatas firmes"
+    ],
+    "cat": "conceptos",
+    "group": "Fundamentos",
+    "summary": "La pectina mantiene unidas las células vegetales: por qué el ácido, el azúcar y el calcio endurecen la verdura, el bicarbonato la ablanda y una precocción suave la deja firme.",
+    "what": "Las células de frutas y verduras están pegadas entre sí por pectina. Al cocer, el calor la disuelve poco a poco y la verdura se ablanda. Varias cosas cambian ese proceso. El ácido lo frena: las lentejas o las patatas con tomate o vinagre tardan mucho más en ablandarse. El azúcar y el calcio también lo frenan: por eso la fruta en almíbar mantiene la forma y las legumbres en agua dura quedan duras. El medio alcalino lo acelera ([[alcalis-y-bicarbonato]]).\n\nUn truco útil: una precocción a 55–65 °C activa una enzima de la propia verdura que refuerza la pectina; después, aunque se cueza del todo, la verdura no se deshace. Sirve para patatas de ensalada o para freír, zanahorias o remolachas que deben mantener la forma. La pectina de la fruta es también la que gelifica las [[confituras-y-mermeladas]].",
+    "base": {
+      "for": "Qué ablanda y qué endurece",
+      "items": [
+        [
+          "Ablanda",
+          "calor prolongado, medio alcalino"
+        ],
+        [
+          "Endurece o frena",
+          "ácido, azúcar, calcio"
+        ],
+        [
+          "Refuerza antes de cocer",
+          "precocción a 55–65 °C, 20–30 minutos"
+        ],
+        [
+          "Gelifica",
+          "pectina con azúcar y ácido (confituras)"
+        ],
+        [
+          "Calcio añadido",
+          "cloruro cálcico en algunas conservas de verdura"
+        ],
+        [
+          "Congelación",
+          "rompe células: verdura más blanda"
+        ]
+      ],
+      "steps": [
+        "Si la verdura debe ablandarse, añade el ácido (tomate, vino, vinagre) cuando ya esté tierna.",
+        "Si debe mantener la forma en un guiso largo, añade un ácido desde el principio o haz una precocción suave.",
+        "Para patatas que no se deshagan, precocina a 60–65 °C 20–30 minutos, enfría y termina la cocción.",
+        "Cuece la fruta en almíbar para que conserve la forma.",
+        "En legumbres, evita el ácido hasta que estén tiernas."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Patatas para ensalada o para freír",
+        "ratio": "60–65 °C 20–30 minutos antes de cocer",
+        "note": "No se deshacen."
+      },
+      {
+        "use": "Legumbres con tomate",
+        "ratio": "Añadir el tomate al final",
+        "note": "Si no, quedan duras."
+      },
+      {
+        "use": "Fruta pochada entera",
+        "ratio": "Almíbar al 20–30 %",
+        "note": "Mantiene la forma."
+      },
+      {
+        "use": "Verdura de guiso largo",
+        "ratio": "Un chorro de vino o vinagre al principio",
+        "note": "Aguanta entera."
+      }
+    ],
+    "variants": [
+      {
+        "id": "punto-de-las-verduras",
+        "name": "Punto de las verduras",
+        "note": "La práctica."
+      },
+      {
+        "id": "alcalis-y-bicarbonato",
+        "name": "Bicarbonato",
+        "note": "El que ablanda."
+      },
+      {
+        "id": "dureza-del-agua",
+        "name": "Agua dura",
+        "note": "El calcio que endurece."
+      },
+      {
+        "id": "confituras-y-mermeladas",
+        "name": "Confituras",
+        "note": "La pectina que gelifica."
+      }
+    ],
+    "keys": [
+      "El ácido frena el ablandado.",
+      "Azúcar y calcio también.",
+      "Bicarbonato y calor lo aceleran.",
+      "Precocción suave: verdura firme.",
+      "Ácido al final si quieres ternura."
+    ],
+    "errors": [
+      {
+        "p": "Lentejas duras en el guiso",
+        "fix": "Tomate o vinagre desde el principio. Añádelo cuando estén tiernas."
+      },
+      {
+        "p": "Patata de ensalada deshecha",
+        "fix": "Cocción directa. Precocina a 60–65 °C antes."
+      },
+      {
+        "p": "Manzana que no se ablanda en compota",
+        "fix": "Mucho azúcar o limón desde el principio. Añádelos al final."
+      }
+    ],
+    "history": "Las cocinas tradicionales conocían estos efectos: añadir el vinagre al final, cocer la fruta en almíbar, usar agua blanda. La química de la pared vegetal los explicó en el siglo XX.",
+    "uses": [
+      "Legumbres y guisos",
+      "Patatas",
+      "Fruta pochada y en almíbar",
+      "Conservas de verdura"
+    ],
+    "keep": "No aplica: es un principio.",
+    "pro": "Anota en la ficha de cada guiso cuándo entra el ácido. Para patatas de producción, la precocción suave da resultados constantes.",
+    "related": [
+      "punto-de-las-verduras",
+      "alcalis-y-bicarbonato",
+      "dureza-del-agua",
+      "confituras-y-mermeladas",
+      "enzimas-en-cocina",
+      "patata-y-boniato"
+    ]
+  },
+  {
+    "id": "microbios-de-la-fermentacion",
+    "name": "Microbios de la fermentación",
+    "name_en": "Fermentation microbes",
+    "aka": [
+      "levaduras",
+      "bacterias lácticas",
+      "bacterias acéticas",
+      "mohos útiles",
+      "fermentar con seguridad"
+    ],
+    "cat": "conceptos",
+    "group": "Fundamentos",
+    "summary": "Levaduras, bacterias lácticas, bacterias acéticas y mohos: qué hace cada uno, qué necesita y cómo dirigirlos para que fermente lo bueno y no lo malo.",
+    "what": "Fermentar es dejar que unos microbios concretos transformen un alimento. Las levaduras convierten el azúcar en alcohol y gas: pan, vino, cerveza, sidra. Las bacterias lácticas convierten azúcares en ácido láctico: encurtidos fermentados, chucrut, [[kimchi]], yogur, embutidos curados, masa madre. Las bacterias acéticas convierten el alcohol en ácido acético: vinagre y [[kombucha-y-fermentados-de-bebida|kombucha]]. Algunos mohos, como el del [[miso-y-koji|koji]] o los de ciertos quesos, rompen proteínas y almidones y dan umami.\n\nEl cocinero no siembra cada microbio: crea las condiciones para que ganen los buenos. Sal para frenar a los indeseables, ausencia de aire para las lácticas, temperatura adecuada, higiene y tiempo. El resultado seguro suele ser ácido (pH por debajo de 4,6). Ver [[fermentacion-lactica]] y [[ph-y-acidez]].",
+    "base": {
+      "for": "Qué hace cada microbio",
+      "items": [
+        [
+          "Levaduras",
+          "azúcar en alcohol y gas: pan, vino, cerveza"
+        ],
+        [
+          "Bacterias lácticas",
+          "azúcar en ácido láctico: encurtidos, yogur, embutidos"
+        ],
+        [
+          "Bacterias acéticas",
+          "alcohol en ácido acético: vinagre"
+        ],
+        [
+          "Mohos útiles",
+          "koji, quesos, embutidos: umami y aroma"
+        ],
+        [
+          "Sal habitual en fermentado de verdura",
+          "2–3 % del peso"
+        ],
+        [
+          "Temperatura habitual",
+          "18–24 °C para la mayoría de fermentos de verdura"
+        ]
+      ],
+      "steps": [
+        "Usa utensilios y botes limpios y producto en buen estado.",
+        "Pesa la sal: frena a los microbios indeseables y deja trabajar a los buenos.",
+        "Mantén la verdura sumergida en su líquido, sin aire, para las lácticas.",
+        "Controla temperatura y tiempo y prueba cada pocos días.",
+        "Cuando llegue al punto, pasa a frío para frenar la fermentación."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Verdura fermentada",
+        "ratio": "Sal al 2–3 % del peso",
+        "note": "Sumergida."
+      },
+      {
+        "use": "Salmuera para fermentar",
+        "ratio": "Agua con 3–5 % de sal",
+        "note": "Para piezas enteras."
+      },
+      {
+        "use": "Yogur",
+        "ratio": "Leche a 42–45 °C con fermento, 4–8 horas",
+        "note": "Luego frío."
+      },
+      {
+        "use": "Vinagre",
+        "ratio": "Vino al 6–8 % de alcohol con madre",
+        "note": "Con aire, semanas."
+      }
+    ],
+    "variants": [
+      {
+        "id": "fermentacion-lactica",
+        "name": "Fermentación láctica",
+        "note": "La técnica."
+      },
+      {
+        "id": "miso-y-koji",
+        "name": "Koji",
+        "note": "Mohos útiles."
+      },
+      {
+        "id": "masa-madre",
+        "name": "Masa madre",
+        "note": "Levaduras y lácticas juntas."
+      },
+      {
+        "id": "kombucha-y-fermentados-de-bebida",
+        "name": "Fermentados de bebida",
+        "note": "Levaduras y acéticas."
+      }
+    ],
+    "keys": [
+      "Cada microbio quiere sus condiciones.",
+      "Sal pesada, no a ojo.",
+      "Sin aire para las lácticas.",
+      "El resultado seguro es ácido.",
+      "Frío para frenar en el punto."
+    ],
+    "errors": [
+      {
+        "p": "Moho peludo de colores en la superficie",
+        "fix": "Verdura expuesta al aire. Tira el lote y mantén todo sumergido."
+      },
+      {
+        "p": "Fermento blando y con mal olor",
+        "fix": "Poca sal o calor. Pesa la sal y fermenta más fresco."
+      },
+      {
+        "p": "Fermento que no arranca",
+        "fix": "Demasiada sal o frío. Ajusta y espera."
+      }
+    ],
+    "history": "Fermentar es una de las formas más antiguas de conservar y transformar alimentos en todas las culturas. La microbiología del siglo XIX identificó a sus protagonistas.",
+    "uses": [
+      "Encurtidos y fermentados de verdura",
+      "Lácteos",
+      "Pan",
+      "Vinagres y bebidas"
+    ],
+    "keep": "No aplica: es un principio.",
+    "pro": "Etiqueta cada fermento con fecha, sal y temperatura; prueba y anota el pH si tienes medidor.",
+    "related": [
+      "fermentacion-lactica",
+      "miso-y-koji",
+      "masa-madre",
+      "kombucha-y-fermentados-de-bebida",
+      "ph-y-acidez",
+      "levaduras-y-gasificantes"
+    ]
+  },
+  {
+    "id": "reactividad-de-recipientes",
+    "name": "Reactividad de recipientes y utensilios",
+    "name_en": "Reactive cookware",
+    "aka": [
+      "aluminio y ácidos",
+      "sabor metálico",
+      "cobre estañado",
+      "hierro y tomate",
+      "recipientes inertes"
+    ],
+    "cat": "conceptos",
+    "group": "Fundamentos",
+    "summary": "Qué metales reaccionan con ácidos, sal o huevo y estropean color y sabor, y qué recipientes usar para guisar, marinar y guardar.",
+    "what": "Algunos metales reaccionan con los alimentos ácidos o salados. El aluminio sin tratar y el cobre sin estañar se disuelven un poco con tomate, vino, vinagre o cítrico: dan sabor metálico y oscurecen la comida, y el papel de aluminio en contacto con limón o tomate se agujerea. El hierro fundido sin esmaltar soporta bien un sofrito, pero un guiso largo con vino o tomate le quita la capa protectora y tiñe la salsa de gris. El huevo y las alcachofas se oscurecen en aluminio.\n\nEl acero inoxidable, el vidrio, la cerámica vidriada, el hierro esmaltado y el cobre estañado son inertes: sirven para todo. Para marinar, escabechar, encurtir o guardar ácidos, siempre recipientes inertes. Las cazuelas de barro tienen su propio cuidado ([[cazuelas-de-barro-y-hierro]]). Ver [[ph-y-acidez]].",
+    "base": {
+      "for": "Qué usar con cada cosa",
+      "items": [
+        [
+          "Acero inoxidable, vidrio, cerámica vidriada",
+          "inertes: valen para todo"
+        ],
+        [
+          "Hierro esmaltado, cobre estañado",
+          "inertes en el interior"
+        ],
+        [
+          "Aluminio sin tratar",
+          "evitar con ácidos, sal en conserva, huevo"
+        ],
+        [
+          "Hierro fundido sin esmaltar",
+          "bien para dorar; evitar guisos largos ácidos"
+        ],
+        [
+          "Cobre sin estañar",
+          "solo para azúcar y claras"
+        ],
+        [
+          "Papel de aluminio",
+          "no en contacto con ácidos o salmueras"
+        ]
+      ],
+      "steps": [
+        "Para marinadas, escabeches y encurtidos, usa inox, vidrio o plástico alimentario.",
+        "Guisa con vino o tomate en inox, esmaltado o barro vidriado.",
+        "Protege el aluminio con papel de horno si cubres algo ácido.",
+        "Reserva el hierro sin esmaltar para dorar y asar.",
+        "Revisa el estañado de los cazos de cobre y no los uses rayados con ácidos."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Escabeche y encurtido",
+        "ratio": "Siempre recipiente inerte",
+        "note": "Vidrio o inox."
+      },
+      {
+        "use": "Salsa de tomate larga",
+        "ratio": "Inox o esmaltado",
+        "note": "No aluminio ni hierro desnudo."
+      },
+      {
+        "use": "Merengue",
+        "ratio": "Cuenco de cobre o inox",
+        "note": "El cobre estabiliza la clara."
+      },
+      {
+        "use": "Tapar bandejas ácidas",
+        "ratio": "Papel de horno debajo del aluminio",
+        "note": "Evita agujeros y sabor."
+      }
+    ],
+    "variants": [
+      {
+        "id": "cazuelas-de-barro-y-hierro",
+        "name": "Barro y hierro",
+        "note": "Cuidados propios."
+      },
+      {
+        "id": "ph-y-acidez",
+        "name": "Acidez",
+        "note": "Lo que ataca el metal."
+      },
+      {
+        "id": "escabechado",
+        "name": "Escabechado",
+        "note": "Siempre en inerte."
+      },
+      {
+        "id": "oxidacion-y-pardeamiento",
+        "name": "Oscurecimiento",
+        "note": "Alcachofas y huevo."
+      }
+    ],
+    "keys": [
+      "Ácido y aluminio no se llevan.",
+      "Hierro desnudo para dorar, no para guisos ácidos largos.",
+      "Inox, vidrio y esmaltado para todo.",
+      "Cobre siempre estañado salvo para azúcar.",
+      "Marinar y guardar en recipiente inerte."
+    ],
+    "errors": [
+      {
+        "p": "Salsa de tomate con sabor metálico",
+        "fix": "Cazo de aluminio o hierro desnudo. Cambia a inox."
+      },
+      {
+        "p": "Papel de aluminio agujereado sobre una lasaña",
+        "fix": "Ácido del tomate. Pon papel de horno debajo."
+      },
+      {
+        "p": "Alcachofas grises",
+        "fix": "Recipiente de aluminio o hierro. Usa inox con limón."
+      }
+    ],
+    "history": "Los cocineros han elegido siempre el metal según el uso: cobre para el azúcar, hierro para dorar, barro para guisar. El acero inoxidable, del siglo XX, simplificó la cocina profesional.",
+    "uses": [
+      "Guisos con vino y tomate",
+      "Marinadas y escabeches",
+      "Encurtidos",
+      "Merengues y caramelo"
+    ],
+    "keep": "No aplica: es un principio.",
+    "pro": "Recipientes inertes y etiquetados para marinar y guardar ácidos en cada partida.",
+    "related": [
+      "cazuelas-de-barro-y-hierro",
+      "ph-y-acidez",
+      "escabechado",
+      "oxidacion-y-pardeamiento",
+      "salsa-de-tomate",
+      "encurtidos-rapidos"
+    ]
+  },
+  {
+    "id": "rigor-mortis",
+    "name": "Rigor mortis y tensión del músculo",
+    "name_en": "Rigor mortis",
+    "aka": [
+      "rigor",
+      "pescado en rigor",
+      "carne recién sacrificada",
+      "acortamiento por frío",
+      "ikejime y rigor"
+    ],
+    "cat": "conceptos",
+    "group": "Fundamentos",
+    "summary": "Qué es el rigor de la carne y del pescado tras el sacrificio, por qué la carne en rigor es dura y cuándo conviene filetear, cocinar o madurar.",
+    "what": "Tras el sacrificio, el músculo agota su energía y sus fibras se contraen y quedan trabadas: es el rigor mortis. La carne o el pescado se ponen rígidos. Pasado un tiempo, las enzimas propias del músculo deshacen esa tensión y la pieza se relaja; a partir de ahí empieza la [[maduracion-de-carne|maduración]].\n\nEn el pescado, el rigor llega en pocas horas y dura desde unas horas hasta un día, según especie, tamaño, temperatura y cómo se mató. Si se filetea en rigor, los lomos encogen y se rompen; antes del rigor salen firmes pero pueden contraerse. En carne de vacuno o cordero el rigor dura de horas a un día; cocinada en ese momento es dura. Enfriar demasiado rápido una canal antes del rigor endurece la carne (acortamiento por frío). Un sacrificio sin estrés, como el ikejime, retrasa el rigor y conserva mejor el pescado. Ver [[maduracion-de-pescado]].",
+    "base": {
+      "for": "Momentos del músculo",
+      "items": [
+        [
+          "Antes del rigor",
+          "músculo blando y elástico"
+        ],
+        [
+          "En rigor",
+          "rígido; cocinado, duro"
+        ],
+        [
+          "Rigor resuelto",
+          "se relaja; empieza la maduración"
+        ],
+        [
+          "Pescado",
+          "rigor en horas; dura horas o un día"
+        ],
+        [
+          "Vacuno y cordero",
+          "rigor de horas a un día"
+        ],
+        [
+          "Sacrificio sin estrés",
+          "retrasa el rigor y mejora la conservación"
+        ]
+      ],
+      "steps": [
+        "Pregunta o comprueba en qué momento está la pieza: si está rígida, espera.",
+        "Guarda el pescado entero en frío sin doblarlo mientras esté en rigor.",
+        "Filetea después del rigor para lomos limpios, o justo al sacrificio si buscas firmeza para crudo.",
+        "No cocines carne recién sacrificada: déjala resolver el rigor y madurar.",
+        "Para crudo, el pescado debe congelarse antes a −20 °C 24 horas en toda la pieza (anisakis)."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Pescado mediano",
+        "ratio": "Filetear tras resolver el rigor, a menudo 12–24 horas",
+        "note": "Varía con especie y frío."
+      },
+      {
+        "use": "Ave",
+        "ratio": "Reposo en frío de unas horas antes de cocinar",
+        "note": "Más tierna."
+      },
+      {
+        "use": "Vacuno",
+        "ratio": "Mínimo unos días de reposo antes de cocinar",
+        "note": "Luego maduración."
+      },
+      {
+        "use": "Pescado para crudo",
+        "ratio": "Congelado antes",
+        "note": "Anisakis."
+      }
+    ],
+    "variants": [
+      {
+        "id": "maduracion-de-pescado",
+        "name": "Maduración de pescado",
+        "note": "Lo que viene después."
+      },
+      {
+        "id": "maduracion-de-carne",
+        "name": "Maduración de carne",
+        "note": "Después del rigor."
+      },
+      {
+        "id": "fileteado-de-pescado",
+        "name": "Fileteado",
+        "note": "Cuándo hacerlo."
+      },
+      {
+        "id": "enzimas-en-cocina",
+        "name": "Enzimas",
+        "note": "Las que resuelven el rigor."
+      }
+    ],
+    "keys": [
+      "En rigor, la carne es dura.",
+      "El pescado entra en rigor en horas.",
+      "No doblar el pescado en rigor.",
+      "Filetear tras el rigor para lomos limpios.",
+      "Sacrificio sin estrés, mejor producto."
+    ],
+    "errors": [
+      {
+        "p": "Lomos de pescado rotos y encogidos",
+        "fix": "Fileteado en pleno rigor. Espera a que se relaje."
+      },
+      {
+        "p": "Carne dura recién comprada en matadero",
+        "fix": "Cocinada en rigor. Déjala reposar y madurar."
+      },
+      {
+        "p": "Pescado curvado y marcado",
+        "fix": "Guardado doblado en rigor. Guárdalo recto."
+      }
+    ],
+    "history": "Pescadores y carniceros conocían el rigor por experiencia. Su explicación en la química del músculo llegó en el siglo XX, y técnicas como el ikejime lo aplican al pescado de calidad.",
+    "uses": [
+      "Elegir cuándo filetear",
+      "Maduración de pescado y carne",
+      "Crudos de pescado",
+      "Despiece"
+    ],
+    "keep": "No aplica: es un principio.",
+    "pro": "Anota la hora de captura o sacrificio cuando la conozcas y trabaja el pescado según su momento. El crudo, siempre congelado antes.",
+    "related": [
+      "maduracion-de-pescado",
+      "maduracion-de-carne",
+      "fileteado-de-pescado",
+      "pescado-entero",
+      "enzimas-en-cocina",
+      "cadena-de-frio"
+    ]
   }
 ]

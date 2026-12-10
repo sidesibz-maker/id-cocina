@@ -8259,5 +8259,783 @@
       "risotto-y-arroces-cremosos",
       "dashi-de-jamon"
     ]
+  },
+  {
+    "id": "caldo-de-pulpo-y-cefalopodos",
+    "name": "Caldo de pulpo y cefalópodos",
+    "aka": [
+      "agua de pulpo",
+      "caldo de pulpo",
+      "caldo de sepia",
+      "caldo de calamar",
+      "agua de cocer el pulpo"
+    ],
+    "cat": "fondos",
+    "group": "Fondos de mar",
+    "summary": "El agua de cocer el pulpo, morada y gelatinosa, y los caldos de recortes tostados de sepia y calamar: fondo intenso para arroces, fideos y guisos de mar.",
+    "what": "Al cocer un pulpo, el agua se queda morada, salina y con mucha gelatina y sabor. Es un caldo que suele tirarse y que da a un arroz, unos fideos, una sopa o un guiso de patatas un fondo marino profundo. Se desgrasa, se cuela y, si se quiere más intensidad, se reduce.\n\nCon la sepia y el calamar se hace de otra forma: se tuestan en aceite los recortes, las aletas, las patas y las pieles, se añade un sofrito ligero y se moja con agua o [[fumet]], cociendo poco. Sale un caldo dorado y dulce, ideal para arroces de sepia o para el [[fideua-negra-y-arroz-negro|arroz negro]], donde se completa con la tinta. Para el producto, ver [[cefalopodos]]; para la cocción del pulpo, [[pulpo-a-feira]].",
+    "base": {
+      "for": "unos 2 litros de agua de pulpo",
+      "items": [
+        [
+          "Pulpo (congelado antes o asustado)",
+          "1 de 2 kg"
+        ],
+        [
+          "Agua",
+          "6 l"
+        ],
+        [
+          "Cebolla",
+          "1"
+        ],
+        [
+          "Laurel",
+          "2 hojas"
+        ],
+        [
+          "Sal",
+          "solo si el pulpo no es salado"
+        ]
+      ],
+      "steps": [
+        "Lleva el agua a hervor con la cebolla y el laurel.",
+        "Asusta el pulpo metiéndolo y sacándolo tres veces y cuécelo a fuego suave hasta que esté tierno, 40–50 minutos según tamaño.",
+        "Deja reposar el pulpo en el agua 10 minutos y sácalo.",
+        "Cuela el agua, desespuma y desgrasa; reduce si la quieres más intensa.",
+        "Prueba de sal antes de usarla y enfría rápido."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Arroz de pulpo",
+        "ratio": "Agua de pulpo y fumet a partes iguales",
+        "note": "Sabor y cuerpo."
+      },
+      {
+        "use": "Caldo de sepia o calamar",
+        "ratio": "500 g de recortes tostados por 1,5 l de agua, 25–30 minutos",
+        "note": "Con sofrito ligero."
+      },
+      {
+        "use": "Reducido",
+        "ratio": "A la mitad",
+        "note": "Para salsas y glaseados."
+      },
+      {
+        "use": "Arroz negro",
+        "ratio": "Caldo de sepia y 8–10 g de tinta por 4 raciones",
+        "note": "Tinta al final."
+      }
+    ],
+    "variants": [
+      {
+        "id": "fumet",
+        "name": "Fumet",
+        "note": "Para mezclar."
+      },
+      {
+        "id": "caldo-de-moluscos",
+        "name": "Caldo de moluscos",
+        "note": "Otro caldo de mar rápido."
+      },
+      {
+        "id": "fideua-negra-y-arroz-negro",
+        "name": "Arroz negro",
+        "note": "Uso del caldo de sepia."
+      },
+      {
+        "id": "frita-de-pulpo-y-de-porc",
+        "name": "Frita de pulpo",
+        "note": "Plato de la isla con pulpo."
+      }
+    ],
+    "keys": [
+      "No tirar el agua del pulpo.",
+      "Desgrasar y colar.",
+      "Sepia y calamar: recortes tostados y cocción corta.",
+      "Probar antes de salar.",
+      "Congelar en porciones."
+    ],
+    "errors": [
+      {
+        "p": "Caldo amargo",
+        "fix": "Recortes quemados o cocción larga. Tuesta sin quemar y no pases de 30 minutos."
+      },
+      {
+        "p": "Arroz salado",
+        "fix": "Agua de pulpo salada sin rebajar. Mézclala con fumet o agua."
+      },
+      {
+        "p": "Caldo turbio y graso",
+        "fix": "Sin desgrasar. Enfría y retira la grasa."
+      }
+    ],
+    "history": "En las cocinas de costa, el agua del pulpo se ha aprovechado siempre para cocer patatas, arroces o fideos. Los caldos de sepia son la base de muchos arroces mediterráneos.",
+    "uses": [
+      "Arroces y fideos",
+      "Patatas y guisos de mar",
+      "Sopas",
+      "Salsas reducidas"
+    ],
+    "keep": "2–3 días en frío; 3 meses congelado en porciones.",
+    "pro": "Cada vez que cuezas pulpo, guarda el agua colada y congélala etiquetada; los recortes de sepia y calamar, congelados hasta tener cantidad.",
+    "related": [
+      "cefalopodos",
+      "pulpo-a-feira",
+      "fumet",
+      "fideua-negra-y-arroz-negro",
+      "arroces",
+      "frita-de-pulpo-y-de-porc"
+    ]
+  },
+  {
+    "id": "caldo-de-bacalao",
+    "name": "Caldo de bacalao",
+    "aka": [
+      "caldo de pieles de bacalao",
+      "caldo de espinas de bacalao",
+      "agua de bacalao",
+      "gelatina de bacalao"
+    ],
+    "cat": "fondos",
+    "group": "Fondos de mar",
+    "summary": "Caldo corto de pieles, espinas y cabeza de bacalao desalado: salino, gelatinoso y con mucho sabor, para sopas de ajo, porrusalda, arroces y para ligar el pil-pil.",
+    "what": "Las pieles, espinas y cabeza del bacalao desalado guardan mucha gelatina y un sabor intenso. Cocidas poco tiempo en agua con cebolla, puerro y laurel, dan un caldo corto que sirve de base a las sopas de ajo con bacalao, la porrusalda, los arroces y guisos de bacalao y las patatas con bacalao.\n\nLa gelatina es la clave: con este caldo, reducido, se refuerza la ligazón de un [[pil-pil]] o de una salsa verde que no liga. Las pieles también se pueden infusionar en aceite templado para hacer pil-pil sin pescado entero. Como el bacalao es salado aunque esté desalado, el caldo se prueba antes de salar. Para el producto y el desalado, ver [[bacalao]] y [[desalado-y-remojo]].",
+    "base": {
+      "for": "unos 1,5 litros",
+      "items": [
+        [
+          "Pieles, espinas y cabeza de bacalao desalado",
+          "500 g"
+        ],
+        [
+          "Agua fría",
+          "2 l"
+        ],
+        [
+          "Cebolla",
+          "1 (150 g)"
+        ],
+        [
+          "Puerro (parte blanca)",
+          "1"
+        ],
+        [
+          "Ajo",
+          "2 dientes"
+        ],
+        [
+          "Laurel y pimienta en grano",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Desala bien los restos de bacalao y lávalos.",
+        "Ponlos con el agua fría y las verduras y lleva despacio a hervor suave.",
+        "Desespuma y cuece 20–25 minutos sin que hierva fuerte.",
+        "Cuela sin apretar.",
+        "Prueba de sal y enfría rápido si no lo usas enseguida."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Caldo base",
+        "ratio": "250 g de restos por litro",
+        "note": "20–25 minutos."
+      },
+      {
+        "use": "Para ligar pil-pil",
+        "ratio": "Reducido a un cuarto",
+        "note": "Añadir a cucharadas."
+      },
+      {
+        "use": "Sopa de ajo con bacalao",
+        "ratio": "Todo el caldo",
+        "note": "Con pan y pimentón."
+      },
+      {
+        "use": "Aceite de pieles",
+        "ratio": "200 g de pieles en 300 ml de aceite a 60–70 °C, 30 minutos",
+        "note": "Gelatina para el pil-pil."
+      }
+    ],
+    "variants": [
+      {
+        "id": "pil-pil",
+        "name": "Pil-pil",
+        "note": "La gelatina que liga."
+      },
+      {
+        "id": "fumet",
+        "name": "Fumet",
+        "note": "Caldo de pescado blanco."
+      },
+      {
+        "id": "porrusalda",
+        "name": "Porrusalda",
+        "note": "Uso clásico."
+      },
+      {
+        "id": "sopas-de-ajo",
+        "name": "Sopas de ajo",
+        "note": "Con bacalao."
+      }
+    ],
+    "keys": [
+      "Restos bien desalados.",
+      "Cocción corta.",
+      "La gelatina liga salsas.",
+      "Probar antes de salar.",
+      "Colar sin apretar."
+    ],
+    "errors": [
+      {
+        "p": "Caldo muy salado",
+        "fix": "Restos poco desalados. Desala más o rebaja con agua."
+      },
+      {
+        "p": "Caldo amargo",
+        "fix": "Cocción larga. No pases de 25–30 minutos."
+      },
+      {
+        "p": "Pil-pil que no liga",
+        "fix": "Poca gelatina. Añade caldo reducido de pieles a cucharadas."
+      }
+    ],
+    "history": "En la cocina vasca y de todo el norte, con mucha tradición de bacalao, sus pieles y espinas se aprovechan desde siempre para sopas y guisos.",
+    "uses": [
+      "Sopas de ajo y porrusalda",
+      "Arroces y guisos de bacalao",
+      "Ligar pil-pil y salsa verde",
+      "Patatas con bacalao"
+    ],
+    "keep": "2 días en frío; 2 meses congelado.",
+    "pro": "Guarda las pieles y espinas del bacalao desalado; congélalas y haz el caldo cuando haya cantidad. Ten un poco reducido en frío para rescatar salsas.",
+    "related": [
+      "bacalao",
+      "pil-pil",
+      "desalado-y-remojo",
+      "fumet",
+      "porrusalda",
+      "salsa-verde"
+    ]
+  },
+  {
+    "id": "liquidos-de-conserva-como-alino",
+    "name": "Líquidos de conserva como aliño",
+    "aka": [
+      "salmuera de aceitunas",
+      "agua de alcaparras",
+      "vinagre de encurtidos",
+      "aceite de conservas",
+      "aprovechar líquidos"
+    ],
+    "cat": "bases",
+    "group": "Bases",
+    "summary": "Salmueras de aceitunas, vinagres de encurtidos, aceite de anchoas o atún y almíbares de fruta: líquidos con sabor que se convierten en aliños, marinadas y salsas.",
+    "what": "Los líquidos que rodean una conserva han absorbido parte de su sabor. La salmuera de las aceitunas es salina y amarga; el vinagre de los encurtidos o de las alcaparras, ácido y aromático; el aceite de las anchoas, del atún o de los tomates secos, sabroso y con umami; el almíbar de la fruta, dulce y perfumado. Usados con cabeza, dan aliños, marinadas y salsas con más fondo que el producto de partida.\n\nSirven para una [[vinagreta]] (aceite de anchoa con vinagre de encurtido), para salar y acidificar una ensalada, para marinar carne o pescado, para un pan con tomate o para mojar un bizcocho. Hay que tener en cuenta la sal y el ácido que ya llevan. Es [[cocina-de-aprovechamiento|aprovechamiento]] puro. Las conservas caseras en aceite tienen su norma de seguridad en [[conservas-en-aceite]].",
+    "base": {
+      "for": "Una vinagreta de conserva (unos 150 ml)",
+      "items": [
+        [
+          "Aceite de conserva de anchoas o de atún",
+          "60 ml"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "40 ml"
+        ],
+        [
+          "Vinagre de encurtidos o de alcaparras",
+          "30 ml"
+        ],
+        [
+          "Salmuera de aceitunas",
+          "10 ml"
+        ],
+        [
+          "Mostaza",
+          "5 g"
+        ],
+        [
+          "Pimienta",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Prueba cada líquido por separado: sal, ácido, amargor e intensidad.",
+        "Mezcla la mostaza con el vinagre y la salmuera.",
+        "Emulsiona con los aceites batiendo.",
+        "Prueba antes de añadir sal: casi nunca hace falta.",
+        "Usa en el día con ensaladas, verduras asadas, legumbres o pescado."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Salmuera de aceitunas",
+        "ratio": "10 % del aliño",
+        "note": "Sala y da amargor."
+      },
+      {
+        "use": "Vinagre de encurtidos",
+        "ratio": "Sustituye al vinagre normal",
+        "note": "Más aromático."
+      },
+      {
+        "use": "Aceite de conserva de pescado",
+        "ratio": "Hasta la mitad del aceite",
+        "note": "Umami."
+      },
+      {
+        "use": "Almíbar de fruta",
+        "ratio": "Para mojar bizcochos o en vinagretas dulces",
+        "note": "Con algo de ácido."
+      }
+    ],
+    "variants": [
+      {
+        "id": "vinagreta",
+        "name": "Vinagreta",
+        "note": "La base."
+      },
+      {
+        "id": "encurtidos-rapidos",
+        "name": "Encurtidos",
+        "note": "De donde sale el vinagre."
+      },
+      {
+        "id": "conservas-de-pescado-y-marisco",
+        "name": "Conservas de pescado",
+        "note": "De donde sale el aceite."
+      },
+      {
+        "id": "frutas-en-almibar",
+        "name": "Frutas en almíbar",
+        "note": "De donde sale el almíbar."
+      }
+    ],
+    "keys": [
+      "Probar cada líquido antes.",
+      "Ya llevan sal y ácido.",
+      "Aceite de conserva: umami.",
+      "Usar en el día una vez abierto.",
+      "Las conservas caseras siguen su norma."
+    ],
+    "errors": [
+      {
+        "p": "Aliño salado",
+        "fix": "Mucha salmuera. Rebájala y no añadas sal."
+      },
+      {
+        "p": "Aceite con olor rancio",
+        "fix": "Lata o bote abierto hace días. Usa líquidos de conservas recién abiertas."
+      },
+      {
+        "p": "Ensalada demasiado ácida",
+        "fix": "Vinagre de encurtido intenso. Rebaja con aceite."
+      }
+    ],
+    "history": "En las casas siempre se han aprovechado el aceite de las conservas y el vinagre de los encurtidos. La cocina actual de aprovechamiento lo ha convertido en recurso de sabor.",
+    "uses": [
+      "Vinagretas y aliños",
+      "Marinadas",
+      "Ensaladas y legumbres",
+      "Mojar bizcochos"
+    ],
+    "keep": "Una vez abierta la conserva, sus líquidos en frío y en 2–3 días. Los aceites de conservas caseras con ajo o hierba, como mucho 4 días en frío.",
+    "pro": "Al abrir conservas, pasa el líquido a un bote etiquetado con fecha y úsalo en la misma semana en aliños del día.",
+    "related": [
+      "vinagreta",
+      "cocina-de-aprovechamiento",
+      "conservas-en-aceite",
+      "conservas-de-pescado-y-marisco",
+      "encurtidos-rapidos",
+      "aceitunas-y-alcaparras"
+    ]
+  },
+  {
+    "id": "persillade",
+    "name": "Persillade",
+    "aka": [
+      "picada de ajo y perejil",
+      "ajo y perejil",
+      "persillada",
+      "majado de perejil"
+    ],
+    "cat": "bases",
+    "group": "Aromáticos",
+    "summary": "Ajo y perejil picados juntos muy finos, a veces con pan rallado o aceite: el acabado clásico de la plancha, las setas, los caracoles y la brasa.",
+    "what": "La persillade es la mezcla más sencilla de la cocina francesa y de buena parte de la mediterránea: perejil y ajo picados juntos a cuchillo hasta quedar muy finos. Se echa al final de un salteado de setas, patatas o gambas, sobre un pescado a la plancha o una carne a la brasa, o se mezcla con mantequilla para los caracoles.\n\nCon pan rallado y aceite se convierte en una costra para gratinar tomates, cordero o mejillones. Con ralladura de limón es la [[gremolata]] italiana; con aceite y cítrico, se acerca a una [[salsa-verde-italiana|salsa verde]]. En la cocina española, el ajo y perejil sobre la plancha cumple la misma función. El ajo crudo pica: un hervor corto en la sartén al final lo suaviza. Ver [[hierbas-frescas]].",
+    "base": {
+      "for": "unos 60 g",
+      "items": [
+        [
+          "Hojas de perejil",
+          "50 g"
+        ],
+        [
+          "Ajo",
+          "2–3 dientes"
+        ],
+        [
+          "Sal en escamas (opcional)",
+          "una pizca"
+        ]
+      ],
+      "steps": [
+        "Lava y seca muy bien el perejil.",
+        "Pica el ajo fino, añade el perejil y pica juntos hasta tener una mezcla fina.",
+        "Usa al momento: en el último minuto de un salteado o sobre la plancha.",
+        "Para costra, mezcla con pan rallado y aceite.",
+        "Para mantequilla, mézclala con mantequilla pomada y sal."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Persillade básica",
+        "ratio": "Perejil 50 g y ajo 2–3 dientes",
+        "note": "Picados juntos."
+      },
+      {
+        "use": "Costra para gratinar",
+        "ratio": "1 parte de persillade, 2 de pan rallado y aceite",
+        "note": "Tomates, cordero, mejillones."
+      },
+      {
+        "use": "Mantequilla de caracoles",
+        "ratio": "60 g de persillade por 250 g de mantequilla",
+        "note": "Con chalota y sal."
+      },
+      {
+        "use": "Sobre la plancha",
+        "ratio": "1 cucharadita por ración",
+        "note": "Con un chorro de aceite."
+      }
+    ],
+    "variants": [
+      {
+        "id": "gremolata",
+        "name": "Gremolata",
+        "note": "Con limón."
+      },
+      {
+        "id": "mantequillas-compuestas",
+        "name": "Mantequilla de ajo y perejil",
+        "note": "Para caracoles y carnes."
+      },
+      {
+        "id": "salsa-verde-italiana",
+        "name": "Salsa verde",
+        "note": "Con anchoa y alcaparra."
+      },
+      {
+        "id": "al-ajillo",
+        "name": "Al ajillo",
+        "note": "Ajo frito en vez de crudo."
+      }
+    ],
+    "keys": [
+      "Perejil bien seco.",
+      "Picar ajo y perejil juntos.",
+      "Hacer al momento.",
+      "Añadir al final de la cocción.",
+      "Con pan rallado, costra."
+    ],
+    "errors": [
+      {
+        "p": "Perejil negro y apelmazado",
+        "fix": "Mojado o picado con antelación. Sécalo y pícalo en el momento."
+      },
+      {
+        "p": "Ajo crudo agresivo",
+        "fix": "Mucho ajo o sin calor. Añádelo en el último minuto de cocción."
+      },
+      {
+        "p": "Ajo amargo",
+        "fix": "Persillade frita mucho tiempo. Solo unos segundos."
+      }
+    ],
+    "history": "Es una de las bases más antiguas de la cocina francesa de casa y de las cocinas del sur de Europa, que comparten el gusto por el ajo y el perejil.",
+    "uses": [
+      "Setas y patatas salteadas",
+      "Pescado y marisco a la plancha",
+      "Caracoles",
+      "Costras para gratinar"
+    ],
+    "keep": "Al momento. Sin aceite, unas horas en frío; con aceite, en frío y como mucho 4 días.",
+    "pro": "Pica la persillade por tandas pequeñas durante el servicio y guárdala en frío, sin aceite, en la partida.",
+    "related": [
+      "gremolata",
+      "hierbas-frescas",
+      "cebolla-y-ajo",
+      "mantequillas-compuestas",
+      "guarniciones-de-setas",
+      "plancha-y-sarten"
+    ]
+  },
+  {
+    "id": "caldo-de-alcachofas",
+    "name": "Caldo de alcachofas",
+    "aka": [
+      "caldo de hojas de alcachofa",
+      "aprovechar las alcachofas",
+      "caldo de recortes de alcachofa"
+    ],
+    "cat": "fondos",
+    "group": "Fondos claros",
+    "summary": "Caldo de las hojas exteriores, tallos y recortes de la alcachofa con limón y aromáticos: base para arroces, risottos y cremas de alcachofa.",
+    "what": "Al limpiar alcachofas se tira más de la mitad de su peso: hojas exteriores duras, puntas y tallos. Todo eso tiene el sabor de la alcachofa, ligeramente amargo y dulce a la vez. Cocido poco tiempo en agua con limón, cebolla, ajo y laurel, da un caldo verdoso que refuerza un arroz de alcachofas, un risotto, una crema o un guiso de verduras.\n\nLa alcachofa se oxida y oscurece: el limón en el agua mantiene el color claro y el caldo limpio. La cocción debe ser corta, porque las hojas sueltan amargor con el tiempo. Los tallos pelados son lo más sabroso. Es otro caldo de [[cocina-de-aprovechamiento|aprovechamiento]] de temporada. Para el producto, ver [[alcachofas]]; para el pardeamiento, [[oxidacion-y-pardeamiento]].",
+    "base": {
+      "for": "unos 1,5 litros",
+      "items": [
+        [
+          "Hojas exteriores, puntas y tallos de alcachofa",
+          "600 g"
+        ],
+        [
+          "Agua fría",
+          "2 l"
+        ],
+        [
+          "Zumo de limón",
+          "20 ml"
+        ],
+        [
+          "Cebolla o puerro",
+          "150 g"
+        ],
+        [
+          "Ajo",
+          "2 dientes"
+        ],
+        [
+          "Laurel y tallos de perejil",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Lava bien los recortes y ponlos en el agua con el limón a medida que limpies las alcachofas.",
+        "Añade la cebolla, el ajo y los aromáticos y lleva a hervor suave.",
+        "Cuece 25–30 minutos.",
+        "Cuela apretando ligeramente.",
+        "Enfría rápido y prueba antes de usar."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Caldo base",
+        "ratio": "300 g de recortes por litro",
+        "note": "25–30 minutos."
+      },
+      {
+        "use": "Arroz de alcachofas",
+        "ratio": "Mitad caldo de alcachofa y mitad caldo de verduras",
+        "note": "Más redondo."
+      },
+      {
+        "use": "Crema de alcachofa",
+        "ratio": "Cocer los corazones en el propio caldo",
+        "note": "Doble sabor."
+      },
+      {
+        "use": "Limón",
+        "ratio": "10 ml por litro",
+        "note": "Color claro."
+      }
+    ],
+    "variants": [
+      {
+        "id": "caldo-de-verduras",
+        "name": "Caldo de verduras",
+        "note": "Para mezclar."
+      },
+      {
+        "id": "alcachofas",
+        "name": "Alcachofas",
+        "note": "El producto."
+      },
+      {
+        "id": "caldo-de-vainas-de-guisante-y-habas",
+        "name": "Caldo de vainas",
+        "note": "Otro caldo de primavera."
+      },
+      {
+        "id": "risotto-y-arroces-cremosos",
+        "name": "Risotto",
+        "note": "Uso habitual."
+      }
+    ],
+    "keys": [
+      "Recortes en agua con limón al limpiar.",
+      "Tallos pelados: lo más sabroso.",
+      "Cocción corta: amarga con el tiempo.",
+      "Enfriar rápido.",
+      "Usar con los propios corazones."
+    ],
+    "errors": [
+      {
+        "p": "Caldo amargo",
+        "fix": "Cocción larga o demasiadas hojas duras. Acorta y usa más tallo."
+      },
+      {
+        "p": "Caldo oscuro",
+        "fix": "Recortes oxidados. Ponlos en agua con limón al cortar."
+      },
+      {
+        "p": "Sabor metálico",
+        "fix": "Recipiente de aluminio o hierro. Usa inox."
+      }
+    ],
+    "history": "Aprovechar los recortes de alcachofa es habitual en las zonas mediterráneas productoras. La cocina de temporada lo ha convertido en caldo de base.",
+    "uses": [
+      "Arroces y risottos",
+      "Cremas de alcachofa",
+      "Guisos de verdura",
+      "Cocer los corazones"
+    ],
+    "keep": "2–3 días en frío; 2 meses congelado.",
+    "pro": "Haz el caldo el mismo día que limpies alcachofas para la carta.",
+    "related": [
+      "alcachofas",
+      "cocina-de-aprovechamiento",
+      "oxidacion-y-pardeamiento",
+      "caldo-de-verduras",
+      "risotto-y-arroces-cremosos",
+      "reactividad-de-recipientes"
+    ]
+  },
+  {
+    "id": "aguas-de-coccion-con-almidon",
+    "name": "Aguas de cocción con almidón",
+    "aka": [
+      "agua de la pasta",
+      "agua de arroz",
+      "agua de patata",
+      "ligar con agua de cocción",
+      "agua de lavar el arroz"
+    ],
+    "cat": "bases",
+    "group": "Bases",
+    "summary": "El agua de cocer pasta, arroz o patata, cargada de almidón: ligazón natural para salsas de pasta, emulsiones de queso y mantequilla, sopas y masas.",
+    "what": "Al cocer pasta, arroz o patatas, parte del almidón pasa al agua. Esa agua turbia es una [[ligazones|ligazón]] natural: un cacillo al terminar una pasta en la sartén ayuda a que el aceite, la mantequilla o el queso se emulsionen con la salsa y se agarren a la pasta, como en las [[pastas-romanas]]. Cuanta menos agua se use al cocer, más almidón concentra.\n\nEl agua de lavar el arroz se usa en Asia para cocer verduras, en sopas de miso o como base de fermentados. El agua de cocer patatas da cuerpo a sopas y purés y mejora la miga de algunos panes. En todas hay que contar con la sal que ya llevan. Para el almidón, ver [[gelatinizacion-de-almidones]].",
+    "base": {
+      "for": "Usos habituales",
+      "items": [
+        [
+          "Agua de pasta",
+          "1 l de agua por 100 g de pasta para más almidón"
+        ],
+        [
+          "Sal en el agua de pasta",
+          "8–10 g por litro"
+        ],
+        [
+          "Agua de cocer arroz",
+          "sopas y caldos ligados"
+        ],
+        [
+          "Agua de lavar arroz",
+          "primeros lavados, para cocer verduras o fermentar"
+        ],
+        [
+          "Agua de patata",
+          "sopas, purés y panes"
+        ],
+        [
+          "Uso",
+          "al momento o en el día"
+        ]
+      ],
+      "steps": [
+        "Cuece la pasta en menos agua de lo habitual si vas a usar el agua para ligar.",
+        "Reserva un cazo de agua de cocción antes de escurrir.",
+        "Termina la pasta en la sartén con la salsa y añade el agua poco a poco, moviendo, hasta que ligue y brille.",
+        "Para emulsiones de queso, baja el fuego y añade el queso con el agua templada, nunca hirviendo.",
+        "Prueba de sal al final: el agua ya sala."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Ligar una pasta",
+        "ratio": "50–100 ml por cada 400 g de pasta",
+        "note": "Al saltear."
+      },
+      {
+        "use": "Emulsión de queso y pimienta",
+        "ratio": "Agua templada y queso rallado fino a partes parecidas",
+        "note": "Fuera del fuego fuerte."
+      },
+      {
+        "use": "Sopa ligada",
+        "ratio": "Agua de arroz o patata en lugar de agua",
+        "note": "Más cuerpo."
+      },
+      {
+        "use": "Pan con agua de patata",
+        "ratio": "Sustituir parte del agua de la masa",
+        "note": "Miga más tierna."
+      }
+    ],
+    "variants": [
+      {
+        "id": "coccion-de-pasta-y-noquis",
+        "name": "Cocción de pasta",
+        "note": "De donde sale el agua."
+      },
+      {
+        "id": "pastas-romanas",
+        "name": "Pastas romanas",
+        "note": "Emulsiones con agua de pasta."
+      },
+      {
+        "id": "ligazones",
+        "name": "Ligazones",
+        "note": "El almidón como espesante."
+      },
+      {
+        "id": "caldo-de-legumbre-y-aquafaba",
+        "name": "Agua de legumbre",
+        "note": "Otra agua de cocción útil."
+      }
+    ],
+    "keys": [
+      "Menos agua, más almidón.",
+      "Reservar antes de escurrir.",
+      "Añadir poco a poco.",
+      "Queso con agua templada, no hirviendo.",
+      "Contar con la sal."
+    ],
+    "errors": [
+      {
+        "p": "Pasta seca",
+        "fix": "No se ligó. Añade agua de cocción al saltear."
+      },
+      {
+        "p": "Queso en grumos",
+        "fix": "Agua muy caliente o fuego fuerte. Templa y mezcla fuera del fuego."
+      },
+      {
+        "p": "Salsa salada",
+        "fix": "Agua de cocción muy salada. Usa menos sal en el agua."
+      }
+    ],
+    "history": "Aprovechar el agua de la pasta es práctica de la cocina italiana de casa, y el agua del arroz, de muchas cocinas asiáticas. La cocina de restaurante lo usa como recurso técnico.",
+    "uses": [
+      "Salsas de pasta",
+      "Emulsiones de queso",
+      "Sopas",
+      "Panes"
+    ],
+    "keep": "Al momento o en el día. El agua de lavar arroz, en frío y en el día.",
+    "pro": "Ten siempre un cazo con agua de cocción de la pasta junto a la sartén del pase.",
+    "related": [
+      "coccion-de-pasta-y-noquis",
+      "pastas-romanas",
+      "ligazones",
+      "gelatinizacion-de-almidones",
+      "arroz-japones-y-al-vapor",
+      "cocina-de-aprovechamiento"
+    ]
   }
 ]

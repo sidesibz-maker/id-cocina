@@ -7807,5 +7807,970 @@
       "panes-planos",
       "fuego-y-brasa"
     ]
+  },
+  {
+    "id": "taramosalata",
+    "name": "Taramosalata",
+    "name_en": "Taramasalata",
+    "aka": [
+      "tarama",
+      "taramasalata",
+      "crema de huevas",
+      "salsa de huevas",
+      "emulsión de huevas"
+    ],
+    "cat": "salsas",
+    "group": "Emulsiones frías",
+    "summary": "Emulsión griega de huevas saladas con pan o patata, limón, cebolla y aceite: rosada o crema, salina y untuosa, para pan, verduras y pescado.",
+    "what": "La taramosalata es una emulsión parecida a una [[mayonesa]] sin huevo, en la que las huevas saladas y curadas de mújol o de bacalao (el tarama) ponen el sabor y ayudan a ligar, y la miga de pan remojada o la patata cocida dan cuerpo. Se monta con zumo de limón y aceite añadido en hilo, y se suaviza con un poco de cebolla rallada.\n\nEl color natural es crema o rosa pálido; el rosa intenso de algunas versiones comerciales viene de colorante. Se sirve con pan, verduras crudas o a la brasa, patatas y pescado. Es pariente de la skordalia y de las salsas de pan y ajo del Mediterráneo oriental ([[tarator-y-salsas-de-frutos-secos]]). Para las huevas, ver [[salazones-y-huevas]].",
+    "base": {
+      "for": "unos 400 g",
+      "items": [
+        [
+          "Huevas saladas de mújol o bacalao (tarama)",
+          "100 g"
+        ],
+        [
+          "Miga de pan blanco remojada en agua y escurrida (o patata cocida)",
+          "100 g"
+        ],
+        [
+          "Cebolla rallada y escurrida",
+          "20 g"
+        ],
+        [
+          "Zumo de limón",
+          "40 ml"
+        ],
+        [
+          "Aceite de oliva suave y aceite neutro, a partes iguales",
+          "200 ml"
+        ],
+        [
+          "Agua fría (si hace falta)",
+          "20–30 ml"
+        ]
+      ],
+      "steps": [
+        "Tritura las huevas con la cebolla y la mitad del limón hasta tener una pasta lisa.",
+        "Añade la miga escurrida y tritura de nuevo.",
+        "Con la batidora en marcha, añade el aceite en hilo fino, alternando con el resto del limón.",
+        "Ajusta la textura con agua fría: debe quedar como una mayonesa ligera.",
+        "Prueba de ácido; no suele hacer falta sal. Reposa en frío 1 hora."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Proporción base",
+        "ratio": "Huevas 1, pan 1, aceite 2",
+        "note": "En peso."
+      },
+      {
+        "use": "Con patata",
+        "ratio": "Misma cantidad de patata cocida que de pan",
+        "note": "Más densa."
+      },
+      {
+        "use": "Ración",
+        "ratio": "30–40 g",
+        "note": "Con pan o verduras."
+      },
+      {
+        "use": "Con huevas de mújol curadas enteras",
+        "ratio": "Quitar la piel y la cera antes",
+        "note": "Sabor más fino."
+      }
+    ],
+    "variants": [
+      {
+        "id": "salazones-y-huevas",
+        "name": "Huevas curadas",
+        "note": "El producto."
+      },
+      {
+        "id": "tarator-y-salsas-de-frutos-secos",
+        "name": "Skordalia",
+        "note": "Pariente de pan y ajo."
+      },
+      {
+        "id": "mayonesa",
+        "name": "Mayonesa",
+        "note": "La emulsión vecina."
+      },
+      {
+        "id": "rillettes-y-pates-de-pescado",
+        "name": "Untables de pescado",
+        "note": "Otros untables de mar."
+      }
+    ],
+    "keys": [
+      "Las huevas ya salan: no añadir sal.",
+      "Miga bien escurrida.",
+      "Aceite suave para no tapar.",
+      "Limón y aceite alternados.",
+      "Color natural, sin colorantes."
+    ],
+    "errors": [
+      {
+        "p": "Demasiado salada",
+        "fix": "Muchas huevas. Añade más pan o patata y limón."
+      },
+      {
+        "p": "Se corta",
+        "fix": "Aceite rápido. Añade una cucharada de miga y bate de nuevo."
+      },
+      {
+        "p": "Textura pastosa",
+        "fix": "Demasiado pan o patata. Aclara con agua fría y limón."
+      }
+    ],
+    "history": "Es una salsa tradicional de Grecia y Turquía, ligada a la Cuaresma y a las mesas de meze. Las huevas saladas de mújol se curan en el Mediterráneo desde la Antigüedad.",
+    "uses": [
+      "Pan y panes planos",
+      "Verduras crudas o a la brasa",
+      "Patatas",
+      "Pescado frito o a la brasa"
+    ],
+    "keep": "3 días en frío, tapada. Usa huevas curadas de origen seguro; si se curan en casa, el pescado o las huevas deben haberse congelado antes a −20 °C 24 horas en toda la pieza (anisakis).",
+    "pro": "Hazla en tanda para 2–3 días y aclárala con agua fría antes de servir si espesa.",
+    "related": [
+      "salazones-y-huevas",
+      "mayonesa",
+      "emulsiones",
+      "tarator-y-salsas-de-frutos-secos",
+      "pan-del-dia-y-pan-viejo",
+      "citricos"
+    ]
+  },
+  {
+    "id": "salsa-de-azafran",
+    "name": "Salsa de azafrán",
+    "name_en": "Saffron sauce",
+    "aka": [
+      "salsa de azafrán para pescado",
+      "beurre blanc de azafrán",
+      "crema de azafrán",
+      "salsa amarilla"
+    ],
+    "cat": "salsas",
+    "group": "Salsas clásicas",
+    "summary": "Reducción de vino blanco y fumet con azafrán infusionado, ligada con nata o montada con mantequilla: salsa dorada y perfumada para pescado y marisco.",
+    "what": "El azafrán perfuma y colorea salsas para pescado y marisco desde hace siglos en el Mediterráneo. La versión de cocina clásica es una reducción de chalota, vino blanco y [[fumet]], en la que se infusiona el azafrán, ligada con un poco de nata o montada con mantequilla como un [[beurre-blanc]]. Queda dorada, sedosa y con un aroma inconfundible.\n\nEn la cocina española el azafrán se usa también majado con almendra, ajo y pan, en salsas de guisos de pescado y de pollo. En cualquier versión, el azafrán debe infusionarse antes en líquido caliente para que suelte color y aroma, y en poca cantidad: en exceso amarga y tiene un regusto medicinal. Para el producto, ver [[azafran]].",
+    "base": {
+      "for": "unos 300 ml",
+      "items": [
+        [
+          "Chalota picada",
+          "30 g"
+        ],
+        [
+          "Vino blanco seco",
+          "100 ml"
+        ],
+        [
+          "Fumet",
+          "300 ml"
+        ],
+        [
+          "Azafrán en hebras",
+          "0,15–0,2 g (unas 20 hebras)"
+        ],
+        [
+          "Nata líquida",
+          "100 ml"
+        ],
+        [
+          "Mantequilla fría",
+          "40 g"
+        ],
+        [
+          "Sal y unas gotas de limón",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Tuesta el azafrán unos segundos en una sartén templada y desmenúzalo en 2 cucharadas de fumet caliente; deja infusionar 10–15 minutos.",
+        "Suda la chalota, añade el vino y reduce a la mitad.",
+        "Añade el fumet y reduce hasta un tercio.",
+        "Incorpora el azafrán con su líquido y la nata, y cuece hasta que nape.",
+        "Cuela, monta con la mantequilla fría fuera del fuego y ajusta de sal y limón."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Azafrán",
+        "ratio": "0,05 g por cada 100 ml de salsa",
+        "note": "Más, amarga."
+      },
+      {
+        "use": "Sin nata",
+        "ratio": "Montar con 80 g de mantequilla",
+        "note": "Como un beurre blanc."
+      },
+      {
+        "use": "Ración",
+        "ratio": "40–60 ml",
+        "note": "Con pescado blanco o marisco."
+      },
+      {
+        "use": "Majado español",
+        "ratio": "Azafrán, ajo, almendra tostada y pan frito",
+        "note": "Para guisos."
+      }
+    ],
+    "variants": [
+      {
+        "id": "beurre-blanc",
+        "name": "Beurre blanc",
+        "note": "Base de la versión montada."
+      },
+      {
+        "id": "rouille",
+        "name": "Rouille",
+        "note": "Otra salsa con azafrán para pescado."
+      },
+      {
+        "id": "picada",
+        "name": "Picada",
+        "note": "El majado español."
+      },
+      {
+        "id": "salsa-normanda",
+        "name": "Normanda",
+        "note": "Otra salsa blanca para pescado."
+      }
+    ],
+    "keys": [
+      "Infusionar el azafrán antes.",
+      "Poca cantidad: perfuma, no domina.",
+      "Fumet bueno y bien reducido.",
+      "Montar fuera del fuego.",
+      "Un punto de limón la levanta."
+    ],
+    "errors": [
+      {
+        "p": "Salsa amarga o medicinal",
+        "fix": "Exceso de azafrán. Usa menos y mídelo."
+      },
+      {
+        "p": "Salsa sin color",
+        "fix": "Azafrán sin infusionar. Infusiónalo en caliente antes."
+      },
+      {
+        "p": "Salsa cortada",
+        "fix": "Hirvió tras montar. Mantén a 55–60 °C."
+      }
+    ],
+    "history": "El azafrán se cultiva en el Mediterráneo desde la Antigüedad y llegó a la península con la cocina andalusí. Las salsas de azafrán para pescado existen en la cocina española, provenzal e italiana.",
+    "uses": [
+      "Merluza, rape y pescado blanco",
+      "Mejillones y almejas",
+      "Vieiras y gambas",
+      "Arroces y fideos"
+    ],
+    "keep": "Montada: al baño maría a 55–60 °C como mucho 2 horas; lo que sobra se tira. La reducción sin montar: 2 días en frío.",
+    "pro": "Ten la reducción con azafrán hecha y monta por tandas durante el servicio.",
+    "related": [
+      "azafran",
+      "fumet",
+      "beurre-blanc",
+      "rouille",
+      "mejillon-y-almeja",
+      "merluza-y-pescadilla"
+    ]
+  },
+  {
+    "id": "salsas-de-coral-y-erizo",
+    "name": "Salsas de coral, erizo e hígado de pescado",
+    "name_en": "Coral, sea urchin and fish liver sauces",
+    "aka": [
+      "salsa de erizo",
+      "salsa de coral",
+      "coral de bogavante",
+      "salsa de hígado de rape",
+      "mantequilla de coral"
+    ],
+    "cat": "salsas",
+    "group": "Salsas clásicas",
+    "summary": "Salsas ligadas y perfumadas con las partes más intensas del mar: el coral de bogavante o vieira, las lenguas de erizo y el hígado de rape.",
+    "what": "Algunas partes del marisco y del pescado son a la vez sabor y ligazón. El coral crudo de bogavante, langosta o vieira, verde oscuro, se vuelve rojo al calentarse y espesa ligeramente como una yema. Las lenguas de erizo, pasadas por un tamiz, dan una crema anaranjada con sabor a mar que liga salsas y espumas. El hígado de rape, cocinado, tiene una textura parecida al foie y se tritura para dar cuerpo a salsas y guisos.\n\nSe añaden al final, fuera del fuego o a temperatura moderada: si hierven, se granulan. Lo habitual es mezclarlos con mantequilla, nata, yema o una salsa base (un [[beurre-blanc]], un [[veloute|velouté]] de pescado, una [[salsa-americana]]) justo antes de servir. Para el producto, ver [[erizo-de-mar]] y [[cigala-y-langosta]].",
+    "base": {
+      "for": "unos 250 ml de salsa de erizo",
+      "items": [
+        [
+          "Lenguas de erizo",
+          "60–80 g"
+        ],
+        [
+          "Beurre blanc o velouté de pescado caliente",
+          "200 ml"
+        ],
+        [
+          "Mantequilla fría (opcional)",
+          "20 g"
+        ],
+        [
+          "Zumo de limón",
+          "unas gotas"
+        ],
+        [
+          "Pimienta blanca",
+          "una pizca"
+        ]
+      ],
+      "steps": [
+        "Pasa las lenguas de erizo por un tamiz fino o tritúralas con la mantequilla.",
+        "Calienta la salsa base a unos 60 °C, sin hervir.",
+        "Fuera del fuego, incorpora el erizo poco a poco con varilla.",
+        "Ajusta con unas gotas de limón y pimienta; no suele necesitar sal.",
+        "Sirve enseguida, sin recalentar."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Erizo en salsa",
+        "ratio": "30–40 % del peso de la salsa base",
+        "note": "Fuera del fuego."
+      },
+      {
+        "use": "Mantequilla de coral",
+        "ratio": "Coral crudo y mantequilla a pesos iguales",
+        "note": "Para terminar salsas de marisco."
+      },
+      {
+        "use": "Hígado de rape",
+        "ratio": "Cocinado a 65–70 °C y triturado; 50 g por cada 300 ml de salsa",
+        "note": "Liga y da cuerpo."
+      },
+      {
+        "use": "Temperatura máxima",
+        "ratio": "60–65 °C una vez añadido",
+        "note": "Más, se granula."
+      }
+    ],
+    "variants": [
+      {
+        "id": "salsa-americana",
+        "name": "Americana",
+        "note": "Se termina con coral."
+      },
+      {
+        "id": "mantequillas-compuestas",
+        "name": "Mantequillas compuestas",
+        "note": "Mantequilla de coral."
+      },
+      {
+        "id": "beurre-blanc",
+        "name": "Beurre blanc",
+        "note": "Base para el erizo."
+      },
+      {
+        "id": "erizo-de-mar",
+        "name": "Erizo de mar",
+        "note": "El producto."
+      }
+    ],
+    "keys": [
+      "Añadir al final, sin hervir.",
+      "Tamizar el erizo para que quede liso.",
+      "El coral crudo es verde; cocinado, rojo.",
+      "El hígado de rape, siempre cocinado.",
+      "Casi no necesitan sal."
+    ],
+    "errors": [
+      {
+        "p": "Salsa granulada",
+        "fix": "Hirvió después de añadir el coral o el erizo. Retira del fuego antes."
+      },
+      {
+        "p": "Sabor amargo",
+        "fix": "Erizo pasado o con restos de cáscara. Usa erizo muy fresco y bien limpio."
+      },
+      {
+        "p": "Salsa demasiado yodada",
+        "fix": "Exceso de erizo. Rebaja con más base."
+      }
+    ],
+    "history": "Aprovechar el coral y los hígados es una tradición de la cocina marinera europea y de la cocina clásica francesa. El erizo, muy apreciado en el Mediterráneo y en Japón, se ha incorporado a la cocina de autor.",
+    "uses": [
+      "Pescado blanco y marisco",
+      "Arroces y pastas de mar",
+      "Huevos",
+      "Espumas"
+    ],
+    "keep": "Mejor al momento. La mantequilla de coral, 2 días en frío o 1 mes congelada. El hígado de rape se cocina siempre por completo: puede llevar parásitos; se cocina hasta al menos 65 °C en el centro.",
+    "pro": "Ten la salsa base caliente y el erizo o el coral listos en frío; termina por ración.",
+    "related": [
+      "erizo-de-mar",
+      "cigala-y-langosta",
+      "salsa-americana",
+      "beurre-blanc",
+      "veloute",
+      "raya-y-pescados-de-fondo"
+    ]
+  },
+  {
+    "id": "salsa-bulhao-pato",
+    "name": "Salsa Bulhão Pato",
+    "name_en": "Bulhão Pato sauce",
+    "aka": [
+      "almejas a Bulhão Pato",
+      "amêijoas à Bulhão Pato",
+      "salsa de cilantro y limón para almejas",
+      "salsa portuguesa de almejas"
+    ],
+    "cat": "salsas",
+    "group": "Salsas del mundo",
+    "summary": "Ajo, aceite de oliva, vino blanco, cilantro y limón ligados con el jugo de las almejas: la salsa portuguesa de marisco, ligera y fresca.",
+    "what": "Es la forma portuguesa de abrir almejas: ajo laminado en abundante aceite de oliva, las almejas, un chorro de vino blanco, y al abrirse, mucho cilantro picado y zumo de limón. El jugo del marisco, el aceite y el vino forman una salsa ligera y fresca, muy distinta de la [[salsa-marinera]] española, que lleva sofrito, harina y pimentón.\n\nSe moja pan en ella y se usa igual con berberechos, navajas, mejillones o pescado blanco a la plancha. El cilantro es la marca: si no gusta, el perejil da una versión más suave. El punto está en retirar el marisco en cuanto se abre y en añadir el limón al final para que no apague el cilantro. Ver [[mejillon-y-almeja]].",
+    "base": {
+      "for": "1 kg de almejas (4 raciones)",
+      "items": [
+        [
+          "Almejas purgadas",
+          "1 kg"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "80 ml"
+        ],
+        [
+          "Ajo en láminas",
+          "4 dientes"
+        ],
+        [
+          "Vino blanco seco",
+          "80 ml"
+        ],
+        [
+          "Cilantro picado",
+          "30 g"
+        ],
+        [
+          "Zumo de limón",
+          "30 ml"
+        ],
+        [
+          "Sal y pimienta",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Purga las almejas 1–2 horas en agua fría con sal (30–35 g por litro).",
+        "Dora el ajo en el aceite a fuego medio sin que se tueste.",
+        "Añade las almejas y el vino, tapa y cocina a fuego vivo moviendo la cazuela hasta que se abran, 2–4 minutos.",
+        "Retira del fuego, añade el cilantro y el limón y mueve para ligar el jugo con el aceite.",
+        "Prueba antes de salar y sirve enseguida con pan."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Ración de almejas",
+        "ratio": "250 g por persona",
+        "note": "Como plato."
+      },
+      {
+        "use": "Cilantro",
+        "ratio": "30 g por kilo de marisco",
+        "note": "Abundante."
+      },
+      {
+        "use": "Con pescado a la plancha",
+        "ratio": "40 ml de salsa (sin marisco) por ración",
+        "note": "Hecha con caldo de moluscos."
+      },
+      {
+        "use": "Versión con perejil",
+        "ratio": "Misma cantidad",
+        "note": "Más suave."
+      }
+    ],
+    "variants": [
+      {
+        "id": "salsa-marinera",
+        "name": "Marinera",
+        "note": "Prima española con sofrito."
+      },
+      {
+        "id": "caldo-de-moluscos",
+        "name": "Caldo de moluscos",
+        "note": "Base para hacerla sin marisco entero."
+      },
+      {
+        "id": "al-ajillo",
+        "name": "Al ajillo",
+        "note": "Ajo y aceite, sin cítrico."
+      },
+      {
+        "id": "salsa-verde",
+        "name": "Salsa verde",
+        "note": "Con perejil y ligada en caliente."
+      }
+    ],
+    "keys": [
+      "Ajo dorado claro.",
+      "Almejas bien purgadas.",
+      "Cilantro y limón al final.",
+      "Retirar en cuanto se abren.",
+      "Mover la cazuela para ligar."
+    ],
+    "errors": [
+      {
+        "p": "Salsa con arena",
+        "fix": "Mal purgadas. Púrgalas bien."
+      },
+      {
+        "p": "Almejas duras",
+        "fix": "Cocción larga. Retira al abrirse."
+      },
+      {
+        "p": "Salsa separada",
+        "fix": "Sin mover. Mueve la cazuela fuera del fuego para que ligue."
+      }
+    ],
+    "history": "El plato lleva el nombre de un escritor portugués del siglo XIX y es uno de los aperitivos de marisco más populares de Portugal.",
+    "uses": [
+      "Almejas y berberechos",
+      "Navajas y mejillones",
+      "Pescado blanco a la plancha",
+      "Pan para mojar"
+    ],
+    "keep": "Al momento. Desecha el marisco abierto antes de cocinar o que no se abra.",
+    "pro": "Lamina el ajo y pica el cilantro en el día; abre el marisco por ración en cazuela.",
+    "related": [
+      "mejillon-y-almeja",
+      "salsa-marinera",
+      "caldo-de-moluscos",
+      "coccion-de-marisco",
+      "hierbas-frescas",
+      "citricos"
+    ]
+  },
+  {
+    "id": "salsa-raito",
+    "name": "Salsa raïto",
+    "name_en": "Raïto sauce",
+    "aka": [
+      "raïto",
+      "rayte",
+      "salsa provenzal de vino tinto",
+      "bacalao en raïto"
+    ],
+    "cat": "salsas",
+    "group": "Salsas del mundo",
+    "summary": "Salsa provenzal de cebolla, tomate y vino tinto con aceitunas negras, alcaparras y hierbas: para bacalao, pescado frito y pulpo.",
+    "what": "El raïto es una salsa de la Provenza, tradicional en la cena de Nochebuena, que une cebolla pochada, ajo, tomate y vino tinto reducido con hierbas (laurel, tomillo, hinojo), aceitunas negras y alcaparras; algunas recetas añaden nueces machacadas. Queda oscura, espesa y muy sabrosa: un guiso corto en el que se termina pescado frito o cocido, sobre todo bacalao.\n\nEs una de las pocas salsas mediterráneas de vino tinto para pescado y funciona muy bien con pescados de carne firme, pulpo y calamar. Comparte ingredientes con la [[puttanesca-y-arrabbiata|puttanesca]] y con la salsa de tomate de la [[salsa-vizcaina|cocina vasca]], pero el vino tinto le da un carácter propio. Para el bacalao, ver [[bacalao]].",
+    "base": {
+      "for": "unos 600 ml (4–6 raciones)",
+      "items": [
+        [
+          "Cebolla picada",
+          "200 g"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "60 ml"
+        ],
+        [
+          "Ajo",
+          "3 dientes"
+        ],
+        [
+          "Harina (opcional, para ligar)",
+          "10 g"
+        ],
+        [
+          "Vino tinto",
+          "300 ml"
+        ],
+        [
+          "Tomate triturado",
+          "300 g"
+        ],
+        [
+          "Laurel, tomillo y semillas o rama de hinojo",
+          "al gusto"
+        ],
+        [
+          "Aceitunas negras",
+          "80 g"
+        ],
+        [
+          "Alcaparras desaladas",
+          "20 g"
+        ],
+        [
+          "Nueces machacadas (opcional)",
+          "30 g"
+        ]
+      ],
+      "steps": [
+        "Pocha la cebolla en el aceite a fuego suave 15 minutos, añade el ajo y, si la usas, la harina 1 minuto.",
+        "Moja con el vino tinto, lleva a hervor y reduce a la mitad.",
+        "Añade el tomate y las hierbas y cuece a fuego suave 30–40 minutos hasta que espese.",
+        "Incorpora las aceitunas, las alcaparras y las nueces y cuece 5 minutos más.",
+        "Añade el pescado frito o cocido y deja que dé un hervor suave en la salsa."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Bacalao en raïto",
+        "ratio": "600 ml de salsa por 800 g de bacalao desalado y frito",
+        "note": "5 minutos en la salsa."
+      },
+      {
+        "use": "Vino",
+        "ratio": "Reducido a la mitad antes del tomate",
+        "note": "Sin gusto a alcohol."
+      },
+      {
+        "use": "Ración",
+        "ratio": "100–120 ml",
+        "note": "Con el pescado."
+      },
+      {
+        "use": "Con pulpo",
+        "ratio": "Pulpo cocido en dados, 10 minutos en la salsa",
+        "note": "Más sabroso."
+      }
+    ],
+    "variants": [
+      {
+        "id": "bacalao",
+        "name": "Bacalao",
+        "note": "Su pareja clásica."
+      },
+      {
+        "id": "puttanesca-y-arrabbiata",
+        "name": "Puttanesca",
+        "note": "Mismos ingredientes de despensa."
+      },
+      {
+        "id": "salsas-de-vino",
+        "name": "Salsas de vino",
+        "note": "Otras salsas de vino tinto."
+      },
+      {
+        "id": null,
+        "name": "Nueces machacadas",
+        "note": "Versión tradicional más espesa."
+      }
+    ],
+    "keys": [
+      "Vino tinto bien reducido.",
+      "Cocción larga para que espese.",
+      "Aceitunas y alcaparras al final.",
+      "Sala poco: aceitunas y alcaparras salan.",
+      "El pescado, solo unos minutos en la salsa."
+    ],
+    "errors": [
+      {
+        "p": "Salsa ácida y alcohólica",
+        "fix": "Vino poco reducido. Redúcelo a la mitad antes del tomate."
+      },
+      {
+        "p": "Salsa demasiado salada",
+        "fix": "Alcaparras sin desalar o bacalao salado. Desala bien."
+      },
+      {
+        "p": "Pescado deshecho",
+        "fix": "Mucho tiempo en la salsa. Añádelo al final."
+      }
+    ],
+    "history": "Es una salsa tradicional de la Provenza, ligada a la cena de vigilia de Navidad. Su nombre y su receta varían de un pueblo a otro.",
+    "uses": [
+      "Bacalao frito o cocido",
+      "Pulpo y calamar",
+      "Pescado de carne firme",
+      "Pasta"
+    ],
+    "keep": "4 días en frío sin el pescado; 2 meses congelada.",
+    "pro": "Ten la salsa hecha en tanda y termina el pescado en ella por ración.",
+    "related": [
+      "bacalao",
+      "puttanesca-y-arrabbiata",
+      "salsas-de-vino",
+      "aceitunas-y-alcaparras",
+      "salsa-de-tomate",
+      "cefalopodos"
+    ]
+  },
+  {
+    "id": "salsa-meurette",
+    "name": "Salsa meurette",
+    "name_en": "Meurette sauce",
+    "aka": [
+      "meurette",
+      "huevos en meurette",
+      "salsa de vino tinto para huevos",
+      "salsa borgoñona"
+    ],
+    "cat": "salsas",
+    "group": "Salsas clásicas",
+    "summary": "Vino tinto reducido con chalota, ajo y hierbas, ligado con mantequilla y harina: salsa de Borgoña para huevos escalfados, pescado de río y sesos.",
+    "what": "La meurette es una salsa de vino tinto de la cocina de Borgoña. Se reduce mucho vino tinto con chalota, ajo y un [[bouquet-garni]], se moja con un poco de fondo, se liga con beurre manié (mantequilla y harina amasadas, ver [[ligazones]]) y se termina con mantequilla. Suele acompañarse de tocino en dados, champiñones y cebollitas glaseadas.\n\nSu uso más conocido son los huevos escalfados en meurette, pero tradicionalmente también se hace con pescado de río, anguila y sesos, y va bien con pescados de carne firme. El vino es el protagonista: debe ser un tinto con fruta y poca madera, porque al reducir se concentra todo, también los defectos. Ver [[salsas-de-vino]] y [[escalfado]].",
+    "base": {
+      "for": "unos 300 ml",
+      "items": [
+        [
+          "Vino tinto afrutado",
+          "750 ml"
+        ],
+        [
+          "Chalota picada",
+          "50 g"
+        ],
+        [
+          "Ajo",
+          "1 diente"
+        ],
+        [
+          "Bouquet garni",
+          "1"
+        ],
+        [
+          "Fondo oscuro o de ave",
+          "150 ml"
+        ],
+        [
+          "Mantequilla y harina amasadas (beurre manié)",
+          "20 g y 20 g"
+        ],
+        [
+          "Mantequilla fría",
+          "30 g"
+        ],
+        [
+          "Tocino en dados, champiñones y cebollitas (guarnición)",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Reduce el vino con la chalota, el ajo y el bouquet garni a un tercio, unos 250 ml.",
+        "Añade el fondo y da un hervor; retira el bouquet.",
+        "Incorpora el beurre manié en trocitos, batiendo, y cuece 3–4 minutos hasta que nape.",
+        "Cuela si la quieres fina y monta con la mantequilla fría fuera del fuego.",
+        "Añade la guarnición salteada aparte y ajusta de sal y pimienta."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Reducción",
+        "ratio": "750 ml de vino a 250 ml",
+        "note": "Concentra fruta y color."
+      },
+      {
+        "use": "Ligazón",
+        "ratio": "40 g de beurre manié por cada 400 ml",
+        "note": "Napa sin harinosidad."
+      },
+      {
+        "use": "Huevos en meurette",
+        "ratio": "2 huevos escalfados y 60 ml de salsa por ración",
+        "note": "Con pan frito."
+      },
+      {
+        "use": "Pescado",
+        "ratio": "Escalfado en vino y terminado en la salsa",
+        "note": "Pescados firmes."
+      }
+    ],
+    "variants": [
+      {
+        "id": "salsas-de-vino",
+        "name": "Salsas de vino",
+        "note": "Familia."
+      },
+      {
+        "id": "beurre-blanc",
+        "name": "Beurre rouge",
+        "note": "La versión montada sin harina."
+      },
+      {
+        "id": "puntos-del-huevo",
+        "name": "Huevo escalfado",
+        "note": "Su compañero clásico."
+      },
+      {
+        "id": "estofados-al-vino",
+        "name": "Estofados al vino",
+        "note": "Misma región y técnica."
+      }
+    ],
+    "keys": [
+      "Vino afrutado y con poca madera.",
+      "Reducción a un tercio.",
+      "Beurre manié para ligar sin grumos.",
+      "Montar con mantequilla fuera del fuego.",
+      "Guarnición salteada aparte."
+    ],
+    "errors": [
+      {
+        "p": "Salsa ácida o astringente",
+        "fix": "Vino con mucha madera o poco reducido. Elige otro vino y reduce más."
+      },
+      {
+        "p": "Grumos",
+        "fix": "Beurre manié añadido de golpe. Incorpóralo en trocitos batiendo."
+      },
+      {
+        "p": "Color violáceo apagado",
+        "fix": "Vino muy joven y poca reducción. Reduce más y añade el fondo."
+      }
+    ],
+    "history": "Es una salsa tradicional de Borgoña, región de vino tinto, y forma parte de la cocina regional francesa. Los huevos en meurette son su plato más conocido.",
+    "uses": [
+      "Huevos escalfados",
+      "Pescado firme y de río",
+      "Sesos y casquería",
+      "Pollo y setas"
+    ],
+    "keep": "La reducción ligada sin montar: 4 días en frío o 2 meses congelada. Se monta al regenerar.",
+    "pro": "Reduce el vino en tanda y liga; monta con mantequilla y añade la guarnición por servicio.",
+    "related": [
+      "salsas-de-vino",
+      "ligazones",
+      "bouquet-garni",
+      "escalfado",
+      "puntos-del-huevo",
+      "estofados-al-vino"
+    ]
+  },
+  {
+    "id": "ajo-cabanil",
+    "name": "Ajo cabañil",
+    "name_en": "Ajo cabañil (Murcian garlic sauce)",
+    "aka": [
+      "ajocabañil",
+      "salsa de ajo murciana",
+      "conejo al ajo cabañil",
+      "ajo de pastor"
+    ],
+    "cat": "salsas",
+    "group": "Salsas españolas",
+    "summary": "Majado murciano de ajo, pimentón, comino, vinagre y agua: aliño crudo, ácido y potente para carnes a la brasa, conejo y patatas.",
+    "what": "Es una salsa de pastores del interior de Murcia: ajo majado en el mortero con sal, pimentón y un poco de comino, desleído con vinagre y agua. No lleva aceite, o muy poco, y no se cocina: es un aliño crudo, ácido y muy potente que se echa sobre la comida recién hecha.\n\nSu uso clásico es el conejo frito o a la brasa, pero acompaña cualquier carne a la parrilla, chuletas de cordero, patatas fritas o a lo pobre y verduras asadas. La acidez del vinagre y el picor del ajo crudo cortan la grasa de la brasa, como un [[chimichurri]] sin hierbas. Es pariente de los [[mojo-picon|mojos]] y del [[all-i-pebre]] por el pimentón y el ajo. Para el pimentón, ver [[pimenton-y-noras]].",
+    "base": {
+      "for": "4–6 raciones (unos 200 ml)",
+      "items": [
+        [
+          "Ajo",
+          "6 dientes (30 g)"
+        ],
+        [
+          "Sal gorda",
+          "4 g"
+        ],
+        [
+          "Pimentón dulce",
+          "5 g"
+        ],
+        [
+          "Comino molido",
+          "1 g"
+        ],
+        [
+          "Vinagre de vino",
+          "60 ml"
+        ],
+        [
+          "Agua fría",
+          "100 ml"
+        ],
+        [
+          "Aceite de oliva (opcional)",
+          "15 ml"
+        ]
+      ],
+      "steps": [
+        "Maja el ajo con la sal en el mortero hasta tener una pasta.",
+        "Añade el pimentón y el comino y sigue majando.",
+        "Deslíe con el vinagre y luego con el agua, poco a poco.",
+        "Prueba: ácido, picante y salado; ajusta con más agua si está muy fuerte.",
+        "Vierte sobre la carne o el conejo recién hecho y deja que lo absorba un minuto."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Conejo frito o a la brasa",
+        "ratio": "100 ml por conejo",
+        "note": "Al sacarlo del fuego."
+      },
+      {
+        "use": "Ajo",
+        "ratio": "5 g por cada 30 ml de líquido",
+        "note": "Potente."
+      },
+      {
+        "use": "Chuletas o patatas",
+        "ratio": "15–20 ml por ración",
+        "note": "Por encima."
+      },
+      {
+        "use": "Más suave",
+        "ratio": "Más agua y ajo escaldado",
+        "note": "Menos picor."
+      }
+    ],
+    "variants": [
+      {
+        "id": "mojo-picon",
+        "name": "Mojo picón",
+        "note": "Pariente canario."
+      },
+      {
+        "id": "chimichurri",
+        "name": "Chimichurri",
+        "note": "Aliño de brasa con hierbas."
+      },
+      {
+        "id": "conejo",
+        "name": "Conejo",
+        "note": "Su uso clásico."
+      },
+      {
+        "id": "all-i-pebre",
+        "name": "All i pebre",
+        "note": "Ajo y pimentón en guiso."
+      }
+    ],
+    "keys": [
+      "Ajo majado a mortero.",
+      "Pimentón bueno, sin freír.",
+      "Vinagre y agua, sin aceite o con muy poco.",
+      "Sobre la carne recién hecha.",
+      "Mejor en el día."
+    ],
+    "errors": [
+      {
+        "p": "Demasiado fuerte",
+        "fix": "Mucho ajo o poco agua. Aclara con agua."
+      },
+      {
+        "p": "Pimentón amargo",
+        "fix": "Pimentón viejo. Renuévalo."
+      },
+      {
+        "p": "Grumos de ajo",
+        "fix": "Mal majado. Maja más antes de añadir líquido."
+      }
+    ],
+    "history": "Es una salsa tradicional de la cocina pastoril de Murcia, hecha con lo que se llevaba al campo: ajo, pimentón, vinagre y agua.",
+    "uses": [
+      "Conejo frito o a la brasa",
+      "Chuletas de cordero",
+      "Patatas fritas y a lo pobre",
+      "Verduras asadas"
+    ],
+    "keep": "En el día; como mucho 2 días en frío.",
+    "pro": "Maja la base de ajo y especias en el día y deslíe con vinagre y agua en el servicio.",
+    "related": [
+      "pimenton-y-noras",
+      "conejo",
+      "chimichurri",
+      "mojo-picon",
+      "fuego-y-brasa",
+      "cebolla-y-ajo"
+    ]
   }
 ]

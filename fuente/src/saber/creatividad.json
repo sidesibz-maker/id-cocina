@@ -7147,5 +7147,954 @@
    "emplatado",
    "disenar-el-bocado"
   ]
+ },
+ {
+  "id": "dibujar-platos",
+  "name": "Dibujar platos",
+  "name_en": "Sketching dishes",
+  "cat": "creatividad",
+  "group": "Método",
+  "aka": [
+   "boceto de plato",
+   "dibujo de emplatado",
+   "bocetar",
+   "dibujar un plato",
+   "croquis de plato"
+  ],
+  "summary": "Bocetar un plato antes de cocinarlo: vista desde arriba, de perfil y del bocado, con colores, alturas y anotaciones, aunque no sepas dibujar.",
+  "what": "Dibujar un plato ayuda a pensar antes de gastar producto: dónde va cada elemento, qué altura tiene, qué colores conviven, cómo se come. No hace falta saber dibujar: círculos, flechas y notas bastan. Muchos cocineros llenan cuadernos de bocetos que luego comparan con la foto del plato terminado. El boceto también sirve para explicar el plato al equipo y para recordar versiones. Un boceto rápido en la libreta del pase también ayuda a fijar una idea que aparece en mitad del servicio.",
+  "method": [
+   "Dibuja el plato desde arriba con la forma real de la vajilla.",
+   "Marca cada elemento con un símbolo y una nota: qué es, temperatura, textura.",
+   "Añade una vista de perfil si hay alturas o capas.",
+   "Dibuja un bocado: qué debe llevar la cuchara o el tenedor.",
+   "Colorea o anota los colores dominantes.",
+   "Después de cocinarlo, pega o dibuja al lado cómo quedó y qué cambiarías."
+  ],
+  "ratios": [
+   {
+    "use": "Bocetos por idea",
+    "ratio": "2–4",
+    "note": "Variantes de composición."
+   },
+   {
+    "use": "Tiempo por boceto",
+    "ratio": "5–10 min",
+    "note": "Rápido, no artístico."
+   },
+   {
+    "use": "Vistas",
+    "ratio": "Arriba, perfil y bocado",
+    "note": "Las tres útiles."
+   }
+  ],
+  "variants": [
+   {
+    "id": "emplatado",
+    "name": "Emplatado",
+    "note": "Lo que el boceto prepara."
+   },
+   {
+    "id": "cuaderno-de-cocina",
+    "name": "Cuaderno de cocina",
+    "note": "Dónde guardar los bocetos."
+   },
+   {
+    "id": "fotografiar-platos",
+    "name": "Fotografiar platos",
+    "note": "Comparar boceto y resultado."
+   }
+  ],
+  "keys": [
+   "No hace falta saber dibujar.",
+   "Vajilla real en el dibujo.",
+   "Notas de temperatura y textura.",
+   "Varias versiones.",
+   "Comparar con el plato real."
+  ],
+  "errors": [
+   {
+    "p": "Boceto imposible de cocinar",
+    "fix": "Sin pensar en la técnica. Anota cómo se hace cada elemento."
+   },
+   {
+    "p": "Dibujos que no se entienden",
+    "fix": "Sin notas. Escribe qué es cada cosa."
+   },
+   {
+    "p": "Copiar el boceto aunque no funcione",
+    "fix": "El boceto es una hipótesis. Cambia en la prueba."
+   }
+  ],
+  "history": "Bocetar es habitual en oficios de diseño y muchos cocineros lo han adoptado para pensar sus platos.",
+  "uses": [
+   "Diseñar platos nuevos",
+   "Explicar un plato al equipo",
+   "Cuaderno creativo",
+   "Preparar un concurso"
+  ],
+  "keep": "Guarda los bocetos con fecha junto a la ficha del plato.",
+  "pro": "Imprime plantillas con el contorno de tus platos más usados y dibuja encima: ganarás tiempo y precisión.",
+  "related": [
+   "emplatado",
+   "cuaderno-de-cocina",
+   "fotografiar-platos",
+   "construir-un-plato",
+   "elegir-la-vajilla"
+  ]
+ },
+ {
+  "id": "variaciones-sobre-un-tema",
+  "name": "Variaciones sobre un tema",
+  "name_en": "Variations on a theme",
+  "cat": "creatividad",
+  "group": "Método",
+  "aka": [
+   "variaciones",
+   "serie de platos",
+   "un plato en diez versiones",
+   "ejercicio de variaciones",
+   "trabajar en serie"
+  ],
+  "summary": "Ejercicio creativo: tomar un plato o una combinación y hacer muchas versiones cambiando una variable cada vez (técnica, temperatura, forma, contexto).",
+  "what": "Como los músicos con las variaciones, el cocinero puede tomar un tema (un plato, una pareja de sabores, un producto) y hacer una serie de versiones. Cada versión cambia una cosa: la técnica, la temperatura, la textura, la forma, el momento del menú. El ejercicio entrena la mirada y suele dar alguna versión mejor que la original. Es distinto de explorar un solo producto ([[un-solo-producto]]) porque el punto de partida es una combinación ya cerrada. Es también un buen ejercicio de equipo: cada cocinero hace una versión y se catan todas juntas.",
+  "method": [
+   "Elige un tema: un plato conocido o una pareja de sabores que funcione.",
+   "Lista las variables: técnica, temperatura, textura, forma, orden, contexto.",
+   "Haz una versión cambiando solo una variable cada vez.",
+   "Cata cada versión junto a la original.",
+   "Apunta qué cambia en la experiencia.",
+   "Quédate con una o dos y desarróllalas."
+  ],
+  "ratios": [
+   {
+    "use": "Versiones por serie",
+    "ratio": "5–10",
+    "note": "En pequeño."
+   },
+   {
+    "use": "Variables por versión",
+    "ratio": "1",
+    "note": "Para saber qué funciona."
+   },
+   {
+    "use": "Versiones que llegan a carta",
+    "ratio": "1–2",
+    "note": "Las demás enseñan."
+   }
+  ],
+  "variants": [
+   {
+    "id": "un-solo-producto",
+    "name": "Un solo producto",
+    "note": "Explorar un ingrediente."
+   },
+   {
+    "id": "reinterpretar-un-clasico",
+    "name": "Reinterpretar un clásico",
+    "note": "Cuando el tema es tradicional."
+   },
+   {
+    "id": "jugar-con-la-forma",
+    "name": "Jugar con la forma",
+    "note": "Una de las variables."
+   }
+  ],
+  "keys": [
+   "Un tema claro.",
+   "Una variable cada vez.",
+   "Catar junto a la original.",
+   "Apuntar.",
+   "Quedarse con lo mejor."
+  ],
+  "errors": [
+   {
+    "p": "Versiones que no se parecen al tema",
+    "fix": "Demasiados cambios. Uno cada vez."
+   },
+   {
+    "p": "Serie que no acaba",
+    "fix": "Sin límite. Fija 5–10 versiones."
+   },
+   {
+    "p": "No aprender nada",
+    "fix": "Sin notas. Apunta qué cambia."
+   }
+  ],
+  "history": "La variación sobre un tema es un recurso clásico de la música y de las artes que muchos cocineros usan como método de creación.",
+  "uses": [
+   "Rutina de I+D",
+   "Desarrollar un plato firma",
+   "Formación del equipo",
+   "Menús temáticos"
+  ],
+  "keep": "Guarda la serie completa en el cuaderno con fotos y notas.",
+  "pro": "Elige como tema un plato de la isla, como el sofrit pagès o el flaó, y haz una serie: es una buena forma de encontrar tu versión.",
+  "related": [
+   "un-solo-producto",
+   "reinterpretar-un-clasico",
+   "jugar-con-la-forma",
+   "rutina-semanal-de-i-d",
+   "catas-y-notas"
+  ]
+ },
+ {
+  "id": "revisitar-tus-platos",
+  "name": "Revisitar tus platos",
+  "name_en": "Revisiting your own dishes",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "aka": [
+   "volver a un plato",
+   "platos antiguos",
+   "actualizar un plato",
+   "revisar platos propios",
+   "recuperar un plato"
+  ],
+  "summary": "Volver a platos propios de hace años con lo que sabes ahora: qué se mantiene, qué ha envejecido y cómo actualizarlo sin perder su esencia.",
+  "what": "Con los años, la cocina de cada uno cambia: se aprenden técnicas, se cambia de producto, se afina el gusto. Volver a platos propios antiguos es una forma de medir ese camino y de recuperar ideas que merecen otra vida. Algunos platos han envejecido mal; otros solo necesitan una técnica mejor o un producto más cercano. Es distinto de reinterpretar un clásico ajeno: aquí el punto de partida es tu propia historia. A veces el plato antiguo era mejor de lo que recordabas y basta con recuperarlo tal cual; otras, la idea sigue viva pero pide otra forma o otro momento del menú. Revisitar también enseña qué decisiones de entonces no repetirías.",
+  "method": [
+   "Repasa tus fichas, fotos y cartas antiguas.",
+   "Elige 3–5 platos que recuerdes con cariño o que tuvieron éxito.",
+   "Cocínalos tal como eran y cátalos con el equipo.",
+   "Apunta qué sigue funcionando y qué ha envejecido.",
+   "Cambia solo lo necesario: técnica, producto, cantidades, presentación.",
+   "Decide si vuelve a la carta, se transforma en otro plato o se archiva."
+  ],
+  "ratios": [
+   {
+    "use": "Platos revisitados",
+    "ratio": "1–2 por temporada",
+    "note": "Con calma."
+   },
+   {
+    "use": "Cambios",
+    "ratio": "Los mínimos",
+    "note": "Para no perder la esencia."
+   },
+   {
+    "use": "Catas",
+    "ratio": "Original y nueva versión juntas",
+    "note": "Para comparar."
+   }
+  ],
+  "variants": [
+   {
+    "id": "reinterpretar-un-clasico",
+    "name": "Reinterpretar un clásico",
+    "note": "Con platos de otros."
+   },
+   {
+    "id": "documentar-tu-obra",
+    "name": "Documentar tu obra",
+    "note": "Sin archivo no hay revisión."
+   },
+   {
+    "id": "plato-firma",
+    "name": "Plato firma",
+    "note": "El que se mantiene y evoluciona."
+   }
+  ],
+  "keys": [
+   "Cocinar el original primero.",
+   "Catar con mirada actual.",
+   "Cambiar lo mínimo.",
+   "Respetar la esencia.",
+   "Decidir: vuelve, cambia o se archiva."
+  ],
+  "errors": [
+   {
+    "p": "Rehacerlo entero",
+    "fix": "Cambiar por cambiar. Mantén lo que funciona."
+   },
+   {
+    "p": "Nostalgia sin crítica",
+    "fix": "Cata con el equipo."
+   },
+   {
+    "p": "No recordar cómo era",
+    "fix": "Sin fichas. Documenta lo que haces hoy."
+   }
+  ],
+  "history": "Muchos cocineros mantienen y actualizan durante años algunos de sus platos, que acaban convirtiéndose en su firma.",
+  "uses": [
+   "Cambio de carta",
+   "Menú retrospectivo",
+   "Aniversarios",
+   "Formación propia"
+  ],
+  "keep": "Guarda las dos versiones con fecha y lo que cambiaste.",
+  "pro": "Un menú con platos revisitados de distintas etapas cuenta tu trayectoria mejor que cualquier texto.",
+  "related": [
+   "reinterpretar-un-clasico",
+   "documentar-tu-obra",
+   "plato-firma",
+   "estilo-propio",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "crear-desde-un-concepto",
+  "name": "Crear desde un concepto",
+  "name_en": "Creating from a concept",
+  "cat": "creatividad",
+  "group": "Método",
+  "aka": [
+   "concepto de plato",
+   "idea abstracta",
+   "plato a partir de una palabra",
+   "plato conceptual",
+   "crear desde una idea"
+  ],
+  "summary": "Partir de una palabra, un recuerdo, un lugar o una sensación (no de un producto) y traducirlo en sabores, texturas y forma.",
+  "what": "Algunos platos nacen de una idea más que de un producto: «el puerto al amanecer», «el final del verano», «sal y piedra». El concepto da una dirección, pero hay que traducirlo en decisiones concretas: qué sabores lo cuentan, qué textura, qué temperatura, qué color. El riesgo es quedarse en la idea y que el plato no sea bueno. La regla es que el plato funcione sin la explicación; el concepto es un camino, no una excusa.",
+  "method": [
+   "Escribe el concepto en una palabra o una frase corta.",
+   "Haz una lista libre de sabores, aromas, texturas, colores y temperaturas que te sugiere.",
+   "Elige 3–4 elementos de la lista que sean comestibles y combinen.",
+   "Construye un plato con ellos usando el método habitual.",
+   "Cata sin explicar el concepto: ¿es bueno?",
+   "Solo después, cuenta el concepto y comprueba si se reconoce."
+  ],
+  "ratios": [
+   {
+    "use": "Palabras de la lista",
+    "ratio": "15–30",
+    "note": "Sin filtrar."
+   },
+   {
+    "use": "Elementos del plato",
+    "ratio": "3–4",
+    "note": "Los que mejor cuentan la idea."
+   },
+   {
+    "use": "Prueba sin explicar",
+    "ratio": "Siempre",
+    "note": "El plato tiene que defenderse solo."
+   }
+  ],
+  "variants": [
+   {
+    "id": "cocina-y-paisaje",
+    "name": "Cocina y paisaje",
+    "note": "Cuando el concepto es un lugar."
+   },
+   {
+    "id": "memoria-del-sabor",
+    "name": "Memoria del sabor",
+    "note": "Cuando es un recuerdo."
+   },
+   {
+    "id": "inspiracion-fuera-de-la-cocina",
+    "name": "Inspiración fuera de la cocina",
+    "note": "Arte, música, viajes."
+   }
+  ],
+  "keys": [
+   "Un concepto corto.",
+   "Traducirlo en decisiones concretas.",
+   "Pocos elementos.",
+   "Que el plato sea bueno sin explicación.",
+   "Contarlo con sencillez."
+  ],
+  "errors": [
+   {
+    "p": "Plato que solo se entiende con texto",
+    "fix": "Concepto sin traducir. Simplifica."
+   },
+   {
+    "p": "Ideas no comestibles",
+    "fix": "Filtra la lista por sabor."
+   },
+   {
+    "p": "Explicaciones largas en sala",
+    "fix": "Una frase basta."
+   }
+  ],
+  "history": "La cocina de autor de las últimas décadas ha trabajado mucho desde conceptos, con resultados muy distintos; los mejores son los que se disfrutan sin explicación.",
+  "uses": [
+   "Menú degustación",
+   "Concursos",
+   "Ejercicios del equipo",
+   "Platos de temporada con historia"
+  ],
+  "keep": "Apunta el concepto, la lista y las decisiones en la ficha del plato.",
+  "pro": "Usa conceptos de la isla que conozcas bien: un paisaje, una fiesta, un oficio. Te será más fácil traducirlos con verdad.",
+  "related": [
+   "cocina-y-paisaje",
+   "memoria-del-sabor",
+   "inspiracion-fuera-de-la-cocina",
+   "construir-un-plato",
+   "contar-un-plato"
+  ]
+ },
+ {
+  "id": "colaborar-con-otros-creadores",
+  "name": "Colaborar con otros creadores",
+  "name_en": "Collaborating with other makers",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "aka": [
+   "colaboracion con artistas",
+   "ceramista",
+   "colaborar con artesanos",
+   "cocina y arte",
+   "colaboraciones creativas"
+  ],
+  "summary": "Trabajar con ceramistas, artistas, perfumistas, músicos o artesanos: qué aporta cada oficio y cómo crear juntos algo que ninguno haría solo.",
+  "what": "Otros oficios piensan de otra manera y esa diferencia es una fuente de ideas. Un ceramista puede hacer la pieza que pide un plato; un perfumista ayuda a pensar el aroma; un músico, el ritmo de un menú; un carpintero o un tejedor, el soporte. La colaboración funciona cuando hay respeto por el oficio del otro, tiempo para entenderse y un objetivo compartido. La colaboración con otro cocinero está en [[menu-a-cuatro-manos]]. También ayuda a salir de la rutina: ver cómo trabaja otro oficio cambia la forma de mirar el tuyo.",
+  "method": [
+   "Busca a alguien cuyo trabajo admires y que tenga algo que ver con tu cocina.",
+   "Invítale a la cocina y visita su taller: entended el oficio del otro.",
+   "Define juntos un objetivo concreto: una vajilla, un plato, una cena, un objeto.",
+   "Trabajad en prototipos y probadlos en uso real.",
+   "Ajustad hasta que funcione para ambos oficios.",
+   "Contad la colaboración nombrando a cada uno."
+  ],
+  "ratios": [
+   {
+    "use": "Encuentros antes de crear",
+    "ratio": "2–3",
+    "note": "Para entenderse."
+   },
+   {
+    "use": "Prototipos",
+    "ratio": "Varios",
+    "note": "Probados en servicio real."
+   },
+   {
+    "use": "Créditos",
+    "ratio": "Siempre",
+    "note": "Cada oficio, su nombre."
+   }
+  ],
+  "variants": [
+   {
+    "id": "menu-a-cuatro-manos",
+    "name": "Menú a cuatro manos",
+    "note": "Con otro cocinero."
+   },
+   {
+    "id": "elegir-la-vajilla",
+    "name": "Elegir la vajilla",
+    "note": "La colaboración más habitual."
+   },
+   {
+    "id": "trabajar-con-un-productor",
+    "name": "Trabajar con un productor",
+    "note": "Otro tipo de colaboración."
+   }
+  ],
+  "keys": [
+   "Respeto por el otro oficio.",
+   "Entender antes de pedir.",
+   "Objetivo concreto.",
+   "Prototipos en uso real.",
+   "Créditos compartidos."
+  ],
+  "errors": [
+   {
+    "p": "Pedir sin escuchar",
+    "fix": "Encargo cerrado. Deja espacio a su oficio."
+   },
+   {
+    "p": "Pieza bonita que no funciona",
+    "fix": "Sin prueba real. Prueba en servicio."
+   },
+   {
+    "p": "Colaboración solo de imagen",
+    "fix": "Sin objetivo culinario. Busca que mejore la experiencia."
+   }
+  ],
+  "history": "Las colaboraciones entre cocineros y artesanos, sobre todo ceramistas, son cada vez más frecuentes en la cocina actual.",
+  "uses": [
+   "Vajilla propia",
+   "Cenas especiales",
+   "Proyectos de identidad",
+   "Formación creativa"
+  ],
+  "keep": "Documenta el proceso con fotos y notas: es parte de tu trayectoria.",
+  "pro": "En la isla hay ceramistas, artesanos y artistas con mucha relación con el paisaje: una vajilla hecha con ellos cuenta tu cocina antes del primer bocado.",
+  "related": [
+   "menu-a-cuatro-manos",
+   "elegir-la-vajilla",
+   "trabajar-con-un-productor",
+   "inspiracion-fuera-de-la-cocina",
+   "documentar-tu-obra"
+  ]
+ },
+ {
+  "id": "despensa-de-la-casa",
+  "name": "La despensa de la casa",
+  "name_en": "Building a house pantry",
+  "cat": "creatividad",
+  "group": "Sabor",
+  "aka": [
+   "despensa propia",
+   "condimentos de la casa",
+   "fermentos propios",
+   "conservas de la casa",
+   "pantry"
+  ],
+  "summary": "Crear con el tiempo una colección propia de condimentos, conservas, fermentos, aceites y sales que dan una firma reconocible a la cocina.",
+  "what": "Muchas cocinas con identidad tienen una despensa propia: un vinagre de la casa, un garum, unos encurtidos de temporada, una sal de hierbas de la isla, un miso de algarroba. Esos productos, hechos con tiempo, dan un sabor que no se puede comprar y unen platos muy distintos. Construir la despensa es un proyecto de años: se empieza por pocas cosas bien hechas y se va ampliando con la temporada. Las técnicas de cada producto están en sus fichas.",
+  "method": [
+   "Haz una lista de lo que más usas: ácidos, salados, grasas, aromas.",
+   "Elige 2–3 que puedas hacer tú con producto de la zona.",
+   "Prepáralos con método y anota fechas, cantidades y resultados.",
+   "Úsalos en varios platos para ver dónde aportan.",
+   "Cada temporada, añade una conserva o un fermento nuevo.",
+   "Cata la despensa entera de vez en cuando y retira lo que no aporta."
+  ],
+  "ratios": [
+   {
+    "use": "Productos al empezar",
+    "ratio": "2–3",
+    "note": "Bien hechos."
+   },
+   {
+    "use": "Nuevos por temporada",
+    "ratio": "1",
+    "note": "Para crecer con calma."
+   },
+   {
+    "use": "Revisión",
+    "ratio": "Cada estación",
+    "note": "Etiquetas y fechas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "condimentos-secos-de-la-isla",
+    "name": "Condimentos secos de la isla",
+    "note": "Una despensa local."
+   },
+   {
+    "id": "vinagres-aromatizados",
+    "name": "Vinagres de la casa",
+    "note": "Un buen punto de partida."
+   },
+   {
+    "id": "sales-aromaticas",
+    "name": "Sales aromáticas",
+    "note": "Otro inicio sencillo."
+   }
+  ],
+  "keys": [
+   "Pocos productos y bien hechos.",
+   "Producto de la zona.",
+   "Etiquetas con fecha.",
+   "Usar en varios platos.",
+   "Crecer con la temporada."
+  ],
+  "errors": [
+   {
+    "p": "Despensa enorme sin uso",
+    "fix": "Demasiado a la vez. Empieza por 2–3."
+   },
+   {
+    "p": "Productos inseguros",
+    "fix": "Sin método. Sigue las fichas de cada técnica."
+   },
+   {
+    "p": "Todo sabe igual",
+    "fix": "El mismo condimento en todo. Úsalo con criterio."
+   }
+  ],
+  "history": "Las despensas de casa con conservas y salazones eran la base de la cocina antes de la refrigeración; hoy muchos restaurantes las recuperan como seña de identidad.",
+  "uses": [
+   "Firma de sabor",
+   "Aprovechamiento de temporada",
+   "Acabados",
+   "Regalos de la casa"
+  ],
+  "keep": "Cada producto según su ficha; aceites con ajo o hierba fresca, máximo 4 días en frío.",
+  "pro": "Empieza por algo que use toda la carta, como una sal de hierbas de la isla o un vinagre de higo: verás su efecto enseguida.",
+  "related": [
+   "condimentos-secos-de-la-isla",
+   "vinagres-aromatizados",
+   "sales-aromaticas",
+   "producto-de-la-isla",
+   "cocina-de-aprovechamiento"
+  ]
+ },
+ {
+  "id": "recetas-del-equipo",
+  "name": "Recetas del equipo",
+  "name_en": "Recipes from the team",
+  "cat": "creatividad",
+  "group": "Raíces",
+  "aka": [
+   "cocina de casa del equipo",
+   "recetas familiares del equipo",
+   "comida de personal",
+   "platos de origen del equipo"
+  ],
+  "summary": "Recoger y cocinar las recetas de casa de las personas del equipo: una fuente de ideas, de aprendizaje y de unión que viene de muchas cocinas.",
+  "what": "Un equipo de cocina reúne personas de muchos lugares y familias. Cada una trae platos de casa, técnicas y sabores que el resto no conoce. Pedir a cada persona que cocine una receta de su familia y la cuente es una forma de aprender, de reconocer al equipo y de encontrar ideas. Algunas recetas pueden llegar a la carta, con su nombre y su permiso. Es otra cara de la memoria del sabor. Además, el equipo se siente reconocido y la comida de personal mejora.",
+  "method": [
+   "Propón que cada persona cocine una receta de su casa, sin prisas.",
+   "Que la cuente: de dónde viene, quién la hacía, cuándo se come.",
+   "Cocinadla y comedla juntos.",
+   "Apunta la receta con sus palabras y cantidades.",
+   "Busca qué técnica o sabor podría inspirar algo en tu cocina.",
+   "Si una idea llega a la carta, cuenta de dónde viene, con su permiso."
+  ],
+  "ratios": [
+   {
+    "use": "Frecuencia",
+    "ratio": "Una receta cada 1–2 semanas",
+    "note": "Sin agobiar."
+   },
+   {
+    "use": "Recetario",
+    "ratio": "Una ficha por receta",
+    "note": "Con nombre y origen."
+   },
+   {
+    "use": "Ideas para carta",
+    "ratio": "Las que surjan",
+    "note": "Sin obligación."
+   }
+  ],
+  "variants": [
+   {
+    "id": "memoria-del-sabor",
+    "name": "Memoria del sabor",
+    "note": "El recuerdo como fuente."
+   },
+   {
+    "id": "aprender-una-cocina-extranjera",
+    "name": "Aprender otra cocina",
+    "note": "De la mano de quien la conoce."
+   },
+   {
+    "id": "sesiones-de-ideas-en-equipo",
+    "name": "Sesiones de ideas",
+    "note": "Crear en equipo."
+   }
+  ],
+  "keys": [
+   "Respeto por la receta y su historia.",
+   "Cocinarla tal cual primero.",
+   "Escuchar y apuntar.",
+   "Comer juntos.",
+   "Nombrar el origen."
+  ],
+  "errors": [
+   {
+    "p": "Convertirla en otra cosa sin permiso",
+    "fix": "Pregunta y cuenta el origen."
+   },
+   {
+    "p": "Solo los de siempre cocinan",
+    "fix": "Invita a todos, sin forzar."
+   },
+   {
+    "p": "Recetas que se pierden",
+    "fix": "Apunta cada una."
+   }
+  ],
+  "history": "Las cocinas profesionales siempre han mezclado gente de muchos sitios y de esa mezcla han salido muchas ideas.",
+  "uses": [
+   "Formación del equipo",
+   "Ideas para la carta",
+   "Comida de personal",
+   "Recetario propio"
+  ],
+  "keep": "Guarda un recetario del equipo con nombre, origen y fecha.",
+  "pro": "Haz de la comida de personal un momento para estas recetas: cuesta poco y el equipo aprende mucho.",
+  "related": [
+   "memoria-del-sabor",
+   "aprender-una-cocina-extranjera",
+   "sesiones-de-ideas-en-equipo",
+   "prueba-con-el-equipo",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "plan-de-aprendizaje",
+  "name": "Plan de aprendizaje",
+  "name_en": "Personal learning plan",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "aka": [
+   "formacion propia",
+   "plan de formacion personal",
+   "aprender cada ano",
+   "aprendizaje continuo",
+   "curiosidad"
+  ],
+  "summary": "Organizar lo que quieres aprender en el año: una técnica, un producto, una cocina y una habilidad fuera de los fogones, con tiempo fijo y práctica.",
+  "what": "El día a día de una cocina deja poco espacio para aprender cosas nuevas si no se planifica. Un plan de aprendizaje sencillo ayuda a crecer: elegir pocas cosas al año, dedicarles un tiempo fijo y practicarlas hasta que formen parte de tu cocina. Puede incluir una técnica (fermentación, panadería), un producto (pescados de roca), una cocina (otra región o país) y algo fuera de la cocina (dibujo, idiomas, fotografía). Lo importante no es la cantidad sino la constancia: un poco cada semana durante un año da más que un curso intensivo sin práctica. Un plan escrito ayuda también a decir que no a distracciones y a medir el progreso con honestidad al final del año.",
+  "method": [
+   "Al empezar el año, elige 3–4 cosas que quieras aprender.",
+   "Para cada una, define qué sabrás hacer al final.",
+   "Busca fuentes: libros, cursos, stages, personas.",
+   "Reserva un tiempo fijo cada semana o cada mes.",
+   "Practica con proyectos concretos, no solo leyendo.",
+   "Repasa cada trimestre qué has aprendido y ajusta."
+  ],
+  "ratios": [
+   {
+    "use": "Temas por año",
+    "ratio": "3–4",
+    "note": "Más se diluyen."
+   },
+   {
+    "use": "Tiempo",
+    "ratio": "2–4 h a la semana",
+    "note": "Constante."
+   },
+   {
+    "use": "Revisión",
+    "ratio": "Trimestral",
+    "note": "Ajustar el plan."
+   }
+  ],
+  "variants": [
+   {
+    "id": "rutina-semanal-de-i-d",
+    "name": "Rutina de I+D",
+    "note": "El hueco semanal."
+   },
+   {
+    "id": "aprender-de-un-stage",
+    "name": "Stage",
+    "note": "Aprender en otra cocina."
+   },
+   {
+    "id": "leer-un-libro-de-cocina",
+    "name": "Leer un libro",
+    "note": "Estudiar con libros."
+   }
+  ],
+  "keys": [
+   "Pocos temas.",
+   "Objetivo concreto en cada uno.",
+   "Tiempo fijo.",
+   "Práctica real.",
+   "Revisión periódica."
+  ],
+  "errors": [
+   {
+    "p": "Muchos temas y ninguno terminado",
+    "fix": "Limita a 3–4."
+   },
+   {
+    "p": "Solo leer",
+    "fix": "Practica con proyectos."
+   },
+   {
+    "p": "Abandonar en temporada alta",
+    "fix": "Reduce el tiempo, pero no lo quites."
+   }
+  ],
+  "history": "La formación continua es parte de todos los oficios; en cocina, el aprendizaje siempre ha pasado por la práctica, los viajes y los libros.",
+  "uses": [
+   "Crecimiento profesional",
+   "Ideas para la carta",
+   "Formación del equipo",
+   "Trayectoria"
+  ],
+  "keep": "Apunta el plan y el progreso en el cuaderno.",
+  "pro": "Aprovecha la temporada baja de la isla para el aprendizaje más intenso: un stage, un curso o un viaje.",
+  "related": [
+   "rutina-semanal-de-i-d",
+   "aprender-de-un-stage",
+   "leer-un-libro-de-cocina",
+   "aprender-una-cocina-extranjera",
+   "cuaderno-de-cocina"
+  ]
+ },
+ {
+  "id": "tener-un-mentor",
+  "name": "Tener un mentor",
+  "name_en": "Having a mentor",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "aka": [
+   "mentor",
+   "mentoria",
+   "maestro de cocina",
+   "referente profesional",
+   "ser mentor"
+  ],
+  "summary": "Buscar a alguien con más experiencia que te oriente en tu cocina y tu carrera, y con los años hacer lo mismo por otros cocineros.",
+  "what": "Un mentor es alguien con más experiencia que te escucha, te hace preguntas difíciles y te orienta sin decirte qué cocinar. Puede ser un antiguo jefe, otro cocinero, un productor o alguien de otro oficio creativo. La relación funciona con respeto, regularidad y preguntas concretas. Con el tiempo, ser mentor de cocineros jóvenes es también una forma de aprender y de devolver lo recibido. Un buen mentor no da respuestas cerradas: ayuda a hacer mejores preguntas y a ver lo que uno no ve en su propio trabajo. Tampoco hace falta que sea famoso ni que esté cerca: una llamada cada pocos meses con alguien que conoce el oficio puede cambiar decisiones importantes. Y la relación debe ser generosa en los dos sentidos: también el mentor aprende de quien empieza.",
+  "method": [
+   "Piensa qué necesitas: criterio, técnica, carrera, equilibrio.",
+   "Busca a alguien cuyo trabajo y forma de ser admires.",
+   "Pídele una conversación concreta, no una relación indefinida.",
+   "Lleva preguntas preparadas y escucha más que hablas.",
+   "Aplica algo de lo que hablasteis y cuéntaselo después.",
+   "Con los años, ofrece lo mismo a cocineros más jóvenes."
+  ],
+  "ratios": [
+   {
+    "use": "Encuentros",
+    "ratio": "Cada 1–3 meses",
+    "note": "Regular sin agobiar."
+   },
+   {
+    "use": "Preguntas por encuentro",
+    "ratio": "2–3 concretas",
+    "note": "Preparadas."
+   },
+   {
+    "use": "Mentores",
+    "ratio": "1–2",
+    "note": "Distintos ámbitos."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aprender-de-un-stage",
+    "name": "Stage",
+    "note": "Aprender cerca de alguien."
+   },
+   {
+    "id": "recibir-una-critica",
+    "name": "Recibir una crítica",
+    "note": "Escuchar opiniones."
+   },
+   {
+    "id": "ensenar-una-tecnica",
+    "name": "Enseñar una técnica",
+    "note": "Cuando eres tú el mentor."
+   }
+  ],
+  "keys": [
+   "Elegir bien a quién.",
+   "Preguntas concretas.",
+   "Escuchar.",
+   "Aplicar y contar.",
+   "Devolverlo con los años."
+  ],
+  "errors": [
+   {
+    "p": "Esperar que te resuelva todo",
+    "fix": "El mentor orienta; las decisiones son tuyas."
+   },
+   {
+    "p": "Conversaciones sin rumbo",
+    "fix": "Lleva preguntas."
+   },
+   {
+    "p": "Copiar su cocina",
+    "fix": "Busca tu estilo con su ayuda."
+   }
+  ],
+  "history": "La cocina se ha transmitido siempre de maestro a aprendiz; la mentoría actual es una forma más abierta de esa tradición.",
+  "uses": [
+   "Crecimiento profesional",
+   "Decisiones de carrera",
+   "Desarrollo del estilo",
+   "Formación de jóvenes cocineros"
+  ],
+  "keep": "Apunta en el cuaderno las ideas de cada conversación.",
+  "pro": "Un mentor de otro oficio creativo puede darte una mirada que ningún cocinero te dará.",
+  "related": [
+   "aprender-de-un-stage",
+   "recibir-una-critica",
+   "ensenar-una-tecnica",
+   "estilo-propio",
+   "plan-de-aprendizaje"
+  ]
+ },
+ {
+  "id": "escribir-tu-idea-de-cocina",
+  "name": "Escribir tu idea de cocina",
+  "name_en": "Writing your cooking philosophy",
+  "cat": "creatividad",
+  "group": "Oficio",
+  "aka": [
+   "manifiesto de cocina",
+   "filosofia de cocina",
+   "idea de cocina",
+   "principios de cocina",
+   "texto de presentacion"
+  ],
+  "summary": "Poner por escrito, en pocas frases, qué cocina haces y por qué: para aclarar tus decisiones, guiar al equipo y explicarla a otros.",
+  "what": "Escribir en una página qué cocina haces obliga a pensarla: qué producto, qué técnicas, qué no harías nunca, qué quieres que sienta el comensal. No es un texto de publicidad, sino una herramienta interna. Sirve para decidir cuando dudas entre dos platos, para formar al equipo y para presentar tu cocina en un dossier o una entrevista. Se reescribe cada pocos años, porque la cocina cambia. Escribirlo también ayuda a ver contradicciones: platos que gustan pero no encajan, técnicas que se usan por costumbre. Un texto corto y sincero vale más que uno largo y bonito.",
+  "method": [
+   "Escribe sin corregir todo lo que crees de tu cocina.",
+   "Subraya las ideas que se repiten.",
+   "Resume en 5–7 principios cortos y concretos.",
+   "Añade lo que no harías nunca: también define tu cocina.",
+   "Contrasta los principios con tu carta actual: ¿la describen?",
+   "Compártelo con el equipo y revísalo cada 2–3 años."
+  ],
+  "ratios": [
+   {
+    "use": "Principios",
+    "ratio": "5–7",
+    "note": "Cortos y concretos."
+   },
+   {
+    "use": "Extensión",
+    "ratio": "Una página",
+    "note": "Se lee en dos minutos."
+   },
+   {
+    "use": "Revisión",
+    "ratio": "Cada 2–3 años",
+    "note": "La cocina cambia."
+   }
+  ],
+  "variants": [
+   {
+    "id": "estilo-propio",
+    "name": "Estilo propio",
+    "note": "Lo que el texto describe."
+   },
+   {
+    "id": "documentar-tu-obra",
+    "name": "Documentar tu obra",
+    "note": "El dossier completo."
+   },
+   {
+    "id": "escribir-una-carta",
+    "name": "Escribir una carta",
+    "note": "Otra escritura de cocina."
+   }
+  ],
+  "keys": [
+   "Honesto, no publicitario.",
+   "Concreto.",
+   "Incluye lo que no harías.",
+   "Contrastado con la carta.",
+   "Revisado con el tiempo."
+  ],
+  "errors": [
+   {
+    "p": "Texto lleno de palabras vacías",
+    "fix": "Sin concreción. Usa ejemplos de tu cocina."
+   },
+   {
+    "p": "Principios que la carta contradice",
+    "fix": "Cambia la carta o el texto."
+   },
+   {
+    "p": "Escrito una vez y olvidado",
+    "fix": "Revísalo cada pocos años."
+   }
+  ],
+  "history": "Muchos cocineros han escrito sus principios o manifiestos para explicar su cocina y orientar a sus equipos.",
+  "uses": [
+   "Decidir platos y cartas",
+   "Formación del equipo",
+   "Dossier profesional",
+   "Entrevistas"
+  ],
+  "keep": "Guarda las versiones con fecha: muestran cómo evoluciona tu cocina.",
+  "pro": "Lee tus principios antes de cada cambio de carta: te ayudarán a decir que no a platos que no son tuyos.",
+  "related": [
+   "estilo-propio",
+   "documentar-tu-obra",
+   "escribir-una-carta",
+   "plato-firma",
+   "contar-un-plato"
+  ]
  }
 ]

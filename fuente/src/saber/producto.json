@@ -14967,5 +14967,1705 @@
    "temporada-mes-a-mes",
    "postres-de-fruta-por-temporada"
   ]
+ },
+ {
+  "id": "llampuga",
+  "name": "Llampuga",
+  "name_en": "Mahi-mahi (dolphinfish)",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "llampuga",
+   "lampuga",
+   "mahi-mahi",
+   "llampuga amb pebres",
+   "llampuga frita"
+  ],
+  "summary": "Pescado de paso de finales de verano y otoño en Baleares, de carne blanca, firme y magra; frito, con pimientos o a la plancha.",
+  "what": "La llampuga es un pescado pelágico de colores vivos que llega a Baleares entre finales de agosto y noviembre, cuando se pesca con una técnica artesanal tradicional bajo sombras flotantes. Tiene carne blanca, firme y magra, de sabor suave. En Mallorca se fríe en rodajas o se cocina con pimientos (llampuga amb pebres); también se hace a la plancha, en escabeche o en empanada.\n\nComo es magra, se seca si se pasa. Su temporada está regulada: conviene consultarla cada año.",
+  "method": [
+   "Elige piezas de colores vivos, brillantes, con carne firme.",
+   "Porciona en rodajas o lomos sin piel.",
+   "Frita: enharina y fríe en aceite de oliva a 180 °C 2–3 minutos.",
+   "Con pimientos: fríe aparte pimientos verdes y únelos con la llampuga y un poco de tomate al final.",
+   "Plancha: rodajas gruesas, fuego fuerte y poco tiempo."
+  ],
+  "ratios": [
+   {
+    "use": "Fritura",
+    "ratio": "180 °C, 2–3 minutos",
+    "note": "Rodaja de 2 cm."
+   },
+   {
+    "use": "Ración",
+    "ratio": "180–200 g limpio",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Finales de agosto a noviembre",
+    "note": "Regulada."
+   },
+   {
+    "use": "Punto",
+    "ratio": "55–60 °C en el centro",
+    "note": "Congelado antes si queda por debajo de 60 °C."
+   }
+  ],
+  "variants": [
+   {
+    "id": "producto-de-la-isla",
+    "name": "Producto de la isla",
+    "note": "Temporada."
+   },
+   {
+    "id": "pescaito-frito",
+    "name": "Fritura",
+    "note": "Técnica."
+   },
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Para conservar."
+   },
+   {
+    "id": "pimientos",
+    "name": "Pimientos",
+    "note": "Llampuga amb pebres."
+   }
+  ],
+  "keys": [
+   "Pescado magro: no pasarlo.",
+   "Temporada corta y regulada.",
+   "Rodajas gruesas.",
+   "Pescado que queda por debajo de 60 °C en el centro: congelado antes (-20 °C al menos 24 horas en toda la pieza) o ya tratado, por el anisakis.",
+   "Fresco: se usa el mismo día."
+  ],
+  "errors": [
+   {
+    "p": "Seca",
+    "fix": "Pasada. Menos tiempo."
+   },
+   {
+    "p": "Fritura blanda",
+    "fix": "Aceite frío. 180 °C."
+   },
+   {
+    "p": "Sabor fuerte",
+    "fix": "Pescado poco fresco. Úsala el mismo día."
+   }
+  ],
+  "history": "La pesca de la llampuga es una tradición de otoño en Mallorca, con artes artesanales propias.",
+  "uses": [
+   "Frituras",
+   "Guisos con pimiento",
+   "Plancha",
+   "Escabeches"
+  ],
+  "keep": "1–2 días a 0–2 °C sobre hielo.",
+  "pro": "Porciona al recibir; recortes a escabeche.",
+  "related": [
+   "producto-de-la-isla",
+   "pescaito-frito",
+   "escabeche",
+   "pimientos",
+   "temporada-mes-a-mes",
+   "raor-y-pescados-de-la-isla"
+  ]
+ },
+ {
+  "id": "peix-sec",
+  "name": "Peix sec",
+  "name_en": "Formentera dried fish",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "peix sec",
+   "pescado seco de Formentera",
+   "raya seca",
+   "pescado secado al sol",
+   "peix sec de Formentera"
+  ],
+  "summary": "Pescado (raya, cazón y otros) salado y secado al sol y al viento en Formentera; se tuesta, se desmiga y se usa en la ensalada payesa.",
+  "what": "El peix sec es la conserva tradicional de Formentera: pescados como la raya, el cazón o la musola se limpian, se salan y se cuelgan a secar al sol y al viento sobre ramas de sabina durante días, hasta quedar duros y translúcidos. Para usarlo se tuesta un momento a la llama o en horno, se golpea y se desmiga, y se aliña con aceite; es el alma de la [[ensalada-payesa]].\n\nSe compra a pequeños productores o en tiendas de la isla. Es muy salado y muy intenso: se usa en poca cantidad.",
+  "method": [
+   "Tuesta el peix sec unos segundos a la llama o 5 minutos en horno fuerte, hasta que huela.",
+   "Golpéalo con una maza o el mango de un cuchillo para ablandar.",
+   "Desmiga con las manos, retirando piel y cartílagos.",
+   "Cúbrelo con aceite de oliva y deja reposar unas horas.",
+   "Úsalo en ensalada con patata, pimiento, tomate y cebolla."
+  ],
+  "ratios": [
+   {
+    "use": "Por ración de ensalada",
+    "ratio": "30–40 g desmigado",
+    "note": "Intenso."
+   },
+   {
+    "use": "Tostado en horno",
+    "ratio": "200 °C, 5 minutos",
+    "note": ""
+   },
+   {
+    "use": "Reposo en aceite",
+    "ratio": "2–4 horas",
+    "note": "Se suaviza."
+   },
+   {
+    "use": "Desmigado en aceite",
+    "ratio": "4–5 días en frío",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "ensalada-payesa",
+    "name": "Ensalada payesa",
+    "note": "Su uso clásico."
+   },
+   {
+    "id": "salazones-y-huevas",
+    "name": "Salazones",
+    "note": "Familia."
+   },
+   {
+    "id": "raya-y-pescados-de-fondo",
+    "name": "Raya",
+    "note": "Pescado de partida."
+   },
+   {
+    "id": "cocina-ibicenca",
+    "name": "Cocina de las Pitiusas",
+    "note": "Contexto."
+   }
+  ],
+  "keys": [
+   "Tostar antes de desmigar.",
+   "Golpear para ablandar.",
+   "Muy salado: poca cantidad.",
+   "Reposar en aceite.",
+   "Producto artesanal de Formentera."
+  ],
+  "errors": [
+   {
+    "p": "Duro como madera",
+    "fix": "Sin tostar ni golpear. Tuesta y golpea."
+   },
+   {
+    "p": "Demasiado salado",
+    "fix": "Mucha cantidad. Reduce o remoja brevemente."
+   },
+   {
+    "p": "Sabor quemado",
+    "fix": "Tostado de más. Solo hasta que huela."
+   }
+  ],
+  "history": "El secado de pescado al sol es una práctica antigua de Formentera, ligada a la escasez de otros medios de conservación en la isla.",
+  "uses": [
+   "Ensalada payesa",
+   "Aperitivos",
+   "Arroces y guisos de la isla"
+  ],
+  "keep": "Seco, meses en lugar fresco y aireado; desmigado en aceite, 4–5 días en frío.",
+  "pro": "Desmiga en tanda y guarda en aceite; anota el productor.",
+  "related": [
+   "ensalada-payesa",
+   "salazones-y-huevas",
+   "raya-y-pescados-de-fondo",
+   "cocina-ibicenca",
+   "producto-de-la-isla",
+   "conservas-en-aceite"
+  ]
+ },
+ {
+  "id": "bacoreta-y-melva",
+  "name": "Bacoreta, melva y pequeños túnidos",
+  "name_en": "Little tunny and bullet tuna",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "bacoreta",
+   "melva",
+   "bonito del sur",
+   "sarda",
+   "túnidos pequeños",
+   "melva canutera"
+  ],
+  "summary": "Túnidos pequeños del Mediterráneo de carne roja y sabrosa; para plancha, escabeche, conserva casera y guisos con tomate.",
+  "what": "La bacoreta, la melva y el bonito del sur (sarda) son pequeños parientes del atún que pasan por el Mediterráneo y el sur peninsular. Tienen carne roja oscura, sabrosa y algo más fuerte que el atún, con una franja oscura que conviene retirar. Son muy buenos en escabeche, en conserva casera en aceite, a la plancha o guisados con tomate y pimiento.\n\nComo todo pescado azul, piden mucho frío y poco tiempo entre lonja y cocina. Ver [[atun-rojo-y-bonito]].",
+  "method": [
+   "Elige piezas muy frescas, firmes, de ojo vivo; desangra y enfría.",
+   "Despieza en lomos y retira la parte oscura.",
+   "Plancha: tacos gruesos, marcados por fuera.",
+   "Escabeche o conserva: cuece los lomos y cúbrelos con escabeche o aceite.",
+   "Guiso: tacos al final en sofrito de tomate y pimiento."
+  ],
+  "ratios": [
+   {
+    "use": "Ración",
+    "ratio": "180 g limpio",
+    "note": ""
+   },
+   {
+    "use": "Plancha",
+    "ratio": "1–2 minutos por cara",
+    "note": "Congelado antes si queda crudo."
+   },
+   {
+    "use": "Cocción para conserva",
+    "ratio": "15–20 minutos en agua con sal",
+    "note": ""
+   },
+   {
+    "use": "Rendimiento",
+    "ratio": "50 % en lomo",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "atun-rojo-y-bonito",
+    "name": "Atún y bonito",
+    "note": "Parientes."
+   },
+   {
+    "id": "escabeche",
+    "name": "Escabeche",
+    "note": "Uso clásico."
+   },
+   {
+    "id": "conservas-en-aceite",
+    "name": "Conserva casera",
+    "note": "En aceite."
+   },
+   {
+    "id": "pescado-azul",
+    "name": "Pescado azul",
+    "note": "Familia."
+   }
+  ],
+  "keys": [
+   "Mucho frío y rapidez.",
+   "Retirar la parte oscura.",
+   "Pescado que queda por debajo de 60 °C en el centro: congelado antes (-20 °C al menos 24 horas en toda la pieza) o ya tratado, por el anisakis.",
+   "Muy bueno en escabeche.",
+   "Pescado graso: se enrancia pronto."
+  ],
+  "errors": [
+   {
+    "p": "Sabor fuerte",
+    "fix": "Poco fresco o con la parte oscura. Úsalo pronto y límpialo."
+   },
+   {
+    "p": "Seco",
+    "fix": "Pasado en plancha. Menos tiempo."
+   },
+   {
+    "p": "Escabeche plano",
+    "fix": "Poco reposo. Mínimo 24 horas."
+   }
+  ],
+  "history": "Los pequeños túnidos han sido pescados populares y de conserva casera en el Mediterráneo y el golfo de Cádiz.",
+  "uses": [
+   "Escabeches",
+   "Conservas caseras",
+   "Plancha",
+   "Guisos"
+  ],
+  "keep": "Fresco, 1–2 días a 0–2 °C; en escabeche, 1–2 semanas en frío.",
+  "pro": "Despieza al recibir; escabecha lo que no salga en el día.",
+  "related": [
+   "atun-rojo-y-bonito",
+   "escabeche",
+   "conservas-en-aceite",
+   "pescado-azul",
+   "despiece-de-pescados-grandes",
+   "producto-de-la-isla"
+  ]
+ },
+ {
+  "id": "mujol-y-lisa",
+  "name": "Mújol y lisa",
+  "name_en": "Grey mullet",
+  "cat": "producto",
+  "group": "Pescado y marisco",
+  "aka": [
+   "mújol",
+   "lisa",
+   "llissa",
+   "albur",
+   "pescado de estero",
+   "huevas de mújol"
+  ],
+  "summary": "Pescado de costa y estuario de carne grasa y sabrosa; de aguas limpias es excelente a la brasa y al horno, y sus huevas dan la bottarga.",
+  "what": "El mújol o lisa vive en costas, puertos y estuarios. Su calidad depende mucho del agua: el de mar abierto o de esteros limpios tiene carne blanca, grasa y muy sabrosa; el de puertos puede saber a fango. Se asa a la brasa, al horno o a la sal, y en Andalucía se hace en esteros. Sus huevas, saladas y secadas, son la bottarga o hueva de mújol, ver [[salazones-y-huevas]].\n\nConviene comprarlo a pescaderos de confianza que conozcan su origen.",
+  "method": [
+   "Elige piezas de mar abierto, brillantes, sin olor a fango.",
+   "Escama y eviscera, retirando bien la membrana negra del vientre, que amarga.",
+   "Brasa o plancha: abierto o en lomos con piel.",
+   "Horno: entero con limón y hierbas, a 200 °C.",
+   "Guarda las huevas si las hay: sal y secado para bottarga."
+  ],
+  "ratios": [
+   {
+    "use": "Entero de 1 kg al horno",
+    "ratio": "200 °C, 20–25 minutos",
+    "note": ""
+   },
+   {
+    "use": "Punto",
+    "ratio": "50–55 °C junto a la espina",
+    "note": "Congelado antes si queda por debajo de 60 °C."
+   },
+   {
+    "use": "Ración",
+    "ratio": "350 g entero",
+    "note": ""
+   },
+   {
+    "use": "Brasa",
+    "ratio": "4–5 minutos por cara",
+    "note": "Abierto."
+   }
+  ],
+  "variants": [
+   {
+    "id": "salazones-y-huevas",
+    "name": "Bottarga",
+    "note": "Huevas curadas."
+   },
+   {
+    "id": "pescado-a-la-espalda",
+    "name": "A la espalda",
+    "note": "Abierto."
+   },
+   {
+    "id": "coccion-a-la-sal",
+    "name": "A la sal",
+    "note": "Entero."
+   },
+   {
+    "id": "dorada-y-lubina",
+    "name": "Lubina",
+    "note": "Otro pescado de costa."
+   }
+  ],
+  "keys": [
+   "Origen de aguas limpias.",
+   "Quitar la membrana negra del vientre.",
+   "Grasa sabrosa: brasa y horno.",
+   "Pescado que queda por debajo de 60 °C en el centro: congelado antes (-20 °C al menos 24 horas en toda la pieza) o ya tratado, por el anisakis.",
+   "Huevas: bottarga."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a fango",
+    "fix": "Pescado de puerto. Cambia de origen."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Membrana del vientre. Retírala."
+   },
+   {
+    "p": "Piel pegada",
+    "fix": "Parrilla fría. Calienta y unta."
+   }
+  ],
+  "history": "El mújol es un pescado de esteros y lagunas del litoral desde antiguo; sus huevas curadas se aprecian en todo el Mediterráneo.",
+  "uses": [
+   "Brasa",
+   "Horno",
+   "Huevas curadas"
+  ],
+  "keep": "2 días a 0–2 °C sobre hielo.",
+  "pro": "Compra a pescadero de confianza y anota el origen.",
+  "related": [
+   "salazones-y-huevas",
+   "pescado-a-la-espalda",
+   "coccion-a-la-sal",
+   "dorada-y-lubina",
+   "pescado-entero",
+   "fuego-y-brasa"
+  ]
+ },
+ {
+  "id": "niscalos",
+  "name": "Níscalos",
+  "name_en": "Saffron milk caps",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "níscalos",
+   "rovellones",
+   "rovellons",
+   "esclata-sangs",
+   "robellones",
+   "lactarius"
+  ],
+  "summary": "Setas de otoño de los pinares, anaranjadas y que sueltan un jugo naranja; a la plancha con ajo y perejil, en guisos y arroces.",
+  "what": "El níscalo o rovellón es una de las setas más populares de España: crece en otoño bajo los pinos, tiene sombrero anaranjado con anillos y, al cortarla, suelta un jugo naranja; donde se golpea se mancha de verde. Su carne es firme y algo granulosa, con sabor a bosque. Se hace a la plancha o brasa con ajo, perejil y aceite, en guisos de carne, con patatas o en arroces.\n\nSolo se consumen setas identificadas con total seguridad; hay especies parecidas. Ver [[setas]].",
+  "method": [
+   "Limpia con un cepillo o un paño húmedo; no los remojes.",
+   "Corta la base del pie y revisa que no tengan gusanos.",
+   "Plancha: enteros o en mitades, a fuego fuerte, láminas hacia abajo primero.",
+   "Termina con ajo, perejil y sal.",
+   "En guisos, añádelos en los últimos 15–20 minutos."
+  ],
+  "ratios": [
+   {
+    "use": "Plancha",
+    "ratio": "3–4 minutos por lado",
+    "note": "Fuego fuerte."
+   },
+   {
+    "use": "Ración",
+    "ratio": "200 g",
+    "note": ""
+   },
+   {
+    "use": "En guiso",
+    "ratio": "Últimos 15–20 minutos",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Octubre a diciembre",
+    "note": "Según lluvias."
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas",
+    "name": "Setas",
+    "note": "Principios."
+   },
+   {
+    "id": "guarniciones-de-setas",
+    "name": "Guarniciones",
+    "note": "Usos."
+   },
+   {
+    "id": "guisos-de-caza",
+    "name": "Con caza",
+    "note": "Pareja clásica."
+   },
+   {
+    "id": "arroces",
+    "name": "Arroces",
+    "note": "De otoño."
+   }
+  ],
+  "keys": [
+   "Solo setas identificadas con seguridad.",
+   "Limpiar sin remojar.",
+   "Fuego fuerte.",
+   "Revisar gusanos.",
+   "Temporada de otoño."
+  ],
+  "errors": [
+   {
+    "p": "Aguados",
+    "fix": "Lavados o sartén llena. Cepilla y tandas pequeñas."
+   },
+   {
+    "p": "Tierra",
+    "fix": "Mal limpios. Cepilla y repasa."
+   },
+   {
+    "p": "Gomosos",
+    "fix": "Fuego flojo. Sube."
+   }
+  ],
+  "history": "El níscalo es la seta más recolectada en Cataluña, Castilla y León y otras zonas de pinar.",
+  "uses": [
+   "Plancha",
+   "Guisos",
+   "Arroces",
+   "Revueltos"
+  ],
+  "keep": "2–3 días en frío en papel; cocinados, congelan bien.",
+  "pro": "Compra a recolectores autorizados o comercios con trazabilidad.",
+  "related": [
+   "setas",
+   "guarniciones-de-setas",
+   "guisos-de-caza",
+   "arroces",
+   "caldo-de-setas",
+   "temporada-mes-a-mes"
+  ]
+ },
+ {
+  "id": "boletus",
+  "name": "Boletus",
+  "name_en": "Porcini",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "boletus",
+   "boletus edulis",
+   "hongo",
+   "porcini",
+   "cep",
+   "boletus pinicola",
+   "boletus aereus"
+  ],
+  "summary": "Setas de otoño de carne firme y blanca y sabor intenso a avellana; crudos en láminas, a la plancha, en risottos y secos para caldos.",
+  "what": "Los boletus (edulis, pinophilus, aereus, reticulatus) son las setas más apreciadas de la cocina europea: sombrero marrón, pie grueso y carne blanca, firme, con sabor a avellana. Los jóvenes y muy frescos se comen crudos en láminas finas con aceite y sal; los demás, a la plancha, en guisos, arroces y pasta. Secos, concentran el sabor y dan caldos y salsas magníficos.\n\nLos tubos esponjosos de debajo del sombrero se retiran si están blandos o verdes. Solo se consumen setas identificadas con seguridad.",
+  "method": [
+   "Limpia con cepillo o paño; corta la base del pie.",
+   "Retira los tubos si están blandos o verdosos.",
+   "Crudo: láminas finas solo de ejemplares jóvenes y muy firmes.",
+   "Plancha: láminas gruesas a fuego fuerte con aceite; sal al final.",
+   "Secos: hidrata en agua tibia 20–30 minutos y usa el agua colada."
+  ],
+  "ratios": [
+   {
+    "use": "Plancha",
+    "ratio": "2–3 minutos por lado",
+    "note": "Láminas de 1 cm."
+   },
+   {
+    "use": "Seco a fresco",
+    "ratio": "1 parte seca equivale a unas 8–10 frescas",
+    "note": "Aprox."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "20–30 minutos en agua tibia",
+    "note": ""
+   },
+   {
+    "use": "Ración",
+    "ratio": "150 g frescos",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas",
+    "name": "Setas",
+    "note": "Principios."
+   },
+   {
+    "id": "caldo-de-setas",
+    "name": "Caldo de setas",
+    "note": "Con secos."
+   },
+   {
+    "id": "risotto-y-arroces-cremosos",
+    "name": "Risotto",
+    "note": "Uso clásico."
+   },
+   {
+    "id": "salsa-de-setas",
+    "name": "Salsa de setas",
+    "note": "Para carnes."
+   }
+  ],
+  "keys": [
+   "Solo setas identificadas con seguridad.",
+   "Crudo solo si son jóvenes y firmes.",
+   "Quitar tubos blandos.",
+   "Secos: el agua es caldo.",
+   "Fuego fuerte."
+  ],
+  "errors": [
+   {
+    "p": "Babosos",
+    "fix": "Ejemplar viejo o tubos sin quitar. Retíralos."
+   },
+   {
+    "p": "Arena en el agua",
+    "fix": "Agua sin colar. Cuela con papel."
+   },
+   {
+    "p": "Sin dorar",
+    "fix": "Sartén llena. Tandas pequeñas."
+   }
+  ],
+  "history": "Los boletus son muy valorados en Italia, Francia y el norte de España; su comercio en seco es antiguo.",
+  "uses": [
+   "Carpaccios",
+   "Plancha",
+   "Arroces y pastas",
+   "Caldos y salsas"
+  ],
+  "keep": "Frescos, 2–3 días en frío en papel; secos, meses; en láminas congeladas, meses.",
+  "pro": "Laminados en crudo y congelados en temporada.",
+  "related": [
+   "setas",
+   "caldo-de-setas",
+   "risotto-y-arroces-cremosos",
+   "salsa-de-setas",
+   "guarniciones-de-setas",
+   "trufa"
+  ]
+ },
+ {
+  "id": "colmenillas",
+  "name": "Colmenillas",
+  "name_en": "Morels",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "colmenillas",
+   "morillas",
+   "múrgulas",
+   "morchella",
+   "cagarria"
+  ],
+  "summary": "Setas de primavera con sombrero alveolado como un panal, de sabor profundo; siempre bien cocinadas, con nata, en salsas o rellenas.",
+  "what": "Las colmenillas o morillas aparecen en primavera, con un sombrero cónico lleno de huecos como un panal y el interior hueco. Tienen un sabor profundo, terroso y ahumado. Se venden frescas en temporada o secas el resto del año. Son clásicas con nata, en salsas para carnes blancas, con huevos o rellenas.\n\nCrudas o poco hechas son tóxicas: se cocinan siempre bien. Los huecos guardan tierra e insectos, así que se limpian a fondo. Solo se consumen setas identificadas con seguridad.",
+  "method": [
+   "Corta por la mitad a lo largo para revisar el interior.",
+   "Lava rápido en agua fría sacudiendo para sacar la tierra de los huecos; escurre y seca.",
+   "Secas: hidrata en agua tibia 20–30 minutos y cuela el agua.",
+   "Cocina siempre al menos 10–15 minutos: salteadas en mantequilla y luego en salsa.",
+   "Usa el agua de hidratación colada en la salsa."
+  ],
+  "ratios": [
+   {
+    "use": "Cocción mínima",
+    "ratio": "10–15 minutos",
+    "note": "Nunca crudas."
+   },
+   {
+    "use": "Secas por ración",
+    "ratio": "8–10 g",
+    "note": "Hidratadas."
+   },
+   {
+    "use": "Hidratación",
+    "ratio": "20–30 minutos en agua tibia",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Marzo a mayo",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas",
+    "name": "Setas",
+    "note": "Principios."
+   },
+   {
+    "id": "salsa-de-setas",
+    "name": "Salsa de setas",
+    "note": "Con nata."
+   },
+   {
+    "id": "huevos",
+    "name": "Con huevos",
+    "note": "Revueltos."
+   },
+   {
+    "id": "pollo-y-aves",
+    "name": "Con aves",
+    "note": "Pareja clásica."
+   }
+  ],
+  "keys": [
+   "Siempre bien cocinadas: crudas son tóxicas.",
+   "Limpiar los huecos a fondo.",
+   "Abrir para revisar el interior.",
+   "El agua de las secas, a la salsa.",
+   "Solo setas identificadas con seguridad."
+  ],
+  "errors": [
+   {
+    "p": "Arenosas",
+    "fix": "Huecos sin limpiar. Abre y lava rápido."
+   },
+   {
+    "p": "Malestar al comer",
+    "fix": "Poco cocinadas. Al menos 10–15 minutos."
+   },
+   {
+    "p": "Salsa sin sabor",
+    "fix": "Agua de hidratación tirada. Úsala colada."
+   }
+  ],
+  "history": "Las colmenillas son setas muy apreciadas en la cocina francesa y en el norte de España, donde se recogen en primavera.",
+  "uses": [
+   "Salsas",
+   "Guarniciones de carne",
+   "Revueltos",
+   "Rellenos"
+  ],
+  "keep": "Frescas, 2–3 días en frío en papel; secas, meses.",
+  "pro": "Anota la cocción mínima en la ficha del plato.",
+  "related": [
+   "setas",
+   "salsa-de-setas",
+   "huevos",
+   "pollo-y-aves",
+   "caldo-de-setas",
+   "temporada-mes-a-mes"
+  ]
+ },
+ {
+  "id": "trompetas-de-la-muerte",
+  "name": "Trompetas de la muerte y rebozuelos",
+  "name_en": "Black trumpets and chanterelles",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "trompetas de la muerte",
+   "trompeta negra",
+   "craterellus",
+   "rebozuelo",
+   "camagroc",
+   "cantarela",
+   "girolle"
+  ],
+  "summary": "Setas de otoño en forma de embudo: las trompetas negras, finas y aromáticas; los rebozuelos, amarillos, carnosos y con olor a albaricoque.",
+  "what": "Las trompetas de la muerte son setas negras, finas y huecas, en forma de embudo, con un aroma intenso; pese al nombre, son comestibles y muy apreciadas, y secas se muelen como condimento. Los rebozuelos o cantarelas son amarillos, carnosos, con pliegues en lugar de láminas y un olor afrutado; el camagroc catalán es un pariente de pie hueco.\n\nAmbas acompañan carnes, huevos, arroces y pastas. Solo se consumen setas identificadas con seguridad. Ver [[setas]].",
+  "method": [
+   "Trompetas: ábrelas a lo largo y limpia el interior de tierra y hojas; lava rápido si hace falta y seca.",
+   "Rebozuelos: cepilla; lava solo si están muy sucios y seca bien.",
+   "Saltea a fuego fuerte primero en seco para que suelten el agua, luego con grasa.",
+   "Termina con ajo, chalota o hierbas.",
+   "Trompetas secas: muele y úsalas como polvo aromático."
+  ],
+  "ratios": [
+   {
+    "use": "Salteado",
+    "ratio": "5–6 minutos",
+    "note": "Fuego fuerte."
+   },
+   {
+    "use": "Ración de guarnición",
+    "ratio": "100–120 g",
+    "note": ""
+   },
+   {
+    "use": "Polvo de trompeta",
+    "ratio": "Deshidratar a 50 °C y moler",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Septiembre a diciembre",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "setas",
+    "name": "Setas",
+    "note": "Principios."
+   },
+   {
+    "id": "guarniciones-de-setas",
+    "name": "Guarniciones",
+    "note": "Usos."
+   },
+   {
+    "id": "deshidratados-y-crujientes",
+    "name": "Deshidratado",
+    "note": "Polvo."
+   },
+   {
+    "id": "tierras-saladas",
+    "name": "Tierras",
+    "note": "Con trompeta seca."
+   }
+  ],
+  "keys": [
+   "Solo setas identificadas con seguridad.",
+   "Abrir y limpiar las trompetas.",
+   "Saltear primero en seco.",
+   "Rebozuelo: no remojar.",
+   "Trompeta seca: condimento."
+  ],
+  "errors": [
+   {
+    "p": "Tierra en las trompetas",
+    "fix": "Sin abrir. Ábrelas a lo largo."
+   },
+   {
+    "p": "Setas cocidas en su agua",
+    "fix": "Grasa desde el principio. Seco primero."
+   },
+   {
+    "p": "Rebozuelo amargo",
+    "fix": "Viejo o quemado. Fresco y fuego fuerte sin quemar."
+   }
+  ],
+  "history": "Ambas setas se recogen en otoño en bosques de frondosas y coníferas del norte y el nordeste peninsular.",
+  "uses": [
+   "Guarniciones",
+   "Arroces y pastas",
+   "Huevos",
+   "Polvos y tierras"
+  ],
+  "keep": "Frescas, 2–3 días en frío en papel; secas, meses.",
+  "pro": "Seca o muele la trompeta sobrante.",
+  "related": [
+   "setas",
+   "guarniciones-de-setas",
+   "deshidratados-y-crujientes",
+   "tierras-saladas",
+   "huevos",
+   "caldo-de-setas"
+  ]
+ },
+ {
+  "id": "laurel-oregano-y-hierbas-secas",
+  "name": "Laurel, orégano y hierbas secas",
+  "name_en": "Bay, oregano and dried herbs",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "laurel",
+   "orégano",
+   "tomillo seco",
+   "romero seco",
+   "frígola",
+   "ajedrea",
+   "hierbas secas",
+   "hierbas provenzales"
+  ],
+  "summary": "Hierbas de monte que ganan secas: laurel, orégano, tomillo, romero, ajedrea; para guisos, marinadas, salsas y adobos.",
+  "what": "Algunas hierbas mediterráneas, de hoja dura y aceites aromáticos, conservan o mejoran su aroma secas: el laurel, imprescindible en guisos y legumbres; el orégano, intenso, para tomate, pizzas y adobos; el tomillo y la frígola (tomillo de monte), para carnes y conejo; el romero, para asados; la ajedrea, para legumbres. Las hierbas tiernas (albahaca, perejil, cilantro) pierden casi todo al secarse; ver [[hierbas-frescas]].\n\nSe compran enteras y se frotan o muelen al usarlas. En las islas, las hierbas de monte también se maceran en licores.",
+  "method": [
+   "Compra hierbas enteras y de cosecha reciente; huele antes.",
+   "Añade laurel y tomillo al principio de los guisos; retira el laurel al servir.",
+   "Frota el orégano entre las manos sobre el plato para despertarlo.",
+   "Para secar en casa: ramilletes colgados a la sombra 1–2 semanas.",
+   "Guarda en tarros cerrados, lejos de la luz y el calor."
+  ],
+  "ratios": [
+   {
+    "use": "Seca y fresca",
+    "ratio": "1 parte seca por 3 frescas",
+    "note": "Aprox."
+   },
+   {
+    "use": "Laurel",
+    "ratio": "1–2 hojas por guiso",
+    "note": "Se retira."
+   },
+   {
+    "use": "Orégano en salsa",
+    "ratio": "1 g por 500 g de tomate",
+    "note": ""
+   },
+   {
+    "use": "Conservación",
+    "ratio": "6–12 meses",
+    "note": "Pierde aroma."
+   }
+  ],
+  "variants": [
+   {
+    "id": "hierbas-frescas",
+    "name": "Hierbas frescas",
+    "note": "Las tiernas."
+   },
+   {
+    "id": "bouquet-garni",
+    "name": "Bouquet garni",
+    "note": "Atado de hierbas."
+   },
+   {
+    "id": "rubs-y-mezclas-secas",
+    "name": "Mezclas secas",
+    "note": "Para carnes."
+   },
+   {
+    "id": "condimentos-secos-de-la-isla",
+    "name": "Condimentos de la isla",
+    "note": "Contexto."
+   }
+  ],
+  "keys": [
+   "Hoja dura: aguanta seca.",
+   "Laurel fuera al servir.",
+   "Frotar para despertar el aroma.",
+   "Tarro cerrado y a oscuras.",
+   "Renovar cada año."
+  ],
+  "errors": [
+   {
+    "p": "Sabor a heno",
+    "fix": "Hierba vieja. Renueva."
+   },
+   {
+    "p": "Guiso amargo",
+    "fix": "Demasiado laurel. 1–2 hojas."
+   },
+   {
+    "p": "Sin aroma",
+    "fix": "Sin frotar o guardada a la luz. Frota y guarda a oscuras."
+   }
+  ],
+  "history": "Las hierbas de monte secas son parte de las cocinas mediterráneas desde la Antigüedad.",
+  "uses": [
+   "Guisos y legumbres",
+   "Salsas de tomate",
+   "Adobos y marinadas",
+   "Asados"
+  ],
+  "keep": "6–12 meses en tarro cerrado a oscuras.",
+  "pro": "Etiqueta cada tarro con fecha.",
+  "related": [
+   "hierbas-frescas",
+   "bouquet-garni",
+   "rubs-y-mezclas-secas",
+   "condimentos-secos-de-la-isla",
+   "adobo",
+   "especias"
+  ]
+ },
+ {
+  "id": "canela-y-especias-dulces",
+  "name": "Canela y especias dulces",
+  "name_en": "Cinnamon and sweet spices",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "canela",
+   "clavo",
+   "nuez moscada",
+   "cardamomo",
+   "anís estrellado",
+   "especias dulces"
+  ],
+  "summary": "Canela, clavo, nuez moscada, cardamomo y anís estrellado: especias cálidas para postres, pero también para guisos, arroces y salsas.",
+  "what": "Las especias dulces o cálidas son las que asociamos con la repostería, aunque en muchas cocinas se usan en salado: la canela (la de Ceilán, fina y suave; la cassia, más gruesa y fuerte), el clavo, muy potente, la nuez moscada, que se ralla al momento, el cardamomo verde, perfumado, y el anís estrellado. En la cocina española aparecen en guisos de caza, sobrasadas, morcillas, arroces con leche y dulces; en Oriente, en arroces y guisos.\n\nSon potentes: se dosifican poco a poco. Ver [[especias]].",
+  "method": [
+   "Compra enteras y muele o ralla al momento.",
+   "Tuesta brevemente en seco las enteras antes de moler, sin quemar.",
+   "En infusiones (leche, almíbar), usa piezas enteras y retíralas.",
+   "En guisos, una pizca al principio y ajusta al final.",
+   "Guarda en tarros cerrados a oscuras."
+  ],
+  "ratios": [
+   {
+    "use": "Canela en rama en leche",
+    "ratio": "1 rama por litro",
+    "note": "Infusión."
+   },
+   {
+    "use": "Clavo en guiso",
+    "ratio": "2–3 clavos por kg",
+    "note": "Muy potente."
+   },
+   {
+    "use": "Nuez moscada en bechamel",
+    "ratio": "Una pizca por litro",
+    "note": "Rallada."
+   },
+   {
+    "use": "Cardamomo en arroz",
+    "ratio": "3–4 vainas por 300 g",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "especias",
+    "name": "Especias",
+    "note": "Principios."
+   },
+   {
+    "id": "galletas-especiadas",
+    "name": "Galletas especiadas",
+    "note": "Repostería."
+   },
+   {
+    "id": "biryani",
+    "name": "Arroces especiados",
+    "note": "Uso salado."
+   },
+   {
+    "id": "arroz-con-leche-y-natillas",
+    "name": "Arroz con leche",
+    "note": "Canela."
+   }
+  ],
+  "keys": [
+   "Enteras y molidas al momento.",
+   "Dosificar poco: son potentes.",
+   "Piezas enteras se retiran.",
+   "También en salado.",
+   "Tarro cerrado y a oscuras."
+  ],
+  "errors": [
+   {
+    "p": "Sabor medicinal",
+    "fix": "Exceso de clavo o anís. Reduce."
+   },
+   {
+    "p": "Amargor",
+    "fix": "Tostadas de más. Tuesta poco."
+   },
+   {
+    "p": "Sin aroma",
+    "fix": "Molidas hace tiempo. Muele al momento."
+   }
+  ],
+  "history": "Estas especias llegaron a Europa por las rutas comerciales de Asia y marcaron la cocina medieval y la española de influencia andalusí.",
+  "uses": [
+   "Postres y dulces",
+   "Guisos de carne y caza",
+   "Arroces",
+   "Embutidos"
+  ],
+  "keep": "Enteras, 1–2 años; molidas, 6 meses.",
+  "pro": "Muele en pequeñas cantidades y etiqueta con fecha.",
+  "related": [
+   "especias",
+   "galletas-especiadas",
+   "biryani",
+   "arroz-con-leche-y-natillas",
+   "vainilla-y-cacao",
+   "pastas-de-especias"
+  ]
+ },
+ {
+  "id": "sumac-y-especias-acidas",
+  "name": "Sumac y especias ácidas",
+  "name_en": "Sumac and sour spices",
+  "cat": "producto",
+  "group": "Despensa",
+  "aka": [
+   "sumac",
+   "zumaque",
+   "tamarindo",
+   "amchur",
+   "lima negra",
+   "loomi",
+   "especias ácidas"
+  ],
+  "summary": "Especias que aportan acidez sin líquido: sumac, tamarindo, mango seco (amchur) y lima negra; para carnes, ensaladas, arroces y guisos.",
+  "what": "Algunas especias dan el punto ácido que normalmente pondría un limón o un vinagre, pero en seco o concentrado. El sumac, de bayas rojas molidas, es ácido y afrutado, típico del Levante y Turquía, sobre carnes, cebolla y ensaladas como el fattoush. El tamarindo, en pasta, da acidez dulce a curries, salsas y el pad thai. El amchur indio es mango verde seco molido. La lima negra (loomi), seca y entera, perfuma guisos y arroces del golfo Pérsico.\n\nPermiten ajustar la acidez sin aguar un plato. Ver [[acidez-en-cocina]].",
+  "method": [
+   "Sumac: espolvorea al final sobre carnes, cebolla cruda, yogur o ensaladas.",
+   "Tamarindo: disuelve la pulpa en agua caliente, cuela y usa el líquido.",
+   "Amchur: añade molido a verduras y legumbres al final.",
+   "Lima negra: pínchala o pártela y cuécela en el guiso; retírala al servir.",
+   "Prueba y ajusta: la acidez varía mucho entre productos."
+  ],
+  "ratios": [
+   {
+    "use": "Sumac por ración",
+    "ratio": "1–2 g",
+    "note": "Al final."
+   },
+   {
+    "use": "Agua de tamarindo",
+    "ratio": "50 g de pulpa por 200 ml",
+    "note": "Colada."
+   },
+   {
+    "use": "Lima negra",
+    "ratio": "1–2 por guiso de 4 raciones",
+    "note": ""
+   },
+   {
+    "use": "Amchur",
+    "ratio": "1 cucharadita por 4 raciones",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "acidez-en-cocina",
+    "name": "Acidez",
+    "note": "Principios."
+   },
+   {
+    "id": "rubs-y-mezclas-secas",
+    "name": "Za'atar",
+    "note": "Mezcla con sumac."
+   },
+   {
+    "id": "pad-thai",
+    "name": "Pad thai",
+    "note": "Con tamarindo."
+   },
+   {
+    "id": "curry-y-guisos-especiados",
+    "name": "Curries",
+    "note": "Con tamarindo o amchur."
+   }
+  ],
+  "keys": [
+   "Acidez sin líquido.",
+   "Sumac al final.",
+   "Tamarindo colado.",
+   "Lima negra entera y retirada.",
+   "Probar y ajustar."
+  ],
+  "errors": [
+   {
+    "p": "Plato demasiado ácido",
+    "fix": "Exceso. Equilibra con dulce o grasa."
+   },
+   {
+    "p": "Pepitas en la salsa",
+    "fix": "Tamarindo sin colar. Cuela."
+   },
+   {
+    "p": "Sumac sin color",
+    "fix": "Viejo. Renueva."
+   }
+  ],
+  "history": "El sumac se usaba en la cocina de Oriente Próximo antes de que llegaran los limones; el tamarindo es básico en India y el sudeste asiático.",
+  "uses": [
+   "Carnes a la brasa",
+   "Ensaladas",
+   "Curries y salsas",
+   "Arroces y guisos"
+  ],
+  "keep": "Sumac y amchur, 6–12 meses; pasta de tamarindo, meses en frío.",
+  "pro": "Ten una opción ácida en seco para ajustar sin aguar.",
+  "related": [
+   "acidez-en-cocina",
+   "rubs-y-mezclas-secas",
+   "pad-thai",
+   "curry-y-guisos-especiados",
+   "especias",
+   "kebab-y-pinchos"
+  ]
+ },
+ {
+  "id": "salicornia-y-plantas-de-costa",
+  "name": "Salicornia y plantas de costa",
+  "name_en": "Samphire and coastal plants",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "salicornia",
+   "espárrago de mar",
+   "hinojo marino",
+   "fonoll marí",
+   "codillo",
+   "plantas halófilas"
+  ],
+  "summary": "Plantas de marismas y acantilados, saladas y crujientes: salicornia e hinojo marino, para pescados, ensaladas y encurtidos.",
+  "what": "La salicornia es una planta de marismas y salinas, de tallos verdes, carnosos y articulados, con sabor salado y yodado y textura crujiente. El hinojo marino (fonoll marí) crece en acantilados del Mediterráneo, incluidas las Baleares, y se encurte tradicionalmente en vinagre. Ambas acompañan pescados, mariscos y ensaladas.\n\nSe recogen en zonas limpias y donde esté permitido; algunas zonas del litoral están protegidas. Al ser muy saladas, se cocina el plato con menos sal.",
+  "method": [
+   "Lava bien y retira las partes duras o leñosas.",
+   "Salicornia cruda: en ensaladas o sobre crudos de pescado.",
+   "Escaldada 30 segundos y enfriada en agua con hielo para fijar el color.",
+   "Salteada un instante en mantequilla o aceite para acompañar pescados.",
+   "Hinojo marino: encurtido en vinagre con sal y hierbas."
+  ],
+  "ratios": [
+   {
+    "use": "Escaldado",
+    "ratio": "30 segundos",
+    "note": "Y agua con hielo."
+   },
+   {
+    "use": "Ración de guarnición",
+    "ratio": "40–60 g",
+    "note": "Muy sabrosa."
+   },
+   {
+    "use": "Encurtido",
+    "ratio": "Vinagre y agua 2:1 con sal",
+    "note": ""
+   },
+   {
+    "use": "Sal del plato",
+    "ratio": "Reducir",
+    "note": "Ya es salada."
+   }
+  ],
+  "variants": [
+   {
+    "id": "algas",
+    "name": "Algas",
+    "note": "Otros sabores de mar."
+   },
+   {
+    "id": "encurtidos-rapidos",
+    "name": "Encurtidos",
+    "note": "Hinojo marino."
+   },
+   {
+    "id": "hojas-y-brotes",
+    "name": "Hojas y brotes",
+    "note": "Verdes."
+   },
+   {
+    "id": "salsas-citricas-para-pescado",
+    "name": "Con pescado",
+    "note": "Pareja."
+   }
+  ],
+  "keys": [
+   "Muy salada: menos sal en el plato.",
+   "Escaldado cortísimo.",
+   "Recoger solo donde esté permitido.",
+   "Crujiente: no pasarla.",
+   "Pareja natural de pescados."
+  ],
+  "errors": [
+   {
+    "p": "Plato salado",
+    "fix": "Sal añadida. Reduce."
+   },
+   {
+    "p": "Salicornia blanda y gris",
+    "fix": "Cocción larga. 30 segundos."
+   },
+   {
+    "p": "Tallos leñosos",
+    "fix": "Sin limpiar. Quita la base dura."
+   }
+  ],
+  "history": "El hinojo marino encurtido es una conserva tradicional de Baleares; la salicornia se recolecta en marismas de toda Europa.",
+  "uses": [
+   "Guarniciones de pescado",
+   "Ensaladas",
+   "Encurtidos",
+   "Crudos"
+  ],
+  "keep": "Fresca, 4–5 días en frío envuelta en paño húmedo; encurtida, meses.",
+  "pro": "Pide trazabilidad; ajusta la sal de las fichas que la lleven.",
+  "related": [
+   "algas",
+   "encurtidos-rapidos",
+   "hojas-y-brotes",
+   "salsas-citricas-para-pescado",
+   "producto-de-la-isla",
+   "ceviche-y-crudos"
+  ]
+ },
+ {
+  "id": "verdolaga-y-hierbas-silvestres",
+  "name": "Verdolaga, ortiga y verduras silvestres",
+  "name_en": "Purslane, nettle and wild greens",
+  "cat": "producto",
+  "group": "Huerta y monte",
+  "aka": [
+   "verdolaga",
+   "ortiga",
+   "collejas",
+   "diente de león",
+   "cerrajas",
+   "espárrago triguero silvestre",
+   "verduras silvestres"
+  ],
+  "summary": "Verduras de campo: verdolaga, crujiente y ácida; ortiga, para cremas; collejas, cerrajas y diente de león para tortillas, ensaladas y guisos.",
+  "what": "Las verduras silvestres se han recolectado siempre en el campo: la verdolaga, de hojas carnosas y sabor ácido, en ensaladas de verano; la ortiga, que pierde el picor al escaldarla, para cremas, tortillas y pestos; las collejas, para tortillas y arroces; las cerrajas y el diente de león, algo amargos, en ensalada o rehogados.\n\nSolo se recogen plantas identificadas con seguridad, lejos de carreteras, cultivos tratados y zonas contaminadas. La ortiga se manipula con guantes hasta escaldarla.",
+  "method": [
+   "Identifica bien la planta y recoge en zonas limpias.",
+   "Lava a fondo en varias aguas.",
+   "Ortiga: con guantes, escalda 1 minuto; pierde el picor.",
+   "Verdolaga: cruda en ensalada o salteada un instante.",
+   "Collejas y cerrajas: escalda o rehoga para tortillas y guisos."
+  ],
+  "ratios": [
+   {
+    "use": "Escaldado de ortiga",
+    "ratio": "1 minuto",
+    "note": "Quita el picor."
+   },
+   {
+    "use": "Crema de ortiga",
+    "ratio": "200 g de hoja por litro",
+    "note": ""
+   },
+   {
+    "use": "Ración en ensalada",
+    "ratio": "50–80 g",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Primavera (verdolaga en verano)",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "hojas-y-brotes",
+    "name": "Hojas y brotes",
+    "note": "Cultivadas."
+   },
+   {
+    "id": "hojas-amargas",
+    "name": "Hojas amargas",
+    "note": "Diente de león."
+   },
+   {
+    "id": "verduras-de-hoja-salteadas",
+    "name": "Salteadas",
+    "note": "Técnica."
+   },
+   {
+    "id": "pesto",
+    "name": "Pesto de ortiga",
+    "note": "Variante."
+   }
+  ],
+  "keys": [
+   "Solo plantas identificadas con seguridad.",
+   "Zonas limpias, lejos de carreteras y tratamientos.",
+   "Ortiga con guantes hasta escaldar.",
+   "Lavar en varias aguas.",
+   "Cocina de temporada."
+  ],
+  "errors": [
+   {
+    "p": "Picor en la boca",
+    "fix": "Ortiga sin escaldar. Escalda 1 minuto."
+   },
+   {
+    "p": "Tierra",
+    "fix": "Lavado rápido. Varias aguas."
+   },
+   {
+    "p": "Muy amargo",
+    "fix": "Hojas viejas. Usa las tiernas o escalda."
+   }
+  ],
+  "history": "Las verduras silvestres fueron parte de la dieta rural mediterránea y hoy vuelven a la cocina de temporada.",
+  "uses": [
+   "Ensaladas",
+   "Cremas",
+   "Tortillas",
+   "Arroces y guisos"
+  ],
+  "keep": "1–2 días en frío envueltas en paño húmedo.",
+  "pro": "Compra a recolectores con trazabilidad.",
+  "related": [
+   "hojas-y-brotes",
+   "hojas-amargas",
+   "verduras-de-hoja-salteadas",
+   "pesto",
+   "temporada-mes-a-mes",
+   "cocina-y-paisaje"
+  ]
+ },
+ {
+  "id": "tupinambo-y-salsifi",
+  "name": "Tupinambo y salsifí",
+  "name_en": "Jerusalem artichoke and salsify",
+  "cat": "producto",
+  "group": "Huerta",
+  "aka": [
+   "tupinambo",
+   "pataca",
+   "alcachofa de Jerusalén",
+   "salsifí",
+   "escorzonera",
+   "raíces olvidadas"
+  ],
+  "summary": "Raíces de invierno poco habituales: el tupinambo, dulce y con sabor a alcachofa; el salsifí y la escorzonera, largos y delicados.",
+  "what": "El tupinambo o pataca es un tubérculo nudoso de sabor dulce que recuerda a la alcachofa; se come crudo en láminas, asado, en puré o en crujientes. Contiene inulina, que a algunas personas les sienta pesada en cantidad. El salsifí (piel clara) y la escorzonera (piel negra) son raíces largas de sabor suave y delicado; se pelan, se ponen en agua con limón porque se oxidan, y se cuecen o se glasean.\n\nAmbos son verduras de invierno. Ver [[remolacha-y-raices]].",
+  "method": [
+   "Tupinambo: cepilla bien o pela; para crudo, lámina fina y agua con limón.",
+   "Asado: en mitades con aceite a 200 °C 30–35 minutos.",
+   "Puré: cuece y tritura con mantequilla o nata.",
+   "Salsifí: pela con guantes (suelta látex) y pon en agua con limón.",
+   "Cuece el salsifí 15–20 minutos o glaséalo con mantequilla y caldo."
+  ],
+  "ratios": [
+   {
+    "use": "Tupinambo asado",
+    "ratio": "200 °C, 30–35 minutos",
+    "note": ""
+   },
+   {
+    "use": "Salsifí cocido",
+    "ratio": "15–20 minutos",
+    "note": ""
+   },
+   {
+    "use": "Ración de guarnición",
+    "ratio": "150 g",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Noviembre a marzo",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "remolacha-y-raices",
+    "name": "Raíces",
+    "note": "Familia."
+   },
+   {
+    "id": "pures-de-verdura",
+    "name": "Purés",
+    "note": "Tupinambo."
+   },
+   {
+    "id": "glaseado-de-verduras",
+    "name": "Glaseado",
+    "note": "Salsifí."
+   },
+   {
+    "id": "crujientes-salados",
+    "name": "Crujientes",
+    "note": "Piel de tupinambo."
+   }
+  ],
+  "keys": [
+   "Agua con limón contra la oxidación.",
+   "Guantes para el salsifí.",
+   "Tupinambo: con moderación por la inulina.",
+   "Verduras de invierno.",
+   "Sabor suave: grasas y caldo lo realzan."
+  ],
+  "errors": [
+   {
+    "p": "Raíces negras",
+    "fix": "Oxidadas. Agua con limón."
+   },
+   {
+    "p": "Tupinambo aguado",
+    "fix": "Hervido de más. Ásalo."
+   },
+   {
+    "p": "Manos manchadas",
+    "fix": "Salsifí sin guantes. Usa guantes."
+   }
+  ],
+  "history": "El tupinambo llegó de América y fue alimento común en Europa antes de que la patata lo desplazara.",
+  "uses": [
+   "Purés",
+   "Asados",
+   "Crujientes",
+   "Guarniciones de invierno"
+  ],
+  "keep": "1–2 semanas en frío en bolsa de papel.",
+  "pro": "Pela al momento; puré en tanda.",
+  "related": [
+   "remolacha-y-raices",
+   "pures-de-verdura",
+   "glaseado-de-verduras",
+   "crujientes-salados",
+   "oxidacion-y-pardeamiento",
+   "alcachofas"
+  ]
+ },
+ {
+  "id": "frutas-exoticas",
+  "name": "Lichi, pitahaya y frutas exóticas",
+  "name_en": "Lychee, dragon fruit and exotic fruits",
+  "cat": "producto",
+  "group": "Fruta",
+  "aka": [
+   "lichi",
+   "pitahaya",
+   "fruta del dragón",
+   "rambután",
+   "carambola",
+   "kumquat",
+   "guayaba"
+  ],
+  "summary": "Frutas de climas cálidos que llegan en invierno: lichi y rambután perfumados, pitahaya de pulpa con semillas, carambola en estrellas, guayaba aromática.",
+  "what": "El lichi y el rambután tienen piel dura (lisa o con pelos) y pulpa blanca, translúcida y muy perfumada alrededor de un hueso. La pitahaya o fruta del dragón tiene pulpa blanca o roja con semillas negras, suave y refrescante. La carambola se corta en estrellas y es ácida o dulce. La guayaba es muy aromática y rica en pectina, ideal para dulces y pastas. El kumquat es un cítrico pequeño que se come con piel.\n\nLas tropicales más comunes tienen ficha en [[aguacate-y-frutas-tropicales]].",
+  "method": [
+   "Lichi y rambután: pela con los dedos y retira el hueso.",
+   "Pitahaya: parte por la mitad y saca la pulpa con cuchara.",
+   "Carambola: quita los bordes oscuros de las aristas y corta en estrellas.",
+   "Guayaba: pela o no, quita las semillas duras y tritura o cuece.",
+   "Úsalas frescas en postres, ensaladas de fruta o cócteles sin alcohol."
+  ],
+  "ratios": [
+   {
+    "use": "Ración de fruta fresca",
+    "ratio": "150 g",
+    "note": ""
+   },
+   {
+    "use": "Pasta de guayaba",
+    "ratio": "Pulpa y azúcar 1:0,8",
+    "note": "Cocida hasta espesar."
+   },
+   {
+    "use": "Sorbete de lichi",
+    "ratio": "1 kg de pulpa y 150 g de azúcar",
+    "note": ""
+   },
+   {
+    "use": "Temporada en Europa",
+    "ratio": "Otoño e invierno",
+    "note": "Importadas."
+   }
+  ],
+  "variants": [
+   {
+    "id": "aguacate-y-frutas-tropicales",
+    "name": "Frutas tropicales",
+    "note": "Las más comunes."
+   },
+   {
+    "id": "helados-y-sorbetes",
+    "name": "Sorbetes",
+    "note": "Uso clásico."
+   },
+   {
+    "id": "postres-asiaticos",
+    "name": "Postres asiáticos",
+    "note": "Lichi."
+   },
+   {
+    "id": "citricos",
+    "name": "Kumquat",
+    "note": "Cítrico pequeño."
+   }
+  ],
+  "keys": [
+   "Perfume delicado: preparaciones sencillas.",
+   "Sin huesos ni semillas duras.",
+   "Comprar maduras: algunas no maduran más.",
+   "Guayaba: rica en pectina.",
+   "Combinar con ácidos suaves."
+  ],
+  "errors": [
+   {
+    "p": "Pitahaya sin sabor",
+    "fix": "Poco madura. Elige la que cede algo."
+   },
+   {
+    "p": "Lichi pardo",
+    "fix": "Viejo o seco. Piel roja y fresca."
+   },
+   {
+    "p": "Carambola amarga",
+    "fix": "Bordes oscuros. Retíralos."
+   }
+  ],
+  "history": "Estas frutas proceden de Asia y América tropical y se han hecho habituales en los mercados europeos en las últimas décadas.",
+  "uses": [
+   "Postres",
+   "Sorbetes",
+   "Ensaladas de fruta",
+   "Pastas y dulces"
+  ],
+  "keep": "Lichi y pitahaya, 3–5 días en frío; guayaba madura, 2–3 días.",
+  "pro": "Compra lo justo; son delicadas.",
+  "related": [
+   "aguacate-y-frutas-tropicales",
+   "helados-y-sorbetes",
+   "postres-asiaticos",
+   "citricos",
+   "coulis-y-geles-de-fruta",
+   "maridaje-de-sabores"
+  ]
+ },
+ {
+  "id": "frutos-silvestres",
+  "name": "Endrinas, madroños y frutos silvestres",
+  "name_en": "Sloes, arbutus and wild fruits",
+  "cat": "producto",
+  "group": "Fruta",
+  "aka": [
+   "endrinas",
+   "madroño",
+   "moras silvestres",
+   "zarzamora",
+   "saúco",
+   "escaramujo",
+   "serbas",
+   "frutos del bosque silvestres"
+  ],
+  "summary": "Frutos de monte de otoño: endrinas, madroños, moras de zarza, saúco y escaramujo; para mermeladas, licores, jaleas y salsas de caza.",
+  "what": "Los frutos silvestres del monte peninsular aparecen a finales de verano y en otoño: las moras de zarza, dulces; las endrinas, muy ásperas, con las que se hace el pacharán; los madroños, rojos y granulosos, que en exceso y muy maduros pueden fermentar; las bayas de saúco, que se comen siempre cocinadas; y el escaramujo, rico en vitamina C, del que se usa la piel sin semillas ni pelillos.\n\nSolo se recogen frutos identificados con seguridad y en zonas limpias. Van muy bien con caza y quesos. Ver [[frutos-rojos-y-fruta-de-hueso]].",
+  "method": [
+   "Recoge maduros, en zonas limpias, y lávalos con cuidado.",
+   "Moras: crudas o en mermelada.",
+   "Saúco: desgrana y cocina siempre; tallos y bayas verdes fuera.",
+   "Escaramujo: abre, quita semillas y pelillos, y cuece para jalea.",
+   "Endrinas: maceradas en alcohol anisado para licor, o en jalea con manzana."
+  ],
+  "ratios": [
+   {
+    "use": "Mermelada de moras",
+    "ratio": "Fruta y azúcar 1:0,6",
+    "note": ""
+   },
+   {
+    "use": "Saúco",
+    "ratio": "Siempre cocinado",
+    "note": "Crudo sienta mal."
+   },
+   {
+    "use": "Jalea de escaramujo",
+    "ratio": "Pulpa colada y azúcar 1:0,7",
+    "note": ""
+   },
+   {
+    "use": "Temporada",
+    "ratio": "Agosto a noviembre",
+    "note": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "frutos-rojos-y-fruta-de-hueso",
+    "name": "Frutos rojos",
+    "note": "Los cultivados."
+   },
+   {
+    "id": "confituras-y-mermeladas",
+    "name": "Mermeladas",
+    "note": "Técnica."
+   },
+   {
+    "id": "guisos-de-caza",
+    "name": "Con caza",
+    "note": "Salsas."
+   },
+   {
+    "id": "vinos-y-licores",
+    "name": "Licores",
+    "note": "Endrinas."
+   }
+  ],
+  "keys": [
+   "Solo frutos identificados con seguridad.",
+   "Saúco siempre cocinado.",
+   "Escaramujo sin semillas ni pelillos.",
+   "Zonas limpias.",
+   "Pareja natural de la caza."
+  ],
+  "errors": [
+   {
+    "p": "Mermelada que no cuaja",
+    "fix": "Poca pectina. Añade manzana o limón."
+   },
+   {
+    "p": "Picor en la garganta",
+    "fix": "Pelillos del escaramujo. Cuela con paño."
+   },
+   {
+    "p": "Moras con gusanos",
+    "fix": "Sin revisar. Remoja en agua con sal y revisa."
+   }
+  ],
+  "history": "Los frutos de monte han sido recolectados siempre en el campo para conservas, licores y remedios caseros.",
+  "uses": [
+   "Mermeladas y jaleas",
+   "Salsas de caza",
+   "Postres de otoño",
+   "Licores"
+  ],
+  "keep": "Frescos, 1–2 días en frío; en mermelada, meses.",
+  "pro": "Congela en bandeja lo recolectado y usa en tandas.",
+  "related": [
+   "frutos-rojos-y-fruta-de-hueso",
+   "confituras-y-mermeladas",
+   "guisos-de-caza",
+   "vinos-y-licores",
+   "caza-de-pelo",
+   "postres-de-fruta-por-temporada"
+  ]
  }
 ]

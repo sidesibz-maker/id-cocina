@@ -11006,5 +11006,1238 @@
       "atun-rojo-y-bonito",
       "tomate"
     ]
+  },
+  {
+    "id": "cogollos-a-la-brasa",
+    "name": "Cogollos a la brasa",
+    "name_en": "Grilled little gem lettuce",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "lechuga a la brasa",
+      "cogollos asados",
+      "romana a la brasa",
+      "lechuga marcada",
+      "cogollos de tudela a la brasa"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa"
+    ],
+    "summary": "Cogollos partidos y marcados a fuego vivo: por fuera tostados y ahumados, por dentro crujientes y frescos, con un aliño potente.",
+    "what": "La lechuga a la brasa sorprende: unos segundos de fuego fuerte sobre la cara cortada de un cogollo tuestan las hojas exteriores, dan un ahumado ligero y dejan el corazón fresco y crujiente. Es una guarnición rápida que acompaña carnes y pescados de la parrilla y aporta contraste de temperatura y amargor suave. Pide un aliño con carácter: anchoa, ajo, limón, queso curado, frutos secos o una vinagreta de mostaza. La técnica general está en [[verduras-a-la-brasa]].",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Cogollos",
+          "4"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "30 g"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ],
+        [
+          "Vinagreta de anchoa y limón",
+          "80 g"
+        ],
+        [
+          "Almendra tostada picada o queso curado rallado",
+          "30 g"
+        ]
+      ],
+      "steps": [
+        "Parte los cogollos por la mitad a lo largo, sin quitar el tronco.",
+        "Lávalos, sécalos muy bien y pinta la cara cortada con aceite.",
+        "Marca la cara cortada sobre brasa fuerte 1–2 min, hasta que se tueste.",
+        "Da la vuelta unos segundos y retira.",
+        "Aliña enseguida con la vinagreta, la sal y el crujiente."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Tiempo en brasa",
+        "ratio": "1–2 min por la cara cortada",
+        "note": "Fuego muy fuerte."
+      },
+      {
+        "use": "Aliño",
+        "ratio": "20 g por media pieza",
+        "note": "Al momento."
+      },
+      {
+        "use": "Distancia a la brasa",
+        "ratio": "5–8 cm",
+        "note": "Calor vivo."
+      }
+    ],
+    "variants": [
+      {
+        "id": "verduras-a-la-brasa",
+        "name": "Verduras a la brasa",
+        "note": "La técnica general."
+      },
+      {
+        "id": "hojas-amargas",
+        "name": "Endivia y achicoria",
+        "note": "Hojas amargas a la brasa."
+      },
+      {
+        "id": null,
+        "name": "Con salsa de yogur y hierbas",
+        "note": "Más fresca."
+      }
+    ],
+    "keys": [
+      "Cogollos muy secos.",
+      "Fuego fuerte y tiempo corto.",
+      "Tronco entero para que no se deshagan.",
+      "Aliño potente.",
+      "Servir al momento."
+    ],
+    "errors": [
+      {
+        "p": "Lechuga cocida y lacia",
+        "fix": "Fuego bajo o mucho tiempo. Brasa fuerte y 1–2 min."
+      },
+      {
+        "p": "Sabor a quemado",
+        "fix": "Aceite en exceso que gotea y llamea. Pinta poco."
+      },
+      {
+        "p": "Hojas que se separan",
+        "fix": "Tronco quitado. Déjalo."
+      }
+    ],
+    "history": "Asar lechugas y escarolas a la brasa es una costumbre de las cocinas de parrilla que se ha generalizado en los restaurantes de brasa.",
+    "uses": [
+      "Guarnición de chuletón y cordero",
+      "Con pescado a la brasa",
+      "Entrante de verdura",
+      "Ensalada templada"
+    ],
+    "keep": "Al momento. Pierde la textura en pocos minutos.",
+    "pro": "Haz los cogollos en el último minuto, cuando la carne esté reposando: así salen juntos y la lechuga mantiene el contraste.",
+    "related": [
+      "verduras-a-la-brasa",
+      "hojas-amargas",
+      "hojas-y-brotes",
+      "fuego-y-brasa",
+      "mantequillas-compuestas"
+    ]
+  },
+  {
+    "id": "alcachofas-a-la-brasa",
+    "name": "Alcachofas a la brasa",
+    "name_en": "Ember-grilled artichokes",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "alcachofa asada",
+      "alcachofas en las brasas",
+      "alcachofas a la parrilla",
+      "alcachofas al rescoldo"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa",
+      "hervido"
+    ],
+    "summary": "Alcachofas asadas enteras en las brasas o cocidas y marcadas a la parrilla, con aceite, sal y un punto ácido.",
+    "what": "Las alcachofas a la brasa pueden hacerse de dos formas. Enteras, sobre las brasas o entre ellas, hasta que las hojas exteriores se queman y el corazón queda tierno y ahumado; se pelan después. O limpias, partidas y precocidas, y solo marcadas en la parrilla, que es más práctico en servicio. Las dos piden aceite bueno, sal y un toque ácido o de ajo. La alcachofa se oxida rápido: hay que trabajar con limón.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Alcachofas",
+          "8"
+        ],
+        [
+          "Limón",
+          "1"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "60 g"
+        ],
+        [
+          "Ajo picado",
+          "1 diente"
+        ],
+        [
+          "Perejil o menta",
+          "un puñado"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Enteras: corta el tallo, abre un poco las hojas y riega con aceite y sal.",
+        "Ponlas boca abajo sobre brasa media 20–30 min, girando, hasta que la punta de un cuchillo entre sin esfuerzo.",
+        "Quita las hojas quemadas y sirve el corazón con aceite, ajo y hierba.",
+        "En servicio: limpia, parte en mitades, cuece en agua con limón 8–10 min, escurre y marca en parrilla fuerte 2–3 min por lado."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Enteras en brasa",
+        "ratio": "20–30 min",
+        "note": "Brasa media."
+      },
+      {
+        "use": "Precocción",
+        "ratio": "8–10 min en agua con limón",
+        "note": "Al dente."
+      },
+      {
+        "use": "Marcado",
+        "ratio": "2–3 min por lado",
+        "note": "Fuego vivo."
+      }
+    ],
+    "variants": [
+      {
+        "id": "alcachofas",
+        "name": "Alcachofas",
+        "note": "El producto y su limpieza."
+      },
+      {
+        "id": "coccion-en-hoja-y-ceniza",
+        "name": "En la ceniza",
+        "note": "Enteras en el rescoldo."
+      },
+      {
+        "id": "romesco",
+        "name": "Con romesco",
+        "note": "Salsa de brasa catalana."
+      }
+    ],
+    "keys": [
+      "Alcachofa fresca y cerrada.",
+      "Limón para que no se oxide.",
+      "Precocer en servicio.",
+      "Marcar a fuego vivo.",
+      "Aceite y sal al final."
+    ],
+    "errors": [
+      {
+        "p": "Ennegrecidas por dentro",
+        "fix": "Oxidación. Trabaja con limón."
+      },
+      {
+        "p": "Duras",
+        "fix": "Poca cocción. Comprueba con cuchillo."
+      },
+      {
+        "p": "Secas",
+        "fix": "Sin aceite. Riega bien antes y después."
+      }
+    ],
+    "history": "Asar alcachofas en las brasas es tradición en muchas zonas mediterráneas, de Cataluña a Italia.",
+    "uses": [
+      "Guarnición de cordero y aves",
+      "Entrante con romesco",
+      "Con huevo",
+      "Plato de verdura de invierno"
+    ],
+    "keep": "Precocidas: 2 días en frío en su agua con limón. Asadas: al momento.",
+    "pro": "Precuece en tanda por la mañana y marca al pedido: tendrás alcachofas a la brasa en tres minutos.",
+    "related": [
+      "alcachofas",
+      "verduras-a-la-brasa",
+      "romesco",
+      "coccion-en-hoja-y-ceniza",
+      "escaldado-de-verduras"
+    ]
+  },
+  {
+    "id": "puerros-a-la-brasa",
+    "name": "Puerros a la brasa",
+    "name_en": "Ember-roasted leeks",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "puerro asado",
+      "puerros quemados",
+      "puerros en las brasas",
+      "puerro a la parrilla"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa"
+    ],
+    "summary": "Puerros enteros asados directamente sobre las brasas hasta quemar el exterior: dentro quedan dulces, melosos y ahumados.",
+    "what": "Como los calçots, los puerros pueden asarse enteros sobre las brasas hasta que la capa exterior se carboniza. Se envuelven unos minutos en papel para que terminen al vapor, se quita la capa quemada y queda un interior dulce, sedoso y con aroma a humo. Se sirven con una salsa de frutos secos, una vinagreta o una mantequilla tostada. Los puerros jóvenes y no muy gruesos son los mejores.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Puerros medianos",
+          "4–6"
+        ],
+        [
+          "Salsa romesco o vinagreta de avellana",
+          "120 g"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "30 g"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Limpia la tierra de los puerros sin quitar las capas exteriores; recorta raíz y parte verde dura.",
+        "Ponlos directamente sobre brasa fuerte, girando, 12–20 min, hasta que estén negros por fuera y blandos.",
+        "Envuélvelos en papel de periódico o de horno 10 min para que terminen.",
+        "Quita las capas quemadas y abre a lo largo.",
+        "Sirve con la salsa, aceite y sal."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "En brasa",
+        "ratio": "12–20 min",
+        "note": "Según el grosor."
+      },
+      {
+        "use": "Reposo envuelto",
+        "ratio": "10 min",
+        "note": "Termina la cocción."
+      },
+      {
+        "use": "Salsa",
+        "ratio": "30 g por ración",
+        "note": "Generosa."
+      }
+    ],
+    "variants": [
+      {
+        "id": "calcots-y-salvitxada",
+        "name": "Calçots",
+        "note": "La misma técnica."
+      },
+      {
+        "id": "romesco",
+        "name": "Romesco",
+        "note": "La salsa clásica."
+      },
+      {
+        "id": "mantequilla-noisette",
+        "name": "Mantequilla tostada",
+        "note": "Más golosa."
+      }
+    ],
+    "keys": [
+      "Puerros no muy gruesos.",
+      "Brasa fuerte y directa.",
+      "Quemar el exterior sin miedo.",
+      "Reposo envuelto.",
+      "Salsa con frutos secos o ácido."
+    ],
+    "errors": [
+      {
+        "p": "Duros por dentro",
+        "fix": "Poco tiempo o puerros gruesos. Alarga o elige más finos."
+      },
+      {
+        "p": "Arena dentro",
+        "fix": "Mal lavados. Lava bien la parte blanca antes."
+      },
+      {
+        "p": "Sabor amargo a quemado",
+        "fix": "Capa quemada sin quitar. Pélala bien."
+      }
+    ],
+    "history": "Asar cebollas y puerros enteros en las brasas es una técnica antigua de la cocina de fuego, popularizada por las calçotadas catalanas.",
+    "uses": [
+      "Guarnición de carnes a la brasa",
+      "Entrante con romesco",
+      "Con huevo y jamón",
+      "Base de cremas ahumadas"
+    ],
+    "keep": "Asados y pelados, 2 días en frío; se templan en la parrilla.",
+    "pro": "Guarda las capas quemadas: secas y trituradas dan una ceniza de puerro para sazonar o decorar.",
+    "related": [
+      "calcots-y-salvitxada",
+      "romesco",
+      "verduras-a-la-brasa",
+      "cebolla-y-ajo",
+      "fuego-y-brasa"
+    ]
+  },
+  {
+    "id": "mazorcas-a-la-brasa",
+    "name": "Mazorcas a la brasa",
+    "name_en": "Grilled corn on the cob",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "maiz a la brasa",
+      "mazorca asada",
+      "elote asado",
+      "panocha a la brasa",
+      "maiz a la parrilla"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa",
+      "hervido"
+    ],
+    "summary": "Mazorcas de maíz dulce asadas en la brasa, con o sin hoja, terminadas con mantequilla compuesta, cítrico, queso o especias.",
+    "what": "El maíz dulce de verano se asa muy bien a la brasa: los granos se tuestan, se caramelizan y toman humo. Puede asarse con su hoja (más jugoso, al vapor dentro) o pelado (más tostado). Se termina con una grasa aromática: mantequilla con lima y chile, alioli con queso, aceite con hierbas. Desgranado después de asar, sirve para ensaladas, salsas y guarniciones de grano.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Mazorcas de maíz dulce",
+          "4"
+        ],
+        [
+          "Mantequilla compuesta de lima y pimentón",
+          "60 g"
+        ],
+        [
+          "Queso curado rallado",
+          "30 g"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ],
+        [
+          "Lima",
+          "1"
+        ]
+      ],
+      "steps": [
+        "Con hoja: remoja las mazorcas 15 min en agua y asa sobre brasa media 15–20 min, girando.",
+        "Sin hoja: precuece 4–5 min en agua hirviendo o asa directamente a brasa media 10–12 min, girando.",
+        "Retira la hoja si la tiene y marca los granos 1–2 min a fuego vivo.",
+        "Unta con la mantequilla, espolvorea queso y sal, y sirve con lima."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Con hoja",
+        "ratio": "15–20 min",
+        "note": "Brasa media."
+      },
+      {
+        "use": "Sin hoja",
+        "ratio": "10–12 min",
+        "note": "Girando."
+      },
+      {
+        "use": "Mantequilla",
+        "ratio": "15 g por mazorca",
+        "note": "Al final."
+      }
+    ],
+    "variants": [
+      {
+        "id": "maiz",
+        "name": "Maíz",
+        "note": "El producto."
+      },
+      {
+        "id": "mantequillas-compuestas",
+        "name": "Mantequillas compuestas",
+        "note": "El acabado."
+      },
+      {
+        "id": null,
+        "name": "Desgranado en ensalada",
+        "note": "Con tomate, cebolla roja y cilantro."
+      }
+    ],
+    "keys": [
+      "Maíz dulce del día.",
+      "Hoja remojada si se asa con ella.",
+      "Girar para tostar parejo.",
+      "Grasa aromática al final.",
+      "Un ácido para cortar."
+    ],
+    "errors": [
+      {
+        "p": "Granos duros",
+        "fix": "Maíz viejo o poco tiempo. Elige fresco o precuece."
+      },
+      {
+        "p": "Hoja ardiendo",
+        "fix": "Sin remojar. Remoja 15 min."
+      },
+      {
+        "p": "Quemado por un lado",
+        "fix": "Sin girar. Gira cada pocos minutos."
+      }
+    ],
+    "history": "Asar mazorcas en el fuego es tradición en América, de donde viene el maíz, y en muchas cocinas del mundo.",
+    "uses": [
+      "Guarnición de verano",
+      "Con costillas y pollo a la brasa",
+      "Ensaladas de grano",
+      "Cremas y salsas ahumadas"
+    ],
+    "keep": "Asadas: 2 días en frío; desgranadas, en ensalada o salteadas.",
+    "pro": "Con los zuros asados haz un caldo de maíz ahumado para sopas o arroces: aprovechas toda la mazorca.",
+    "related": [
+      "maiz",
+      "mantequillas-compuestas",
+      "caldo-de-mazorcas-de-maiz",
+      "verduras-a-la-brasa",
+      "pincelados-para-brasa"
+    ]
+  },
+  {
+    "id": "coles-a-la-brasa",
+    "name": "Coles a la brasa",
+    "name_en": "Grilled brassicas",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "col a la brasa",
+      "brocoli a la brasa",
+      "coliflor a la brasa",
+      "coles de bruselas a la brasa",
+      "col puntiaguda asada"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa",
+      "hervido"
+    ],
+    "summary": "Col, brócoli, coliflor y coles de Bruselas marcadas a la brasa tras un blanqueado corto: bordes tostados, interior tierno y sabor dulce.",
+    "what": "Las coles cambian mucho con el fuego: los bordes se tuestan y aparecen notas dulces y de frutos secos que borran el sabor fuerte de la col hervida. Las piezas densas (coliflor, brócoli, col en cuartos) se blanquean antes para que el interior se haga a la vez que el exterior se tuesta. Las hojas finas y las coles de Bruselas abiertas pueden ir directas. Piden grasa, ácido y algo crujiente.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Col puntiaguda, brócoli o coliflor",
+          "800 g"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "40 g"
+        ],
+        [
+          "Salsa de anchoa, alcaparra y limón",
+          "80 g"
+        ],
+        [
+          "Avellanas tostadas",
+          "30 g"
+        ],
+        [
+          "Sal",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Corta en cuartos o piezas grandes que no se caigan por la parrilla.",
+        "Blanquea 2–4 min en agua con sal y enfría en agua con hielo.",
+        "Seca muy bien y pinta con aceite.",
+        "Marca a brasa fuerte 3–5 min por cara, hasta tostar los bordes.",
+        "Aliña con la salsa, las avellanas y sal."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Blanqueado",
+        "ratio": "2–4 min",
+        "note": "Según la pieza."
+      },
+      {
+        "use": "Sal del agua",
+        "ratio": "10 g por litro",
+        "note": "Sazona por dentro."
+      },
+      {
+        "use": "Brasa",
+        "ratio": "3–5 min por cara",
+        "note": "Bordes tostados."
+      }
+    ],
+    "variants": [
+      {
+        "id": "coles-y-brasicas",
+        "name": "Coles y brásicas",
+        "note": "El producto."
+      },
+      {
+        "id": "pure-coliflor-tostada",
+        "name": "Puré de coliflor tostada",
+        "note": "Otra forma de tostar."
+      },
+      {
+        "id": "verduras-de-invierno-glaseadas",
+        "name": "Coles glaseadas",
+        "note": "En invierno, al horno."
+      }
+    ],
+    "keys": [
+      "Piezas grandes.",
+      "Blanqueado corto en las densas.",
+      "Secar antes de la brasa.",
+      "Bordes muy tostados.",
+      "Grasa, ácido y crujiente."
+    ],
+    "errors": [
+      {
+        "p": "Crudas por dentro",
+        "fix": "Sin blanquear. Blanquea 2–4 min."
+      },
+      {
+        "p": "Olor a col hervida",
+        "fix": "Blanqueado largo. Acorta."
+      },
+      {
+        "p": "Sin tostado",
+        "fix": "Piezas húmedas o fuego bajo. Seca y sube el fuego."
+      }
+    ],
+    "history": "Las coles son verduras de invierno muy antiguas en Europa; asarlas a la brasa se ha extendido en la cocina actual de verdura.",
+    "uses": [
+      "Guarnición de cerdo y cordero",
+      "Plato principal vegetal",
+      "Con salsas de frutos secos",
+      "Menú de invierno"
+    ],
+    "keep": "Blanqueadas: 2 días en frío. Asadas: al momento.",
+    "pro": "Una col puntiaguda en cuartos, bien tostada y con mantequilla de anchoa, puede ser un plato principal de verdura.",
+    "related": [
+      "coles-y-brasicas",
+      "verduras-a-la-brasa",
+      "escaldado-de-verduras",
+      "pure-coliflor-tostada",
+      "tarator-y-salsas-de-frutos-secos"
+    ]
+  },
+  {
+    "id": "tomates-a-la-brasa",
+    "name": "Tomates a la brasa",
+    "name_en": "Ember-roasted tomatoes",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "tomate asado a la brasa",
+      "tomates a la parrilla",
+      "tomate quemado",
+      "tomates en rama a la brasa"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa"
+    ],
+    "summary": "Tomates enteros, en rama o en mitades marcados a la brasa: piel ampollada, jugo concentrado y sabor ahumado, como guarnición o base de salsas.",
+    "what": "El tomate a la brasa concentra sus azúcares y toma humo. Los tomates pequeños en rama se asan enteros hasta que la piel se ampolla y revientan; los grandes se parten y se marcan por la cara cortada o se asan enteros hasta que la piel se suelta. Sirven de guarnición tal cual, con aceite y hierbas, o se trituran para salsas ahumadas y sofritos. Son la base de muchas salsas de brasa.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Tomates en rama o tomates medianos",
+          "600 g"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "40 g"
+        ],
+        [
+          "Ajo laminado",
+          "1 diente"
+        ],
+        [
+          "Orégano fresco o tomillo",
+          "unas ramas"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "En rama: pon los racimos sobre brasa media 5–8 min, hasta que la piel se ampolle.",
+        "En mitades: pinta la cara cortada con aceite y marca 3–4 min a fuego vivo; da la vuelta 2 min.",
+        "Pasa a una fuente, riega con aceite, ajo y hierbas.",
+        "Sala y deja templar unos minutos para que suelte el jugo."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Tomates en rama",
+        "ratio": "5–8 min",
+        "note": "Brasa media."
+      },
+      {
+        "use": "Mitades",
+        "ratio": "3–4 min por la cara cortada",
+        "note": "Fuego vivo."
+      },
+      {
+        "use": "Aceite final",
+        "ratio": "10 g por ración",
+        "note": "Con el jugo."
+      }
+    ],
+    "variants": [
+      {
+        "id": "tomate",
+        "name": "Tomate",
+        "note": "Variedades y temporada."
+      },
+      {
+        "id": "caldo-de-tomate-asado",
+        "name": "Caldo de tomate asado",
+        "note": "Con los restos."
+      },
+      {
+        "id": "romesco",
+        "name": "Romesco",
+        "note": "Salsa de tomate asado."
+      }
+    ],
+    "keys": [
+      "Tomate maduro de temporada.",
+      "Fuego medio para enteros, vivo para mitades.",
+      "Piel ampollada.",
+      "Aceite y hierbas en caliente.",
+      "Aprovechar el jugo."
+    ],
+    "errors": [
+      {
+        "p": "Tomates deshechos",
+        "fix": "Mucho tiempo. Retira cuando revienten."
+      },
+      {
+        "p": "Sin sabor a brasa",
+        "fix": "Fuego bajo. Busca la ampolla en la piel."
+      },
+      {
+        "p": "Se pegan",
+        "fix": "Parrilla sucia o fría. Limpia y calienta."
+      }
+    ],
+    "history": "Asar tomates en las brasas está en la base de salsas como el romesco o la escalivada y de muchas salsas de América.",
+    "uses": [
+      "Guarnición de carnes y pescados",
+      "Pan con tomate asado",
+      "Salsas ahumadas",
+      "Ensaladas templadas"
+    ],
+    "keep": "Asados: 3 días en frío; triturados, 3 días o congelados.",
+    "pro": "Asa tomates al final del servicio, aprovechando la brasa que queda, y tritúralos para la salsa del día siguiente.",
+    "related": [
+      "tomate",
+      "romesco",
+      "caldo-de-tomate-asado",
+      "verduras-a-la-brasa",
+      "asado-de-verduras"
+    ]
+  },
+  {
+    "id": "esparragos-a-la-brasa",
+    "name": "Espárragos a la brasa",
+    "name_en": "Grilled asparagus",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "esparragos trigueros a la brasa",
+      "esparragos a la parrilla",
+      "esparragos verdes asados",
+      "trigueros a la plancha"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa"
+    ],
+    "summary": "Espárragos verdes marcados a fuego vivo, tiernos y con puntas tostadas, con aceite, sal y una salsa ligera; y los blancos, precocidos y terminados en la brasa.",
+    "what": "Los espárragos verdes son perfectos para la brasa: en pocos minutos se tuestan por fuera y quedan crujientes y dulces por dentro. Los gruesos piden pelar la base; los finos van tal cual. Los blancos necesitan una cocción previa porque son más fibrosos, y luego se marcan para añadir humo. Se sirven con aceite, sal en escamas y una salsa: holandesa ligera, mayonesa de hierbas, huevo, vinagreta de cítrico.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Espárragos verdes",
+          "500 g"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "30 g"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ],
+        [
+          "Ralladura y zumo de limón",
+          "1 limón"
+        ],
+        [
+          "Huevo mollet o salsa de hierbas",
+          "4 o 100 g"
+        ]
+      ],
+      "steps": [
+        "Quita la base leñosa doblando cada espárrago hasta que parta.",
+        "Pela el tercio inferior si son gruesos.",
+        "Pinta con aceite y ponlos en perpendicular a las barras de la parrilla.",
+        "Asa a fuego vivo 3–5 min, girando, hasta que se tuesten y estén tiernos.",
+        "Termina con sal, limón y la salsa o el huevo."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Verdes finos",
+        "ratio": "2–3 min",
+        "note": "Fuego vivo."
+      },
+      {
+        "use": "Verdes gruesos",
+        "ratio": "4–5 min",
+        "note": "Pelados en la base."
+      },
+      {
+        "use": "Blancos",
+        "ratio": "Precocer 8–12 min y marcar 2 min",
+        "note": "Según el grosor."
+      }
+    ],
+    "variants": [
+      {
+        "id": "esparrago-y-guisante",
+        "name": "Espárrago",
+        "note": "El producto."
+      },
+      {
+        "id": "salteado-de-primavera",
+        "name": "Salteado de primavera",
+        "note": "Con otras verduras."
+      },
+      {
+        "id": "huevos-de-guarnicion",
+        "name": "Con huevo",
+        "note": "La pareja clásica."
+      }
+    ],
+    "keys": [
+      "Espárrago fresco y firme.",
+      "Base leñosa fuera.",
+      "Fuego vivo y tiempo corto.",
+      "Perpendiculares a la parrilla.",
+      "Ácido y sal al final."
+    ],
+    "errors": [
+      {
+        "p": "Fibrosos",
+        "fix": "Base sin quitar o sin pelar. Prepáralos bien."
+      },
+      {
+        "p": "Lacios",
+        "fix": "Mucho tiempo. Retira cuando estén tiernos pero firmes."
+      },
+      {
+        "p": "Se caen por la parrilla",
+        "fix": "Ponlos en perpendicular o en brocheta doble."
+      }
+    ],
+    "history": "Los espárragos trigueros silvestres se han comido siempre en el campo mediterráneo; asarlos a la brasa es una forma muy antigua de prepararlos.",
+    "uses": [
+      "Guarnición de primavera",
+      "Entrante con huevo",
+      "Con pescado a la brasa",
+      "Con jamón o queso"
+    ],
+    "keep": "Crudos, 2–3 días en frío de pie en un poco de agua. Asados, al momento.",
+    "pro": "Ensarta los espárragos finos con dos palillos en forma de balsa: se giran todos a la vez y no se caen.",
+    "related": [
+      "esparrago-y-guisante",
+      "salteado-de-primavera",
+      "huevos-de-guarnicion",
+      "verduras-a-la-brasa",
+      "escaldado-de-verduras"
+    ]
+  },
+  {
+    "id": "cebollas-a-la-brasa",
+    "name": "Cebollas a la brasa",
+    "name_en": "Ember-roasted onions",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "cebolla asada en las brasas",
+      "cebollas al rescoldo",
+      "cebolla quemada",
+      "cebolletas a la brasa",
+      "chalotas a la brasa"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa"
+    ],
+    "summary": "Cebollas enteras asadas en las brasas o entre la ceniza hasta que el interior queda dulce y meloso; cebolletas y chalotas marcadas a fuego vivo.",
+    "what": "Una cebolla entera metida en las brasas, con su piel, se cuece en su propio jugo: por fuera se quema y por dentro queda blanda, dulce y ahumada. Se abre, se quitan las capas quemadas y se aliña con aceite, vinagre y sal. Las cebolletas y chalotas, en mitades, se marcan a fuego vivo para un tostado más crujiente. Son guarnición de carnes, base de salsas ahumadas y un ingrediente de ensaladas templadas.",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Cebollas medianas con piel",
+          "4"
+        ],
+        [
+          "Aceite de oliva virgen extra",
+          "40 g"
+        ],
+        [
+          "Vinagre de Jerez",
+          "10 g"
+        ],
+        [
+          "Tomillo",
+          "unas ramas"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Pon las cebollas enteras con piel entre las brasas o sobre la parrilla a brasa media.",
+        "Asa 40–60 min, girando, hasta que estén blandas al apretar.",
+        "Deja templar, parte en cuartos y quita las capas exteriores quemadas.",
+        "Aliña con aceite, vinagre, tomillo y sal."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Entera en brasa",
+        "ratio": "40–60 min",
+        "note": "Según tamaño."
+      },
+      {
+        "use": "Cebolletas en mitades",
+        "ratio": "4–6 min",
+        "note": "Fuego vivo."
+      },
+      {
+        "use": "Aliño",
+        "ratio": "Aceite : vinagre 4 : 1",
+        "note": "Para el dulzor."
+      }
+    ],
+    "variants": [
+      {
+        "id": "cebolla-confitada",
+        "name": "Cebolla confitada",
+        "note": "Dulzor lento sin humo."
+      },
+      {
+        "id": "coccion-en-hoja-y-ceniza",
+        "name": "En la ceniza",
+        "note": "La técnica."
+      },
+      {
+        "id": "calcots-y-salvitxada",
+        "name": "Calçots",
+        "note": "Cebollas tiernas a la brasa."
+      }
+    ],
+    "keys": [
+      "Con piel para que se cueza dentro.",
+      "Brasa media y tiempo largo.",
+      "Comprobar que estén blandas.",
+      "Quitar lo quemado.",
+      "Ácido para el dulzor."
+    ],
+    "errors": [
+      {
+        "p": "Duras en el centro",
+        "fix": "Poco tiempo. Alarga hasta que cedan al apretar."
+      },
+      {
+        "p": "Amargas",
+        "fix": "Restos quemados. Pela bien."
+      },
+      {
+        "p": "Empalagosas",
+        "fix": "Sin ácido. Añade vinagre."
+      }
+    ],
+    "history": "Asar cebollas entre las brasas es una de las formas más antiguas de cocinar verdura en el fuego.",
+    "uses": [
+      "Guarnición de carnes a la brasa",
+      "Base de salsas y cremas ahumadas",
+      "Ensaladas templadas",
+      "Con queso o yogur"
+    ],
+    "keep": "Asadas y peladas, 3 días en frío.",
+    "pro": "Mete las cebollas en las brasas al encender el fuego: cuando llegue el servicio estarán listas.",
+    "related": [
+      "cebolla-confitada",
+      "cebolla-y-ajo",
+      "coccion-en-hoja-y-ceniza",
+      "calcots-y-salvitxada",
+      "verduras-a-la-brasa"
+    ]
+  },
+  {
+    "id": "brochetas-de-verdura",
+    "name": "Brochetas de verdura",
+    "name_en": "Vegetable skewers",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "pinchos de verdura",
+      "brochetas vegetales",
+      "kebab de verdura",
+      "verduras en brocheta"
+    ],
+    "role": "guarnicion",
+    "techniques": [
+      "brasa"
+    ],
+    "summary": "Brochetas de verduras de tamaño y cocción parecidos, marinadas y asadas a la brasa: cómo cortar, agrupar y pincelar para que todo se haga a la vez.",
+    "what": "La dificultad de una brocheta de verdura es que todas las piezas lleguen a su punto a la vez. Por eso se agrupan verduras de cocción parecida, se cortan del mismo tamaño y las más duras se blanquean antes. Una marinada de aceite, ajo, hierbas y un poco de ácido da sabor y ayuda a tostar. Se pinta durante la cocción con un pincelado. Pueden ser guarnición o plato por sí mismas.",
+    "base": {
+      "for": "8 brochetas",
+      "items": [
+        [
+          "Calabacín",
+          "1"
+        ],
+        [
+          "Pimiento rojo y verde",
+          "1 de cada"
+        ],
+        [
+          "Cebolla roja",
+          "1"
+        ],
+        [
+          "Champiñones o setas",
+          "200 g"
+        ],
+        [
+          "Tomates cherry",
+          "16"
+        ],
+        [
+          "Marinada de aceite, ajo, romero, limón y sal",
+          "100 g"
+        ]
+      ],
+      "steps": [
+        "Corta todo en piezas de 2,5–3 cm; la cebolla, en gajos con su base.",
+        "Marina 30 min.",
+        "Ensarta alternando, sin apretar, en brochetas de metal o de madera remojada.",
+        "Asa a brasa media 8–10 min, girando y pintando con la marinada.",
+        "Termina con sal en escamas y hierba fresca."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Tamaño de pieza",
+        "ratio": "2,5–3 cm",
+        "note": "Igual en todas."
+      },
+      {
+        "use": "Brasa",
+        "ratio": "8–10 min",
+        "note": "Media, girando."
+      },
+      {
+        "use": "Marinado",
+        "ratio": "30 min",
+        "note": "Más ablanda."
+      }
+    ],
+    "variants": [
+      {
+        "id": "kebab-y-pinchos",
+        "name": "Kebabs y pinchos",
+        "note": "La técnica con carne."
+      },
+      {
+        "id": "pincelados-para-brasa",
+        "name": "Pincelados",
+        "note": "Para pintar al asar."
+      },
+      {
+        "id": "robata-y-parrilla-japonesa",
+        "name": "Robata",
+        "note": "Brochetas pequeñas japonesas."
+      }
+    ],
+    "keys": [
+      "Verduras de cocción parecida juntas.",
+      "Mismo tamaño.",
+      "Blanquear las duras.",
+      "Sin apretar en la brocheta.",
+      "Pincelar al asar."
+    ],
+    "errors": [
+      {
+        "p": "Unas quemadas y otras crudas",
+        "fix": "Tamaños o verduras distintos. Agrupa y corta igual."
+      },
+      {
+        "p": "Brocheta de madera quemada",
+        "fix": "Sin remojar. Remoja 30 min."
+      },
+      {
+        "p": "Piezas que giran sueltas",
+        "fix": "Usa doble brocheta."
+      }
+    ],
+    "history": "Asar trozos pequeños ensartados es una de las formas más extendidas de cocinar en el fuego, del Mediterráneo oriental a Asia.",
+    "uses": [
+      "Guarnición de carnes y pescados",
+      "Plato vegetal",
+      "Cocina para compartir",
+      "Menú de verano"
+    ],
+    "keep": "Montadas y sin marinar, 1 día en frío. Asadas, al momento.",
+    "pro": "Haz brochetas de un solo producto (setas, cebolla, calabacín) y monta el plato con ellas: es más fácil controlar el punto de cada uno.",
+    "related": [
+      "kebab-y-pinchos",
+      "pincelados-para-brasa",
+      "verduras-a-la-brasa",
+      "robata-y-parrilla-japonesa",
+      "verduras-de-verano-a-la-plancha"
+    ]
+  },
+  {
+    "id": "frutas-a-la-brasa-de-guarnicion",
+    "name": "Frutas a la brasa de guarnición",
+    "name_en": "Grilled fruit as a side",
+    "cat": "bases",
+    "group": "Técnicas para verduras",
+    "aka": [
+      "fruta a la brasa salada",
+      "melocoton a la brasa",
+      "pina a la brasa",
+      "higos a la brasa",
+      "fruta con carne"
+    ],
+    "role": "toque",
+    "techniques": [
+      "brasa",
+      "caramelizado"
+    ],
+    "summary": "Melocotón, higo, pera, piña o uva marcados a fuego vivo y aliñados con sal, pimienta, vinagre y hierbas para acompañar carnes y pescados.",
+    "what": "La fruta a la brasa no es solo postre. Marcada a fuego vivo, carameliza y toma humo; aliñada con sal, pimienta, vinagre o hierbas, se convierte en un acompañamiento ácido y dulce que corta la grasa de cerdo, pato, cordero o pescados grasos. Funciona mejor con fruta firme y algo verde, que aguante el fuego. La fruta asada dulce está en [[fruta-asada]].",
+    "base": {
+      "for": "4 raciones",
+      "items": [
+        [
+          "Melocotones o higos firmes",
+          "4 piezas o 8 higos"
+        ],
+        [
+          "Aceite de oliva",
+          "20 g"
+        ],
+        [
+          "Vinagre de Jerez o de vino tinto",
+          "10 g"
+        ],
+        [
+          "Pimienta negra recién molida",
+          "al gusto"
+        ],
+        [
+          "Romero, tomillo o albahaca",
+          "unas hojas"
+        ],
+        [
+          "Sal en escamas",
+          "al gusto"
+        ]
+      ],
+      "steps": [
+        "Corta la fruta en mitades o gajos gruesos y quita el hueso.",
+        "Pinta la cara cortada con aceite.",
+        "Marca a brasa fuerte 2–3 min sin mover, hasta que se marque.",
+        "Da la vuelta 1 min y retira.",
+        "Aliña con vinagre, pimienta, sal y hierba; sirve junto a la carne."
+      ]
+    },
+    "ratios": [
+      {
+        "use": "Marcado",
+        "ratio": "2–3 min por la cara cortada",
+        "note": "Fuego fuerte."
+      },
+      {
+        "use": "Aliño",
+        "ratio": "2–3 g de vinagre por pieza",
+        "note": "Punto ácido."
+      },
+      {
+        "use": "Fruta",
+        "ratio": "Firme, poco madura",
+        "note": "Aguanta el fuego."
+      }
+    ],
+    "variants": [
+      {
+        "id": "fruta-asada",
+        "name": "Fruta asada dulce",
+        "note": "Para postre."
+      },
+      {
+        "id": "ensaladas-de-fruta-saladas",
+        "name": "Ensaladas de fruta saladas",
+        "note": "Fruta en lo salado, en crudo."
+      },
+      {
+        "id": "chutneys-y-compotas-saladas",
+        "name": "Chutneys",
+        "note": "Fruta cocinada salada."
+      }
+    ],
+    "keys": [
+      "Fruta firme.",
+      "Brasa fuerte y sin mover.",
+      "Aliño salado y ácido.",
+      "Hierba fresca.",
+      "Pareja con carnes grasas."
+    ],
+    "errors": [
+      {
+        "p": "Fruta deshecha",
+        "fix": "Muy madura o mucho tiempo. Elige firme y acorta."
+      },
+      {
+        "p": "Se pega",
+        "fix": "Parrilla fría o sin aceite. Calienta y pinta."
+      },
+      {
+        "p": "Demasiado dulce",
+        "fix": "Sin ácido. Añade vinagre."
+      }
+    ],
+    "history": "Combinar fruta con carne es una tradición antigua de muchas cocinas, de la mediterránea a la de Oriente Medio.",
+    "uses": [
+      "Con cerdo, pato y cordero",
+      "Con caballa o sardina",
+      "Con quesos",
+      "Ensaladas templadas"
+    ],
+    "keep": "Al momento.",
+    "pro": "Higos de la isla a la brasa con sal, pimienta y romero junto a una presa ibérica: guarnición de temporada sin esfuerzo.",
+    "related": [
+      "fruta-asada",
+      "ensaladas-de-fruta-saladas",
+      "chutneys-y-compotas-saladas",
+      "verduras-a-la-brasa",
+      "higos-y-algarroba"
+    ]
   }
 ]
